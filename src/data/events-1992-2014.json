@@ -1,5 +1,29 @@
 [
   {
+    "id": "bosnian-refugee-crisis",
+    "title": "Bosnian War triggers mass refugee exodus",
+    "category": "migration",
+    "year": 1992,
+    "month": 4,
+    "endYear": 1995,
+    "place": "Bosnia and Herzegovina",
+    "lat": 44,
+    "lng": 18,
+    "iso3": [
+      "BIH",
+      "HRV",
+      "SRB",
+      "DEU",
+      "AUT"
+    ],
+    "importance": 2,
+    "summary": "More than two million Bosniaks, Croats and Serbs were uprooted by ethnic cleansing and fighting, creating Europe's largest refugee crisis since WWII.",
+    "details": "By June 1992, about 2.6 million people had become refugees or internally displaced, and Croatia alone sheltered over 300,000 by September. Many resettled in Germany, Austria and other European states during and after the war.",
+    "whyItMattered": "Reshaped European asylum policy and made 'ethnic cleansing' a defining humanitarian issue of the 1990s.",
+    "people": [],
+    "source": "https://en.wikipedia.org/wiki/Ethnic_cleansing_in_the_Bosnian_War"
+  },
+  {
     "id": "bosnian-war",
     "title": "Bosnian War begins",
     "category": "war",
@@ -28,30 +52,6 @@
     "source": "https://en.wikipedia.org/wiki/Bosnian_War"
   },
   {
-    "id": "bosnian-refugee-crisis",
-    "title": "Bosnian War triggers mass refugee exodus",
-    "category": "migration",
-    "year": 1992,
-    "month": 4,
-    "endYear": 1995,
-    "place": "Bosnia and Herzegovina",
-    "lat": 44,
-    "lng": 18,
-    "iso3": [
-      "BIH",
-      "HRV",
-      "SRB",
-      "DEU",
-      "AUT"
-    ],
-    "importance": 2,
-    "summary": "More than two million Bosniaks, Croats and Serbs were uprooted by ethnic cleansing and fighting, creating Europe's largest refugee crisis since WWII.",
-    "details": "By June 1992, about 2.6 million people had become refugees or internally displaced, and Croatia alone sheltered over 300,000 by September. Many resettled in Germany, Austria and other European states during and after the war.",
-    "whyItMattered": "Reshaped European asylum policy and made 'ethnic cleansing' a defining humanitarian issue of the 1990s.",
-    "people": [],
-    "source": "https://en.wikipedia.org/wiki/Ethnic_cleansing_in_the_Bosnian_War"
-  },
-  {
     "id": "mozambique-peace-accords",
     "title": "Rome peace accords end Mozambican Civil War",
     "category": "war",
@@ -74,6 +74,30 @@
       "Afonso Dhlakama"
     ],
     "source": "https://en.wikipedia.org/wiki/Mozambican_Civil_War"
+  },
+  {
+    "id": "nvidia-founded",
+    "title": "Nvidia is founded in Sunnyvale",
+    "category": "company",
+    "year": 1993,
+    "month": 4,
+    "day": 5,
+    "place": "Sunnyvale, California",
+    "lat": 37.3688,
+    "lng": -122.0363,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 3,
+    "summary": "Jensen Huang and two chip designers start a company to build graphics processors for PCs and workstations.",
+    "details": "Nvidia’s GeForce chips powered 3D games, and its CUDA software platform from 2006 let researchers use GPUs for general computing. That bet made Nvidia the leading supplier of AI accelerators during the 2020s boom and briefly the world’s most valuable company.",
+    "whyItMattered": "It turned the graphics chip into the engine of the artificial-intelligence revolution.",
+    "people": [
+      "Jensen Huang",
+      "Chris Malachowsky",
+      "Curtis Priem"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Nvidia"
   },
   {
     "id": "world-wide-web-royalty-free",
@@ -223,6 +247,28 @@
       "Mobutu Sese Seko"
     ],
     "source": "https://en.wikipedia.org/wiki/Great_Lakes_refugee_crisis"
+  },
+  {
+    "id": "amazon-founded",
+    "title": "Jeff Bezos founds Amazon in Bellevue",
+    "category": "company",
+    "year": 1994,
+    "month": 7,
+    "day": 5,
+    "place": "Bellevue, Washington",
+    "lat": 47.6101,
+    "lng": -122.2015,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 3,
+    "summary": "Jeff Bezos incorporates an online bookstore called Cadabra, which relaunches as Amazon in 1995 and grows into the “everything store”.",
+    "details": "Amazon began by selling books by mail order, then added music, video, electronics and almost everything else. Its cloud arm, Amazon Web Services, launched in 2006 and became the profit engine of the company and a foundation of the modern internet.",
+    "whyItMattered": "It reshaped global retail and logistics, and AWS made cloud computing available to startups and governments around the world.",
+    "people": [
+      "Jeff Bezos"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Amazon_(company)"
   },
   {
     "id": "first-chechen-war",
@@ -402,6 +448,28 @@
     "source": "https://en.wikipedia.org/wiki/Handover_of_Hong_Kong"
   },
   {
+    "id": "astana-becomes-capital",
+    "title": "Astana becomes Kazakhstan’s new capital",
+    "category": "city",
+    "year": 1997,
+    "month": 12,
+    "day": 10,
+    "place": "Astana, Kazakhstan",
+    "lat": 51.1694,
+    "lng": 71.4491,
+    "iso3": [
+      "KAZ"
+    ],
+    "importance": 2,
+    "summary": "President Nursultan Nazarbayev moves the capital from Almaty to the northern steppe city of Akmola, soon renamed Astana.",
+    "details": "The city was rebuilt with futuristic architecture by Norman Foster, Kisho Kurokawa and others, becoming a showcase of post-Soviet Kazakhstan. It was renamed Nur-Sultan in 2019 and reverted to Astana in 2022.",
+    "whyItMattered": "It became one of the world’s fastest-growing planned capitals and a symbol of Kazakhstan’s oil-fuelled ambitions.",
+    "people": [
+      "Nursultan Nazarbayev"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Astana"
+  },
+  {
     "id": "kyoto-protocol-adopted",
     "title": "Kyoto Protocol adopted",
     "category": "science",
@@ -545,7 +613,7 @@
   {
     "id": "google-founded",
     "title": "Google is founded",
-    "category": "science",
+    "category": "company",
     "year": 1998,
     "month": 9,
     "day": 4,
@@ -564,6 +632,29 @@
       "Sergey Brin"
     ],
     "source": "https://en.wikipedia.org/wiki/Google"
+  },
+  {
+    "id": "tencent-founded",
+    "title": "Tencent is founded in Shenzhen",
+    "category": "company",
+    "year": 1998,
+    "month": 11,
+    "day": 11,
+    "place": "Shenzhen, China",
+    "lat": 22.5431,
+    "lng": 114.0579,
+    "iso3": [
+      "CHN"
+    ],
+    "importance": 2,
+    "summary": "Pony Ma and four co-founders launch a messaging service that becomes QQ, WeChat and one of China’s largest technology empires.",
+    "details": "Tencent released QQ in 1999 and WeChat in 2011, building vast social networks that also became platforms for games, payments, advertising and mini-programs. It is one of the world’s largest gaming companies and a major investor in global technology firms.",
+    "whyItMattered": "It built the social and payments infrastructure used by hundreds of millions of Chinese users every day.",
+    "people": [
+      "Pony Ma",
+      "Zhang Zhidong"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Tencent"
   },
   {
     "id": "euro-introduced",
@@ -596,6 +687,29 @@
       "Wim Duisenberg"
     ],
     "source": "https://en.wikipedia.org/wiki/Euro"
+  },
+  {
+    "id": "alibaba-founded",
+    "title": "Jack Ma and co-founders launch Alibaba",
+    "category": "company",
+    "year": 1999,
+    "month": 6,
+    "day": 28,
+    "place": "Hangzhou, China",
+    "lat": 30.2741,
+    "lng": 120.1551,
+    "iso3": [
+      "CHN"
+    ],
+    "importance": 3,
+    "summary": "Jack Ma and 17 co-founders start an online business-to-business marketplace in a Hangzhou apartment, betting that Chinese exporters could sell online.",
+    "details": "Alibaba launched Taobao in 2003 to beat eBay in China, and its Alipay payment service became central to Chinese e-commerce. Its 2014 New York stock listing raised a record $25 billion and made it one of the world’s largest internet companies.",
+    "whyItMattered": "It brought small Chinese manufacturers and shoppers online and helped create China’s digital economy.",
+    "people": [
+      "Jack Ma",
+      "Joseph Tsai"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Alibaba_Group"
   },
   {
     "id": "izmit-earthquake",
@@ -861,6 +975,28 @@
     "source": "https://en.wikipedia.org/wiki/Sierra_Leone_Civil_War"
   },
   {
+    "id": "spacex-founded",
+    "title": "Elon Musk founds SpaceX",
+    "category": "company",
+    "year": 2002,
+    "month": 3,
+    "day": 14,
+    "place": "El Segundo, California",
+    "lat": 33.9192,
+    "lng": -118.4165,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 3,
+    "summary": "Elon Musk starts Space Exploration Technologies to cut the cost of reaching orbit and eventually settle Mars.",
+    "details": "After early failures, SpaceX’s Falcon 1 reached orbit in 2008 and the company won a NASA cargo contract. Falcon 9 became the first orbital rocket to land and reuse its first stage, and Starlink built a global satellite-internet network, upending the launch industry.",
+    "whyItMattered": "It slashed launch costs, made rocket reusability routine and became the dominant force in commercial spaceflight.",
+    "people": [
+      "Elon Musk"
+    ],
+    "source": "https://en.wikipedia.org/wiki/SpaceX"
+  },
+  {
     "id": "angolan-civil-war-ends",
     "title": "Angolan Civil War ends",
     "category": "war",
@@ -904,6 +1040,25 @@
       "Amrozi bin Nurhasyim"
     ],
     "source": "https://en.wikipedia.org/wiki/2002_Bali_bombings"
+  },
+  {
+    "id": "darfur-refugee-crisis",
+    "title": "Darfur refugee crisis",
+    "category": "migration",
+    "year": 2003,
+    "place": "Chad-Sudan border",
+    "lat": 13.8,
+    "lng": 21,
+    "iso3": [
+      "SDN",
+      "TCD"
+    ],
+    "importance": 2,
+    "summary": "Hundreds of thousands of Darfuris fled to Chad as Janjaweed raids burned villages, while millions more were displaced inside Sudan.",
+    "details": "By 2005, about 2.7 million people had been displaced within Darfur and some 200,000 had crossed into Chad. Refugee camps along the border grew into a protracted humanitarian crisis.",
+    "whyItMattered": "Created a long-lasting refugee crisis that destabilized neighboring Chad and kept Darfur on the global agenda.",
+    "people": [],
+    "source": "https://en.wikipedia.org/wiki/Darfur_genocide_(2003%E2%80%932005)"
   },
   {
     "id": "war-in-darfur",
@@ -1047,6 +1202,30 @@
     "source": "https://en.wikipedia.org/wiki/President%27s_Emergency_Plan_for_AIDS_Relief"
   },
   {
+    "id": "tesla-founded",
+    "title": "Tesla Motors is founded in San Carlos",
+    "category": "company",
+    "year": 2003,
+    "month": 7,
+    "day": 1,
+    "place": "San Carlos, California",
+    "lat": 37.5072,
+    "lng": -122.2605,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 3,
+    "summary": "Martin Eberhard and Marc Tarpenning start an electric-car company named after Nikola Tesla; Elon Musk joins as chairman and investor soon after.",
+    "details": "Tesla’s Roadster in 2008 proved electric cars could be fast and desirable, and the Model S in 2012 showed they could be practical luxury cars. The Model 3, Supercharger network and battery factories pushed the global auto industry toward electrification.",
+    "whyItMattered": "It made electric vehicles mainstream and forced established automakers to accelerate their own electric plans.",
+    "people": [
+      "Martin Eberhard",
+      "Marc Tarpenning",
+      "Elon Musk"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Tesla,_Inc."
+  },
+  {
     "id": "second-liberian-civil-war-ends",
     "title": "Second Liberian Civil War ends",
     "category": "war",
@@ -1093,28 +1272,9 @@
     "source": "https://en.wikipedia.org/wiki/2003_Bam_earthquake"
   },
   {
-    "id": "darfur-refugee-crisis",
-    "title": "Darfur refugee crisis",
-    "category": "migration",
-    "year": 2003,
-    "place": "Chad-Sudan border",
-    "lat": 13.8,
-    "lng": 21,
-    "iso3": [
-      "SDN",
-      "TCD"
-    ],
-    "importance": 2,
-    "summary": "Hundreds of thousands of Darfuris fled to Chad as Janjaweed raids burned villages, while millions more were displaced inside Sudan.",
-    "details": "By 2005, about 2.7 million people had been displaced within Darfur and some 200,000 had crossed into Chad. Refugee camps along the border grew into a protracted humanitarian crisis.",
-    "whyItMattered": "Created a long-lasting refugee crisis that destabilized neighboring Chad and kept Darfur on the global agenda.",
-    "people": [],
-    "source": "https://en.wikipedia.org/wiki/Darfur_genocide_(2003%E2%80%932005)"
-  },
-  {
     "id": "facebook-launched",
     "title": "Facebook launches at Harvard",
-    "category": "science",
+    "category": "company",
     "year": 2004,
     "month": 2,
     "day": 4,
@@ -1220,6 +1380,30 @@
     "source": "https://en.wikipedia.org/wiki/2004_Indian_Ocean_earthquake_and_tsunami"
   },
   {
+    "id": "youtube-founded",
+    "title": "YouTube is founded in San Mateo",
+    "category": "company",
+    "year": 2005,
+    "month": 2,
+    "day": 14,
+    "place": "San Mateo, California",
+    "lat": 37.563,
+    "lng": -122.3255,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 3,
+    "summary": "Three former PayPal employees start a video-sharing site, launched with the slogan “Broadcast Yourself.”",
+    "details": "YouTube’s easy uploads and embeds made it explode in popularity, and Google bought it for $1.65 billion in 2006. It became the world’s largest video platform, creating the creator economy and changing how music, news and entertainment reach audiences.",
+    "whyItMattered": "It democratised video publishing and created a new global culture and industry built on online creators.",
+    "people": [
+      "Chad Hurley",
+      "Steve Chen",
+      "Jawed Karim"
+    ],
+    "source": "https://en.wikipedia.org/wiki/YouTube"
+  },
+  {
     "id": "london-bombings",
     "title": "London 7/7 bombings kill 52",
     "category": "war",
@@ -1261,6 +1445,48 @@
     "whyItMattered": "Deepened Kashmir's humanitarian crisis and exposed weak disaster preparedness in South Asia.",
     "people": [],
     "source": "https://en.wikipedia.org/wiki/2005_Kashmir_earthquake"
+  },
+  {
+    "id": "naypyidaw-becomes-capital",
+    "title": "Myanmar moves its capital to Naypyidaw",
+    "category": "city",
+    "year": 2005,
+    "month": 11,
+    "place": "Naypyidaw, Myanmar",
+    "lat": 19.7633,
+    "lng": 96.0785,
+    "iso3": [
+      "MMR"
+    ],
+    "importance": 2,
+    "summary": "Myanmar’s military government abruptly begins moving ministries from Yangon to a secretive new city near Pyinmana, later named Naypyidaw.",
+    "details": "The new capital was built on a vast scale in the jungle with a 20-lane highway, a replica Shwedagon Pagoda, hotels and a heavily guarded military zone. The move baffled observers at the time, and the city remained thinly populated for years, known for its huge empty boulevards.",
+    "whyItMattered": "It became the seat of Myanmar’s military government and a striking example of a capital built from scratch by an authoritarian state.",
+    "people": [
+      "Than Shwe"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Naypyidaw"
+  },
+  {
+    "id": "iraqi-refugee-crisis",
+    "title": "Iraqi refugee crisis peaks during sectarian war",
+    "category": "migration",
+    "year": 2006,
+    "place": "Damascus",
+    "lat": 33.51,
+    "lng": 36.29,
+    "iso3": [
+      "IRQ",
+      "SYR",
+      "JOR",
+      "LBN"
+    ],
+    "importance": 2,
+    "summary": "Sectarian violence after the 2003 invasion drove millions of Iraqis from their homes, with many fleeing to Syria and Jordan.",
+    "details": "By 2007, about 2 million Iraqis had fled abroad, mostly to Syria and Jordan, and nearly 2 million more were internally displaced. The exodus peaked during the 2006 to 2007 civil war and strained host cities.",
+    "whyItMattered": "Created one of the world's largest displacement crises and foreshadowed the region's later refugee emergencies.",
+    "people": [],
+    "source": "https://en.wikipedia.org/wiki/Refugees_of_Iraq"
   },
   {
     "id": "north-korea-first-nuclear-test",
@@ -1313,27 +1539,6 @@
       "Sharif Sheikh Ahmed"
     ],
     "source": "https://en.wikipedia.org/wiki/War_in_Somalia_(2006%E2%80%932009)"
-  },
-  {
-    "id": "iraqi-refugee-crisis",
-    "title": "Iraqi refugee crisis peaks during sectarian war",
-    "category": "migration",
-    "year": 2006,
-    "place": "Damascus",
-    "lat": 33.51,
-    "lng": 36.29,
-    "iso3": [
-      "IRQ",
-      "SYR",
-      "JOR",
-      "LBN"
-    ],
-    "importance": 2,
-    "summary": "Sectarian violence after the 2003 invasion drove millions of Iraqis from their homes, with many fleeing to Syria and Jordan.",
-    "details": "By 2007, about 2 million Iraqis had fled abroad, mostly to Syria and Jordan, and nearly 2 million more were internally displaced. The exodus peaked during the 2006 to 2007 civil war and strained host cities.",
-    "whyItMattered": "Created one of the world's largest displacement crises and foreshadowed the region's later refugee emergencies.",
-    "people": [],
-    "source": "https://en.wikipedia.org/wiki/Refugees_of_Iraq"
   },
   {
     "id": "iphone-announced",
@@ -1395,6 +1600,29 @@
     "whyItMattered": "Became China's worst natural disaster in decades and exposed the human cost of rapid construction.",
     "people": [],
     "source": "https://en.wikipedia.org/wiki/2008_Sichuan_earthquake"
+  },
+  {
+    "id": "airbnb-founded",
+    "title": "Airbnb is founded in San Francisco",
+    "category": "company",
+    "year": 2008,
+    "month": 8,
+    "place": "San Francisco, California",
+    "lat": 37.7749,
+    "lng": -122.4194,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 2,
+    "summary": "Brian Chesky, Joe Gebbia and Nathan Blecharczyk start a service letting people rent air mattresses and spare rooms to travellers.",
+    "details": "The founders funded their startup by selling novelty cereal boxes, then grew Airbnb into a global marketplace for short-term stays. It disrupted the hotel industry and sparked fierce debates over housing costs, regulation and the platform economy.",
+    "whyItMattered": "It created the modern short-term rental industry and changed how millions of people travel and earn income.",
+    "people": [
+      "Brian Chesky",
+      "Joe Gebbia",
+      "Nathan Blecharczyk"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Airbnb"
   },
   {
     "id": "russia-georgia-war",
@@ -1496,6 +1724,28 @@
       "John McCain"
     ],
     "source": "https://en.wikipedia.org/wiki/2008_United_States_presidential_election"
+  },
+  {
+    "id": "uber-founded",
+    "title": "Uber is founded in San Francisco",
+    "category": "company",
+    "year": 2009,
+    "month": 3,
+    "place": "San Francisco, California",
+    "lat": 37.7749,
+    "lng": -122.4194,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 2,
+    "summary": "Travis Kalanick and Garrett Camp start UberCab, an app that lets people summon a black car with their phone.",
+    "details": "Uber launched in San Francisco in 2010 and expanded into dozens of countries, later adding ordinary drivers through UberX. It transformed urban transport and the gig economy, while facing lawsuits, regulatory battles and labour disputes over driver classification.",
+    "whyItMattered": "It popularised ride-hailing and the smartphone-as-platform business model, reshaping city transport worldwide.",
+    "people": [
+      "Travis Kalanick",
+      "Garrett Camp"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Uber"
   },
   {
     "id": "sri-lankan-civil-war-ends",
@@ -1644,27 +1894,27 @@
     "source": "https://en.wikipedia.org/wiki/Mohamed_Bouazizi"
   },
   {
-    "id": "tunisian-revolution",
-    "title": "Tunisian Revolution ousts Ben Ali",
-    "category": "revolution",
+    "id": "syrian-refugee-crisis",
+    "title": "Syrian refugee exodus begins",
+    "category": "migration",
     "year": 2011,
-    "month": 1,
-    "day": 14,
-    "place": "Tunis",
-    "lat": 36.81,
-    "lng": 10.18,
+    "place": "Syria-Turkey border",
+    "lat": 36.8,
+    "lng": 38,
     "iso3": [
-      "TUN"
+      "SYR",
+      "TUR",
+      "LBN",
+      "JOR",
+      "IRQ",
+      "EGY"
     ],
-    "importance": 3,
-    "summary": "President Zine El Abidine Ben Ali fled Tunisia after 23 years in power, ending the first Arab Spring uprising in victory.",
-    "details": "Weeks of protests over unemployment, corruption and repression forced Ben Ali to flee to Saudi Arabia on January 14, 2011. Tunisia held free elections in October 2011 and adopted a democratic constitution in 2014.",
-    "whyItMattered": "Proved that mass protests could topple an entrenched Arab autocrat and set the template for the Arab Spring.",
-    "people": [
-      "Zine El Abidine Ben Ali",
-      "Mohamed Ghannouchi"
-    ],
-    "source": "https://en.wikipedia.org/wiki/Tunisian_revolution"
+    "importance": 2,
+    "summary": "As Assad's forces cracked down, Syrian families began fleeing by the thousands to Turkey, Jordan and Lebanon, starting a protracted refugee crisis.",
+    "details": "Camps such as Zaatari in Jordan opened in 2012 as the flow became an exodus, and Turkey, Lebanon and Jordan absorbed most refugees. By 2015 more than 4 million Syrians had fled abroad, and the crisis reshaped European politics.",
+    "whyItMattered": "Became the largest forced-displacement crisis of the decade and a driver of the 2015 European migrant crisis.",
+    "people": [],
+    "source": "https://en.wikipedia.org/wiki/Refugees_of_the_Syrian_civil_war"
   },
   {
     "id": "yemeni-revolution",
@@ -1690,6 +1940,29 @@
       "Abdrabbuh Mansur Hadi"
     ],
     "source": "https://en.wikipedia.org/wiki/Yemeni_revolution"
+  },
+  {
+    "id": "tunisian-revolution",
+    "title": "Tunisian Revolution ousts Ben Ali",
+    "category": "revolution",
+    "year": 2011,
+    "month": 1,
+    "day": 14,
+    "place": "Tunis",
+    "lat": 36.81,
+    "lng": 10.18,
+    "iso3": [
+      "TUN"
+    ],
+    "importance": 3,
+    "summary": "President Zine El Abidine Ben Ali fled Tunisia after 23 years in power, ending the first Arab Spring uprising in victory.",
+    "details": "Weeks of protests over unemployment, corruption and repression forced Ben Ali to flee to Saudi Arabia on January 14, 2011. Tunisia held free elections in October 2011 and adopted a democratic constitution in 2014.",
+    "whyItMattered": "Proved that mass protests could topple an entrenched Arab autocrat and set the template for the Arab Spring.",
+    "people": [
+      "Zine El Abidine Ben Ali",
+      "Mohamed Ghannouchi"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Tunisian_revolution"
   },
   {
     "id": "egyptian-revolution",
@@ -1864,27 +2137,25 @@
     "source": "https://en.wikipedia.org/wiki/2011_East_Africa_drought"
   },
   {
-    "id": "syrian-refugee-crisis",
-    "title": "Syrian refugee exodus begins",
-    "category": "migration",
-    "year": 2011,
-    "place": "Syria-Turkey border",
-    "lat": 36.8,
-    "lng": 38,
+    "id": "bytedance-founded",
+    "title": "Zhang Yiming founds ByteDance in Beijing",
+    "category": "company",
+    "year": 2012,
+    "month": 3,
+    "place": "Beijing, China",
+    "lat": 39.9042,
+    "lng": 116.4074,
     "iso3": [
-      "SYR",
-      "TUR",
-      "LBN",
-      "JOR",
-      "IRQ",
-      "EGY"
+      "CHN"
     ],
     "importance": 2,
-    "summary": "As Assad's forces cracked down, Syrian families began fleeing by the thousands to Turkey, Jordan and Lebanon, starting a protracted refugee crisis.",
-    "details": "Camps such as Zaatari in Jordan opened in 2012 as the flow became an exodus, and Turkey, Lebanon and Jordan absorbed most refugees. By 2015 more than 4 million Syrians had fled abroad, and the crisis reshaped European politics.",
-    "whyItMattered": "Became the largest forced-displacement crisis of the decade and a driver of the 2015 European migrant crisis.",
-    "people": [],
-    "source": "https://en.wikipedia.org/wiki/Refugees_of_the_Syrian_civil_war"
+    "summary": "A former travel-site executive starts a company built around algorithmic news feeds, which launches TikTok and becomes a global social-media power.",
+    "details": "ByteDance’s first app, Toutiao, used machine learning to personalise news. It later launched Douyin in China and TikTok internationally in 2017, whose short videos attracted billions of users and made ByteDance one of the world’s most valuable private companies.",
+    "whyItMattered": "It made recommendation algorithms the heart of social media and changed how a generation consumes entertainment.",
+    "people": [
+      "Zhang Yiming"
+    ],
+    "source": "https://en.wikipedia.org/wiki/ByteDance"
   },
   {
     "id": "higgs-boson-discovery",

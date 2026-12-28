@@ -23,6 +23,29 @@
     "source": "https://en.wikipedia.org/wiki/ENIAC"
   },
   {
+    "id": "sony-founded",
+    "title": "Sony is founded as Tokyo Tsushin Kogyo",
+    "category": "company",
+    "year": 1946,
+    "month": 5,
+    "day": 7,
+    "place": "Tokyo, Japan",
+    "lat": 35.6762,
+    "lng": 139.6503,
+    "iso3": [
+      "JPN"
+    ],
+    "importance": 3,
+    "summary": "Masaru Ibuka and Akio Morita start a small electronics workshop in a damaged Tokyo department store.",
+    "details": "The company began with tape recorders and transistor radios, then changed its name to Sony in 1958. The Walkman, Trinitron television, camcorders and PlayStation made it a global consumer-electronics and entertainment powerhouse.",
+    "whyItMattered": "It helped rebuild post-war Japan’s reputation for innovation and made Japanese electronics a worldwide standard.",
+    "people": [
+      "Masaru Ibuka",
+      "Akio Morita"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Sony"
+  },
+  {
     "id": "partition-mass-migration",
     "title": "Partition triggers history's largest mass migration",
     "category": "migration",
@@ -188,6 +211,28 @@
       "Dean Acheson"
     ],
     "source": "https://en.wikipedia.org/wiki/NATO"
+  },
+  {
+    "id": "adidas-founded",
+    "title": "Adolf Dassler registers Adidas",
+    "category": "company",
+    "year": 1949,
+    "month": 8,
+    "day": 18,
+    "place": "Herzogenaurach, Germany",
+    "lat": 49.5681,
+    "lng": 10.8847,
+    "iso3": [
+      "DEU"
+    ],
+    "importance": 2,
+    "summary": "After splitting from his brother Rudolf, Adolf Dassler turns the family shoe workshop into Adidas, the brand of the three stripes.",
+    "details": "Dassler had made shoes for athletes since the 1920s, and his spikes were worn by Jesse Owens at the 1936 Berlin Olympics. Adidas pioneered screw-in studs and track-suit fashion, while Rudolf founded rival Puma in the same town.",
+    "whyItMattered": "It helped create the modern sports-shoe industry and the close link between sport, celebrity and branding.",
+    "people": [
+      "Adolf Dassler"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Adidas"
   },
   {
     "id": "soviet-atomic-bomb-test",
@@ -455,6 +500,30 @@
     "source": "https://en.wikipedia.org/wiki/Polio_vaccine"
   },
   {
+    "id": "mcdonalds-franchise-founded",
+    "title": "Ray Kroc opens the first McDonald’s franchise",
+    "category": "company",
+    "year": 1955,
+    "month": 4,
+    "day": 15,
+    "place": "Des Plaines, Illinois",
+    "lat": 42.0334,
+    "lng": -87.8834,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 2,
+    "summary": "A milkshake-machine salesman opens a franchise of the McDonald brothers’ burger stand and builds it into the world’s largest restaurant chain.",
+    "details": "Kroc was impressed by the speed and cleanliness of the McDonald brothers’ San Bernardino drive-in and secured the right to franchise it. His company standardised menus and operations, bought the brothers out in 1961 and spread fast food around the world.",
+    "whyItMattered": "It became the emblem of global fast food, franchising and standardised consumer service.",
+    "people": [
+      "Ray Kroc",
+      "Richard McDonald",
+      "Maurice McDonald"
+    ],
+    "source": "https://en.wikipedia.org/wiki/McDonald%27s"
+  },
+  {
     "id": "warsaw-pact-founded",
     "title": "Warsaw Pact formed as Soviet counterweight to NATO",
     "category": "war",
@@ -656,6 +725,27 @@
     "source": "https://en.wikipedia.org/wiki/Cuban_Revolution"
   },
   {
+    "id": "islamabad-founded",
+    "title": "Islamabad is built as Pakistan’s new capital",
+    "category": "city",
+    "year": 1960,
+    "place": "Islamabad, Pakistan",
+    "lat": 33.6844,
+    "lng": 73.0479,
+    "iso3": [
+      "PAK"
+    ],
+    "importance": 2,
+    "summary": "Pakistan begins building Islamabad, a planned capital designed by Greek architect Constantinos Doxiadis, to replace the southern port city of Karachi.",
+    "details": "The new city was laid out in a grid of sectors at the foot of the Margalla Hills, with broad avenues, parks and government buildings. The capital officially moved from Karachi to Islamabad in the mid-1960s, and the city grew rapidly as the seat of government, diplomacy and higher education.",
+    "whyItMattered": "It became the political heart of Pakistan and one of the most green and planned capitals in South Asia.",
+    "people": [
+      "Constantinos Doxiadis",
+      "Ayub Khan"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Islamabad"
+  },
+  {
     "id": "sharpeville-massacre",
     "title": "Sharpeville massacre shocks the world",
     "category": "revolution",
@@ -676,6 +766,30 @@
       "Robert Sobukwe"
     ],
     "source": "https://en.wikipedia.org/wiki/Sharpeville_massacre"
+  },
+  {
+    "id": "brasilia-inaugurated",
+    "title": "Brasília is inaugurated as Brazil’s capital",
+    "category": "city",
+    "year": 1960,
+    "month": 4,
+    "day": 21,
+    "place": "Brasília, Brazil",
+    "lat": -15.7939,
+    "lng": -47.8828,
+    "iso3": [
+      "BRA"
+    ],
+    "importance": 2,
+    "summary": "Brazil moves its capital from Rio de Janeiro to Brasília, a modernist city built from scratch in the central highlands in just 41 months.",
+    "details": "President Juscelino Kubitschek promised “fifty years of progress in five” and commissioned Lúcio Costa’s airplane-shaped plan and Oscar Niemeyer’s futuristic government buildings. Brasília was declared a UNESCO World Heritage Site in 1987 and remains a monument to modernist urban planning.",
+    "whyItMattered": "It fulfilled a centuries-old dream of moving Brazil’s capital inland and became the world’s greatest showcase of modernist city-building.",
+    "people": [
+      "Juscelino Kubitschek",
+      "Lúcio Costa",
+      "Oscar Niemeyer"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Bras%C3%ADlia"
   },
   {
     "id": "oral-contraceptive-pill-approved",
@@ -798,6 +912,28 @@
       "Sergei Korolev"
     ],
     "source": "https://en.wikipedia.org/wiki/Vostok_1"
+  },
+  {
+    "id": "walmart-founded",
+    "title": "Sam Walton opens the first Walmart",
+    "category": "company",
+    "year": 1962,
+    "month": 7,
+    "day": 2,
+    "place": "Rogers, Arkansas",
+    "lat": 36.332,
+    "lng": -94.1185,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 3,
+    "summary": "Sam Walton opens Walmart Discount City in a small Arkansas town, built on low prices, high volume and tight logistics.",
+    "details": "Walton expanded from one store to a chain across rural America, then became the world’s largest retailer by revenue. Its relentless focus on supply-chain efficiency and scale reshaped global manufacturing and retail, while its labour practices became a subject of controversy.",
+    "whyItMattered": "It became the world’s largest company by revenue and a model for modern big-box retail and logistics.",
+    "people": [
+      "Sam Walton"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Walmart"
   },
   {
     "id": "algerian-independence",
@@ -1154,6 +1290,29 @@
     "source": "https://en.wikipedia.org/wiki/Hong_Kong_flu"
   },
   {
+    "id": "intel-founded",
+    "title": "Intel is founded in Mountain View",
+    "category": "company",
+    "year": 1968,
+    "month": 7,
+    "day": 18,
+    "place": "Mountain View, California",
+    "lat": 37.3861,
+    "lng": -122.0839,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 3,
+    "summary": "Robert Noyce and Gordon Moore leave Fairchild Semiconductor to start a chip company that will put a microprocessor in millions of devices.",
+    "details": "Intel’s 4004 in 1971 was the first commercial single-chip microprocessor, and its x86 chips powered the personal-computer revolution. The famous Moore’s Law, first articulated by Gordon Moore in 1965, became the industry’s rhythm for shrinking transistors.",
+    "whyItMattered": "It made the microprocessor a mass-market product and became the leading symbol of Silicon Valley’s semiconductor age.",
+    "people": [
+      "Robert Noyce",
+      "Gordon Moore"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Intel"
+  },
+  {
     "id": "apollo-11-moon-landing",
     "title": "Apollo 11 lands first humans on the Moon",
     "category": "exploration",
@@ -1352,6 +1511,29 @@
     "source": "https://en.wikipedia.org/wiki/Lucy_%28hominid%29"
   },
   {
+    "id": "microsoft-founded",
+    "title": "Bill Gates and Paul Allen found Microsoft",
+    "category": "company",
+    "year": 1975,
+    "month": 4,
+    "day": 4,
+    "place": "Albuquerque, New Mexico",
+    "lat": 35.0844,
+    "lng": -106.6504,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 3,
+    "summary": "Two young programmers start a company to sell a BASIC interpreter for the Altair 8800, the first popular microcomputer.",
+    "details": "Microsoft’s deal to supply MS-DOS for the IBM PC in 1981 made it the dominant software company of the PC era. Windows, Office, Internet Explorer and later Azure and OpenAI partnerships kept it among the world’s most valuable companies.",
+    "whyItMattered": "It defined the software industry and made personal computing a mass-market utility.",
+    "people": [
+      "Bill Gates",
+      "Paul Allen"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Microsoft"
+  },
+  {
     "id": "lebanese-civil-war",
     "title": "Lebanese Civil War erupts in Beirut",
     "category": "war",
@@ -1434,6 +1616,30 @@
       "Fidel Castro"
     ],
     "source": "https://en.wikipedia.org/wiki/Angolan_Civil_War"
+  },
+  {
+    "id": "apple-founded",
+    "title": "Apple is founded in a Los Altos garage",
+    "category": "company",
+    "year": 1976,
+    "month": 4,
+    "day": 1,
+    "place": "Cupertino, California",
+    "lat": 37.323,
+    "lng": -122.0322,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 3,
+    "summary": "Steve Jobs, Steve Wozniak and Ronald Wayne start a computer company to sell the Apple I, a hand-built circuit board for hobbyists.",
+    "details": "The Apple II helped launch the personal-computer market, and the Macintosh brought the graphical interface to the mainstream in 1984. The iPod, iPhone and iPad made Apple the world’s most valuable company and reshaped music, phones and mobile computing.",
+    "whyItMattered": "It fused engineering with design and turned the smartphone into the defining device of the 21st century.",
+    "people": [
+      "Steve Jobs",
+      "Steve Wozniak",
+      "Ronald Wayne"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Apple_Inc."
   },
   {
     "id": "soweto-uprising",
@@ -1526,6 +1732,30 @@
       "Afonso Dhlakama"
     ],
     "source": "https://en.wikipedia.org/wiki/Mozambican_Civil_War"
+  },
+  {
+    "id": "oracle-founded",
+    "title": "Oracle is founded as Software Development Laboratories",
+    "category": "company",
+    "year": 1977,
+    "month": 6,
+    "day": 16,
+    "place": "Santa Clara, California",
+    "lat": 37.3541,
+    "lng": -121.9552,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 2,
+    "summary": "Larry Ellison, Bob Miner and Ed Oates start a database software company that becomes Oracle, a giant of enterprise computing.",
+    "details": "The firm built a relational database for the CIA and named its first product Oracle. It grew through acquisitions into the world’s largest database company and moved into cloud infrastructure and AI data centres.",
+    "whyItMattered": "It helped make the relational database the backbone of modern business and government computing.",
+    "people": [
+      "Larry Ellison",
+      "Bob Miner",
+      "Ed Oates"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Oracle_Corporation"
   },
   {
     "id": "ogaden-war",
@@ -1841,6 +2071,28 @@
     "source": "https://en.wikipedia.org/wiki/1980_eruption_of_Mount_St._Helens"
   },
   {
+    "id": "shenzhen-special-economic-zone",
+    "title": "Shenzhen becomes China’s first special economic zone",
+    "category": "city",
+    "year": 1980,
+    "month": 8,
+    "day": 26,
+    "place": "Shenzhen, China",
+    "lat": 22.5431,
+    "lng": 114.0579,
+    "iso3": [
+      "CHN"
+    ],
+    "importance": 3,
+    "summary": "China’s parliament approves the Guangdong Special Economic Zone, turning the small border town of Shenzhen into a laboratory for market reform.",
+    "details": "Under Deng Xiaoping’s reform policy, Shenzhen offered tax breaks and foreign investment incentives next to Hong Kong. Its population exploded from a few hundred thousand to more than 17 million, and it became a manufacturing powerhouse and home to Huawei, Tencent, BYD and DJI.",
+    "whyItMattered": "It became the symbol of China’s economic opening and one of the fastest-growing cities in history.",
+    "people": [
+      "Deng Xiaoping"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Shenzhen"
+  },
+  {
     "id": "solidarity-founded",
     "title": "Solidarity emerges at Gdańsk Shipyard",
     "category": "revolution",
@@ -2123,6 +2375,28 @@
     "source": "https://en.wikipedia.org/wiki/Chernobyl_disaster"
   },
   {
+    "id": "huawei-founded",
+    "title": "Ren Zhengfei founds Huawei in Shenzhen",
+    "category": "company",
+    "year": 1987,
+    "month": 9,
+    "day": 15,
+    "place": "Shenzhen, China",
+    "lat": 22.5431,
+    "lng": 114.0579,
+    "iso3": [
+      "CHN"
+    ],
+    "importance": 2,
+    "summary": "A former military engineer starts a small company selling telephone switches from a Shenzhen apartment, which grows into a global telecom giant.",
+    "details": "Huawei reinvested heavily in research, expanded from rural China to Europe, Africa and Latin America, and became a leader in 5G equipment and smartphones. US sanctions from 2019 restricted its access to advanced chips and Google services, reshaping the global tech rivalry.",
+    "whyItMattered": "It became China’s first truly global technology company and a focal point of US-China technological competition.",
+    "people": [
+      "Ren Zhengfei"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Huawei"
+  },
+  {
     "id": "inf-treaty-signed",
     "title": "Reagan and Gorbachev sign INF Treaty",
     "category": "war",
@@ -2402,6 +2676,28 @@
       "Alija Izetbegović"
     ],
     "source": "https://en.wikipedia.org/wiki/Yugoslav_Wars"
+  },
+  {
+    "id": "abuja-becomes-capital",
+    "title": "Abuja becomes Nigeria’s capital",
+    "category": "city",
+    "year": 1991,
+    "month": 12,
+    "day": 12,
+    "place": "Abuja, Nigeria",
+    "lat": 9.0765,
+    "lng": 7.3986,
+    "iso3": [
+      "NGA"
+    ],
+    "importance": 1,
+    "summary": "Nigeria officially moves its capital from Lagos to Abuja, a planned city chosen for its central location and neutral ethnic character.",
+    "details": "The decision to relocate was made in 1976, and planners designed Abuja as a modern administrative capital in the geographic centre of the country. Government offices moved in 1991, sparking rapid growth and making Abuja one of the fastest-developing cities in Africa.",
+    "whyItMattered": "It gave Nigeria a purpose-built federal capital and eased the political dominance of Lagos.",
+    "people": [
+      "Ibrahim Babangida"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Abuja"
   },
   {
     "id": "dissolution-soviet-union",

@@ -68,6 +68,29 @@
     "source": "https://en.wikipedia.org/wiki/Second_French_Empire"
   },
   {
+    "id": "perry-expedition",
+    "title": "Perry Expedition reaches Japan",
+    "category": "exploration",
+    "year": 1853,
+    "month": 7,
+    "day": 8,
+    "place": "Uraga, Japan",
+    "lat": 35.24,
+    "lng": 139.72,
+    "iso3": [
+      "JPN",
+      "USA"
+    ],
+    "importance": 2,
+    "summary": "US Commodore Matthew Perry's steam-powered squadron arrives in Edo Bay to demand Japan open its ports to trade.",
+    "details": "Perry's four ships anchored off Uraga on 8 July 1853 and delivered President Fillmore's letter to Tokugawa officials. He returned in February 1854 to sign the Treaty of Kanagawa, ending two centuries of sakoku seclusion. The shock accelerated the fall of the shogunate and the Meiji Restoration.",
+    "whyItMattered": "It forced Japan out of isolation and set off the political upheaval that produced modern Japan.",
+    "people": [
+      "Matthew C. Perry"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Perry_Expedition"
+  },
+  {
     "id": "crimean-war",
     "title": "Crimean War begins",
     "category": "war",
@@ -95,29 +118,6 @@
       "Florence Nightingale"
     ],
     "source": "https://en.wikipedia.org/wiki/Crimean_War"
-  },
-  {
-    "id": "perry-expedition",
-    "title": "Perry Expedition reaches Japan",
-    "category": "exploration",
-    "year": 1853,
-    "month": 7,
-    "day": 8,
-    "place": "Uraga, Japan",
-    "lat": 35.24,
-    "lng": 139.72,
-    "iso3": [
-      "JPN",
-      "USA"
-    ],
-    "importance": 2,
-    "summary": "US Commodore Matthew Perry's steam-powered squadron arrives in Edo Bay to demand Japan open its ports to trade.",
-    "details": "Perry's four ships anchored off Uraga on 8 July 1853 and delivered President Fillmore's letter to Tokugawa officials. He returned in February 1854 to sign the Treaty of Kanagawa, ending two centuries of sakoku seclusion. The shock accelerated the fall of the shogunate and the Meiji Restoration.",
-    "whyItMattered": "It forced Japan out of isolation and set off the political upheaval that produced modern Japan.",
-    "people": [
-      "Matthew C. Perry"
-    ],
-    "source": "https://en.wikipedia.org/wiki/Perry_Expedition"
   },
   {
     "id": "broad-street-cholera",
@@ -191,6 +191,28 @@
     "source": "https://en.wikipedia.org/wiki/Victoria_Falls"
   },
   {
+    "id": "neanderthal-discovery",
+    "title": "Neanderthal fossil discovered in Germany",
+    "category": "science",
+    "year": 1856,
+    "month": 8,
+    "place": "Neander Valley, Germany",
+    "lat": 51.227,
+    "lng": 6.95,
+    "iso3": [
+      "DEU"
+    ],
+    "importance": 1,
+    "summary": "Workers quarrying limestone uncover bones that scholars recognise as an extinct human relative, Neanderthal 1.",
+    "details": "The bones were found in the Kleine Feldhofer Grotte in August 1856 and brought to local schoolteacher Johann Carl Fuhlrott. He and anatomist Hermann Schaaffhausen argued they belonged to an ancient, distinct human population. The find transformed debates over human antiquity and evolution.",
+    "whyItMattered": "It provided the first recognised fossil evidence of an extinct human species and opened the study of human origins.",
+    "people": [
+      "Johann Carl Fuhlrott",
+      "Hermann Schaaffhausen"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Neanderthal"
+  },
+  {
     "id": "second-opium-war",
     "title": "Second Opium War begins",
     "category": "war",
@@ -215,28 +237,6 @@
       "Ye Mingchen"
     ],
     "source": "https://en.wikipedia.org/wiki/Second_Opium_War"
-  },
-  {
-    "id": "neanderthal-discovery",
-    "title": "Neanderthal fossil discovered in Germany",
-    "category": "science",
-    "year": 1856,
-    "month": 8,
-    "place": "Neander Valley, Germany",
-    "lat": 51.227,
-    "lng": 6.95,
-    "iso3": [
-      "DEU"
-    ],
-    "importance": 1,
-    "summary": "Workers quarrying limestone uncover bones that scholars recognise as an extinct human relative, Neanderthal 1.",
-    "details": "The bones were found in the Kleine Feldhofer Grotte in August 1856 and brought to local schoolteacher Johann Carl Fuhlrott. He and anatomist Hermann Schaaffhausen argued they belonged to an ancient, distinct human population. The find transformed debates over human antiquity and evolution.",
-    "whyItMattered": "It provided the first recognised fossil evidence of an extinct human species and opened the study of human origins.",
-    "people": [
-      "Johann Carl Fuhlrott",
-      "Hermann Schaaffhausen"
-    ],
-    "source": "https://en.wikipedia.org/wiki/Neanderthal"
   },
   {
     "id": "indian-rebellion-1857",
@@ -477,6 +477,26 @@
     "source": "https://en.wikipedia.org/wiki/Thirteenth_Amendment_to_the_United_States_Constitution"
   },
   {
+    "id": "nestle-founded",
+    "title": "Henri Nestlé launches his infant-food company",
+    "category": "company",
+    "year": 1866,
+    "place": "Vevey, Switzerland",
+    "lat": 46.4628,
+    "lng": 6.8419,
+    "iso3": [
+      "CHE"
+    ],
+    "importance": 2,
+    "summary": "Henri Nestlé develops a milk-and-cereal food for infants and begins selling it from Vevey on Lake Geneva.",
+    "details": "Nestlé’s farine lactée was designed for babies who could not breastfeed, and demand grew quickly in an era of high infant mortality. His company merged with the Anglo-Swiss Condensed Milk Company in 1905 and expanded into coffee, chocolate, bottled water and pet food.",
+    "whyItMattered": "It grew into the world’s largest food company and helped spread industrial infant nutrition and processed foods.",
+    "people": [
+      "Henri Nestlé"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Nestl%C3%A9"
+  },
+  {
     "id": "mendel-inheritance",
     "title": "Mendel publishes the laws of inheritance",
     "category": "science",
@@ -544,6 +564,48 @@
     "source": "https://en.wikipedia.org/wiki/Meiji_Restoration"
   },
   {
+    "id": "goldman-sachs-founded",
+    "title": "Marcus Goldman starts Goldman Sachs",
+    "category": "company",
+    "year": 1869,
+    "place": "New York, USA",
+    "lat": 40.7128,
+    "lng": -74.006,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 2,
+    "summary": "Marcus Goldman begins dealing in commercial paper in lower Manhattan, building the firm that becomes a Wall Street powerhouse.",
+    "details": "Goldman helped merchants raise short-term cash by selling their IOUs, and his son-in-law Samuel Sachs joined in 1882. Goldman Sachs grew into a leading investment bank advising on mergers, stock offerings and sovereign debt.",
+    "whyItMattered": "It came to embody the rise of investment banking and Wall Street’s influence over global finance.",
+    "people": [
+      "Marcus Goldman",
+      "Samuel Sachs"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Goldman_Sachs"
+  },
+  {
+    "id": "mendeleev-periodic-table",
+    "title": "Mendeleev presents the periodic table",
+    "category": "science",
+    "year": 1869,
+    "month": 3,
+    "place": "St. Petersburg, Russia",
+    "lat": 59.9343,
+    "lng": 30.3351,
+    "iso3": [
+      "RUS"
+    ],
+    "importance": 3,
+    "summary": "Dmitri Mendeleev arranges the elements by atomic weight and properties, predicting several undiscovered elements.",
+    "details": "Mendeleev presented his periodic system to the Russian Chemical Society in March 1869. He left gaps in the table and predicted the properties of elements such as gallium and germanium, which were later confirmed. The table unified chemistry by revealing recurring patterns in elemental behaviour.",
+    "whyItMattered": "It became the organising framework of chemistry and underpins the modern periodic table.",
+    "people": [
+      "Dmitri Mendeleev"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Periodic_table"
+  },
+  {
     "id": "suez-canal-opens",
     "title": "Suez Canal opens",
     "category": "science",
@@ -569,25 +631,47 @@
     "source": "https://en.wikipedia.org/wiki/Suez_Canal"
   },
   {
-    "id": "mendeleev-periodic-table",
-    "title": "Mendeleev presents the periodic table",
-    "category": "science",
-    "year": 1869,
-    "month": 3,
-    "place": "St. Petersburg, Russia",
-    "lat": 59.9343,
-    "lng": 30.3351,
+    "id": "mitsubishi-founded",
+    "title": "Yataro Iwasaki founds Mitsubishi",
+    "category": "company",
+    "year": 1870,
+    "place": "Osaka, Japan",
+    "lat": 34.6937,
+    "lng": 135.5023,
     "iso3": [
-      "RUS"
+      "JPN"
+    ],
+    "importance": 2,
+    "summary": "A young samurai-turned-shipping entrepreneur launches a steamship business that becomes Japan’s first great industrial conglomerate.",
+    "details": "Iwasaki’s Tsukumo Shokai, renamed Mitsubishi in 1873, won government mail contracts and expanded into shipbuilding, banking, mining and trading. The zaibatsu was broken up after the Second World War, but Mitsubishi companies regrouped into one of Japan’s largest keiretsu.",
+    "whyItMattered": "It was a model of Japan’s rapid industrialisation and remains a vast group spanning cars, heavy industry and finance.",
+    "people": [
+      "Yataro Iwasaki"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Mitsubishi"
+  },
+  {
+    "id": "standard-oil-founded",
+    "title": "Standard Oil is incorporated in Cleveland",
+    "category": "company",
+    "year": 1870,
+    "month": 1,
+    "day": 10,
+    "place": "Cleveland, Ohio",
+    "lat": 41.4993,
+    "lng": -81.6944,
+    "iso3": [
+      "USA"
     ],
     "importance": 3,
-    "summary": "Dmitri Mendeleev arranges the elements by atomic weight and properties, predicting several undiscovered elements.",
-    "details": "Mendeleev presented his periodic system to the Russian Chemical Society in March 1869. He left gaps in the table and predicted the properties of elements such as gallium and germanium, which were later confirmed. The table unified chemistry by revealing recurring patterns in elemental behaviour.",
-    "whyItMattered": "It became the organising framework of chemistry and underpins the modern periodic table.",
+    "summary": "John D. Rockefeller and partners incorporate Standard Oil, which comes to control most of America’s oil refining and distribution.",
+    "details": "Standard Oil used efficient refineries, rail rebates and aggressive acquisitions to dominate kerosene and then petroleum. The US Supreme Court broke it up in 1911 as an illegal monopoly, splitting it into companies including Standard Oil of New Jersey and Standard Oil of New York.",
+    "whyItMattered": "It helped create the modern oil industry and the antitrust movement, and its fragments became ExxonMobil, Chevron and Amoco.",
     "people": [
-      "Dmitri Mendeleev"
+      "John D. Rockefeller",
+      "Henry Flagler"
     ],
-    "source": "https://en.wikipedia.org/wiki/Periodic_table"
+    "source": "https://en.wikipedia.org/wiki/Standard_Oil"
   },
   {
     "id": "franco-prussian-war",
@@ -683,6 +767,47 @@
     "source": "https://en.wikipedia.org/wiki/A_Treatise_on_Electricity_and_Magnetism"
   },
   {
+    "id": "budapest-unified",
+    "title": "Buda, Pest and Óbuda unite to form Budapest",
+    "category": "city",
+    "year": 1873,
+    "month": 11,
+    "day": 17,
+    "place": "Budapest, Hungary",
+    "lat": 47.4979,
+    "lng": 19.0402,
+    "iso3": [
+      "HUN"
+    ],
+    "importance": 2,
+    "summary": "Three towns on opposite banks of the Danube are merged into a single capital, launching a boom in population and grand public works.",
+    "details": "Buda and Óbuda on the hilly west bank joined Pest on the plain east bank to create Budapest. In the following decades it became the co-capital of Austria-Hungary and gained the parliament, grand boulevards, a metro line and Europe’s first electric underground railway in 1896.",
+    "whyItMattered": "It created one of Europe’s largest and most elegant capital cities and the political centre of the Hungarian half of Austria-Hungary.",
+    "people": [],
+    "source": "https://en.wikipedia.org/wiki/Budapest"
+  },
+  {
+    "id": "typewriter-1874",
+    "title": "Sholes and Glidden typewriter reaches market",
+    "category": "science",
+    "year": 1874,
+    "place": "Ilion, New York, USA",
+    "lat": 43.015,
+    "lng": -75.038,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 1,
+    "summary": "The Remington-made Sholes and Glidden becomes the first commercially successful typewriter, with the QWERTY keyboard.",
+    "details": "Developed by Christopher Latham Sholes and Carlos Glidden and manufactured by Remington & Sons, the machine went on sale in 1874. Its QWERTY keyboard layout was designed to reduce typebar jams and remains standard today. The typewriter transformed office work and opened clerical jobs to women.",
+    "whyItMattered": "It mechanised writing and office work and gave the world the QWERTY keyboard still used on computers.",
+    "people": [
+      "Christopher Latham Sholes",
+      "Carlos Glidden"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Sholes_and_Glidden_typewriter"
+  },
+  {
     "id": "herzegovina-uprising",
     "title": "Herzegovina uprising against Ottoman rule",
     "category": "revolution",
@@ -703,6 +828,28 @@
     "whyItMattered": "It exposed the fragility of Ottoman rule in the Balkans and helped set the stage for later Balkan wars.",
     "people": [],
     "source": "https://en.wikipedia.org/wiki/Herzegovina_uprising_(1875%E2%80%931877)"
+  },
+  {
+    "id": "great-famine-1876",
+    "title": "Great Indian Famine of 1876 to 1878",
+    "category": "epidemic",
+    "year": 1876,
+    "endYear": 1878,
+    "place": "Madras, India",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "iso3": [
+      "IND",
+      "GBR"
+    ],
+    "importance": 2,
+    "summary": "Drought and colonial relief policies cause a massive famine across western and southern India, killing millions.",
+    "details": "The famine began in 1876 after monsoon failure on the Deccan Plateau and spread across Madras, Bombay, Mysore and Hyderabad. British authorities enforced free-trade and anti-charity policies that worsened distress, while mortality reached an estimated 5.5 million or more. It fuelled Indian critiques of colonial economic policy.",
+    "whyItMattered": "It exposed the human cost of colonial laissez-faire and became a touchstone of Indian nationalist grievance.",
+    "people": [
+      "Robert Bulwer-Lytton"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Great_Famine_of_1876%E2%80%931878"
   },
   {
     "id": "bell-telephone",
@@ -726,28 +873,6 @@
       "Elisha Gray"
     ],
     "source": "https://en.wikipedia.org/wiki/Alexander_Graham_Bell"
-  },
-  {
-    "id": "great-famine-1876",
-    "title": "Great Indian Famine of 1876 to 1878",
-    "category": "epidemic",
-    "year": 1876,
-    "endYear": 1878,
-    "place": "Madras, India",
-    "lat": 13.0827,
-    "lng": 80.2707,
-    "iso3": [
-      "IND",
-      "GBR"
-    ],
-    "importance": 2,
-    "summary": "Drought and colonial relief policies cause a massive famine across western and southern India, killing millions.",
-    "details": "The famine began in 1876 after monsoon failure on the Deccan Plateau and spread across Madras, Bombay, Mysore and Hyderabad. British authorities enforced free-trade and anti-charity policies that worsened distress, while mortality reached an estimated 5.5 million or more. It fuelled Indian critiques of colonial economic policy.",
-    "whyItMattered": "It exposed the human cost of colonial laissez-faire and became a touchstone of Indian nationalist grievance.",
-    "people": [
-      "Robert Bulwer-Lytton"
-    ],
-    "source": "https://en.wikipedia.org/wiki/Great_Famine_of_1876%E2%80%931878"
   },
   {
     "id": "little-bighorn",
@@ -802,6 +927,25 @@
     "source": "https://en.wikipedia.org/wiki/Russo-Turkish_War_(1877%E2%80%931878)"
   },
   {
+    "id": "yellow-fever-1878",
+    "title": "Yellow fever epidemic devastates the Mississippi Valley",
+    "category": "epidemic",
+    "year": 1878,
+    "month": 5,
+    "place": "Mississippi Valley, USA",
+    "lat": 29.95,
+    "lng": -90.07,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 1,
+    "summary": "A severe yellow fever outbreak sweeps the lower Mississippi Valley, killing about 20,000 people and paralysing cities.",
+    "details": "The epidemic began in New Orleans in May 1878 and spread by river and rail to Memphis, Vicksburg and other towns. More than 100,000 people fell ill and an estimated 20,000 died, with Memphis especially devastated. The disaster spurred the creation of the US National Board of Health and modern quarantine measures.",
+    "whyItMattered": "It prompted federal public-health reform and advanced understanding of mosquito-borne disease transmission.",
+    "people": [],
+    "source": "https://en.wikipedia.org/wiki/Lower_Mississippi_Valley_yellow_fever_epidemic_of_1878"
+  },
+  {
     "id": "second-anglo-afghan-war",
     "title": "Second Anglo-Afghan War begins",
     "category": "war",
@@ -828,23 +972,28 @@
     "source": "https://en.wikipedia.org/wiki/Second_Anglo-Afghan_War"
   },
   {
-    "id": "yellow-fever-1878",
-    "title": "Yellow fever epidemic devastates the Mississippi Valley",
-    "category": "epidemic",
-    "year": 1878,
-    "month": 5,
-    "place": "Mississippi Valley, USA",
-    "lat": 29.95,
-    "lng": -90.07,
+    "id": "anglo-zulu-war",
+    "title": "Anglo-Zulu War begins",
+    "category": "war",
+    "year": 1879,
+    "month": 1,
+    "day": 11,
+    "place": "Zululand, South Africa",
+    "lat": -28.35,
+    "lng": 30.65,
     "iso3": [
-      "USA"
+      "ZAF",
+      "GBR"
     ],
-    "importance": 1,
-    "summary": "A severe yellow fever outbreak sweeps the lower Mississippi Valley, killing about 20,000 people and paralysing cities.",
-    "details": "The epidemic began in New Orleans in May 1878 and spread by river and rail to Memphis, Vicksburg and other towns. More than 100,000 people fell ill and an estimated 20,000 died, with Memphis especially devastated. The disaster spurred the creation of the US National Board of Health and modern quarantine measures.",
-    "whyItMattered": "It prompted federal public-health reform and advanced understanding of mosquito-borne disease transmission.",
-    "people": [],
-    "source": "https://en.wikipedia.org/wiki/Lower_Mississippi_Valley_yellow_fever_epidemic_of_1878"
+    "importance": 2,
+    "summary": "Britain invades Zululand; despite a shocking defeat at Isandlwana, British forces defeat the Zulu kingdom.",
+    "details": "British forces under Lord Chelmsford invaded Zululand on 11 January 1879. The Zulu army annihilated a British column at Isandlwana on 22 January, but the defenders held at Rorke's Drift. Britain later captured King Cetshwayo and annexed Zululand, breaking the power of the Zulu state.",
+    "whyItMattered": "It destroyed the independence of the Zulu kingdom and became an enduring symbol of African resistance.",
+    "people": [
+      "Cetshwayo",
+      "Lord Chelmsford"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Anglo-Zulu_War"
   },
   {
     "id": "war-of-the-pacific",
@@ -872,30 +1021,6 @@
       "Andrés Avelino Cáceres"
     ],
     "source": "https://en.wikipedia.org/wiki/War_of_the_Pacific"
-  },
-  {
-    "id": "anglo-zulu-war",
-    "title": "Anglo-Zulu War begins",
-    "category": "war",
-    "year": 1879,
-    "month": 1,
-    "day": 11,
-    "place": "Zululand, South Africa",
-    "lat": -28.35,
-    "lng": 30.65,
-    "iso3": [
-      "ZAF",
-      "GBR"
-    ],
-    "importance": 2,
-    "summary": "Britain invades Zululand; despite a shocking defeat at Isandlwana, British forces defeat the Zulu kingdom.",
-    "details": "British forces under Lord Chelmsford invaded Zululand on 11 January 1879. The Zulu army annihilated a British column at Isandlwana on 22 January, but the defenders held at Rorke's Drift. Britain later captured King Cetshwayo and annexed Zululand, breaking the power of the Zulu state.",
-    "whyItMattered": "It destroyed the independence of the Zulu kingdom and became an enduring symbol of African resistance.",
-    "people": [
-      "Cetshwayo",
-      "Lord Chelmsford"
-    ],
-    "source": "https://en.wikipedia.org/wiki/Anglo-Zulu_War"
   },
   {
     "id": "edison-light-bulb",
@@ -1201,6 +1326,50 @@
     "source": "https://en.wikipedia.org/wiki/1889%E2%80%931890_pandemic"
   },
   {
+    "id": "tokyo-city-established",
+    "title": "Tokyo is established as a modern city",
+    "category": "city",
+    "year": 1889,
+    "month": 5,
+    "day": 1,
+    "place": "Tokyo, Japan",
+    "lat": 35.6762,
+    "lng": 139.6503,
+    "iso3": [
+      "JPN"
+    ],
+    "importance": 2,
+    "summary": "Tokyo City is formally established as a modern municipality, twenty-one years after Edo was renamed Tokyo and became the imperial capital.",
+    "details": "The Meiji Restoration moved the emperor from Kyoto to Edo in 1868 and the city was renamed Tokyo, “Eastern Capital.” Its new municipal government in 1889 oversaw rapid growth into an industrial and cultural metropolis; today the Greater Tokyo Area is the world’s largest urban region.",
+    "whyItMattered": "It became the political, financial and cultural heart of modern Japan and the world’s largest metropolitan economy.",
+    "people": [
+      "Emperor Meiji"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Tokyo"
+  },
+  {
+    "id": "nintendo-founded",
+    "title": "Nintendo is founded as a playing-card maker",
+    "category": "company",
+    "year": 1889,
+    "month": 9,
+    "day": 23,
+    "place": "Kyoto, Japan",
+    "lat": 35.0116,
+    "lng": 135.7681,
+    "iso3": [
+      "JPN"
+    ],
+    "importance": 2,
+    "summary": "Fusajiro Yamauchi begins hand-making hanafuda playing cards in Kyoto, starting a company that will become a video-game giant.",
+    "details": "Nintendo Koppai sold paper cards for decades, moved into toys in the 1960s, and found global success with arcade games and the NES console in the 1980s. Mario, The Legend of Zelda, the Game Boy and the Switch made it one of the most valuable entertainment brands.",
+    "whyItMattered": "It shows how an old craft business can reinvent itself and define a new global entertainment medium.",
+    "people": [
+      "Fusajiro Yamauchi"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Nintendo"
+  },
+  {
     "id": "brazil-republic",
     "title": "Brazil becomes a republic",
     "category": "revolution",
@@ -1291,26 +1460,48 @@
     "source": "https://en.wikipedia.org/wiki/Ellis_Island"
   },
   {
-    "id": "nz-women-suffrage",
-    "title": "New Zealand grants women the right to vote",
-    "category": "revolution",
-    "year": 1893,
-    "month": 9,
-    "day": 19,
-    "place": "Wellington, New Zealand",
-    "lat": -41.2866,
-    "lng": 174.7756,
+    "id": "coca-cola-company-founded",
+    "title": "The Coca-Cola Company is incorporated",
+    "category": "company",
+    "year": 1892,
+    "place": "Atlanta, Georgia",
+    "lat": 33.749,
+    "lng": -84.388,
     "iso3": [
-      "NZL"
+      "USA"
     ],
     "importance": 2,
-    "summary": "New Zealand becomes the first self-governing country in the world to give women the parliamentary vote.",
-    "details": "The Electoral Act 1893 received royal assent on 19 September 1893 after a long campaign led by Kate Sheppard and the Women's Christian Temperance Union. More than 25,000 women signed a suffrage petition. In the 1893 election, more than 90,000 women cast ballots.",
-    "whyItMattered": "It was the first national female suffrage in a self-governing state and inspired suffrage campaigns worldwide.",
+    "summary": "Asa Candler incorporates the Coca-Cola Company in Atlanta to market the syrup John Pemberton had invented six years earlier.",
+    "details": "Candler bought Pemberton’s formula and turned a soda-fountain drink into a bottled brand sold across the United States and then the world. Coca-Cola’s advertising and bottling network made it one of the most recognisable consumer products ever made.",
+    "whyItMattered": "It became a defining example of global brand marketing and the rise of American consumer culture.",
     "people": [
-      "Kate Sheppard"
+      "Asa Candler",
+      "John Pemberton"
     ],
-    "source": "https://en.wikipedia.org/wiki/Women%27s_suffrage_in_New_Zealand"
+    "source": "https://en.wikipedia.org/wiki/The_Coca-Cola_Company"
+  },
+  {
+    "id": "general-electric-formed",
+    "title": "General Electric is formed in Schenectady",
+    "category": "company",
+    "year": 1892,
+    "month": 4,
+    "day": 15,
+    "place": "Schenectady, New York",
+    "lat": 42.8142,
+    "lng": -73.9396,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 2,
+    "summary": "A merger of Edison General Electric and Thomson-Houston creates GE, a company that will electrify homes, factories and transport.",
+    "details": "Backed by financier J.P. Morgan, GE combined Edison’s name with Thomson-Houston’s patents and manufacturing. It became a pioneer in power generation, light bulbs, jet engines, appliances and medical imaging, and was one of the original Dow Jones Industrial Average companies.",
+    "whyItMattered": "It helped build the electrical age and became a symbol of the large American industrial corporation.",
+    "people": [
+      "Thomas Edison",
+      "Charles Coffin"
+    ],
+    "source": "https://en.wikipedia.org/wiki/General_Electric"
   },
   {
     "id": "overthrow-hawaii",
@@ -1334,6 +1525,28 @@
       "Sanford B. Dole"
     ],
     "source": "https://en.wikipedia.org/wiki/Overthrow_of_the_Hawaiian_Kingdom"
+  },
+  {
+    "id": "nz-women-suffrage",
+    "title": "New Zealand grants women the right to vote",
+    "category": "revolution",
+    "year": 1893,
+    "month": 9,
+    "day": 19,
+    "place": "Wellington, New Zealand",
+    "lat": -41.2866,
+    "lng": 174.7756,
+    "iso3": [
+      "NZL"
+    ],
+    "importance": 2,
+    "summary": "New Zealand becomes the first self-governing country in the world to give women the parliamentary vote.",
+    "details": "The Electoral Act 1893 received royal assent on 19 September 1893 after a long campaign led by Kate Sheppard and the Women's Christian Temperance Union. More than 25,000 women signed a suffrage petition. In the 1893 election, more than 90,000 women cast ballots.",
+    "whyItMattered": "It was the first national female suffrage in a self-governing state and inspired suffrage campaigns worldwide.",
+    "people": [
+      "Kate Sheppard"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Women%27s_suffrage_in_New_Zealand"
   },
   {
     "id": "first-sino-japanese-war",
@@ -1410,31 +1623,6 @@
     "source": "https://en.wikipedia.org/wiki/Battle_of_Adwa"
   },
   {
-    "id": "klondike-gold-rush",
-    "title": "Klondike Gold Rush begins",
-    "category": "migration",
-    "year": 1896,
-    "month": 8,
-    "day": 16,
-    "endYear": 1899,
-    "place": "Klondike, Yukon, Canada",
-    "lat": 64.06,
-    "lng": -139.43,
-    "iso3": [
-      "CAN",
-      "USA"
-    ],
-    "importance": 2,
-    "summary": "Gold discovered in the Yukon triggers a stampede of about 100,000 prospectors into Canada's remote northwest.",
-    "details": "George Carmack and his Tagish companions found gold at Bonanza Creek on 16 August 1896. News reached Seattle and San Francisco in 1897, prompting a mass migration over treacherous mountain passes and river routes. Dawson City boomed, and the rush accelerated the development of Canada's Yukon territory.",
-    "whyItMattered": "It was the last great North American gold rush and transformed the Yukon's economy, demography and Indigenous communities.",
-    "people": [
-      "George Carmack",
-      "Keish (Skookum Jim)"
-    ],
-    "source": "https://en.wikipedia.org/wiki/Klondike_Gold_Rush"
-  },
-  {
     "id": "philippine-revolution",
     "title": "Philippine Revolution begins",
     "category": "revolution",
@@ -1461,6 +1649,31 @@
     "source": "https://en.wikipedia.org/wiki/Philippine_Revolution"
   },
   {
+    "id": "klondike-gold-rush",
+    "title": "Klondike Gold Rush begins",
+    "category": "migration",
+    "year": 1896,
+    "month": 8,
+    "day": 16,
+    "endYear": 1899,
+    "place": "Klondike, Yukon, Canada",
+    "lat": 64.06,
+    "lng": -139.43,
+    "iso3": [
+      "CAN",
+      "USA"
+    ],
+    "importance": 2,
+    "summary": "Gold discovered in the Yukon triggers a stampede of about 100,000 prospectors into Canada's remote northwest.",
+    "details": "George Carmack and his Tagish companions found gold at Bonanza Creek on 16 August 1896. News reached Seattle and San Francisco in 1897, prompting a mass migration over treacherous mountain passes and river routes. Dawson City boomed, and the rush accelerated the development of Canada's Yukon territory.",
+    "whyItMattered": "It was the last great North American gold rush and transformed the Yukon's economy, demography and Indigenous communities.",
+    "people": [
+      "George Carmack",
+      "Keish (Skookum Jim)"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Klondike_Gold_Rush"
+  },
+  {
     "id": "benin-expedition",
     "title": "British Benin Expedition of 1897",
     "category": "war",
@@ -1482,6 +1695,28 @@
       "Ovonramwen"
     ],
     "source": "https://en.wikipedia.org/wiki/Benin_Expedition_of_1897"
+  },
+  {
+    "id": "greater-new-york-consolidated",
+    "title": "New York City is consolidated into five boroughs",
+    "category": "city",
+    "year": 1898,
+    "month": 1,
+    "day": 1,
+    "place": "New York, USA",
+    "lat": 40.7128,
+    "lng": -74.006,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 3,
+    "summary": "Manhattan, Brooklyn, Queens, the Bronx and Staten Island merge into Greater New York, creating the second-largest city in the world at the time.",
+    "details": "The consolidation was championed by civic reformer Andrew Haswell Green and approved by referendum in 1894. The unified city of about 3.4 million people built the subway, skyscrapers and a global port, and became the financial and cultural capital of the United States.",
+    "whyItMattered": "It created the modern five-borough New York that became a global capital of finance, immigration, media and the arts.",
+    "people": [
+      "Andrew Haswell Green"
+    ],
+    "source": "https://en.wikipedia.org/wiki/New_York_City"
   },
   {
     "id": "spanish-american-war",
@@ -1536,6 +1771,57 @@
     "source": "https://en.wikipedia.org/wiki/Radium"
   },
   {
+    "id": "boxer-rebellion",
+    "title": "Boxer Rebellion erupts in China",
+    "category": "revolution",
+    "year": 1899,
+    "endYear": 1901,
+    "place": "Northern China",
+    "lat": 39.9042,
+    "lng": 116.4074,
+    "iso3": [
+      "CHN",
+      "JPN",
+      "RUS",
+      "GBR",
+      "FRA",
+      "USA",
+      "DEU",
+      "ITA",
+      "AUT",
+      "ESP"
+    ],
+    "importance": 3,
+    "summary": "The anti-foreign Boxer movement attacks Chinese Christians and foreigners, culminating in the siege of Beijing's legations.",
+    "details": "The Boxers, a populist martial movement, rose in Shandong in 1899 and gained Empress Dowager Cixi's backing. In 1900 they besieged the foreign legations in Beijing, and an Eight-Nation Alliance invaded and looted the capital. The Boxer Protocol of 1901 imposed a huge indemnity and foreign troops on Chinese soil.",
+    "whyItMattered": "It deepened China's humiliation and helped fuel the revolutionary nationalism that toppled the Qing in 1911.",
+    "people": [
+      "Empress Dowager Cixi",
+      "Edward Seymour",
+      "Alfred von Waldersee"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Boxer_Rebellion"
+  },
+  {
+    "id": "nairobi-founded",
+    "title": "Nairobi is founded as a railway depot",
+    "category": "city",
+    "year": 1899,
+    "place": "Nairobi, Kenya",
+    "lat": -1.2921,
+    "lng": 36.8219,
+    "iso3": [
+      "KEN",
+      "GBR"
+    ],
+    "importance": 2,
+    "summary": "Workers on the Uganda Railway establish a supply depot at a swampy Maasai watering place called Enkare Nairobi, “place of cool waters.”",
+    "details": "The railway reached the site in 1899, and the depot grew quickly into a town with supply stores and workshops. Nairobi replaced Mombasa as the capital of British East Africa in 1907 and remained Kenya’s capital after independence in 1963, becoming East Africa’s commercial hub.",
+    "whyItMattered": "It grew from a colonial railway camp into the largest city and economic engine of East Africa.",
+    "people": [],
+    "source": "https://en.wikipedia.org/wiki/Nairobi"
+  },
+  {
     "id": "philippine-american-war",
     "title": "Philippine-American War begins",
     "category": "war",
@@ -1586,38 +1872,6 @@
       "Emily Hobhouse"
     ],
     "source": "https://en.wikipedia.org/wiki/Second_Boer_War"
-  },
-  {
-    "id": "boxer-rebellion",
-    "title": "Boxer Rebellion erupts in China",
-    "category": "revolution",
-    "year": 1899,
-    "endYear": 1901,
-    "place": "Northern China",
-    "lat": 39.9042,
-    "lng": 116.4074,
-    "iso3": [
-      "CHN",
-      "JPN",
-      "RUS",
-      "GBR",
-      "FRA",
-      "USA",
-      "DEU",
-      "ITA",
-      "AUT",
-      "ESP"
-    ],
-    "importance": 3,
-    "summary": "The anti-foreign Boxer movement attacks Chinese Christians and foreigners, culminating in the siege of Beijing's legations.",
-    "details": "The Boxers, a populist martial movement, rose in Shandong in 1899 and gained Empress Dowager Cixi's backing. In 1900 they besieged the foreign legations in Beijing, and an Eight-Nation Alliance invaded and looted the capital. The Boxer Protocol of 1901 imposed a huge indemnity and foreign troops on Chinese soil.",
-    "whyItMattered": "It deepened China's humiliation and helped fuel the revolutionary nationalism that toppled the Qing in 1911.",
-    "people": [
-      "Empress Dowager Cixi",
-      "Edward Seymour",
-      "Alfred von Waldersee"
-    ],
-    "source": "https://en.wikipedia.org/wiki/Boxer_Rebellion"
   },
   {
     "id": "galveston-hurricane",
@@ -1686,27 +1940,26 @@
     "source": "https://en.wikipedia.org/wiki/1902_eruption_of_Mount_Pel%C3%A9e"
   },
   {
-    "id": "wright-first-flight",
-    "title": "Wright brothers make the first powered flight",
-    "category": "science",
+    "id": "ford-motor-company-founded",
+    "title": "Ford Motor Company is founded in Detroit",
+    "category": "company",
     "year": 1903,
-    "month": 12,
-    "day": 17,
-    "place": "Kitty Hawk, North Carolina, USA",
-    "lat": 36.02,
-    "lng": -75.67,
+    "month": 6,
+    "day": 16,
+    "place": "Detroit, Michigan",
+    "lat": 42.3314,
+    "lng": -83.0458,
     "iso3": [
       "USA"
     ],
     "importance": 3,
-    "summary": "Orville and Wilbur Wright fly a powered, controlled aircraft for 12 seconds, launching the aviation age.",
-    "details": "On 17 December 1903, Orville Wright piloted the Wright Flyer on its first flight near Kill Devil Hills, covering 120 feet in 12 seconds. Four flights were made that day, the longest lasting 59 seconds. The brothers' glider tests, three-axis controls and lightweight engine solved the problem of controlled powered flight.",
-    "whyItMattered": "It inaugurated human aviation and transformed transport, warfare and global connectivity in the twentieth century.",
+    "summary": "Henry Ford and a group of investors start a car company that will put the world on wheels with the Model T.",
+    "details": "Ford introduced the Model T in 1908, the moving assembly line in 1913 and the $5 workday in 1914. Mass production cut the price of cars dramatically and made the automobile central to 20th-century life, while shaping the modern factory and labour movement.",
+    "whyItMattered": "It transformed the car from a luxury into a mass-market product and created the template for modern manufacturing.",
     "people": [
-      "Orville Wright",
-      "Wilbur Wright"
+      "Henry Ford"
     ],
-    "source": "https://en.wikipedia.org/wiki/Wright_brothers"
+    "source": "https://en.wikipedia.org/wiki/Ford_Motor_Company"
   },
   {
     "id": "panama-independence",
@@ -1732,6 +1985,54 @@
       "Theodore Roosevelt"
     ],
     "source": "https://en.wikipedia.org/wiki/Secession_of_Panama_from_Colombia"
+  },
+  {
+    "id": "wright-first-flight",
+    "title": "Wright brothers make the first powered flight",
+    "category": "science",
+    "year": 1903,
+    "month": 12,
+    "day": 17,
+    "place": "Kitty Hawk, North Carolina, USA",
+    "lat": 36.02,
+    "lng": -75.67,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 3,
+    "summary": "Orville and Wilbur Wright fly a powered, controlled aircraft for 12 seconds, launching the aviation age.",
+    "details": "On 17 December 1903, Orville Wright piloted the Wright Flyer on its first flight near Kill Devil Hills, covering 120 feet in 12 seconds. Four flights were made that day, the longest lasting 59 seconds. The brothers' glider tests, three-axis controls and lightweight engine solved the problem of controlled powered flight.",
+    "whyItMattered": "It inaugurated human aviation and transformed transport, warfare and global connectivity in the twentieth century.",
+    "people": [
+      "Orville Wright",
+      "Wilbur Wright"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Wright_brothers"
+  },
+  {
+    "id": "herero-nama-genocide",
+    "title": "Herero and Nama genocide begins",
+    "category": "war",
+    "year": 1904,
+    "month": 1,
+    "day": 12,
+    "endYear": 1908,
+    "place": "German South West Africa (Namibia)",
+    "lat": -22.57,
+    "lng": 17.08,
+    "iso3": [
+      "NAM",
+      "DEU"
+    ],
+    "importance": 3,
+    "summary": "Germany wages a campaign of extermination against the Herero and Nama peoples in German South West Africa.",
+    "details": "After the Herero uprising began on 12 January 1904, German commander Lothar von Trotha issued an extermination order and drove survivors into the Omaheke desert. Thousands died in battle or of thirst, and many more were imprisoned in camps such as Shark Island. An estimated 40,000 to 80,000 Herero and 10,000 Nama died.",
+    "whyItMattered": "It is widely considered the first genocide of the twentieth century and foreshadowed Nazi racial policies.",
+    "people": [
+      "Lothar von Trotha",
+      "Samuel Maharero"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Herero_and_Nama_genocide"
   },
   {
     "id": "russo-japanese-war",
@@ -1762,29 +2063,24 @@
     "source": "https://en.wikipedia.org/wiki/Russo-Japanese_War"
   },
   {
-    "id": "herero-nama-genocide",
-    "title": "Herero and Nama genocide begins",
-    "category": "war",
-    "year": 1904,
-    "month": 1,
-    "day": 12,
-    "endYear": 1908,
-    "place": "German South West Africa (Namibia)",
-    "lat": -22.57,
-    "lng": 17.08,
+    "id": "einstein-1905",
+    "title": "Einstein's annus mirabilis",
+    "category": "science",
+    "year": 1905,
+    "place": "Bern, Switzerland",
+    "lat": 46.948,
+    "lng": 7.4474,
     "iso3": [
-      "NAM",
-      "DEU"
+      "CHE"
     ],
     "importance": 3,
-    "summary": "Germany wages a campaign of extermination against the Herero and Nama peoples in German South West Africa.",
-    "details": "After the Herero uprising began on 12 January 1904, German commander Lothar von Trotha issued an extermination order and drove survivors into the Omaheke desert. Thousands died in battle or of thirst, and many more were imprisoned in camps such as Shark Island. An estimated 40,000 to 80,000 Herero and 10,000 Nama died.",
-    "whyItMattered": "It is widely considered the first genocide of the twentieth century and foreshadowed Nazi racial policies.",
+    "summary": "Albert Einstein publishes four papers that reshape physics, including special relativity and the equation E=mc².",
+    "details": "While working as a patent clerk in Bern, Einstein published papers in 1905 on the photoelectric effect, Brownian motion, special relativity and mass-energy equivalence. Special relativity overthrew absolute space and time, while E=mc² linked mass and energy. The photoelectric paper won him the 1921 Nobel Prize in Physics.",
+    "whyItMattered": "It transformed modern physics and laid the foundations for quantum theory and nuclear energy.",
     "people": [
-      "Lothar von Trotha",
-      "Samuel Maharero"
+      "Albert Einstein"
     ],
-    "source": "https://en.wikipedia.org/wiki/Herero_and_Nama_genocide"
+    "source": "https://en.wikipedia.org/wiki/Annus_mirabilis_papers"
   },
   {
     "id": "russian-revolution-1905",
@@ -1835,26 +2131,6 @@
     "source": "https://en.wikipedia.org/wiki/Dissolution_of_the_union_between_Norway_and_Sweden"
   },
   {
-    "id": "einstein-1905",
-    "title": "Einstein's annus mirabilis",
-    "category": "science",
-    "year": 1905,
-    "place": "Bern, Switzerland",
-    "lat": 46.948,
-    "lng": 7.4474,
-    "iso3": [
-      "CHE"
-    ],
-    "importance": 3,
-    "summary": "Albert Einstein publishes four papers that reshape physics, including special relativity and the equation E=mc².",
-    "details": "While working as a patent clerk in Bern, Einstein published papers in 1905 on the photoelectric effect, Brownian motion, special relativity and mass-energy equivalence. Special relativity overthrew absolute space and time, while E=mc² linked mass and energy. The photoelectric paper won him the 1921 Nobel Prize in Physics.",
-    "whyItMattered": "It transformed modern physics and laid the foundations for quantum theory and nuclear energy.",
-    "people": [
-      "Albert Einstein"
-    ],
-    "source": "https://en.wikipedia.org/wiki/Annus_mirabilis_papers"
-  },
-  {
     "id": "sf-earthquake",
     "title": "San Francisco earthquake and fire",
     "category": "disaster",
@@ -1899,6 +2175,29 @@
     "source": "https://en.wikipedia.org/wiki/Persian_Constitutional_Revolution"
   },
   {
+    "id": "finnish-parliament-1907",
+    "title": "Finnish election seats the world's first women MPs",
+    "category": "revolution",
+    "year": 1907,
+    "month": 3,
+    "day": 15,
+    "place": "Helsinki, Finland",
+    "lat": 60.1699,
+    "lng": 24.9384,
+    "iso3": [
+      "FIN",
+      "RUS"
+    ],
+    "importance": 1,
+    "summary": "Finland elects 19 women to its new parliament, the first female legislators in the world.",
+    "details": "The 1907 election followed the 1906 reform that created a unicameral parliament and gave women full suffrage in the Grand Duchy of Finland. Nineteen women were elected, becoming the first female members of a national parliament. The Social Democrats won the largest share of seats.",
+    "whyItMattered": "It was the first national parliament to include women and a milestone in the global struggle for women's political rights.",
+    "people": [
+      "Miina Sillanpää"
+    ],
+    "source": "https://en.wikipedia.org/wiki/1907_Finnish_parliamentary_election"
+  },
+  {
     "id": "young-turk-revolution",
     "title": "Young Turk Revolution restores Ottoman constitution",
     "category": "revolution",
@@ -1925,6 +2224,29 @@
     "source": "https://en.wikipedia.org/wiki/Young_Turk_Revolution"
   },
   {
+    "id": "general-motors-founded",
+    "title": "General Motors is founded in Flint",
+    "category": "company",
+    "year": 1908,
+    "month": 9,
+    "day": 16,
+    "place": "Flint, Michigan",
+    "lat": 43.0125,
+    "lng": -83.6875,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 2,
+    "summary": "William C. Durant creates General Motors, a holding company that quickly buys Buick, Oldsmobile, Cadillac and Pontiac.",
+    "details": "Durant combined several early carmakers into a single corporation and hired Alfred Sloan, whose management methods became a model for large companies. GM was the world’s largest automaker for most of the 20th century and helped create modern consumer credit and marketing.",
+    "whyItMattered": "It pioneered the multi-brand car company and modern corporate management, shaping the American century.",
+    "people": [
+      "William C. Durant",
+      "Alfred P. Sloan"
+    ],
+    "source": "https://en.wikipedia.org/wiki/General_Motors"
+  },
+  {
     "id": "messina-earthquake",
     "title": "Messina earthquake devastates Sicily and Calabria",
     "category": "disaster",
@@ -1943,6 +2265,27 @@
     "whyItMattered": "It remains Europe's deadliest earthquake and prompted modern earthquake engineering and disaster relief.",
     "people": [],
     "source": "https://en.wikipedia.org/wiki/1908_Messina_earthquake"
+  },
+  {
+    "id": "haber-bosch",
+    "title": "Haber-Bosch process synthesizes ammonia",
+    "category": "science",
+    "year": 1909,
+    "place": "Karlsruhe, Germany",
+    "lat": 49.0069,
+    "lng": 8.4037,
+    "iso3": [
+      "DEU"
+    ],
+    "importance": 2,
+    "summary": "Fritz Haber and Carl Bosch develop a process to make ammonia from air, enabling synthetic fertilisers and explosives.",
+    "details": "Haber demonstrated high-pressure ammonia synthesis in his laboratory in 1909, and Bosch industrialised the process at BASF. The first large plant opened at Oppau in 1913. By fixing atmospheric nitrogen, Haber-Bosch vastly expanded food production but also supplied Germany with nitrates for explosives in both world wars.",
+    "whyItMattered": "It enabled modern agriculture for billions of people while also making industrial-scale explosives possible.",
+    "people": [
+      "Fritz Haber",
+      "Carl Bosch"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Haber%E2%80%93Bosch_process"
   },
   {
     "id": "peary-north-pole",
@@ -1968,25 +2311,26 @@
     "source": "https://en.wikipedia.org/wiki/Robert_Peary"
   },
   {
-    "id": "haber-bosch",
-    "title": "Haber-Bosch process synthesizes ammonia",
-    "category": "science",
+    "id": "tel-aviv-founded",
+    "title": "Tel Aviv is founded north of Jaffa",
+    "category": "city",
     "year": 1909,
-    "place": "Karlsruhe, Germany",
-    "lat": 49.0069,
-    "lng": 8.4037,
+    "month": 4,
+    "day": 11,
+    "place": "Tel Aviv, Israel",
+    "lat": 32.0853,
+    "lng": 34.7818,
     "iso3": [
-      "DEU"
+      "ISR"
     ],
     "importance": 2,
-    "summary": "Fritz Haber and Carl Bosch develop a process to make ammonia from air, enabling synthetic fertilisers and explosives.",
-    "details": "Haber demonstrated high-pressure ammonia synthesis in his laboratory in 1909, and Bosch industrialised the process at BASF. The first large plant opened at Oppau in 1913. By fixing atmospheric nitrogen, Haber-Bosch vastly expanded food production but also supplied Germany with nitrates for explosives in both world wars.",
-    "whyItMattered": "It enabled modern agriculture for billions of people while also making industrial-scale explosives possible.",
+    "summary": "Sixty-six Jewish families found Ahuzat Bayit on sand dunes north of Jaffa; the neighbourhood is renamed Tel Aviv the following year.",
+    "details": "The founders held a lottery to divide the land and built the first modern Hebrew-speaking city. Tel Aviv grew rapidly with Jewish immigration, absorbed refugees during the Second World War and later became Israel’s financial and cultural centre and its first World Heritage-listed “White City” of Bauhaus architecture.",
+    "whyItMattered": "It became the economic and cultural heart of modern Israel and a landmark of early 20th-century urban planning.",
     "people": [
-      "Fritz Haber",
-      "Carl Bosch"
+      "Akiva Aryeh Weiss"
     ],
-    "source": "https://en.wikipedia.org/wiki/Haber%E2%80%93Bosch_process"
+    "source": "https://en.wikipedia.org/wiki/Tel_Aviv"
   },
   {
     "id": "japan-annexes-korea",
@@ -2039,6 +2383,51 @@
     "source": "https://en.wikipedia.org/wiki/Mexican_Revolution"
   },
   {
+    "id": "triangle-fire",
+    "title": "Triangle Shirtwaist Factory fire",
+    "category": "disaster",
+    "year": 1911,
+    "month": 3,
+    "day": 25,
+    "place": "New York City, USA",
+    "lat": 40.7128,
+    "lng": -74.006,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 2,
+    "summary": "A fire at a New York garment factory kills 146 workers, mostly immigrant women, exposing deadly sweatshop conditions.",
+    "details": "The fire broke out on 25 March 1911 on the upper floors of the Asch Building, where exits were locked and the fire escape collapsed. Many workers jumped to their deaths. The tragedy galvanised the labour movement and led to sweeping workplace safety and fire-code reforms in New York and beyond.",
+    "whyItMattered": "It drove major labour and safety reforms and became a defining moment in the fight for workers' rights.",
+    "people": [
+      "Frances Perkins"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Triangle_Shirtwaist_Factory_fire"
+  },
+  {
+    "id": "ibm-ctr-founded",
+    "title": "Computing-Tabulating-Recording Company, later IBM, is formed",
+    "category": "company",
+    "year": 1911,
+    "month": 6,
+    "day": 16,
+    "place": "Endicott, New York",
+    "lat": 42.0987,
+    "lng": -76.0474,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 3,
+    "summary": "Financier Charles Flint merges three makers of tabulating machines, time recorders and scales into a company renamed IBM in 1924.",
+    "details": "Thomas J. Watson Sr. took over in 1914 and built a sales-driven firm that supplied punched-card equipment to governments and businesses. IBM later dominated mainframe computers, invented the personal computer standard in 1981 and became a global leader in enterprise technology and artificial intelligence.",
+    "whyItMattered": "It was the defining company of 20th-century corporate computing and information processing.",
+    "people": [
+      "Charles Ranlett Flint",
+      "Thomas J. Watson"
+    ],
+    "source": "https://en.wikipedia.org/wiki/IBM"
+  },
+  {
     "id": "xinhai-revolution",
     "title": "Xinhai Revolution topples the Qing dynasty",
     "category": "revolution",
@@ -2065,6 +2454,31 @@
     "source": "https://en.wikipedia.org/wiki/1911_Revolution"
   },
   {
+    "id": "new-delhi-announced",
+    "title": "New Delhi is announced as British India’s capital",
+    "category": "city",
+    "year": 1911,
+    "month": 12,
+    "day": 12,
+    "place": "New Delhi, India",
+    "lat": 28.6139,
+    "lng": 77.209,
+    "iso3": [
+      "IND",
+      "GBR"
+    ],
+    "importance": 2,
+    "summary": "At the Delhi Durbar, King George V announces that the capital of British India will move from Calcutta to a new city beside Old Delhi.",
+    "details": "Edwin Lutyens and Herbert Baker designed New Delhi as a grand imperial capital of wide boulevards, domed government buildings and gardens. It was inaugurated in 1931 and became the capital of independent India in 1947.",
+    "whyItMattered": "It became the seat of the world’s largest democracy and a symbol of both imperial ambition and Indian independence.",
+    "people": [
+      "George V",
+      "Edwin Lutyens",
+      "Herbert Baker"
+    ],
+    "source": "https://en.wikipedia.org/wiki/New_Delhi"
+  },
+  {
     "id": "amundsen-south-pole",
     "title": "Amundsen reaches the South Pole",
     "category": "exploration",
@@ -2085,28 +2499,6 @@
       "Roald Amundsen"
     ],
     "source": "https://en.wikipedia.org/wiki/Amundsen%27s_South_Pole_expedition"
-  },
-  {
-    "id": "triangle-fire",
-    "title": "Triangle Shirtwaist Factory fire",
-    "category": "disaster",
-    "year": 1911,
-    "month": 3,
-    "day": 25,
-    "place": "New York City, USA",
-    "lat": 40.7128,
-    "lng": -74.006,
-    "iso3": [
-      "USA"
-    ],
-    "importance": 2,
-    "summary": "A fire at a New York garment factory kills 146 workers, mostly immigrant women, exposing deadly sweatshop conditions.",
-    "details": "The fire broke out on 25 March 1911 on the upper floors of the Asch Building, where exits were locked and the fire escape collapsed. Many workers jumped to their deaths. The tragedy galvanised the labour movement and led to sweeping workplace safety and fire-code reforms in New York and beyond.",
-    "whyItMattered": "It drove major labour and safety reforms and became a defining moment in the fight for workers' rights.",
-    "people": [
-      "Frances Perkins"
-    ],
-    "source": "https://en.wikipedia.org/wiki/Triangle_Shirtwaist_Factory_fire"
   },
   {
     "id": "titanic",
@@ -2164,28 +2556,6 @@
     "source": "https://en.wikipedia.org/wiki/Balkan_Wars"
   },
   {
-    "id": "ford-assembly-line",
-    "title": "Ford introduces the moving assembly line",
-    "category": "science",
-    "year": 1913,
-    "month": 10,
-    "day": 7,
-    "place": "Highland Park, Michigan, USA",
-    "lat": 42.4056,
-    "lng": -83.0969,
-    "iso3": [
-      "USA"
-    ],
-    "importance": 2,
-    "summary": "Ford Motor Company begins the moving assembly line for the Model T, revolutionising mass production.",
-    "details": "On 7 October 1913, Ford's Highland Park plant began using a moving conveyor assembly line for Model T chassis. The innovation cut assembly time dramatically and helped lower the Model T's price from $850 in 1908 to under $300 by the 1920s. Mass production transformed industry, labour and consumer culture worldwide.",
-    "whyItMattered": "It made the automobile affordable and established mass production as the defining industrial model of the century.",
-    "people": [
-      "Henry Ford"
-    ],
-    "source": "https://en.wikipedia.org/wiki/Assembly_line"
-  },
-  {
     "id": "bohr-model",
     "title": "Bohr proposes his quantum model of the atom",
     "category": "science",
@@ -2207,47 +2577,48 @@
     "source": "https://en.wikipedia.org/wiki/Bohr_model"
   },
   {
-    "id": "typewriter-1874",
-    "title": "Sholes and Glidden typewriter reaches market",
+    "id": "canberra-founded",
+    "title": "Canberra is founded as Australia’s capital",
+    "category": "city",
+    "year": 1913,
+    "month": 3,
+    "day": 12,
+    "place": "Canberra, Australia",
+    "lat": -35.2809,
+    "lng": 149.13,
+    "iso3": [
+      "AUS"
+    ],
+    "importance": 2,
+    "summary": "The foundation stone of the new federal capital is laid on the Molonglo River plain, and the city is named Canberra.",
+    "details": "Canberra was created to end the rivalry between Sydney and Melbourne, and its plan was designed by American architect Walter Burley Griffin and his wife Marion Mahony Griffin. Parliament moved there in 1927, and the city grew around Lake Burley Griffin and the National Triangle.",
+    "whyItMattered": "It became the purpose-built capital of Australia and one of the world’s most carefully planned cities.",
+    "people": [
+      "Walter Burley Griffin",
+      "Marion Mahony Griffin"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Canberra"
+  },
+  {
+    "id": "ford-assembly-line",
+    "title": "Ford introduces the moving assembly line",
     "category": "science",
-    "year": 1874,
-    "place": "Ilion, New York, USA",
-    "lat": 43.015,
-    "lng": -75.038,
+    "year": 1913,
+    "month": 10,
+    "day": 7,
+    "place": "Highland Park, Michigan, USA",
+    "lat": 42.4056,
+    "lng": -83.0969,
     "iso3": [
       "USA"
     ],
-    "importance": 1,
-    "summary": "The Remington-made Sholes and Glidden becomes the first commercially successful typewriter, with the QWERTY keyboard.",
-    "details": "Developed by Christopher Latham Sholes and Carlos Glidden and manufactured by Remington & Sons, the machine went on sale in 1874. Its QWERTY keyboard layout was designed to reduce typebar jams and remains standard today. The typewriter transformed office work and opened clerical jobs to women.",
-    "whyItMattered": "It mechanised writing and office work and gave the world the QWERTY keyboard still used on computers.",
+    "importance": 2,
+    "summary": "Ford Motor Company begins the moving assembly line for the Model T, revolutionising mass production.",
+    "details": "On 7 October 1913, Ford's Highland Park plant began using a moving conveyor assembly line for Model T chassis. The innovation cut assembly time dramatically and helped lower the Model T's price from $850 in 1908 to under $300 by the 1920s. Mass production transformed industry, labour and consumer culture worldwide.",
+    "whyItMattered": "It made the automobile affordable and established mass production as the defining industrial model of the century.",
     "people": [
-      "Christopher Latham Sholes",
-      "Carlos Glidden"
+      "Henry Ford"
     ],
-    "source": "https://en.wikipedia.org/wiki/Sholes_and_Glidden_typewriter"
-  },
-  {
-    "id": "finnish-parliament-1907",
-    "title": "Finnish election seats the world's first women MPs",
-    "category": "revolution",
-    "year": 1907,
-    "month": 3,
-    "day": 15,
-    "place": "Helsinki, Finland",
-    "lat": 60.1699,
-    "lng": 24.9384,
-    "iso3": [
-      "FIN",
-      "RUS"
-    ],
-    "importance": 1,
-    "summary": "Finland elects 19 women to its new parliament, the first female legislators in the world.",
-    "details": "The 1907 election followed the 1906 reform that created a unicameral parliament and gave women full suffrage in the Grand Duchy of Finland. Nineteen women were elected, becoming the first female members of a national parliament. The Social Democrats won the largest share of seats.",
-    "whyItMattered": "It was the first national parliament to include women and a milestone in the global struggle for women's political rights.",
-    "people": [
-      "Miina Sillanpää"
-    ],
-    "source": "https://en.wikipedia.org/wiki/1907_Finnish_parliamentary_election"
+    "source": "https://en.wikipedia.org/wiki/Assembly_line"
   }
 ]

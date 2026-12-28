@@ -1,4 +1,35 @@
 {
+  "anglo-irish-treaty": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Created the Irish Free State as a dominion; Northern Ireland opted out and civil war followed.",
+    "note": "Signed in London on 6 December 1921."
+  },
+  "ankara-becomes-capital": {
+    "result": "The old fortress town became the capital of a modern republic and grew into Turkey’s second-largest city."
+  },
+  "anschluss": {
+    "deaths": null,
+    "affected": "About 200,000 Austrian Jews placed under Nazi persecution",
+    "displaced": "About 130,000 Austrian Jews fled",
+    "result": "Austria was annexed into the Reich and anti-Jewish violence escalated immediately.",
+    "note": "Annexation was ratified by a staged plebiscite in April 1938."
+  },
+  "armenian-genocide-begins": {
+    "deaths": "About 1 million",
+    "affected": "Hundreds of thousands more deported and orphaned",
+    "displaced": "800,000 to 1.2 million deported",
+    "result": "Ottoman deportation and massacre campaign killed around one million Armenians by 1923.",
+    "note": "Deaths occurred through massacre, starvation and death marches; estimates vary."
+  },
+  "armistice-ends-world-war-i": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Fighting ended on the Western Front; peace terms were settled at the Paris Conference.",
+    "note": "Signed at Compiegne and took effect at 11:00 a.m. on 11 November 1918."
+  },
   "assassination-of-archduke-franz-ferdinand": {
     "deaths": "2 killed",
     "affected": null,
@@ -6,12 +37,68 @@
     "result": "Triggered the July Crisis; Austria-Hungary declared war on Serbia on 28 July 1914.",
     "note": "The victims were Archduke Franz Ferdinand and his wife Sophie."
   },
-  "world-war-i-begins": {
-    "deaths": "15 to 20 million",
-    "affected": "Over 20 million wounded",
-    "displaced": "About 10 million refugees",
-    "result": "Allied victory in 1918; empires collapsed and the Treaty of Versailles reshaped Europe.",
-    "note": "Total deaths include military and civilian losses worldwide."
+  "atomic-bombings-hiroshima-nagasaki": {
+    "deaths": "About 150,000 to 246,000 by end of 1945",
+    "affected": "Tens of thousands injured or radiation-sickened",
+    "displaced": "Hundreds of thousands left homeless",
+    "result": "Japan announced its surrender on 15 August 1945, opening the nuclear age.",
+    "note": "Most victims were civilians; many more died later from radiation."
+  },
+  "attack-on-pearl-harbor": {
+    "deaths": "About 2,400 Americans killed",
+    "affected": "About 1,100 wounded",
+    "displaced": null,
+    "result": "The US declared war on Japan; Germany and Italy declared war on the US days later.",
+    "note": "Includes 68 civilians killed."
+  },
+  "auschwitz-liberated": {
+    "deaths": "About 1.1 million murdered at the camp",
+    "affected": "About 7,000 sick and exhausted survivors liberated",
+    "displaced": "Tens of thousands forced on death marches west",
+    "result": "Auschwitz was liberated and became a central symbol of the Holocaust.",
+    "note": "Most victims were Jews; about 1.1 million of roughly 1.3 million sent to Auschwitz were murdered."
+  },
+  "battle-of-britain": {
+    "deaths": "About 40,000 to 45,000 killed",
+    "affected": "Thousands of aircrew wounded; cities bombed nightly",
+    "displaced": "Millions evacuated or bombed out",
+    "result": "RAF held out; Hitler postponed Operation Sea Lion and invasion was abandoned.",
+    "note": "Includes RAF and Luftwaffe aircrew and civilians killed in bombing."
+  },
+  "battle-of-caporetto": {
+    "deaths": "About 10,000 Italian soldiers killed",
+    "affected": "About 305,000 Italian casualties, including 265,000 captured",
+    "displaced": "About 400,000 to 1 million civilians fled",
+    "result": "Central Powers breakthrough; the Italian army retreated to the Piave River.",
+    "note": "Italian figures are for the battle; refugee estimates vary."
+  },
+  "battle-of-kursk": {
+    "deaths": "About 200,000 to 300,000 killed",
+    "affected": "About 1 million casualties",
+    "displaced": null,
+    "result": "Soviet victory; Germany permanently lost the strategic initiative on the Eastern Front.",
+    "note": "Casualty estimates vary widely."
+  },
+  "battle-of-midway": {
+    "deaths": "About 3,000 to 3,500 killed",
+    "affected": null,
+    "displaced": null,
+    "result": "US victory; Japan's carrier air arm never recovered and Japan lost the Pacific initiative.",
+    "note": "Most deaths were Japanese aircrew and sailors; about 300 Americans died."
+  },
+  "battle-of-moscow": {
+    "deaths": "About 300,000 to 450,000 killed",
+    "affected": "Over 1 million casualties",
+    "displaced": null,
+    "result": "A Soviet counteroffensive pushed German forces back and broke the myth of Wehrmacht invincibility.",
+    "note": "Casualty estimates vary widely."
+  },
+  "battle-of-stalingrad-begins": {
+    "deaths": "About 700,000 to 1 million killed",
+    "affected": "About 2 million casualties",
+    "displaced": null,
+    "result": "Soviet victory; the German Sixth Army surrendered and the tide turned on the Eastern Front.",
+    "note": "Casualty estimates vary widely; includes prisoners who died."
   },
   "battle-of-tannenberg": {
     "deaths": "About 20,000 to 30,000 killed",
@@ -19,6 +106,138 @@
     "displaced": null,
     "result": "German victory; Russia's Second Army was destroyed and Samsonov killed himself.",
     "note": "Casualty estimates vary; most Russian losses were killed, wounded or captured."
+  },
+  "battle-of-the-somme": {
+    "deaths": "About 300,000 killed",
+    "affected": "Over 1 million casualties",
+    "displaced": null,
+    "result": "Allied offensive; little ground was gained, but pressure on Verdun was relieved.",
+    "note": "Casualties include killed, wounded and missing on both sides."
+  },
+  "battle-of-verdun": {
+    "deaths": "About 150,000 to 300,000 killed",
+    "affected": "About 700,000 casualties",
+    "displaced": null,
+    "result": "French victory; the German offensive failed and the Western Front stalemate held.",
+    "note": "French and German casualty estimates vary widely."
+  },
+  "bengal-famine-begins": {
+    "deaths": "About 2 to 3 million",
+    "affected": "Millions more weakened or left destitute",
+    "displaced": "Millions left homes in search of food",
+    "result": "Famine and disease continued into 1944, and British relief policy drew lasting criticism.",
+    "note": "Estimates range from 0.8 to 3.8 million deaths; summary uses 2 to 3 million."
+  },
+  "boeing-founded": {
+    "result": "From a Seattle seaplane workshop to the builder of the 747 and a global aerospace and defence giant."
+  },
+  "bretton-woods-conference": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "The conference created the IMF and World Bank and pegged exchange rates to the US dollar.",
+    "note": "Held 1 to 22 July 1944 with delegates from 44 Allied nations."
+  },
+  "chaco-war-begins": {
+    "deaths": "About 60,000 to 100,000 killed",
+    "affected": "About 200,000 wounded or captured",
+    "displaced": null,
+    "result": "Paraguay won most of the Chaco; Bolivia's larger army was shattered.",
+    "note": "Estimates vary; both countries suffered tens of thousands of deaths."
+  },
+  "china-floods-1931": {
+    "deaths": "About 1 to 2 million",
+    "affected": "Tens of millions affected",
+    "displaced": "Millions left homeless",
+    "result": "Floodwaters and disease killed millions; cholera struck again in 1932.",
+    "note": "Official count cited 140,000 drowned and two million dead from starvation and disease."
+  },
+  "chinese-civil-war-begins": {
+    "deaths": "About 2 to 3 million",
+    "affected": "Millions more wounded or displaced",
+    "displaced": "Millions displaced by the fighting",
+    "result": "Communist victory in 1949; Nationalists retreated to Taiwan and the PRC was founded.",
+    "note": "Estimate covers the full civil war to 1949; figures vary widely."
+  },
+  "d-day-normandy-landings": {
+    "deaths": "About 4,000 to 9,000 killed on D-Day",
+    "affected": "About 10,000 Allied casualties",
+    "displaced": null,
+    "result": "An Allied beachhead was established and Paris was liberated in August 1944.",
+    "note": "Figures cover 6 June 1944 only; estimates vary."
+  },
+  "death-of-vladimir-lenin": {
+    "deaths": "1",
+    "affected": null,
+    "displaced": null,
+    "result": "Stalin outmaneuvered his rivals and consolidated power as Lenin's successor.",
+    "note": "Lenin died aged 53 after a series of strokes."
+  },
+  "disney-founded": {
+    "result": "A small cartoon studio that grew into Disney, owner of Mickey Mouse, Pixar, Marvel, Star Wars and Disneyland."
+  },
+  "dust-bowl-migration-begins": {
+    "deaths": null,
+    "affected": "Hundreds of thousands lost farms and livelihoods",
+    "displaced": "About 2.5 million left the Plains",
+    "result": "Hundreds of thousands of Okies moved west; Plains agriculture was reshaped.",
+    "note": "Migration figure covers 1930 to 1940 across the southern Plains.",
+    "flows": [
+      {
+        "from": [
+          35.47,
+          -97.52
+        ],
+        "to": [
+          35.37,
+          -119.02
+        ],
+        "label": "Oklahoma City to Bakersfield"
+      },
+      {
+        "from": [
+          35.22,
+          -101.83
+        ],
+        "to": [
+          34.05,
+          -118.24
+        ],
+        "label": "Amarillo to Los Angeles"
+      },
+      {
+        "from": [
+          36.73,
+          -102.51
+        ],
+        "to": [
+          36.74,
+          -119.78
+        ],
+        "label": "Oklahoma Panhandle to Fresno"
+      }
+    ]
+  },
+  "easter-rising": {
+    "deaths": "About 450 to 500 killed",
+    "affected": "Thousands arrested or interned",
+    "displaced": null,
+    "result": "Crushed by Britain; executions of leaders boosted Irish support for independence.",
+    "note": "Deaths included rebels, police, soldiers and civilians."
+  },
+  "fall-of-france": {
+    "deaths": "About 100,000 to 150,000 killed",
+    "affected": "About 500,000 to 600,000 casualties",
+    "displaced": "About 6 to 10 million fled",
+    "result": "France signed an armistice in June 1940; Germany occupied the north and Atlantic coast.",
+    "note": "Casualty and refugee estimates vary."
+  },
+  "february-revolution": {
+    "deaths": "Not reliably recorded",
+    "affected": "Thousands arrested or mutinied",
+    "displaced": null,
+    "result": "Tsar Nicholas II abdicated; the Provisional Government and Petrograd Soviet shared power.",
+    "note": "Street fighting in Petrograd caused relatively limited casualties."
   },
   "first-battle-of-the-marne": {
     "deaths": "About 100,000 to 150,000 killed",
@@ -34,82 +253,116 @@
     "result": "Ottoman victory; the Allies evacuated and failed to open the Dardanelles.",
     "note": "Includes troops from Britain, France, Australia, New Zealand and the Ottoman Empire."
   },
-  "armenian-genocide-begins": {
-    "deaths": "About 1 million",
-    "affected": "Hundreds of thousands more deported and orphaned",
-    "displaced": "800,000 to 1.2 million deported",
-    "result": "Ottoman deportation and massacre campaign killed around one million Armenians by 1923.",
-    "note": "Deaths occurred through massacre, starvation and death marches; estimates vary."
-  },
-  "battle-of-verdun": {
-    "deaths": "About 150,000 to 300,000 killed",
-    "affected": "About 700,000 casualties",
+  "gandhi-launches-non-cooperation-movement": {
+    "deaths": null,
+    "affected": "Tens of thousands arrested",
     "displaced": null,
-    "result": "French victory; the German offensive failed and the Western Front stalemate held.",
-    "note": "French and German casualty estimates vary widely."
+    "result": "Called off after Chauri Chaura; it pushed Congress toward mass anti-colonial politics.",
+    "note": "Gandhi halted the campaign after a mob burned a police station in February 1922."
   },
-  "easter-rising": {
-    "deaths": "About 450 to 500 killed",
-    "affected": "Thousands arrested or interned",
+  "germany-invades-poland": {
+    "deaths": "About 65,000 to 100,000 killed",
+    "affected": "Hundreds of thousands wounded or captured",
+    "displaced": "Hundreds of thousands fled or were deported",
+    "result": "Poland was partitioned between Germany and the USSR; Britain and France declared war.",
+    "note": "Figures cover the 1939 campaign; estimates vary."
+  },
+  "germany-surrenders": {
+    "deaths": null,
+    "affected": null,
     "displaced": null,
-    "result": "Crushed by Britain; executions of leaders boosted Irish support for independence.",
-    "note": "Deaths included rebels, police, soldiers and civilians."
+    "result": "Nazi Germany surrendered unconditionally, ending World War II in Europe on 8 May 1945.",
+    "note": "The surrender took effect on 8 May 1945, celebrated as Victory in Europe Day."
   },
-  "battle-of-the-somme": {
-    "deaths": "About 300,000 killed",
-    "affected": "Over 1 million casualties",
+  "great-kanto-earthquake": {
+    "deaths": "About 105,000 to 140,000",
+    "affected": "About 2.5 million left homeless",
+    "displaced": "About 2.5 million displaced",
+    "result": "Tokyo and Yokohama rebuilt; the Kanto Massacre killed thousands of Koreans.",
+    "note": "Figures include deaths from earthquake, fire and the subsequent massacre."
+  },
+  "great-purge-begins": {
+    "deaths": "About 700,000 to 1.2 million",
+    "affected": "Millions imprisoned or deported",
     "displaced": null,
-    "result": "Allied offensive; little ground was gained, but pressure on Verdun was relieved.",
-    "note": "Casualties include killed, wounded and missing on both sides."
+    "result": "Stalin eliminated rivals and decapitated the Red Army officer corps.",
+    "note": "Includes executions and camp deaths during the purges of 1936 to 1938."
   },
-  "february-revolution": {
+  "greco-turkish-population-exchange": {
     "deaths": "Not reliably recorded",
-    "affected": "Thousands arrested or mutinied",
-    "displaced": null,
-    "result": "Tsar Nicholas II abdicated; the Provisional Government and Petrograd Soviet shared power.",
-    "note": "Street fighting in Petrograd caused relatively limited casualties."
+    "affected": "Hundreds of thousands left destitute",
+    "displaced": "About 1.6 million displaced",
+    "result": "About 1.6 million people were uprooted; the exchange reshaped both countries' populations.",
+    "note": "Compulsory exchange under the 1923 Lausanne Convention; deaths during flight are poorly recorded.",
+    "flows": [
+      {
+        "from": [
+          38.42,
+          27.14
+        ],
+        "to": [
+          40.64,
+          22.94
+        ],
+        "label": "Izmir to Thessaloniki"
+      },
+      {
+        "from": [
+          41.01,
+          28.98
+        ],
+        "to": [
+          37.98,
+          23.73
+        ],
+        "label": "Istanbul to Athens"
+      },
+      {
+        "from": [
+          40.64,
+          22.94
+        ],
+        "to": [
+          38.42,
+          27.14
+        ],
+        "label": "Thessaloniki to Izmir"
+      }
+    ]
   },
-  "united-states-enters-world-war-i": {
+  "hindenburg-disaster": {
+    "deaths": "36 killed",
+    "affected": "About 62 survivors, many injured",
+    "displaced": null,
+    "result": "Public confidence in airships collapsed and commercial zeppelin travel ended.",
+    "note": "35 people aboard and one ground crew member died."
+  },
+  "hitler-appointed-chancellor": {
     "deaths": null,
     "affected": null,
     "displaced": null,
-    "result": "US troops and loans helped tip the Western Front; Congress declared war on Germany.",
-    "note": "The declaration itself caused no direct casualties."
+    "result": "Hitler suspended civil liberties and assumed dictatorial powers within months.",
+    "note": "Appointed by President Hindenburg on 30 January 1933."
   },
-  "battle-of-caporetto": {
-    "deaths": "About 10,000 Italian soldiers killed",
-    "affected": "About 305,000 Italian casualties, including 265,000 captured",
-    "displaced": "About 400,000 to 1 million civilians fled",
-    "result": "Central Powers breakthrough; the Italian army retreated to the Piave River.",
-    "note": "Italian figures are for the battle; refugee estimates vary."
+  "holocaust-begins": {
+    "deaths": "About 6 million Jews murdered",
+    "affected": "Millions more imprisoned, deported or killed as other victims",
+    "displaced": "Over 1 million survivors displaced after liberation",
+    "result": "Two-thirds of Europe's Jews were murdered; surviving Jews were liberated in 1945.",
+    "note": "About six million Jews were killed; other victim groups were also murdered."
   },
-  "october-revolution": {
-    "deaths": "Not reliably recorded",
-    "affected": null,
+  "holodomor-begins": {
+    "deaths": "About 3.5 to 5 million",
+    "affected": "Millions more sickened or malnourished",
     "displaced": null,
-    "result": "Bolsheviks seized power; a civil war followed and the USSR was formed in 1922.",
-    "note": "Few died in the Petrograd takeover itself; the ensuing civil war was far deadlier."
+    "result": "The famine ended by 1933; Ukraine and over 30 states recognize it as genocide.",
+    "note": "Modern scholarship estimates 3.5 to 5 million deaths in Soviet Ukraine."
   },
-  "treaty-of-brest-litovsk": {
-    "deaths": null,
-    "affected": null,
-    "displaced": null,
-    "result": "Russia left World War I, ceding vast western lands and 34% of its former population.",
-    "note": "Signed on 3 March 1918 between Bolshevik Russia and the Central Powers."
+  "hp-founded": {
+    "result": "A garage startup that became a global computing and printing company and became known as the founding myth of Silicon Valley."
   },
-  "spanish-flu-pandemic-begins": {
-    "deaths": "17 to 50 million",
-    "affected": "About 500 million infected",
-    "displaced": null,
-    "result": "Pandemic subsided by 1920; an estimated 17 to 50 million died worldwide.",
-    "note": "Some estimates put deaths as high as 100 million; mortality was high among young adults."
-  },
-  "armistice-ends-world-war-i": {
-    "deaths": null,
-    "affected": null,
-    "displaced": null,
-    "result": "Fighting ended on the Western Front; peace terms were settled at the Paris Conference.",
-    "note": "Signed at Compiegne and took effect at 11:00 a.m. on 11 November 1918."
+  "ikea-founded": {
+    "result": "A teenage mail-order venture that became the world’s largest furniture retailer, famous for flat packs, meatballs and showroom mazes."
   },
   "irish-war-of-independence-begins": {
     "deaths": "About 1,400 to 2,000 killed",
@@ -118,6 +371,13 @@
     "result": "The 1921 Anglo-Irish Treaty created the Irish Free State and partitioned Ireland.",
     "note": "Figures cover the 1919 to 1921 conflict and include civilians."
   },
+  "italian-invasion-of-ethiopia": {
+    "deaths": "About 200,000 to 300,000 killed",
+    "affected": "Tens of thousands gassed or wounded",
+    "displaced": "Hundreds of thousands displaced",
+    "result": "Italy annexed Ethiopia in 1936; the League's limited sanctions failed to stop it.",
+    "note": "Estimates vary; includes civilians killed by bombing and poison gas."
+  },
   "jallianwala-bagh-massacre": {
     "deaths": "379 official; Indian estimates over 1,000",
     "affected": "Over 1,100 wounded",
@@ -125,19 +385,79 @@
     "result": "The massacre outraged India and intensified demands for independence.",
     "note": "Official British figure was 379 dead; Indian estimates were far higher."
   },
-  "turkish-war-of-independence-begins": {
-    "deaths": "About 100,000 to 200,000 killed",
-    "affected": "Hundreds of thousands wounded or left destitute",
-    "displaced": "Over 1 million refugees and exchanged persons",
-    "result": "Turkish nationalist victory; the 1923 Treaty of Lausanne recognized the Republic of Turkey.",
-    "note": "Estimates vary widely and include civilians and exchanged populations."
+  "japan-surrenders": {
+    "deaths": "About 70 to 85 million",
+    "affected": "Tens of millions wounded or left destitute",
+    "displaced": "Tens of millions displaced worldwide",
+    "result": "World War II ended; the Allies occupied Japan and a new postwar order began.",
+    "note": "Total World War II deaths, military and civilian, including the Holocaust and famine."
   },
-  "treaty-of-versailles": {
-    "deaths": null,
+  "japanese-american-internment": {
+    "deaths": "Not reliably recorded",
+    "affected": "About 120,000 forced from homes and detained",
+    "displaced": "About 120,000 forcibly relocated and interned",
+    "result": "About 120,000 Japanese Americans were incarcerated; the US later apologized and paid reparations.",
+    "note": "No comprehensive death toll exists; two-thirds of those held were US citizens.",
+    "flows": [
+      {
+        "from": [
+          34.05,
+          -118.24
+        ],
+        "to": [
+          36.73,
+          -118.15
+        ],
+        "label": "Los Angeles to Manzanar"
+      },
+      {
+        "from": [
+          37.77,
+          -122.42
+        ],
+        "to": [
+          39.45,
+          -112.65
+        ],
+        "label": "San Francisco to Topaz"
+      },
+      {
+        "from": [
+          47.61,
+          -122.33
+        ],
+        "to": [
+          42.68,
+          -114.25
+        ],
+        "label": "Seattle to Minidoka"
+      },
+      {
+        "from": [
+          45.52,
+          -122.68
+        ],
+        "to": [
+          44.67,
+          -108.95
+        ],
+        "label": "Portland to Heart Mountain"
+      }
+    ]
+  },
+  "japanese-invasion-of-manchuria": {
+    "deaths": "Not reliably recorded",
     "affected": null,
     "displaced": null,
-    "result": "Germany accepted war guilt, reparations and territorial losses; the League of Nations was created.",
-    "note": "Signed in the Hall of Mirrors on 28 June 1919."
+    "result": "Japan occupied Manchuria and set up Manchukuo; the League failed to reverse it.",
+    "note": "The initial invasion met limited resistance; full war deaths mounted later."
+  },
+  "kristallnacht": {
+    "deaths": "About 90 to 100 killed",
+    "affected": "About 30,000 Jewish men arrested",
+    "displaced": null,
+    "result": "The Nazi pogrom destroyed synagogues and businesses and escalated Jewish persecution.",
+    "note": "Death toll may be higher; many victims died by suicide after arrest."
   },
   "league-of-nations-founded": {
     "deaths": null,
@@ -146,19 +466,88 @@
     "result": "The League began work in Geneva; the US never joined and it failed to prevent World War II.",
     "note": "The Covenant entered into force on 10 January 1920."
   },
-  "us-women-win-right-to-vote": {
+  "long-march-begins": {
+    "deaths": "About 70,000 to 100,000 died",
+    "affected": "Survivors suffered hunger, exposure and disease",
+    "displaced": "About 100,000 soldiers uprooted",
+    "result": "Survivors reached Yan'an; Mao Zedong emerged as the Communist Party's leader.",
+    "note": "Most of the roughly 100,000 who set out did not reach Yan'an.",
+    "flows": [
+      {
+        "from": [
+          25.88,
+          116.03
+        ],
+        "to": [
+          36.59,
+          109.49
+        ],
+        "label": "Ruijin to Yan'an"
+      }
+    ]
+  },
+  "march-on-rome": {
     "deaths": null,
     "affected": null,
     "displaced": null,
-    "result": "The Nineteenth Amendment was ratified; women across the United States gained the vote.",
-    "note": "Tennessee became the 36th ratifying state on 18 August 1920."
+    "result": "Mussolini became prime minister and soon built a Fascist dictatorship.",
+    "note": "The king appointed Mussolini on 30 October 1922 without declaring a state of siege."
   },
-  "gandhi-launches-non-cooperation-movement": {
+  "munich-agreement": {
     "deaths": null,
-    "affected": "Tens of thousands arrested",
+    "affected": "About 3 million Sudeten Germans transferred to Germany",
     "displaced": null,
-    "result": "Called off after Chauri Chaura; it pushed Congress toward mass anti-colonial politics.",
-    "note": "Gandhi halted the campaign after a mob burned a police station in February 1922."
+    "result": "The Sudetenland was ceded to Germany; Hitler seized the rest of Czech lands in March 1939.",
+    "note": "Czechoslovakia was excluded from the talks."
+  },
+  "nanjing-massacre": {
+    "deaths": "About 40,000 to over 300,000",
+    "affected": "Up to 80,000 women raped",
+    "displaced": null,
+    "result": "Mass killings and rape shocked the world; postwar tribunals condemned the atrocity.",
+    "note": "Death toll estimates vary widely; the Tokyo tribunal cited over 200,000."
+  },
+  "new-deal-begins": {
+    "deaths": null,
+    "affected": "Millions employed through federal relief programs",
+    "displaced": null,
+    "result": "New Deal agencies and Social Security permanently expanded the federal government's role.",
+    "note": "Unemployment approached a quarter of the workforce when Roosevelt took office."
+  },
+  "nuremberg-laws": {
+    "deaths": null,
+    "affected": "About 500,000 German Jews stripped of citizenship",
+    "displaced": null,
+    "result": "Jews lost Reich citizenship and were banned from marrying or relations with non-Jews.",
+    "note": "Later decrees extended persecution to Roma and others."
+  },
+  "october-revolution": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": null,
+    "result": "Bolsheviks seized power; a civil war followed and the USSR was formed in 1922.",
+    "note": "Few died in the Petrograd takeover itself; the ensuing civil war was far deadlier."
+  },
+  "operation-barbarossa": {
+    "deaths": "About 30 million",
+    "affected": "Tens of millions wounded or left destitute",
+    "displaced": "Millions deported or fled",
+    "result": "The offensive stalled before Moscow; the Eastern Front became the war's deadliest theater.",
+    "note": "Estimated deaths on the Eastern Front through 1945, Soviet and Axis."
+  },
+  "quit-india-movement": {
+    "deaths": "Not reliably recorded",
+    "affected": "Over 100,000 arrested",
+    "displaced": null,
+    "result": "The movement was crushed and leaders jailed until 1945, but independence followed in 1947.",
+    "note": "British repression killed hundreds to thousands; estimates vary widely."
+  },
+  "remilitarisation-of-the-rhineland": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Germany remilitarized the Rhineland unopposed and Hitler's expansion continued.",
+    "note": "Three German battalions entered on 7 March 1936."
   },
   "rif-war-begins": {
     "deaths": "About 30,000 to 50,000 killed",
@@ -174,81 +563,6 @@
     "result": "Relief efforts ended the famine by 1922, after about five million deaths.",
     "note": "Estimate covers the Volga and Ural regions."
   },
-  "anglo-irish-treaty": {
-    "deaths": null,
-    "affected": null,
-    "displaced": null,
-    "result": "Created the Irish Free State as a dominion; Northern Ireland opted out and civil war followed.",
-    "note": "Signed in London on 6 December 1921."
-  },
-  "march-on-rome": {
-    "deaths": null,
-    "affected": null,
-    "displaced": null,
-    "result": "Mussolini became prime minister and soon built a Fascist dictatorship.",
-    "note": "The king appointed Mussolini on 30 October 1922 without declaring a state of siege."
-  },
-  "soviet-union-established": {
-    "deaths": null,
-    "affected": null,
-    "displaced": null,
-    "result": "Four republics formed the USSR, which lasted nearly 70 years until 1991.",
-    "note": "Founded by treaty on 30 December 1922."
-  },
-  "greco-turkish-population-exchange": {
-    "deaths": "Not reliably recorded",
-    "affected": "Hundreds of thousands left destitute",
-    "displaced": "About 1.6 million displaced",
-    "result": "About 1.6 million people were uprooted; the exchange reshaped both countries' populations.",
-    "note": "Compulsory exchange under the 1923 Lausanne Convention; deaths during flight are poorly recorded.",
-    "flows": [
-      { "from": [38.42, 27.14], "to": [40.64, 22.94], "label": "Izmir to Thessaloniki" },
-      { "from": [41.01, 28.98], "to": [37.98, 23.73], "label": "Istanbul to Athens" },
-      { "from": [40.64, 22.94], "to": [38.42, 27.14], "label": "Thessaloniki to Izmir" }
-    ]
-  },
-  "treaty-of-lausanne": {
-    "deaths": null,
-    "affected": null,
-    "displaced": null,
-    "result": "Recognized modern Turkey's borders and ended Allied conflict; no Armenian or Kurdish statehood.",
-    "note": "Signed on 24 July 1923, replacing the Treaty of Sevres."
-  },
-  "great-kanto-earthquake": {
-    "deaths": "About 105,000 to 140,000",
-    "affected": "About 2.5 million left homeless",
-    "displaced": "About 2.5 million displaced",
-    "result": "Tokyo and Yokohama rebuilt; the Kanto Massacre killed thousands of Koreans.",
-    "note": "Figures include deaths from earthquake, fire and the subsequent massacre."
-  },
-  "death-of-vladimir-lenin": {
-    "deaths": "1",
-    "affected": null,
-    "displaced": null,
-    "result": "Stalin outmaneuvered his rivals and consolidated power as Lenin's successor.",
-    "note": "Lenin died aged 53 after a series of strokes."
-  },
-  "serum-run-to-nome": {
-    "deaths": "Fewer than 10",
-    "affected": "Dozens infected before the outbreak was halted",
-    "displaced": null,
-    "result": "The serum arrived in five and a half days and the outbreak was halted.",
-    "note": "The outbreak was contained quickly; exact case and death counts are poorly recorded."
-  },
-  "chinese-civil-war-begins": {
-    "deaths": "About 2 to 3 million",
-    "affected": "Millions more wounded or displaced",
-    "displaced": "Millions displaced by the fighting",
-    "result": "Communist victory in 1949; Nationalists retreated to Taiwan and the PRC was founded.",
-    "note": "Estimate covers the full civil war to 1949; figures vary widely."
-  },
-  "wall-street-crash": {
-    "deaths": null,
-    "affected": "Millions thrown out of work worldwide",
-    "displaced": null,
-    "result": "The Great Depression followed, with mass unemployment lasting through the 1930s.",
-    "note": "No direct death toll; the crash triggered a global economic collapse."
-  },
   "salt-march-begins": {
     "deaths": null,
     "affected": "Tens of thousands arrested",
@@ -256,111 +570,8 @@
     "result": "The salt satyagraha sparked mass civil disobedience; Gandhi was arrested.",
     "note": "Gandhi marched from Sabarmati to Dandi from 12 March to 6 April 1930."
   },
-  "dust-bowl-migration-begins": {
-    "deaths": null,
-    "affected": "Hundreds of thousands lost farms and livelihoods",
-    "displaced": "About 2.5 million left the Plains",
-    "result": "Hundreds of thousands of Okies moved west; Plains agriculture was reshaped.",
-    "note": "Migration figure covers 1930 to 1940 across the southern Plains.",
-    "flows": [
-      { "from": [35.47, -97.52], "to": [35.37, -119.02], "label": "Oklahoma City to Bakersfield" },
-      { "from": [35.22, -101.83], "to": [34.05, -118.24], "label": "Amarillo to Los Angeles" },
-      { "from": [36.73, -102.51], "to": [36.74, -119.78], "label": "Oklahoma Panhandle to Fresno" }
-    ]
-  },
-  "china-floods-1931": {
-    "deaths": "About 1 to 2 million",
-    "affected": "Tens of millions affected",
-    "displaced": "Millions left homeless",
-    "result": "Floodwaters and disease killed millions; cholera struck again in 1932.",
-    "note": "Official count cited 140,000 drowned and two million dead from starvation and disease."
-  },
-  "japanese-invasion-of-manchuria": {
-    "deaths": "Not reliably recorded",
-    "affected": null,
-    "displaced": null,
-    "result": "Japan occupied Manchuria and set up Manchukuo; the League failed to reverse it.",
-    "note": "The initial invasion met limited resistance; full war deaths mounted later."
-  },
-  "chaco-war-begins": {
-    "deaths": "About 60,000 to 100,000 killed",
-    "affected": "About 200,000 wounded or captured",
-    "displaced": null,
-    "result": "Paraguay won most of the Chaco; Bolivia's larger army was shattered.",
-    "note": "Estimates vary; both countries suffered tens of thousands of deaths."
-  },
-  "holodomor-begins": {
-    "deaths": "About 3.5 to 5 million",
-    "affected": "Millions more sickened or malnourished",
-    "displaced": null,
-    "result": "The famine ended by 1933; Ukraine and over 30 states recognize it as genocide.",
-    "note": "Modern scholarship estimates 3.5 to 5 million deaths in Soviet Ukraine."
-  },
-  "hitler-appointed-chancellor": {
-    "deaths": null,
-    "affected": null,
-    "displaced": null,
-    "result": "Hitler suspended civil liberties and assumed dictatorial powers within months.",
-    "note": "Appointed by President Hindenburg on 30 January 1933."
-  },
-  "new-deal-begins": {
-    "deaths": null,
-    "affected": "Millions employed through federal relief programs",
-    "displaced": null,
-    "result": "New Deal agencies and Social Security permanently expanded the federal government's role.",
-    "note": "Unemployment approached a quarter of the workforce when Roosevelt took office."
-  },
-  "long-march-begins": {
-    "deaths": "About 70,000 to 100,000 died",
-    "affected": "Survivors suffered hunger, exposure and disease",
-    "displaced": "About 100,000 soldiers uprooted",
-    "result": "Survivors reached Yan'an; Mao Zedong emerged as the Communist Party's leader.",
-    "note": "Most of the roughly 100,000 who set out did not reach Yan'an.",
-    "flows": [
-      { "from": [25.88, 116.03], "to": [36.59, 109.49], "label": "Ruijin to Yan'an" }
-    ]
-  },
-  "nuremberg-laws": {
-    "deaths": null,
-    "affected": "About 500,000 German Jews stripped of citizenship",
-    "displaced": null,
-    "result": "Jews lost Reich citizenship and were banned from marrying or relations with non-Jews.",
-    "note": "Later decrees extended persecution to Roma and others."
-  },
-  "italian-invasion-of-ethiopia": {
-    "deaths": "About 200,000 to 300,000 killed",
-    "affected": "Tens of thousands gassed or wounded",
-    "displaced": "Hundreds of thousands displaced",
-    "result": "Italy annexed Ethiopia in 1936; the League's limited sanctions failed to stop it.",
-    "note": "Estimates vary; includes civilians killed by bombing and poison gas."
-  },
-  "remilitarisation-of-the-rhineland": {
-    "deaths": null,
-    "affected": null,
-    "displaced": null,
-    "result": "Germany remilitarized the Rhineland unopposed and Hitler's expansion continued.",
-    "note": "Three German battalions entered on 7 March 1936."
-  },
-  "spanish-civil-war-begins": {
-    "deaths": "About 350,000 to 500,000 killed",
-    "affected": "Hundreds of thousands wounded",
-    "displaced": "About 500,000 refugees",
-    "result": "Nationalists under Franco won in 1939 and established a long dictatorship.",
-    "note": "Estimates vary and include civilians killed in combat and repression."
-  },
-  "great-purge-begins": {
-    "deaths": "About 700,000 to 1.2 million",
-    "affected": "Millions imprisoned or deported",
-    "displaced": null,
-    "result": "Stalin eliminated rivals and decapitated the Red Army officer corps.",
-    "note": "Includes executions and camp deaths during the purges of 1936 to 1938."
-  },
-  "hindenburg-disaster": {
-    "deaths": "36 killed",
-    "affected": "About 62 survivors, many injured",
-    "displaced": null,
-    "result": "Public confidence in airships collapsed and commercial zeppelin travel ended.",
-    "note": "35 people aboard and one ground crew member died."
+  "samsung-founded": {
+    "result": "A grocery-trading business that became Korea’s largest conglomerate and the world’s biggest maker of memory chips and smartphones."
   },
   "second-sino-japanese-war-begins": {
     "deaths": "About 14 to 20 million",
@@ -369,75 +580,12 @@
     "result": "Japan surrendered in 1945; China emerged divided between Nationalists and Communists.",
     "note": "Chinese deaths were mostly civilians; estimates for the full war vary widely."
   },
-  "nanjing-massacre": {
-    "deaths": "About 40,000 to over 300,000",
-    "affected": "Up to 80,000 women raped",
+  "serum-run-to-nome": {
+    "deaths": "Fewer than 10",
+    "affected": "Dozens infected before the outbreak was halted",
     "displaced": null,
-    "result": "Mass killings and rape shocked the world; postwar tribunals condemned the atrocity.",
-    "note": "Death toll estimates vary widely; the Tokyo tribunal cited over 200,000."
-  },
-  "anschluss": {
-    "deaths": null,
-    "affected": "About 200,000 Austrian Jews placed under Nazi persecution",
-    "displaced": "About 130,000 Austrian Jews fled",
-    "result": "Austria was annexed into the Reich and anti-Jewish violence escalated immediately.",
-    "note": "Annexation was ratified by a staged plebiscite in April 1938."
-  },
-  "munich-agreement": {
-    "deaths": null,
-    "affected": "About 3 million Sudeten Germans transferred to Germany",
-    "displaced": null,
-    "result": "The Sudetenland was ceded to Germany; Hitler seized the rest of Czech lands in March 1939.",
-    "note": "Czechoslovakia was excluded from the talks."
-  },
-  "kristallnacht": {
-    "deaths": "About 90 to 100 killed",
-    "affected": "About 30,000 Jewish men arrested",
-    "displaced": null,
-    "result": "The Nazi pogrom destroyed synagogues and businesses and escalated Jewish persecution.",
-    "note": "Death toll may be higher; many victims died by suicide after arrest."
-  },
-  "germany-invades-poland": {
-    "deaths": "About 65,000 to 100,000 killed",
-    "affected": "Hundreds of thousands wounded or captured",
-    "displaced": "Hundreds of thousands fled or were deported",
-    "result": "Poland was partitioned between Germany and the USSR; Britain and France declared war.",
-    "note": "Figures cover the 1939 campaign; estimates vary."
-  },
-  "winter-war-begins": {
-    "deaths": "About 150,000 to 200,000 killed",
-    "affected": "About 400,000 casualties",
-    "displaced": "About 400,000 Finnish civilians evacuated",
-    "result": "Finland ceded Karelia in the March 1940 Moscow Peace Treaty; the League expelled the USSR.",
-    "note": "Soviet losses were far higher than Finnish losses; estimates vary."
-  },
-  "fall-of-france": {
-    "deaths": "About 100,000 to 150,000 killed",
-    "affected": "About 500,000 to 600,000 casualties",
-    "displaced": "About 6 to 10 million fled",
-    "result": "France signed an armistice in June 1940; Germany occupied the north and Atlantic coast.",
-    "note": "Casualty and refugee estimates vary."
-  },
-  "battle-of-britain": {
-    "deaths": "About 40,000 to 45,000 killed",
-    "affected": "Thousands of aircrew wounded; cities bombed nightly",
-    "displaced": "Millions evacuated or bombed out",
-    "result": "RAF held out; Hitler postponed Operation Sea Lion and invasion was abandoned.",
-    "note": "Includes RAF and Luftwaffe aircrew and civilians killed in bombing."
-  },
-  "operation-barbarossa": {
-    "deaths": "About 30 million",
-    "affected": "Tens of millions wounded or left destitute",
-    "displaced": "Millions deported or fled",
-    "result": "The offensive stalled before Moscow; the Eastern Front became the war's deadliest theater.",
-    "note": "Estimated deaths on the Eastern Front through 1945, Soviet and Axis."
-  },
-  "holocaust-begins": {
-    "deaths": "About 6 million Jews murdered",
-    "affected": "Millions more imprisoned, deported or killed as other victims",
-    "displaced": "Over 1 million survivors displaced after liberation",
-    "result": "Two-thirds of Europe's Jews were murdered; surviving Jews were liberated in 1945.",
-    "note": "About six million Jews were killed; other victim groups were also murdered."
+    "result": "The serum arrived in five and a half days and the outbreak was halted.",
+    "note": "The outbreak was contained quickly; exact case and death counts are poorly recorded."
   },
   "siege-of-leningrad-begins": {
     "deaths": "About 1.5 million",
@@ -446,81 +594,33 @@
     "result": "Soviet victory; the blockade was lifted in January 1944 at a cost of about 1.5 million lives.",
     "note": "Most deaths were from starvation and disease during the 872-day siege."
   },
-  "battle-of-moscow": {
-    "deaths": "About 300,000 to 450,000 killed",
-    "affected": "Over 1 million casualties",
+  "soviet-invasion-of-manchuria": {
+    "deaths": "About 20,000 to 30,000 killed",
+    "affected": "Hundreds of thousands captured",
     "displaced": null,
-    "result": "A Soviet counteroffensive pushed German forces back and broke the myth of Wehrmacht invincibility.",
-    "note": "Casualty estimates vary widely."
+    "result": "The Kwantung Army collapsed; Soviet influence expanded in East Asia and Japan surrendered.",
+    "note": "Estimates vary; includes Japanese and Soviet troops."
   },
-  "attack-on-pearl-harbor": {
-    "deaths": "About 2,400 Americans killed",
-    "affected": "About 1,100 wounded",
-    "displaced": null,
-    "result": "The US declared war on Japan; Germany and Italy declared war on the US days later.",
-    "note": "Includes 68 civilians killed."
-  },
-  "wannsee-conference": {
+  "soviet-union-established": {
     "deaths": null,
     "affected": null,
     "displaced": null,
-    "result": "Deportations to extermination camps were coordinated; the genocide continued until 1945.",
-    "note": "The conference organized logistics for the already ongoing Final Solution."
+    "result": "Four republics formed the USSR, which lasted nearly 70 years until 1991.",
+    "note": "Founded by treaty on 30 December 1922."
   },
-  "japanese-american-internment": {
-    "deaths": "Not reliably recorded",
-    "affected": "About 120,000 forced from homes and detained",
-    "displaced": "About 120,000 forcibly relocated and interned",
-    "result": "About 120,000 Japanese Americans were incarcerated; the US later apologized and paid reparations.",
-    "note": "No comprehensive death toll exists; two-thirds of those held were US citizens.",
-    "flows": [
-      { "from": [34.05, -118.24], "to": [36.73, -118.15], "label": "Los Angeles to Manzanar" },
-      { "from": [37.77, -122.42], "to": [39.45, -112.65], "label": "San Francisco to Topaz" },
-      { "from": [47.61, -122.33], "to": [42.68, -114.25], "label": "Seattle to Minidoka" },
-      { "from": [45.52, -122.68], "to": [44.67, -108.95], "label": "Portland to Heart Mountain" }
-    ]
+  "spanish-civil-war-begins": {
+    "deaths": "About 350,000 to 500,000 killed",
+    "affected": "Hundreds of thousands wounded",
+    "displaced": "About 500,000 refugees",
+    "result": "Nationalists under Franco won in 1939 and established a long dictatorship.",
+    "note": "Estimates vary and include civilians killed in combat and repression."
   },
-  "battle-of-midway": {
-    "deaths": "About 3,000 to 3,500 killed",
-    "affected": null,
+  "spanish-flu-pandemic-begins": {
+    "deaths": "17 to 50 million",
+    "affected": "About 500 million infected",
     "displaced": null,
-    "result": "US victory; Japan's carrier air arm never recovered and Japan lost the Pacific initiative.",
-    "note": "Most deaths were Japanese aircrew and sailors; about 300 Americans died."
-  },
-  "quit-india-movement": {
-    "deaths": "Not reliably recorded",
-    "affected": "Over 100,000 arrested",
-    "displaced": null,
-    "result": "The movement was crushed and leaders jailed until 1945, but independence followed in 1947.",
-    "note": "British repression killed hundreds to thousands; estimates vary widely."
-  },
-  "battle-of-stalingrad-begins": {
-    "deaths": "About 700,000 to 1 million killed",
-    "affected": "About 2 million casualties",
-    "displaced": null,
-    "result": "Soviet victory; the German Sixth Army surrendered and the tide turned on the Eastern Front.",
-    "note": "Casualty estimates vary widely; includes prisoners who died."
-  },
-  "warsaw-ghetto-uprising": {
-    "deaths": "About 13,000 killed",
-    "affected": "About 50,000 captured and deported",
-    "displaced": "About 50,000 deported to camps",
-    "result": "The uprising was crushed and the ghetto razed; most survivors were deported to camps.",
-    "note": "German losses were minor by comparison."
-  },
-  "battle-of-kursk": {
-    "deaths": "About 200,000 to 300,000 killed",
-    "affected": "About 1 million casualties",
-    "displaced": null,
-    "result": "Soviet victory; Germany permanently lost the strategic initiative on the Eastern Front.",
-    "note": "Casualty estimates vary widely."
-  },
-  "bengal-famine-begins": {
-    "deaths": "About 2 to 3 million",
-    "affected": "Millions more weakened or left destitute",
-    "displaced": "Millions left homes in search of food",
-    "result": "Famine and disease continued into 1944, and British relief policy drew lasting criticism.",
-    "note": "Estimates range from 0.8 to 3.8 million deaths; summary uses 2 to 3 million."
+    "result": "Pandemic subsided by 1920; an estimated 17 to 50 million died worldwide.",
+    "note": "Some estimates put deaths as high as 100 million; mortality was high among young adults."
   },
   "tehran-conference": {
     "deaths": null,
@@ -529,19 +629,78 @@
     "result": "The Allies agreed on a second front in France and postwar plans including the United Nations.",
     "note": "First meeting of Roosevelt, Churchill and Stalin, held 28 November to 1 December 1943."
   },
-  "d-day-normandy-landings": {
-    "deaths": "About 4,000 to 9,000 killed on D-Day",
-    "affected": "About 10,000 Allied casualties",
-    "displaced": null,
-    "result": "An Allied beachhead was established and Paris was liberated in August 1944.",
-    "note": "Figures cover 6 June 1944 only; estimates vary."
+  "toyota-founded": {
+    "result": "A loom maker’s car division that became the world’s largest automaker and the home of the Prius, Corolla and lean production."
   },
-  "bretton-woods-conference": {
+  "treaty-of-brest-litovsk": {
     "deaths": null,
     "affected": null,
     "displaced": null,
-    "result": "The conference created the IMF and World Bank and pegged exchange rates to the US dollar.",
-    "note": "Held 1 to 22 July 1944 with delegates from 44 Allied nations."
+    "result": "Russia left World War I, ceding vast western lands and 34% of its former population.",
+    "note": "Signed on 3 March 1918 between Bolshevik Russia and the Central Powers."
+  },
+  "treaty-of-lausanne": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Recognized modern Turkey's borders and ended Allied conflict; no Armenian or Kurdish statehood.",
+    "note": "Signed on 24 July 1923, replacing the Treaty of Sevres."
+  },
+  "treaty-of-versailles": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Germany accepted war guilt, reparations and territorial losses; the League of Nations was created.",
+    "note": "Signed in the Hall of Mirrors on 28 June 1919."
+  },
+  "turkish-war-of-independence-begins": {
+    "deaths": "About 100,000 to 200,000 killed",
+    "affected": "Hundreds of thousands wounded or left destitute",
+    "displaced": "Over 1 million refugees and exchanged persons",
+    "result": "Turkish nationalist victory; the 1923 Treaty of Lausanne recognized the Republic of Turkey.",
+    "note": "Estimates vary widely and include civilians and exchanged populations."
+  },
+  "united-nations-founded": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "The UN Charter entered into force, replacing the League of Nations as the global peace body.",
+    "note": "Signed by 50 nations in San Francisco on 26 June 1945."
+  },
+  "united-states-enters-world-war-i": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "US troops and loans helped tip the Western Front; Congress declared war on Germany.",
+    "note": "The declaration itself caused no direct casualties."
+  },
+  "us-women-win-right-to-vote": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "The Nineteenth Amendment was ratified; women across the United States gained the vote.",
+    "note": "Tennessee became the 36th ratifying state on 18 August 1920."
+  },
+  "wall-street-crash": {
+    "deaths": null,
+    "affected": "Millions thrown out of work worldwide",
+    "displaced": null,
+    "result": "The Great Depression followed, with mass unemployment lasting through the 1930s.",
+    "note": "No direct death toll; the crash triggered a global economic collapse."
+  },
+  "wannsee-conference": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Deportations to extermination camps were coordinated; the genocide continued until 1945.",
+    "note": "The conference organized logistics for the already ongoing Final Solution."
+  },
+  "warsaw-ghetto-uprising": {
+    "deaths": "About 13,000 killed",
+    "affected": "About 50,000 captured and deported",
+    "displaced": "About 50,000 deported to camps",
+    "result": "The uprising was crushed and the ghetto razed; most survivors were deported to camps.",
+    "note": "German losses were minor by comparison."
   },
   "warsaw-uprising": {
     "deaths": "About 16,000 fighters and up to 200,000 civilians",
@@ -550,46 +709,18 @@
     "result": "The uprising was crushed and Warsaw razed; Soviet forces later took the city.",
     "note": "Polish losses were severe; German losses were far smaller."
   },
-  "auschwitz-liberated": {
-    "deaths": "About 1.1 million murdered at the camp",
-    "affected": "About 7,000 sick and exhausted survivors liberated",
-    "displaced": "Tens of thousands forced on death marches west",
-    "result": "Auschwitz was liberated and became a central symbol of the Holocaust.",
-    "note": "Most victims were Jews; about 1.1 million of roughly 1.3 million sent to Auschwitz were murdered."
+  "winter-war-begins": {
+    "deaths": "About 150,000 to 200,000 killed",
+    "affected": "About 400,000 casualties",
+    "displaced": "About 400,000 Finnish civilians evacuated",
+    "result": "Finland ceded Karelia in the March 1940 Moscow Peace Treaty; the League expelled the USSR.",
+    "note": "Soviet losses were far higher than Finnish losses; estimates vary."
   },
-  "germany-surrenders": {
-    "deaths": null,
-    "affected": null,
-    "displaced": null,
-    "result": "Nazi Germany surrendered unconditionally, ending World War II in Europe on 8 May 1945.",
-    "note": "The surrender took effect on 8 May 1945, celebrated as Victory in Europe Day."
-  },
-  "atomic-bombings-hiroshima-nagasaki": {
-    "deaths": "About 150,000 to 246,000 by end of 1945",
-    "affected": "Tens of thousands injured or radiation-sickened",
-    "displaced": "Hundreds of thousands left homeless",
-    "result": "Japan announced its surrender on 15 August 1945, opening the nuclear age.",
-    "note": "Most victims were civilians; many more died later from radiation."
-  },
-  "soviet-invasion-of-manchuria": {
-    "deaths": "About 20,000 to 30,000 killed",
-    "affected": "Hundreds of thousands captured",
-    "displaced": null,
-    "result": "The Kwantung Army collapsed; Soviet influence expanded in East Asia and Japan surrendered.",
-    "note": "Estimates vary; includes Japanese and Soviet troops."
-  },
-  "japan-surrenders": {
-    "deaths": "About 70 to 85 million",
-    "affected": "Tens of millions wounded or left destitute",
-    "displaced": "Tens of millions displaced worldwide",
-    "result": "World War II ended; the Allies occupied Japan and a new postwar order began.",
-    "note": "Total World War II deaths, military and civilian, including the Holocaust and famine."
-  },
-  "united-nations-founded": {
-    "deaths": null,
-    "affected": null,
-    "displaced": null,
-    "result": "The UN Charter entered into force, replacing the League of Nations as the global peace body.",
-    "note": "Signed by 50 nations in San Francisco on 26 June 1945."
+  "world-war-i-begins": {
+    "deaths": "15 to 20 million",
+    "affected": "Over 20 million wounded",
+    "displaced": "About 10 million refugees",
+    "result": "Allied victory in 1918; empires collapsed and the Treaty of Versailles reshaped Europe.",
+    "note": "Total deaths include military and civilian losses worldwide."
   }
 }

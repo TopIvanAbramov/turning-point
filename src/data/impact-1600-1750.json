@@ -1,10 +1,547 @@
 {
+  "acts-of-union-1707": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "England and Scotland unite into the Kingdom of Great Britain with a single Parliament, abolishing the Scottish Parliament.",
+    "note": null
+  },
+  "aurangzeb-emperor-1658": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": null,
+    "result": "Aurangzeb defeats his brothers, imprisons Shah Jahan and rules the Mughal Empire for nearly fifty years.",
+    "note": "Deaths in the Mughal war of succession were not reliably recorded."
+  },
+  "bank-of-england-founded": {
+    "result": "Became the model central bank, nicknamed the Old Lady of Threadneedle Street, and still sets UK monetary policy."
+  },
+  "batavia-jakarta-founded": {
+    "result": "A VOC trading headquarters that grew into Jakarta, Indonesia’s sprawling capital of more than 10 million people."
+  },
+  "battle-of-poltava-1709": {
+    "deaths": "About 8,000 to 10,000",
+    "affected": null,
+    "displaced": null,
+    "result": "Russian victory destroys Charles XII's field army and turns the tide of the Great Northern War.",
+    "note": "Battle deaths only; thousands more Swedes were captured."
+  },
   "battle-of-sekigahara-1600": {
     "deaths": "30,000 to 40,000",
     "affected": null,
     "displaced": null,
     "result": "Tokugawa Ieyasu wins control of Japan, paving the way for the Tokugawa shogunate in 1603.",
     "note": "Estimates vary; most of the dead were samurai."
+  },
+  "battle-of-vienna-1683": {
+    "deaths": "About 10,000 to 20,000",
+    "affected": null,
+    "displaced": null,
+    "result": "Habsburg-Polish victory breaks the Ottoman siege of Vienna and begins the Great Turkish War.",
+    "note": "Battle casualties only; excludes later deaths in the Great Turkish War."
+  },
+  "boston-founded": {
+    "result": "A Puritan harbour town that became the intellectual capital of the American Revolution and a global hub of universities and medicine."
+  },
+  "cape-town-founded-1652": {
+    "deaths": "Not reliably recorded",
+    "affected": "Khoikhoi and San communities progressively dispossessed",
+    "displaced": null,
+    "result": "The VOC station grew into a colony that imported enslaved laborers and European settlers.",
+    "note": "Early station deaths were not recorded; settlement displaced the Khoikhoi and San.",
+    "flows": [
+      {
+        "from": [
+          52.37,
+          4.9
+        ],
+        "to": [
+          -33.92,
+          18.42
+        ],
+        "label": "Amsterdam to Cape Town"
+      }
+    ]
+  },
+  "charles-i-executed-1649": {
+    "deaths": "1 (Charles I)",
+    "affected": null,
+    "displaced": null,
+    "result": "Parliament abolishes the monarchy and declares England a Commonwealth after the first execution of an English monarch.",
+    "note": "Only the king's execution is counted here; civil war deaths are separate."
+  },
+  "deccan-famine-1630": {
+    "deaths": "About 2 million",
+    "affected": "Millions more left destitute and displaced",
+    "displaced": null,
+    "result": "Famine depopulated villages across Gujarat and the Deccan and weakened local economies for years.",
+    "note": "Some estimates exceed 3 million; contemporary chronicles describe mass starvation."
+  },
+  "dutch-east-india-company-founded": {
+    "result": "Built a maritime empire across Indonesia, Sri Lanka and South Africa and pioneered publicly traded shares before collapsing in debt in 1799."
+  },
+  "east-india-company-founded": {
+    "result": "Grew from a spice-trading monopoly into the ruler of Bengal and much of India, until the British Crown nationalised it in 1858."
+  },
+  "english-civil-war-1642": {
+    "deaths": "About 100,000 to 300,000",
+    "affected": "Tens of thousands wounded or made destitute",
+    "displaced": null,
+    "result": "Parliament wins; Charles I is executed in 1649 and a republic is established.",
+    "note": "Estimates vary; covers England, Scotland and Ireland and includes disease deaths."
+  },
+  "ethiopia-orthodoxy-restored-1632": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Fasilides restores Ethiopian Orthodoxy, expels the Jesuits and later moves the capital to Gondar.",
+    "note": null
+  },
+  "expulsion-moriscos-1609": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": "275,000 to 300,000 expelled",
+    "result": "Spain expelled a largely assimilated population, damaging regional agriculture and depopulating parts of Aragon and Valencia.",
+    "note": "Tens of thousands are thought to have died during the expulsion and resettlement.",
+    "flows": [
+      {
+        "from": [
+          39.47,
+          -0.38
+        ],
+        "to": [
+          36.75,
+          3.06
+        ],
+        "label": "Valencia to Algiers"
+      },
+      {
+        "from": [
+          37.39,
+          -5.99
+        ],
+        "to": [
+          36.8,
+          10.18
+        ],
+        "label": "Seville to Tunis"
+      }
+    ]
+  },
+  "fall-of-ming-1644": {
+    "deaths": "About 25 million",
+    "affected": null,
+    "displaced": "Millions displaced by war and famine",
+    "result": "Li Zicheng takes Beijing and the Chongzhen Emperor dies; Qing armies then seize the capital and found Qing rule.",
+    "note": "Figure covers the wider Ming-Qing transition; estimates vary widely."
+  },
+  "first-africans-virginia-1619": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": "About 20 Africans forcibly transported",
+    "result": "Their arrival is conventionally seen as the beginning of African slavery in England's North American colonies.",
+    "note": "Many captives died on the Middle Passage; only about 20 reached Virginia.",
+    "flows": [
+      {
+        "from": [
+          -8.84,
+          13.23
+        ],
+        "to": [
+          37,
+          -76.31
+        ],
+        "label": "Luanda to Point Comfort"
+      }
+    ]
+  },
+  "franco-dutch-war-1672": {
+    "deaths": "About 100,000 to 250,000",
+    "affected": null,
+    "displaced": null,
+    "result": "Treaty of Nijmegen ends the war; France gains Franche-Comte and border fortresses while the Dutch survive.",
+    "note": "Estimates vary widely; includes soldiers and civilians across all theatres."
+  },
+  "french-east-india-company-founded": {
+    "result": "Foundation of France’s Asian trading empire, but it never matched the Dutch or British and was dissolved during the French Revolution."
+  },
+  "glorious-revolution-1688": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "William III and Mary II accept the crown on Parliament's terms, making the monarchy subject to Parliament.",
+    "note": "Nearly bloodless in England; Jacobite wars in Scotland and Ireland continued."
+  },
+  "great-famine-estonia-1695": {
+    "deaths": "About 150,000 to 250,000",
+    "affected": "Hundreds of thousands more hungry and weakened",
+    "displaced": null,
+    "result": "Cold summers and failed harvests killed about a fifth of the population and left farms abandoned.",
+    "note": "Estimates vary; covers Estonia, Livonia and Finland and includes disease."
+  },
+  "great-fire-london-1666": {
+    "deaths": "6 verified deaths",
+    "affected": null,
+    "displaced": "About 70,000 to 100,000 left homeless",
+    "result": "The fire destroyed most of medieval London, including St Paul's Cathedral and 13,000 houses, and enabled major rebuilding.",
+    "note": "Six deaths were officially verified, though the true toll may have been higher."
+  },
+  "great-fire-meireki-1657": {
+    "deaths": "Over 100,000",
+    "affected": null,
+    "displaced": "Tens of thousands left homeless",
+    "result": "The shogunate rebuilt Edo with wider streets, firebreaks and firefighting brigades.",
+    "note": "Deaths include victims of fire, drowning and crush injuries."
+  },
+  "great-northern-war-1700": {
+    "deaths": "About 200,000 to 400,000",
+    "affected": null,
+    "displaced": null,
+    "result": "Treaty of Nystad ends the war; Russia gains Estonia, Livonia and Ingria and becomes a great power.",
+    "note": "Includes soldiers and civilians; disease and famine killed many."
+  },
+  "great-plague-london-1665": {
+    "deaths": "About 100,000",
+    "affected": null,
+    "displaced": null,
+    "result": "Plague subsided in 1666 and did not return to England on that scale, strengthening public health controls.",
+    "note": "Parish bills record about 68,000 to 100,000 deaths; estimates vary."
+  },
+  "hoei-fuji-eruption-1707": {
+    "deaths": "Not reliably recorded",
+    "affected": "Hundreds of thousands affected by ashfall and crop failures",
+    "displaced": null,
+    "result": "Ash blanketed Edo for weeks and ruined crops, and the volcano has remained quiet since.",
+    "note": "No direct death toll is reliably recorded; ash clogged rivers and caused flooding."
+  },
+  "hormuz-captured-1622": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": null,
+    "result": "Anglo-Persian victory ends over a century of Portuguese rule and shifts Gulf trade toward Bandar Abbas.",
+    "note": "Small garrison siege; most deaths came from disease and famine."
+  },
+  "huaynaputina-eruption-1600": {
+    "deaths": "About 1,000 to 1,500",
+    "affected": "Thousands left homeless in nearby valleys",
+    "displaced": null,
+    "result": "Ash cooled the climate and helped trigger famine as far away as Russia.",
+    "note": "Local death toll; global cooling helped cause famine in Russia."
+  },
+  "hudsons-bay-company-1670": {
+    "result": "Grew into one of the world’s oldest chartered companies; its vast lands became much of modern Canada."
+  },
+  "irish-famine-1740": {
+    "deaths": "300,000 to 480,000",
+    "affected": "Hundreds of thousands more hungry and destitute",
+    "displaced": null,
+    "result": "Famine killed a higher share of Ireland's population than the 1840s famine and fueled resentment of British rule.",
+    "note": "Known as Bliain an Air, the Year of Slaughter; estimates vary."
+  },
+  "jamestown-founded-1607": {
+    "deaths": "About 4,000 of 6,000 early settlers by 1624",
+    "affected": null,
+    "displaced": null,
+    "result": "The colony survived through tobacco and, after 1619, enslaved African labor.",
+    "note": "Most died of disease and famine, including the starving time of 1609 to 1610.",
+    "flows": [
+      {
+        "from": [
+          51.51,
+          -0.13
+        ],
+        "to": [
+          37.21,
+          -76.78
+        ],
+        "label": "London to Jamestown"
+      }
+    ]
+  },
+  "koxinga-taiwan-1662": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": null,
+    "result": "Koxinga's victory ends Dutch rule and establishes the first Han Chinese regime on Taiwan.",
+    "note": "Deaths from siege and disease on both sides were never reliably counted."
+  },
+  "later-jin-founded-1616": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Nurhaci proclaims the Later Jin dynasty, laying the military and institutional foundation for the later Qing Empire.",
+    "note": null
+  },
+  "lima-callao-earthquake-1746": {
+    "deaths": "About 1,400 to 5,000",
+    "affected": null,
+    "displaced": "Thousands left homeless in Lima and Callao",
+    "result": "Lima and Callao were rebuilt, and the Real Felipe Fortress was built to protect Callao.",
+    "note": "Estimates vary; the tsunami destroyed Callao and killed many there."
+  },
+  "lloyds-coffee-house-opens": {
+    "result": "The coffee house grew into Lloyd’s of London, the world’s best-known specialist insurance market, and the related Lloyd’s Register."
+  },
+  "malacca-captured-1641": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": null,
+    "result": "Dutch and Johor victory breaks Portugal's 130-year hold on Malacca and gives the VOC the strait.",
+    "note": "Siege deaths, mostly from disease and famine, were never reliably counted."
+  },
+  "mayflower-plymouth-1620": {
+    "deaths": "About 50 colonists in the first winter",
+    "affected": null,
+    "displaced": null,
+    "result": "The colony survived with Wampanoag help and became a symbol of self-government.",
+    "note": "Figures refer to the roughly 100 Mayflower passengers; about half died the first winter.",
+    "flows": [
+      {
+        "from": [
+          50.37,
+          -4.14
+        ],
+        "to": [
+          41.96,
+          -70.66
+        ],
+        "label": "Plymouth, England to Plymouth, Massachusetts"
+      }
+    ]
+  },
+  "montreal-founded": {
+    "result": "Ville-Marie grew into Montreal, Canada’s second-largest city and the largest French-speaking city in North America."
+  },
+  "nader-shah-crowned-1736": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Nader Shah is crowned at the Mugan Plain, founding the Afsharid dynasty and reunifying Iran after years of chaos.",
+    "note": null
+  },
+  "nader-shah-delhi-1739": {
+    "deaths": "20,000 to 30,000",
+    "affected": null,
+    "displaced": null,
+    "result": "Nader Shah defeats the Mughals and sacks Delhi, stripping the treasury and exposing Mughal weakness.",
+    "note": "Estimates of the Delhi massacre vary and some are far higher."
+  },
+  "new-amsterdam-new-york-founded": {
+    "result": "Renamed New York under English rule, it became the largest city in the United States and a world capital of finance, culture and immigration."
+  },
+  "new-orleans-founded": {
+    "result": "A French colonial port that became the birthplace of jazz and one of America’s most distinctive cultural cities."
+  },
+  "osman-ii-deposed-1622": {
+    "deaths": "1 (Osman II)",
+    "affected": null,
+    "displaced": null,
+    "result": "Janissaries depose and strangle Osman II and restore Mustafa I, the first Ottoman regicide.",
+    "note": null
+  },
+  "patrona-halil-revolt-1730": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": null,
+    "result": "Ahmed III abdicates in favor of Mahmud I, who later executes Patrona Halil and ends the Tulip Era.",
+    "note": "Some were killed in the revolt and reprisals; Patrona Halil and his followers were executed."
+  },
+  "peace-of-utrecht-1713": {
+    "deaths": "About 300,000 to 500,000",
+    "affected": null,
+    "displaced": null,
+    "result": "Ends the War of the Spanish Succession; Britain gains Gibraltar and colonial concessions as a balance is restored.",
+    "note": "Figures cover the War of the Spanish Succession ended by the treaties."
+  },
+  "peace-of-westphalia-1648": {
+    "deaths": "4.5 to 8 million",
+    "affected": "Millions more uprooted or made destitute",
+    "displaced": null,
+    "result": "Ends the Thirty Years' War; recognizes Dutch and Swiss independence and strengthens sovereign statehood.",
+    "note": "Figures cover the Thirty Years' War ended by the treaties."
+  },
+  "pereiaslav-agreement-1654": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Khmelnytsky accepts Russian protection, splitting Cossack Ukraine between Moscow and Poland and triggering a Russo-Polish war.",
+    "note": null
+  },
+  "plague-of-marseille-1720": {
+    "deaths": "About 100,000",
+    "affected": null,
+    "displaced": null,
+    "result": "Plague prompted a quarantine wall and stronger public health controls in France.",
+    "note": "Estimates vary; includes Marseille and surrounding Provencal towns."
+  },
+  "port-royal-earthquake-1692": {
+    "deaths": "About 2,000 to 5,000",
+    "affected": "Thousands more injured or left homeless",
+    "displaced": null,
+    "result": "Two-thirds of Port Royal sank into the sea, and Kingston replaced it as Jamaica's commercial center.",
+    "note": "Estimates vary; many died in the earthquake and tsunami."
+  },
+  "portuguese-restoration-1640": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": null,
+    "result": "John IV is proclaimed king, ending sixty years of Spanish rule; Spain recognizes independence in 1668.",
+    "note": "The Lisbon coup was nearly bloodless; the ensuing Restoration War killed an unrecorded number."
+  },
+  "pueblo-revolt-1680": {
+    "deaths": "About 400 Spanish colonists",
+    "affected": null,
+    "displaced": "About 2,000 Spanish settlers fled south",
+    "result": "Pueblo peoples expel Spanish rule from New Mexico for twelve years before Spain reconquers the region in 1692.",
+    "note": "Includes about 400 Spanish colonists killed; Indigenous deaths are less certain."
+  },
+  "puritan-great-migration-1630": {
+    "deaths": null,
+    "affected": "About 20,000 settlers migrated to New England",
+    "displaced": null,
+    "result": "The settlers founded Massachusetts Bay and Connecticut towns with congregational churches and town meetings.",
+    "note": "Estimate covers the 1630s; many migrants later returned to England.",
+    "flows": [
+      {
+        "from": [
+          51.51,
+          -0.13
+        ],
+        "to": [
+          42.36,
+          -71.06
+        ],
+        "label": "London to Boston"
+      }
+    ]
+  },
+  "qing-dynasty-proclaimed-1636": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Hong Taiji renames the Manchu state the Great Qing, the dynasty that rules China from 1644 to 1912.",
+    "note": null
+  },
+  "quebec-city-founded": {
+    "result": "A fortified fur-trading post that became the heart of French Canada and a UNESCO World Heritage old town."
+  },
+  "revocation-edict-nantes-1685": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": "About 200,000 Huguenots fled France",
+    "result": "Huguenots fled to England, the Dutch Republic, Prussia and Switzerland, taking skills and capital with them.",
+    "note": "Some died fleeing or in prison; about 200,000 Huguenots left France.",
+    "flows": [
+      {
+        "from": [
+          48.86,
+          2.35
+        ],
+        "to": [
+          51.51,
+          -0.13
+        ],
+        "label": "Paris to London"
+      },
+      {
+        "from": [
+          45.76,
+          4.84
+        ],
+        "to": [
+          46.2,
+          6.14
+        ],
+        "label": "Lyon to Geneva"
+      },
+      {
+        "from": [
+          48.86,
+          2.35
+        ],
+        "to": [
+          52.37,
+          4.9
+        ],
+        "label": "Paris to Amsterdam"
+      },
+      {
+        "from": [
+          49.12,
+          6.18
+        ],
+        "to": [
+          52.52,
+          13.4
+        ],
+        "label": "Metz to Berlin"
+      }
+    ]
+  },
+  "romanov-dynasty-1613": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Michael Romanov is elected tsar, ending the Time of Troubles and founding a dynasty that rules until 1917.",
+    "note": null
+  },
+  "royal-african-company-founded": {
+    "result": "One of the largest English slave-trading organisations of the 17th century; its forts and routes shaped the Atlantic plantation economy."
+  },
+  "russian-famine-1601": {
+    "deaths": "About 2 million",
+    "affected": "Millions more weakened and impoverished",
+    "displaced": null,
+    "result": "Famine undermined Tsar Boris Godunov and helped open the way for the Time of Troubles.",
+    "note": "Contemporary estimate; about a third of Russia's population died."
+  },
+  "sack-of-magdeburg-1631": {
+    "deaths": "About 20,000",
+    "affected": "Thousands wounded or left homeless",
+    "displaced": null,
+    "result": "Imperial Catholic victory destroys Protestant Magdeburg and helps rally Protestant resistance.",
+    "note": "Estimates vary; most of the city's roughly 25,000 to 30,000 residents were killed or fled."
+  },
+  "saint-petersburg-founded": {
+    "result": "Peter the Great’s “window on Europe” became the imperial capital for two centuries and remains Russia’s cultural capital."
+  },
+  "sakoku-edict-1639": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "The shogunate expels the Portuguese and enforces sakoku, restricting foreign trade and contact for over two centuries.",
+    "note": null
+  },
+  "savannah-founded": {
+    "result": "A planned colonial port whose grid of squares helped make Savannah one of America’s best-preserved historic cities."
+  },
+  "shimabara-rebellion-1637": {
+    "deaths": "About 30,000",
+    "affected": null,
+    "displaced": null,
+    "result": "Tokugawa forces crush the rebellion and massacre the defenders, then deepen persecution of Christians.",
+    "note": "Mostly rebel defenders and their families; estimates vary."
+  },
+  "shivaji-crowned-1674": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Shivaji is crowned Chhatrapati at Raigad, founding the Maratha Empire and challenging Mughal dominance.",
+    "note": null
+  },
+  "siamese-revolution-1688": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": null,
+    "result": "Phetracha overthrows Narai, executes Phaulkon and expels French forces, ending Siam's pro-French experiment.",
+    "note": "Phaulkon and dozens of French soldiers and Catholic associates were killed in the coup."
+  },
+  "siege-of-isfahan-1722": {
+    "deaths": "About 70,000 to 100,000",
+    "affected": null,
+    "displaced": null,
+    "result": "Hotaki victory ends Safavid rule; Sultan Husayn abdicates and Iran enters years of chaos.",
+    "note": "Most died of famine during the six-month siege; estimates vary."
   },
   "siege-of-osaka-1614": {
     "deaths": "About 60,000 to 100,000",
@@ -20,131 +557,12 @@
     "result": "Peace of Westphalia; Habsburg power checked and sovereign statehood strengthened",
     "note": "Most deaths came from famine and disease, not battle."
   },
-  "hormuz-captured-1622": {
-    "deaths": "Not reliably recorded",
+  "tokugawa-shogunate-1603": {
+    "deaths": null,
     "affected": null,
     "displaced": null,
-    "result": "Anglo-Persian victory ends over a century of Portuguese rule and shifts Gulf trade toward Bandar Abbas.",
-    "note": "Small garrison siege; most deaths came from disease and famine."
-  },
-  "sack-of-magdeburg-1631": {
-    "deaths": "About 20,000",
-    "affected": "Thousands wounded or left homeless",
-    "displaced": null,
-    "result": "Imperial Catholic victory destroys Protestant Magdeburg and helps rally Protestant resistance.",
-    "note": "Estimates vary; most of the city's roughly 25,000 to 30,000 residents were killed or fled."
-  },
-  "malacca-captured-1641": {
-    "deaths": "Not reliably recorded",
-    "affected": null,
-    "displaced": null,
-    "result": "Dutch and Johor victory breaks Portugal's 130-year hold on Malacca and gives the VOC the strait.",
-    "note": "Siege deaths, mostly from disease and famine, were never reliably counted."
-  },
-  "english-civil-war-1642": {
-    "deaths": "About 100,000 to 300,000",
-    "affected": "Tens of thousands wounded or made destitute",
-    "displaced": null,
-    "result": "Parliament wins; Charles I is executed in 1649 and a republic is established.",
-    "note": "Estimates vary; covers England, Scotland and Ireland and includes disease deaths."
-  },
-  "fall-of-ming-1644": {
-    "deaths": "About 25 million",
-    "affected": null,
-    "displaced": "Millions displaced by war and famine",
-    "result": "Li Zicheng takes Beijing and the Chongzhen Emperor dies; Qing armies then seize the capital and found Qing rule.",
-    "note": "Figure covers the wider Ming-Qing transition; estimates vary widely."
-  },
-  "peace-of-westphalia-1648": {
-    "deaths": "4.5 to 8 million",
-    "affected": "Millions more uprooted or made destitute",
-    "displaced": null,
-    "result": "Ends the Thirty Years' War; recognizes Dutch and Swiss independence and strengthens sovereign statehood.",
-    "note": "Figures cover the Thirty Years' War ended by the treaties."
-  },
-  "koxinga-taiwan-1662": {
-    "deaths": "Not reliably recorded",
-    "affected": null,
-    "displaced": null,
-    "result": "Koxinga's victory ends Dutch rule and establishes the first Han Chinese regime on Taiwan.",
-    "note": "Deaths from siege and disease on both sides were never reliably counted."
-  },
-  "franco-dutch-war-1672": {
-    "deaths": "About 100,000 to 250,000",
-    "affected": null,
-    "displaced": null,
-    "result": "Treaty of Nijmegen ends the war; France gains Franche-Comte and border fortresses while the Dutch survive.",
-    "note": "Estimates vary widely; includes soldiers and civilians across all theatres."
-  },
-  "battle-of-vienna-1683": {
-    "deaths": "About 10,000 to 20,000",
-    "affected": null,
-    "displaced": null,
-    "result": "Habsburg-Polish victory breaks the Ottoman siege of Vienna and begins the Great Turkish War.",
-    "note": "Battle casualties only; excludes later deaths in the Great Turkish War."
-  },
-  "treaty-of-karlowitz-1699": {
-    "deaths": "Not reliably recorded",
-    "affected": null,
-    "displaced": null,
-    "result": "Ends the Great Turkish War; the Ottomans cede Hungary, Transylvania and Slavonia to the Habsburgs.",
-    "note": "Losses in the sixteen-year Great Turkish War were large but not reliably recorded."
-  },
-  "great-northern-war-1700": {
-    "deaths": "About 200,000 to 400,000",
-    "affected": null,
-    "displaced": null,
-    "result": "Treaty of Nystad ends the war; Russia gains Estonia, Livonia and Ingria and becomes a great power.",
-    "note": "Includes soldiers and civilians; disease and famine killed many."
-  },
-  "war-spanish-succession-1701": {
-    "deaths": "About 300,000 to 500,000",
-    "affected": null,
-    "displaced": null,
-    "result": "Treaty of Utrecht recognizes Philip V as king of Spain but bars a Franco-Spanish union; Britain and Austria gain.",
-    "note": "Estimates vary widely and include famine and disease deaths."
-  },
-  "battle-of-poltava-1709": {
-    "deaths": "About 8,000 to 10,000",
-    "affected": null,
-    "displaced": null,
-    "result": "Russian victory destroys Charles XII's field army and turns the tide of the Great Northern War.",
-    "note": "Battle deaths only; thousands more Swedes were captured."
-  },
-  "peace-of-utrecht-1713": {
-    "deaths": "About 300,000 to 500,000",
-    "affected": null,
-    "displaced": null,
-    "result": "Ends the War of the Spanish Succession; Britain gains Gibraltar and colonial concessions as a balance is restored.",
-    "note": "Figures cover the War of the Spanish Succession ended by the treaties."
-  },
-  "siege-of-isfahan-1722": {
-    "deaths": "About 70,000 to 100,000",
-    "affected": null,
-    "displaced": null,
-    "result": "Hotaki victory ends Safavid rule; Sultan Husayn abdicates and Iran enters years of chaos.",
-    "note": "Most died of famine during the six-month siege; estimates vary."
-  },
-  "war-polish-succession-1733": {
-    "deaths": "About 20,000 to 50,000",
-    "affected": null,
-    "displaced": null,
-    "result": "Treaty of Vienna confirms Augustus III on the Polish throne while Austria loses Naples and Sicily to Spain.",
-    "note": "Estimates vary; most deaths came from disease rather than battle."
-  },
-  "nader-shah-delhi-1739": {
-    "deaths": "20,000 to 30,000",
-    "affected": null,
-    "displaced": null,
-    "result": "Nader Shah defeats the Mughals and sacks Delhi, stripping the treasury and exposing Mughal weakness.",
-    "note": "Estimates of the Delhi massacre vary and some are far higher."
-  },
-  "war-austrian-succession-1740": {
-    "deaths": "About 300,000 to 500,000",
-    "affected": null,
-    "displaced": null,
-    "result": "Treaty of Aix-la-Chapelle ends the war; Prussia keeps Silesia and Maria Theresa preserves the Habsburg core.",
-    "note": "Estimates vary; includes military deaths from disease and combat across several theatres."
+    "result": "Ieyasu becomes shogun and founds the Edo-based Tokugawa shogunate, which rules Japan until 1868.",
+    "note": null
   },
   "treaty-aix-la-chapelle-1748": {
     "deaths": "About 300,000 to 500,000",
@@ -153,295 +571,32 @@
     "result": "Ends the War of the Austrian Succession; confirms Prussia's hold on Silesia and restores most conquests.",
     "note": "Figures cover the War of the Austrian Succession ended by the treaty."
   },
-  "tokugawa-shogunate-1603": {
-    "deaths": null,
-    "affected": null,
-    "displaced": null,
-    "result": "Ieyasu becomes shogun and founds the Edo-based Tokugawa shogunate, which rules Japan until 1868.",
-    "note": null
-  },
-  "romanov-dynasty-1613": {
-    "deaths": null,
-    "affected": null,
-    "displaced": null,
-    "result": "Michael Romanov is elected tsar, ending the Time of Troubles and founding a dynasty that rules until 1917.",
-    "note": null
-  },
-  "later-jin-founded-1616": {
-    "deaths": null,
-    "affected": null,
-    "displaced": null,
-    "result": "Nurhaci proclaims the Later Jin dynasty, laying the military and institutional foundation for the later Qing Empire.",
-    "note": null
-  },
-  "osman-ii-deposed-1622": {
-    "deaths": "1 (Osman II)",
-    "affected": null,
-    "displaced": null,
-    "result": "Janissaries depose and strangle Osman II and restore Mustafa I, the first Ottoman regicide.",
-    "note": null
-  },
-  "ethiopia-orthodoxy-restored-1632": {
-    "deaths": null,
-    "affected": null,
-    "displaced": null,
-    "result": "Fasilides restores Ethiopian Orthodoxy, expels the Jesuits and later moves the capital to Gondar.",
-    "note": null
-  },
-  "qing-dynasty-proclaimed-1636": {
-    "deaths": null,
-    "affected": null,
-    "displaced": null,
-    "result": "Hong Taiji renames the Manchu state the Great Qing, the dynasty that rules China from 1644 to 1912.",
-    "note": null
-  },
-  "shimabara-rebellion-1637": {
-    "deaths": "About 30,000",
-    "affected": null,
-    "displaced": null,
-    "result": "Tokugawa forces crush the rebellion and massacre the defenders, then deepen persecution of Christians.",
-    "note": "Mostly rebel defenders and their families; estimates vary."
-  },
-  "sakoku-edict-1639": {
-    "deaths": null,
-    "affected": null,
-    "displaced": null,
-    "result": "The shogunate expels the Portuguese and enforces sakoku, restricting foreign trade and contact for over two centuries.",
-    "note": null
-  },
-  "portuguese-restoration-1640": {
+  "treaty-of-karlowitz-1699": {
     "deaths": "Not reliably recorded",
     "affected": null,
     "displaced": null,
-    "result": "John IV is proclaimed king, ending sixty years of Spanish rule; Spain recognizes independence in 1668.",
-    "note": "The Lisbon coup was nearly bloodless; the ensuing Restoration War killed an unrecorded number."
+    "result": "Ends the Great Turkish War; the Ottomans cede Hungary, Transylvania and Slavonia to the Habsburgs.",
+    "note": "Losses in the sixteen-year Great Turkish War were large but not reliably recorded."
   },
-  "charles-i-executed-1649": {
-    "deaths": "1 (Charles I)",
+  "war-austrian-succession-1740": {
+    "deaths": "About 300,000 to 500,000",
     "affected": null,
     "displaced": null,
-    "result": "Parliament abolishes the monarchy and declares England a Commonwealth after the first execution of an English monarch.",
-    "note": "Only the king's execution is counted here; civil war deaths are separate."
+    "result": "Treaty of Aix-la-Chapelle ends the war; Prussia keeps Silesia and Maria Theresa preserves the Habsburg core.",
+    "note": "Estimates vary; includes military deaths from disease and combat across several theatres."
   },
-  "pereiaslav-agreement-1654": {
-    "deaths": null,
+  "war-polish-succession-1733": {
+    "deaths": "About 20,000 to 50,000",
     "affected": null,
     "displaced": null,
-    "result": "Khmelnytsky accepts Russian protection, splitting Cossack Ukraine between Moscow and Poland and triggering a Russo-Polish war.",
-    "note": null
+    "result": "Treaty of Vienna confirms Augustus III on the Polish throne while Austria loses Naples and Sicily to Spain.",
+    "note": "Estimates vary; most deaths came from disease rather than battle."
   },
-  "aurangzeb-emperor-1658": {
-    "deaths": "Not reliably recorded",
+  "war-spanish-succession-1701": {
+    "deaths": "About 300,000 to 500,000",
     "affected": null,
     "displaced": null,
-    "result": "Aurangzeb defeats his brothers, imprisons Shah Jahan and rules the Mughal Empire for nearly fifty years.",
-    "note": "Deaths in the Mughal war of succession were not reliably recorded."
-  },
-  "shivaji-crowned-1674": {
-    "deaths": null,
-    "affected": null,
-    "displaced": null,
-    "result": "Shivaji is crowned Chhatrapati at Raigad, founding the Maratha Empire and challenging Mughal dominance.",
-    "note": null
-  },
-  "pueblo-revolt-1680": {
-    "deaths": "About 400 Spanish colonists",
-    "affected": null,
-    "displaced": "About 2,000 Spanish settlers fled south",
-    "result": "Pueblo peoples expel Spanish rule from New Mexico for twelve years before Spain reconquers the region in 1692.",
-    "note": "Includes about 400 Spanish colonists killed; Indigenous deaths are less certain."
-  },
-  "glorious-revolution-1688": {
-    "deaths": null,
-    "affected": null,
-    "displaced": null,
-    "result": "William III and Mary II accept the crown on Parliament's terms, making the monarchy subject to Parliament.",
-    "note": "Nearly bloodless in England; Jacobite wars in Scotland and Ireland continued."
-  },
-  "siamese-revolution-1688": {
-    "deaths": "Not reliably recorded",
-    "affected": null,
-    "displaced": null,
-    "result": "Phetracha overthrows Narai, executes Phaulkon and expels French forces, ending Siam's pro-French experiment.",
-    "note": "Phaulkon and dozens of French soldiers and Catholic associates were killed in the coup."
-  },
-  "acts-of-union-1707": {
-    "deaths": null,
-    "affected": null,
-    "displaced": null,
-    "result": "England and Scotland unite into the Kingdom of Great Britain with a single Parliament, abolishing the Scottish Parliament.",
-    "note": null
-  },
-  "patrona-halil-revolt-1730": {
-    "deaths": "Not reliably recorded",
-    "affected": null,
-    "displaced": null,
-    "result": "Ahmed III abdicates in favor of Mahmud I, who later executes Patrona Halil and ends the Tulip Era.",
-    "note": "Some were killed in the revolt and reprisals; Patrona Halil and his followers were executed."
-  },
-  "nader-shah-crowned-1736": {
-    "deaths": null,
-    "affected": null,
-    "displaced": null,
-    "result": "Nader Shah is crowned at the Mugan Plain, founding the Afsharid dynasty and reunifying Iran after years of chaos.",
-    "note": null
-  },
-  "russian-famine-1601": {
-    "deaths": "About 2 million",
-    "affected": "Millions more weakened and impoverished",
-    "displaced": null,
-    "result": "Famine undermined Tsar Boris Godunov and helped open the way for the Time of Troubles.",
-    "note": "Contemporary estimate; about a third of Russia's population died."
-  },
-  "deccan-famine-1630": {
-    "deaths": "About 2 million",
-    "affected": "Millions more left destitute and displaced",
-    "displaced": null,
-    "result": "Famine depopulated villages across Gujarat and the Deccan and weakened local economies for years.",
-    "note": "Some estimates exceed 3 million; contemporary chronicles describe mass starvation."
-  },
-  "great-plague-london-1665": {
-    "deaths": "About 100,000",
-    "affected": null,
-    "displaced": null,
-    "result": "Plague subsided in 1666 and did not return to England on that scale, strengthening public health controls.",
-    "note": "Parish bills record about 68,000 to 100,000 deaths; estimates vary."
-  },
-  "great-famine-estonia-1695": {
-    "deaths": "About 150,000 to 250,000",
-    "affected": "Hundreds of thousands more hungry and weakened",
-    "displaced": null,
-    "result": "Cold summers and failed harvests killed about a fifth of the population and left farms abandoned.",
-    "note": "Estimates vary; covers Estonia, Livonia and Finland and includes disease."
-  },
-  "plague-of-marseille-1720": {
-    "deaths": "About 100,000",
-    "affected": null,
-    "displaced": null,
-    "result": "Plague prompted a quarantine wall and stronger public health controls in France.",
-    "note": "Estimates vary; includes Marseille and surrounding Provencal towns."
-  },
-  "irish-famine-1740": {
-    "deaths": "300,000 to 480,000",
-    "affected": "Hundreds of thousands more hungry and destitute",
-    "displaced": null,
-    "result": "Famine killed a higher share of Ireland's population than the 1840s famine and fueled resentment of British rule.",
-    "note": "Known as Bliain an Air, the Year of Slaughter; estimates vary."
-  },
-  "huaynaputina-eruption-1600": {
-    "deaths": "About 1,000 to 1,500",
-    "affected": "Thousands left homeless in nearby valleys",
-    "displaced": null,
-    "result": "Ash cooled the climate and helped trigger famine as far away as Russia.",
-    "note": "Local death toll; global cooling helped cause famine in Russia."
-  },
-  "great-fire-meireki-1657": {
-    "deaths": "Over 100,000",
-    "affected": null,
-    "displaced": "Tens of thousands left homeless",
-    "result": "The shogunate rebuilt Edo with wider streets, firebreaks and firefighting brigades.",
-    "note": "Deaths include victims of fire, drowning and crush injuries."
-  },
-  "great-fire-london-1666": {
-    "deaths": "6 verified deaths",
-    "affected": null,
-    "displaced": "About 70,000 to 100,000 left homeless",
-    "result": "The fire destroyed most of medieval London, including St Paul's Cathedral and 13,000 houses, and enabled major rebuilding.",
-    "note": "Six deaths were officially verified, though the true toll may have been higher."
-  },
-  "port-royal-earthquake-1692": {
-    "deaths": "About 2,000 to 5,000",
-    "affected": "Thousands more injured or left homeless",
-    "displaced": null,
-    "result": "Two-thirds of Port Royal sank into the sea, and Kingston replaced it as Jamaica's commercial center.",
-    "note": "Estimates vary; many died in the earthquake and tsunami."
-  },
-  "hoei-fuji-eruption-1707": {
-    "deaths": "Not reliably recorded",
-    "affected": "Hundreds of thousands affected by ashfall and crop failures",
-    "displaced": null,
-    "result": "Ash blanketed Edo for weeks and ruined crops, and the volcano has remained quiet since.",
-    "note": "No direct death toll is reliably recorded; ash clogged rivers and caused flooding."
-  },
-  "lima-callao-earthquake-1746": {
-    "deaths": "About 1,400 to 5,000",
-    "affected": null,
-    "displaced": "Thousands left homeless in Lima and Callao",
-    "result": "Lima and Callao were rebuilt, and the Real Felipe Fortress was built to protect Callao.",
-    "note": "Estimates vary; the tsunami destroyed Callao and killed many there."
-  },
-  "jamestown-founded-1607": {
-    "deaths": "About 4,000 of 6,000 early settlers by 1624",
-    "affected": null,
-    "displaced": null,
-    "result": "The colony survived through tobacco and, after 1619, enslaved African labor.",
-    "note": "Most died of disease and famine, including the starving time of 1609 to 1610.",
-    "flows": [
-      { "from": [51.51, -0.13], "to": [37.21, -76.78], "label": "London to Jamestown" }
-    ]
-  },
-  "expulsion-moriscos-1609": {
-    "deaths": "Not reliably recorded",
-    "affected": null,
-    "displaced": "275,000 to 300,000 expelled",
-    "result": "Spain expelled a largely assimilated population, damaging regional agriculture and depopulating parts of Aragon and Valencia.",
-    "note": "Tens of thousands are thought to have died during the expulsion and resettlement.",
-    "flows": [
-      { "from": [39.47, -0.38], "to": [36.75, 3.06], "label": "Valencia to Algiers" },
-      { "from": [37.39, -5.99], "to": [36.8, 10.18], "label": "Seville to Tunis" }
-    ]
-  },
-  "first-africans-virginia-1619": {
-    "deaths": "Not reliably recorded",
-    "affected": null,
-    "displaced": "About 20 Africans forcibly transported",
-    "result": "Their arrival is conventionally seen as the beginning of African slavery in England's North American colonies.",
-    "note": "Many captives died on the Middle Passage; only about 20 reached Virginia.",
-    "flows": [
-      { "from": [-8.84, 13.23], "to": [37.0, -76.31], "label": "Luanda to Point Comfort" }
-    ]
-  },
-  "mayflower-plymouth-1620": {
-    "deaths": "About 50 colonists in the first winter",
-    "affected": null,
-    "displaced": null,
-    "result": "The colony survived with Wampanoag help and became a symbol of self-government.",
-    "note": "Figures refer to the roughly 100 Mayflower passengers; about half died the first winter.",
-    "flows": [
-      { "from": [50.37, -4.14], "to": [41.96, -70.66], "label": "Plymouth, England to Plymouth, Massachusetts" }
-    ]
-  },
-  "puritan-great-migration-1630": {
-    "deaths": null,
-    "affected": "About 20,000 settlers migrated to New England",
-    "displaced": null,
-    "result": "The settlers founded Massachusetts Bay and Connecticut towns with congregational churches and town meetings.",
-    "note": "Estimate covers the 1630s; many migrants later returned to England.",
-    "flows": [
-      { "from": [51.51, -0.13], "to": [42.36, -71.06], "label": "London to Boston" }
-    ]
-  },
-  "cape-town-founded-1652": {
-    "deaths": "Not reliably recorded",
-    "affected": "Khoikhoi and San communities progressively dispossessed",
-    "displaced": null,
-    "result": "The VOC station grew into a colony that imported enslaved laborers and European settlers.",
-    "note": "Early station deaths were not recorded; settlement displaced the Khoikhoi and San.",
-    "flows": [
-      { "from": [52.37, 4.9], "to": [-33.92, 18.42], "label": "Amsterdam to Cape Town" }
-    ]
-  },
-  "revocation-edict-nantes-1685": {
-    "deaths": "Not reliably recorded",
-    "affected": null,
-    "displaced": "About 200,000 Huguenots fled France",
-    "result": "Huguenots fled to England, the Dutch Republic, Prussia and Switzerland, taking skills and capital with them.",
-    "note": "Some died fleeing or in prison; about 200,000 Huguenots left France.",
-    "flows": [
-      { "from": [48.86, 2.35], "to": [51.51, -0.13], "label": "Paris to London" },
-      { "from": [45.76, 4.84], "to": [46.2, 6.14], "label": "Lyon to Geneva" },
-      { "from": [48.86, 2.35], "to": [52.37, 4.9], "label": "Paris to Amsterdam" },
-      { "from": [49.12, 6.18], "to": [52.52, 13.4], "label": "Metz to Berlin" }
-    ]
+    "result": "Treaty of Utrecht recognizes Philip V as king of Spain but bars a Franco-Spanish union; Britain and Austria gain.",
+    "note": "Estimates vary widely and include famine and disease deaths."
   }
 }

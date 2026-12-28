@@ -1,32 +1,31 @@
 [
   {
-    "id": "paris-climate-agreement",
-    "title": "Paris climate agreement adopted",
-    "category": "revolution",
+    "id": "saudi-intervention-yemen",
+    "title": "Saudi-led coalition intervenes in Yemen",
+    "category": "war",
     "year": 2015,
-    "month": 12,
-    "day": 12,
-    "place": "Paris, France",
-    "lat": 48.8566,
-    "lng": 2.3522,
+    "month": 3,
+    "day": 26,
+    "endYear": 2026,
+    "place": "Sanaa, Yemen",
+    "lat": 15.37,
+    "lng": 44.19,
     "iso3": [
-      "FRA",
-      "USA",
-      "CHN",
-      "IND",
-      "DEU"
+      "YEM",
+      "SAU",
+      "ARE",
+      "IRN"
     ],
-    "importance": 3,
-    "summary": "Nearly 200 nations adopt the first universal climate treaty, pledging to keep global warming well below 2°C, ideally 1.5°C.",
-    "details": "The Paris Agreement was adopted on 12 December 2015 by 196 parties at COP21 in Le Bourget. It committed countries to publish increasingly ambitious emissions pledges and rich nations to fund climate action, creating a pledge-and-review system; the US withdrew again in 2026.",
-    "whyItMattered": "It set the 1.5°C benchmark and a universal pledge-and-review architecture that still frames global climate policy.",
+    "importance": 2,
+    "summary": "Saudi Arabia and allies launch airstrikes and a blockade against Houthi rebels, opening a devastating war that remains unresolved in 2026.",
+    "details": "Operation Decisive Storm began on 26 March 2015 at the request of exiled President Hadi, aiming to restore his government and roll back the Houthis. Airstrikes, blockade and ground fighting caused tens of thousands of deaths and a humanitarian catastrophe; Houthi attacks and Saudi strikes escalated again in 2026.",
+    "whyItMattered": "It internationalized Yemen's civil war, created the world's worst humanitarian crisis and drew in Iran and Gulf powers for over a decade.",
     "people": [
-      "Laurent Fabius",
-      "François Hollande",
-      "Christiana Figueres",
-      "Ban Ki-moon"
+      "Mohammed bin Salman",
+      "Abdrabbuh Mansur Hadi",
+      "Abdul-Malik al-Houthi"
     ],
-    "source": "https://en.wikipedia.org/wiki/Paris_Agreement"
+    "source": "https://en.wikipedia.org/wiki/Saudi-led_intervention_in_Yemen"
   },
   {
     "id": "nepal-earthquake-2015",
@@ -84,34 +83,6 @@
     "source": "https://en.wikipedia.org/wiki/2015_European_migrant_crisis"
   },
   {
-    "id": "saudi-intervention-yemen",
-    "title": "Saudi-led coalition intervenes in Yemen",
-    "category": "war",
-    "year": 2015,
-    "month": 3,
-    "day": 26,
-    "endYear": 2026,
-    "place": "Sanaa, Yemen",
-    "lat": 15.37,
-    "lng": 44.19,
-    "iso3": [
-      "YEM",
-      "SAU",
-      "ARE",
-      "IRN"
-    ],
-    "importance": 2,
-    "summary": "Saudi Arabia and allies launch airstrikes and a blockade against Houthi rebels, opening a devastating war that remains unresolved in 2026.",
-    "details": "Operation Decisive Storm began on 26 March 2015 at the request of exiled President Hadi, aiming to restore his government and roll back the Houthis. Airstrikes, blockade and ground fighting caused tens of thousands of deaths and a humanitarian catastrophe; Houthi attacks and Saudi strikes escalated again in 2026.",
-    "whyItMattered": "It internationalized Yemen's civil war, created the world's worst humanitarian crisis and drew in Iran and Gulf powers for over a decade.",
-    "people": [
-      "Mohammed bin Salman",
-      "Abdrabbuh Mansur Hadi",
-      "Abdul-Malik al-Houthi"
-    ],
-    "source": "https://en.wikipedia.org/wiki/Saudi-led_intervention_in_Yemen"
-  },
-  {
     "id": "ligo-gravitational-waves",
     "title": "LIGO detects Einstein's gravitational waves",
     "category": "science",
@@ -136,6 +107,86 @@
       "Barry Barish"
     ],
     "source": "https://en.wikipedia.org/wiki/First_observation_of_gravitational_waves"
+  },
+  {
+    "id": "openai-founded",
+    "title": "OpenAI is founded as an AI research lab",
+    "category": "company",
+    "year": 2015,
+    "month": 12,
+    "day": 11,
+    "place": "San Francisco, California",
+    "lat": 37.7749,
+    "lng": -122.4194,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 3,
+    "summary": "Sam Altman, Elon Musk, Greg Brockman, Ilya Sutskever and others launch a nonprofit lab aiming to develop friendly artificial intelligence for everyone.",
+    "details": "OpenAI released GPT-2 and GPT-3 language models, then ChatGPT in November 2022, which brought generative AI to hundreds of millions of users. It later became a capped-profit company backed by Microsoft and a central player in the global AI race.",
+    "whyItMattered": "ChatGPT turned large language models into a mass-market technology and triggered the generative-AI boom.",
+    "people": [
+      "Sam Altman",
+      "Elon Musk",
+      "Greg Brockman",
+      "Ilya Sutskever"
+    ],
+    "source": "https://en.wikipedia.org/wiki/OpenAI"
+  },
+  {
+    "id": "paris-climate-agreement",
+    "title": "Paris climate agreement adopted",
+    "category": "revolution",
+    "year": 2015,
+    "month": 12,
+    "day": 12,
+    "place": "Paris, France",
+    "lat": 48.8566,
+    "lng": 2.3522,
+    "iso3": [
+      "FRA",
+      "USA",
+      "CHN",
+      "IND",
+      "DEU"
+    ],
+    "importance": 3,
+    "summary": "Nearly 200 nations adopt the first universal climate treaty, pledging to keep global warming well below 2°C, ideally 1.5°C.",
+    "details": "The Paris Agreement was adopted on 12 December 2015 by 196 parties at COP21 in Le Bourget. It committed countries to publish increasingly ambitious emissions pledges and rich nations to fund climate action, creating a pledge-and-review system; the US withdrew again in 2026.",
+    "whyItMattered": "It set the 1.5°C benchmark and a universal pledge-and-review architecture that still frames global climate policy.",
+    "people": [
+      "Laurent Fabius",
+      "François Hollande",
+      "Christiana Figueres",
+      "Ban Ki-moon"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Paris_Agreement"
+  },
+  {
+    "id": "alphago-defeats-lee-sedol",
+    "title": "AlphaGo beats Lee Sedol at Go",
+    "category": "science",
+    "year": 2016,
+    "month": 3,
+    "day": 15,
+    "place": "Seoul, South Korea",
+    "lat": 37.57,
+    "lng": 126.98,
+    "iso3": [
+      "KOR",
+      "GBR",
+      "USA"
+    ],
+    "importance": 3,
+    "summary": "DeepMind's AlphaGo defeats world champion Lee Sedol 4-1, a milestone in machine learning and strategic reasoning.",
+    "details": "The five-game match in Seoul ran from 9-15 March 2016; AlphaGo won by resignation in four of the five games, while Lee won the fourth. Go's vast search space and intuitive play had long seemed beyond computers, making the result a threshold moment for AI.",
+    "whyItMattered": "It heralded the modern AI boom and shifted research investment toward deep learning and self-play systems.",
+    "people": [
+      "Lee Sedol",
+      "Demis Hassabis",
+      "David Silver"
+    ],
+    "source": "https://en.wikipedia.org/wiki/AlphaGo_versus_Lee_Sedol"
   },
   {
     "id": "brexit-referendum",
@@ -210,30 +261,30 @@
     "source": "https://en.wikipedia.org/wiki/Battle_of_Aleppo_(2012–2016)"
   },
   {
-    "id": "alphago-defeats-lee-sedol",
-    "title": "AlphaGo beats Lee Sedol at Go",
-    "category": "science",
-    "year": 2016,
-    "month": 3,
-    "day": 15,
-    "place": "Seoul, South Korea",
-    "lat": 37.57,
-    "lng": 126.98,
+    "id": "venezuela-exodus",
+    "title": "Venezuela's mass refugee exodus",
+    "category": "migration",
+    "year": 2017,
+    "endYear": 2026,
+    "place": "Caracas, Venezuela",
+    "lat": 10.48,
+    "lng": -66.9,
     "iso3": [
-      "KOR",
-      "GBR",
-      "USA"
+      "VEN",
+      "COL",
+      "PER",
+      "ECU",
+      "CHL",
+      "BRA"
     ],
-    "importance": 3,
-    "summary": "DeepMind's AlphaGo defeats world champion Lee Sedol 4-1, a milestone in machine learning and strategic reasoning.",
-    "details": "The five-game match in Seoul ran from 9-15 March 2016; AlphaGo won by resignation in four of the five games, while Lee won the fourth. Go's vast search space and intuitive play had long seemed beyond computers, making the result a threshold moment for AI.",
-    "whyItMattered": "It heralded the modern AI boom and shifted research investment toward deep learning and self-play systems.",
+    "importance": 2,
+    "summary": "Economic collapse and authoritarian rule drive more than seven million Venezuelans abroad, the largest refugee crisis in the Americas.",
+    "details": "Emigration surged in 2017 as hyperinflation, shortages and repression deepened; by October 2022 some 7.1 million Venezuelans, over 20% of the population, had left, mostly to Colombia, Peru, Ecuador, Chile and Brazil. Regional states struggled to regularize arrivals as the exodus continued.",
+    "whyItMattered": "It reshaped migration across Latin America and became a lasting test of regional solidarity and US asylum policy.",
     "people": [
-      "Lee Sedol",
-      "Demis Hassabis",
-      "David Silver"
+      "Nicolás Maduro"
     ],
-    "source": "https://en.wikipedia.org/wiki/AlphaGo_versus_Lee_Sedol"
+    "source": "https://en.wikipedia.org/wiki/Venezuelan_refugee_crisis"
   },
   {
     "id": "mosul-recaptured",
@@ -331,6 +382,28 @@
     "source": "https://en.wikipedia.org/wiki/Hurricane_Maria"
   },
   {
+    "id": "neom-announced",
+    "title": "Saudi Arabia announces the futuristic city of NEOM",
+    "category": "city",
+    "year": 2017,
+    "month": 10,
+    "day": 24,
+    "place": "NEOM, Saudi Arabia",
+    "lat": 28,
+    "lng": 35,
+    "iso3": [
+      "SAU"
+    ],
+    "importance": 2,
+    "summary": "Crown Prince Mohammed bin Salman unveils plans for a $500 billion high-tech region in the desert by the Red Sea, including a 170-km linear city called The Line.",
+    "details": "NEOM is backed by Saudi Arabia’s Public Investment Fund and aims to diversify the economy beyond oil through tourism, renewable energy, robotics and artificial intelligence. It has faced criticism over the displacement of local tribes, costs and human-rights concerns.",
+    "whyItMattered": "It became the most ambitious and controversial megaproject of Saudi Arabia’s Vision 2030 reform drive.",
+    "people": [
+      "Mohammed bin Salman"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Neom"
+  },
+  {
     "id": "yemen-cholera-2017",
     "title": "Yemen cholera outbreak tops one million",
     "category": "epidemic",
@@ -353,30 +426,27 @@
     "source": "https://en.wikipedia.org/wiki/2016–2022_Yemen_cholera_outbreak"
   },
   {
-    "id": "venezuela-exodus",
-    "title": "Venezuela's mass refugee exodus",
-    "category": "migration",
-    "year": 2017,
-    "endYear": 2026,
-    "place": "Caracas, Venezuela",
-    "lat": 10.48,
-    "lng": -66.9,
+    "id": "armenian-velvet-revolution",
+    "title": "Armenia's Velvet Revolution ousts leader",
+    "category": "revolution",
+    "year": 2018,
+    "month": 4,
+    "day": 13,
+    "place": "Yerevan, Armenia",
+    "lat": 40.18,
+    "lng": 44.51,
     "iso3": [
-      "VEN",
-      "COL",
-      "PER",
-      "ECU",
-      "CHL",
-      "BRA"
+      "ARM"
     ],
-    "importance": 2,
-    "summary": "Economic collapse and authoritarian rule drive more than seven million Venezuelans abroad, the largest refugee crisis in the Americas.",
-    "details": "Emigration surged in 2017 as hyperinflation, shortages and repression deepened; by October 2022 some 7.1 million Venezuelans, over 20% of the population, had left, mostly to Colombia, Peru, Ecuador, Chile and Brazil. Regional states struggled to regularize arrivals as the exodus continued.",
-    "whyItMattered": "It reshaped migration across Latin America and became a lasting test of regional solidarity and US asylum policy.",
+    "importance": 1,
+    "summary": "Weeks of peaceful protests led by Nikol Pashinyan force Prime Minister Serzh Sargsyan to resign.",
+    "details": "Protests began on 13 April 2018 when former president Sargsyan moved to extend his rule as prime minister, and spread across Armenia despite mass arrests. Parliament elected Pashinyan prime minister on 8 May, in a rare peaceful transfer of power in the post-Soviet region.",
+    "whyItMattered": "It revived hopes for post-Soviet democratization and made Pashinyan the dominant figure in Armenian politics.",
     "people": [
-      "Nicolás Maduro"
+      "Nikol Pashinyan",
+      "Serzh Sargsyan"
     ],
-    "source": "https://en.wikipedia.org/wiki/Venezuelan_refugee_crisis"
+    "source": "https://en.wikipedia.org/wiki/2018_Armenian_Revolution"
   },
   {
     "id": "kivu-ebola-epidemic",
@@ -402,29 +472,6 @@
       "Jean-Jacques Muyembe-Tamfum"
     ],
     "source": "https://en.wikipedia.org/wiki/Kivu_Ebola_epidemic"
-  },
-  {
-    "id": "armenian-velvet-revolution",
-    "title": "Armenia's Velvet Revolution ousts leader",
-    "category": "revolution",
-    "year": 2018,
-    "month": 4,
-    "day": 13,
-    "place": "Yerevan, Armenia",
-    "lat": 40.18,
-    "lng": 44.51,
-    "iso3": [
-      "ARM"
-    ],
-    "importance": 1,
-    "summary": "Weeks of peaceful protests led by Nikol Pashinyan force Prime Minister Serzh Sargsyan to resign.",
-    "details": "Protests began on 13 April 2018 when former president Sargsyan moved to extend his rule as prime minister, and spread across Armenia despite mass arrests. Parliament elected Pashinyan prime minister on 8 May, in a rare peaceful transfer of power in the post-Soviet region.",
-    "whyItMattered": "It revived hopes for post-Soviet democratization and made Pashinyan the dominant figure in Armenian politics.",
-    "people": [
-      "Nikol Pashinyan",
-      "Serzh Sargsyan"
-    ],
-    "source": "https://en.wikipedia.org/wiki/2018_Armenian_Revolution"
   },
   {
     "id": "sulawesi-earthquake-tsunami",
@@ -477,6 +524,31 @@
     "source": "https://en.wikipedia.org/wiki/Central_American_migrant_caravans"
   },
   {
+    "id": "first-black-hole-image",
+    "title": "First image of a black hole unveiled",
+    "category": "science",
+    "year": 2019,
+    "month": 4,
+    "day": 10,
+    "place": "Atacama Desert, Chile",
+    "lat": -23.02,
+    "lng": -67.75,
+    "iso3": [
+      "CHL",
+      "USA",
+      "DEU"
+    ],
+    "importance": 3,
+    "summary": "The Event Horizon Telescope reveals the shadow of the supermassive black hole at the centre of galaxy M87.",
+    "details": "Released on 10 April 2019, the image combined radio data from eight observatories worldwide, including ALMA in Chile and the South Pole Telescope. It showed a bright ring around a dark shadow in M87, about 55 million light-years away, corroborating general relativity in extreme gravity.",
+    "whyItMattered": "It gave humanity its first direct look at a black hole and demonstrated the power of planet-scale astronomy.",
+    "people": [
+      "Katie Bouman",
+      "Shep Doeleman"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Event_Horizon_Telescope"
+  },
+  {
     "id": "hong-kong-protests-2019",
     "title": "Hong Kong anti-extradition protests erupt",
     "category": "revolution",
@@ -504,6 +576,28 @@
     "source": "https://en.wikipedia.org/wiki/2019–2020_Hong_Kong_protests"
   },
   {
+    "id": "nusantara-announced",
+    "title": "Indonesia names Nusantara as its new capital",
+    "category": "city",
+    "year": 2019,
+    "month": 8,
+    "day": 26,
+    "place": "Nusantara, Indonesia",
+    "lat": -0.956,
+    "lng": 116.711,
+    "iso3": [
+      "IDN"
+    ],
+    "importance": 1,
+    "summary": "President Joko Widodo announces that Indonesia will build a new capital in the forests of East Kalimantan to replace the sinking, congested Jakarta.",
+    "details": "The new city, named Nusantara after the old Javanese term for the archipelago, is planned as a green, walkable “forest city” at a cost of more than $30 billion. Legislation passed in 2022, and the government began moving offices there in 2024 despite delays and investor concerns.",
+    "whyItMattered": "It is one of the largest planned capital projects in the world and a test of whether a megacity can be replaced.",
+    "people": [
+      "Joko Widodo"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Nusantara_(city)"
+  },
+  {
     "id": "chile-estallido-social",
     "title": "Chile's Estallido Social erupts",
     "category": "revolution",
@@ -527,29 +621,26 @@
     "source": "https://en.wikipedia.org/wiki/Estallido_social"
   },
   {
-    "id": "first-black-hole-image",
-    "title": "First image of a black hole unveiled",
-    "category": "science",
+    "id": "samoa-measles-2019",
+    "title": "Samoa measles outbreak kills 83",
+    "category": "epidemic",
     "year": 2019,
-    "month": 4,
-    "day": 10,
-    "place": "Atacama Desert, Chile",
-    "lat": -23.02,
-    "lng": -67.75,
+    "month": 11,
+    "day": 17,
+    "place": "Apia, Samoa",
+    "lat": -13.83,
+    "lng": -171.77,
     "iso3": [
-      "CHL",
-      "USA",
-      "DEU"
+      "WSM"
     ],
-    "importance": 3,
-    "summary": "The Event Horizon Telescope reveals the shadow of the supermassive black hole at the centre of galaxy M87.",
-    "details": "Released on 10 April 2019, the image combined radio data from eight observatories worldwide, including ALMA in Chile and the South Pole Telescope. It showed a bright ring around a dark shadow in M87, about 55 million light-years away, corroborating general relativity in extreme gravity.",
-    "whyItMattered": "It gave humanity its first direct look at a black hole and demonstrated the power of planet-scale astronomy.",
+    "importance": 1,
+    "summary": "A measles epidemic kills 83 people, mostly children, as Samoa declares a state of emergency and launches mass vaccination.",
+    "details": "After vaccination coverage fell to about 31 to 34% among infants, measles spread from September 2019; by January 2020 more than 5,700 cases and 83 deaths were reported. The government closed schools, imposed a curfew and vaccinated more than 90% of the population, ending the outbreak.",
+    "whyItMattered": "It became a stark warning of vaccine hesitancy's cost and a case study in rapid emergency immunization.",
     "people": [
-      "Katie Bouman",
-      "Shep Doeleman"
+      "Tuilaepa Sailele Malielegaoi"
     ],
-    "source": "https://en.wikipedia.org/wiki/Event_Horizon_Telescope"
+    "source": "https://en.wikipedia.org/wiki/2019_Samoa_measles_outbreak"
   },
   {
     "id": "australia-bushfires-2019",
@@ -572,28 +663,6 @@
       "Scott Morrison"
     ],
     "source": "https://en.wikipedia.org/wiki/2019–20_Australian_bushfire_season"
-  },
-  {
-    "id": "samoa-measles-2019",
-    "title": "Samoa measles outbreak kills 83",
-    "category": "epidemic",
-    "year": 2019,
-    "month": 11,
-    "day": 17,
-    "place": "Apia, Samoa",
-    "lat": -13.83,
-    "lng": -171.77,
-    "iso3": [
-      "WSM"
-    ],
-    "importance": 1,
-    "summary": "A measles epidemic kills 83 people, mostly children, as Samoa declares a state of emergency and launches mass vaccination.",
-    "details": "After vaccination coverage fell to about 31 to 34% among infants, measles spread from September 2019; by January 2020 more than 5,700 cases and 83 deaths were reported. The government closed schools, imposed a curfew and vaccinated more than 90% of the population, ending the outbreak.",
-    "whyItMattered": "It became a stark warning of vaccine hesitancy's cost and a case study in rapid emergency immunization.",
-    "people": [
-      "Tuilaepa Sailele Malielegaoi"
-    ],
-    "source": "https://en.wikipedia.org/wiki/2019_Samoa_measles_outbreak"
   },
   {
     "id": "covid-19-pandemic",
@@ -626,82 +695,6 @@
     "source": "https://en.wikipedia.org/wiki/COVID-19_pandemic"
   },
   {
-    "id": "covid-19-vaccines",
-    "title": "First COVID-19 vaccine authorized in UK",
-    "category": "science",
-    "year": 2020,
-    "month": 12,
-    "day": 2,
-    "place": "London, United Kingdom",
-    "lat": 51.51,
-    "lng": -0.13,
-    "iso3": [
-      "GBR",
-      "USA",
-      "DEU"
-    ],
-    "importance": 3,
-    "summary": "Britain authorizes Pfizer-BioNTech's mRNA vaccine, launching the first mass COVID-19 immunization campaign outside trials.",
-    "details": "The UK regulator approved the Pfizer-BioNTech vaccine on 2 December 2020; 90-year-old Margaret Keenan received the first dose in Coventry on 8 December. Moderna and other vaccines followed, and the campaign became the fastest vaccine rollout in history, though distribution was deeply unequal globally.",
-    "whyItMattered": "It proved mRNA vaccines at global scale and changed the course of the pandemic, saving millions of lives.",
-    "people": [
-      "Margaret Keenan",
-      "Katalin Karikó",
-      "Drew Weissman",
-      "Uğur Şahin"
-    ],
-    "source": "https://en.wikipedia.org/wiki/COVID-19_vaccine"
-  },
-  {
-    "id": "tigray-war",
-    "title": "Tigray war erupts in northern Ethiopia",
-    "category": "war",
-    "year": 2020,
-    "month": 11,
-    "day": 3,
-    "endYear": 2022,
-    "place": "Mekelle, Ethiopia",
-    "lat": 13.5,
-    "lng": 39.47,
-    "iso3": [
-      "ETH",
-      "ERI"
-    ],
-    "importance": 3,
-    "summary": "Fighting between Ethiopia's government and Tigray's TPLF, joined by Eritrea, triggers mass atrocities and a devastating famine.",
-    "details": "The war began on 3 November 2020 when TPLF forces attacked the Northern Command; federal and Eritrean troops counterattacked and captured Mekelle. The two-year conflict killed an estimated 100,000 to 600,000 people and displaced millions before the Pretoria peace deal of November 2022.",
-    "whyItMattered": "It exposed the fragility of Ethiopia's reformist government and left Tigray devastated by war crimes and hunger.",
-    "people": [
-      "Abiy Ahmed",
-      "Debretsion Gebremichael",
-      "Isaias Afwerki"
-    ],
-    "source": "https://en.wikipedia.org/wiki/Tigray_War"
-  },
-  {
-    "id": "beirut-port-explosion",
-    "title": "Beirut port blast devastates the city",
-    "category": "disaster",
-    "year": 2020,
-    "month": 8,
-    "day": 4,
-    "place": "Beirut, Lebanon",
-    "lat": 33.89,
-    "lng": 35.5,
-    "iso3": [
-      "LBN"
-    ],
-    "importance": 2,
-    "summary": "A stockpile of ammonium nitrate explodes at Beirut's port, killing at least 218 people and worsening Lebanon's political crisis.",
-    "details": "The blast on 4 August 2020 involved 2,750 tonnes of ammonium nitrate stored for six years without adequate safety measures. It killed at least 218 people, injured 7,000, displaced 300,000 and caused about $15 billion in damage, accelerating Lebanon's economic collapse.",
-    "whyItMattered": "It deepened Lebanon's economic and political breakdown and exposed impunity in its ruling system.",
-    "people": [
-      "Hassan Diab",
-      "Michel Aoun"
-    ],
-    "source": "https://en.wikipedia.org/wiki/2020_Beirut_explosion"
-  },
-  {
     "id": "george-floyd-protests",
     "title": "George Floyd murder sparks global protests",
     "category": "revolution",
@@ -730,6 +723,29 @@
     "source": "https://en.wikipedia.org/wiki/George_Floyd_protests"
   },
   {
+    "id": "beirut-port-explosion",
+    "title": "Beirut port blast devastates the city",
+    "category": "disaster",
+    "year": 2020,
+    "month": 8,
+    "day": 4,
+    "place": "Beirut, Lebanon",
+    "lat": 33.89,
+    "lng": 35.5,
+    "iso3": [
+      "LBN"
+    ],
+    "importance": 2,
+    "summary": "A stockpile of ammonium nitrate explodes at Beirut's port, killing at least 218 people and worsening Lebanon's political crisis.",
+    "details": "The blast on 4 August 2020 involved 2,750 tonnes of ammonium nitrate stored for six years without adequate safety measures. It killed at least 218 people, injured 7,000, displaced 300,000 and caused about $15 billion in damage, accelerating Lebanon's economic collapse.",
+    "whyItMattered": "It deepened Lebanon's economic and political breakdown and exposed impunity in its ruling system.",
+    "people": [
+      "Hassan Diab",
+      "Michel Aoun"
+    ],
+    "source": "https://en.wikipedia.org/wiki/2020_Beirut_explosion"
+  },
+  {
     "id": "crispr-nobel-prize",
     "title": "CRISPR pioneers win Nobel Prize in Chemistry",
     "category": "science",
@@ -755,6 +771,104 @@
     "source": "https://en.wikipedia.org/wiki/Nobel_Prize_in_Chemistry"
   },
   {
+    "id": "tigray-war",
+    "title": "Tigray war erupts in northern Ethiopia",
+    "category": "war",
+    "year": 2020,
+    "month": 11,
+    "day": 3,
+    "endYear": 2022,
+    "place": "Mekelle, Ethiopia",
+    "lat": 13.5,
+    "lng": 39.47,
+    "iso3": [
+      "ETH",
+      "ERI"
+    ],
+    "importance": 3,
+    "summary": "Fighting between Ethiopia's government and Tigray's TPLF, joined by Eritrea, triggers mass atrocities and a devastating famine.",
+    "details": "The war began on 3 November 2020 when TPLF forces attacked the Northern Command; federal and Eritrean troops counterattacked and captured Mekelle. The two-year conflict killed an estimated 100,000 to 600,000 people and displaced millions before the Pretoria peace deal of November 2022.",
+    "whyItMattered": "It exposed the fragility of Ethiopia's reformist government and left Tigray devastated by war crimes and hunger.",
+    "people": [
+      "Abiy Ahmed",
+      "Debretsion Gebremichael",
+      "Isaias Afwerki"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Tigray_War"
+  },
+  {
+    "id": "covid-19-vaccines",
+    "title": "First COVID-19 vaccine authorized in UK",
+    "category": "science",
+    "year": 2020,
+    "month": 12,
+    "day": 2,
+    "place": "London, United Kingdom",
+    "lat": 51.51,
+    "lng": -0.13,
+    "iso3": [
+      "GBR",
+      "USA",
+      "DEU"
+    ],
+    "importance": 3,
+    "summary": "Britain authorizes Pfizer-BioNTech's mRNA vaccine, launching the first mass COVID-19 immunization campaign outside trials.",
+    "details": "The UK regulator approved the Pfizer-BioNTech vaccine on 2 December 2020; 90-year-old Margaret Keenan received the first dose in Coventry on 8 December. Moderna and other vaccines followed, and the campaign became the fastest vaccine rollout in history, though distribution was deeply unequal globally.",
+    "whyItMattered": "It proved mRNA vaccines at global scale and changed the course of the pandemic, saving millions of lives.",
+    "people": [
+      "Margaret Keenan",
+      "Katalin Karikó",
+      "Drew Weissman",
+      "Uğur Şahin"
+    ],
+    "source": "https://en.wikipedia.org/wiki/COVID-19_vaccine"
+  },
+  {
+    "id": "anthropic-founded",
+    "title": "Anthropic is founded in San Francisco",
+    "category": "company",
+    "year": 2021,
+    "place": "San Francisco, California",
+    "lat": 37.7749,
+    "lng": -122.4194,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 2,
+    "summary": "Former OpenAI executives Dario and Daniela Amodei co-found an AI safety company that develops the Claude family of models.",
+    "details": "Anthropic was created by a group of researchers who left OpenAI over differences on safety and direction. Its Claude models became major competitors to ChatGPT, and by 2025 the company was valued at hundreds of billions of dollars as businesses adopted AI assistants and coding tools.",
+    "whyItMattered": "It became a leading rival in the AI race and put safety research at the centre of its corporate mission.",
+    "people": [
+      "Dario Amodei",
+      "Daniela Amodei"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Anthropic"
+  },
+  {
+    "id": "us-capitol-attack",
+    "title": "Trump mob storms US Capitol",
+    "category": "revolution",
+    "year": 2021,
+    "month": 1,
+    "day": 6,
+    "place": "Washington, D.C.",
+    "lat": 38.89,
+    "lng": -77.01,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 2,
+    "summary": "Supporters of Donald Trump attack the Capitol to block certification of Joe Biden's election win, leaving five dead.",
+    "details": "After a rally near the White House on 6 January 2021, thousands stormed the Capitol, injuring 174 police officers and delaying Congress's certification of Biden's victory. Trump was impeached for incitement but acquitted; about 1,500 people were charged, and he pardoned many in 2025.",
+    "whyItMattered": "It exposed the fragility of US democratic institutions and made election denial a central fault line in American politics.",
+    "people": [
+      "Donald Trump",
+      "Joe Biden",
+      "Mike Pence"
+    ],
+    "source": "https://en.wikipedia.org/wiki/January_6_United_States_Capitol_attack"
+  },
+  {
     "id": "myanmar-coup-2021",
     "title": "Myanmar military seizes power in coup",
     "category": "revolution",
@@ -776,31 +890,6 @@
       "Aung San Suu Kyi"
     ],
     "source": "https://en.wikipedia.org/wiki/2021_Myanmar_coup_d%27%C3%A9tat"
-  },
-  {
-    "id": "taliban-capture-kabul",
-    "title": "Taliban capture Kabul as US withdraws",
-    "category": "revolution",
-    "year": 2021,
-    "month": 8,
-    "day": 15,
-    "place": "Kabul, Afghanistan",
-    "lat": 34.53,
-    "lng": 69.17,
-    "iso3": [
-      "AFG",
-      "USA"
-    ],
-    "importance": 3,
-    "summary": "The Taliban sweep into Kabul after a rapid offensive, collapsing the US-backed government and ending the 20-year war.",
-    "details": "President Ashraf Ghani fled on 15 August 2021 as Taliban fighters entered the capital; the government collapsed within weeks. A chaotic Western airlift evacuated about 120,000 people, while the Taliban formed an interim government and imposed sweeping restrictions on women.",
-    "whyItMattered": "It marked the end of America's longest war and reversed two decades of gains for Afghan women and civil society.",
-    "people": [
-      "Ashraf Ghani",
-      "Abdul Ghani Baradar",
-      "Joe Biden"
-    ],
-    "source": "https://en.wikipedia.org/wiki/Fall_of_Kabul_(2021)"
   },
   {
     "id": "perseverance-mars-landing",
@@ -847,28 +936,106 @@
     "source": "https://en.wikipedia.org/wiki/Famine_in_northern_Ethiopia_(2020–present)"
   },
   {
-    "id": "us-capitol-attack",
-    "title": "Trump mob storms US Capitol",
+    "id": "taliban-capture-kabul",
+    "title": "Taliban capture Kabul as US withdraws",
     "category": "revolution",
     "year": 2021,
-    "month": 1,
-    "day": 6,
-    "place": "Washington, D.C.",
-    "lat": 38.89,
-    "lng": -77.01,
+    "month": 8,
+    "day": 15,
+    "place": "Kabul, Afghanistan",
+    "lat": 34.53,
+    "lng": 69.17,
     "iso3": [
+      "AFG",
       "USA"
     ],
-    "importance": 2,
-    "summary": "Supporters of Donald Trump attack the Capitol to block certification of Joe Biden's election win, leaving five dead.",
-    "details": "After a rally near the White House on 6 January 2021, thousands stormed the Capitol, injuring 174 police officers and delaying Congress's certification of Biden's victory. Trump was impeached for incitement but acquitted; about 1,500 people were charged, and he pardoned many in 2025.",
-    "whyItMattered": "It exposed the fragility of US democratic institutions and made election denial a central fault line in American politics.",
+    "importance": 3,
+    "summary": "The Taliban sweep into Kabul after a rapid offensive, collapsing the US-backed government and ending the 20-year war.",
+    "details": "President Ashraf Ghani fled on 15 August 2021 as Taliban fighters entered the capital; the government collapsed within weeks. A chaotic Western airlift evacuated about 120,000 people, while the Taliban formed an interim government and imposed sweeping restrictions on women.",
+    "whyItMattered": "It marked the end of America's longest war and reversed two decades of gains for Afghan women and civil society.",
     "people": [
-      "Donald Trump",
-      "Joe Biden",
-      "Mike Pence"
+      "Ashraf Ghani",
+      "Abdul Ghani Baradar",
+      "Joe Biden"
     ],
-    "source": "https://en.wikipedia.org/wiki/January_6_United_States_Capitol_attack"
+    "source": "https://en.wikipedia.org/wiki/Fall_of_Kabul_(2021)"
+  },
+  {
+    "id": "kazakhstan-unrest-2022",
+    "title": "Kazakhstan's Bloody January unrest",
+    "category": "revolution",
+    "year": 2022,
+    "month": 1,
+    "day": 2,
+    "place": "Almaty, Kazakhstan",
+    "lat": 43.24,
+    "lng": 76.89,
+    "iso3": [
+      "KAZ",
+      "RUS"
+    ],
+    "importance": 1,
+    "summary": "Fuel-price protests explode into deadly riots in Almaty, prompting Kazakhstan's president to call in Russian-led troops.",
+    "details": "Protests began on 2 January 2022 over LPG price caps and spread nationwide, with rioting in Almaty on 5 January. Tokayev dismissed Nursultan Nazarbayev, called in the CSTO, and 227 people were killed and nearly 10,000 arrested; the crackdown consolidated Tokayev's power.",
+    "whyItMattered": "It ended the post-Nazarbayev power-sharing era and showed Russia's willingness to intervene militarily in its neighborhood.",
+    "people": [
+      "Kassym-Jomart Tokayev",
+      "Nursultan Nazarbayev"
+    ],
+    "source": "https://en.wikipedia.org/wiki/2022_Kazakh_unrest"
+  },
+  {
+    "id": "tonga-volcano-eruption-2022",
+    "title": "Tonga volcano erupts in record explosion",
+    "category": "disaster",
+    "year": 2022,
+    "month": 1,
+    "day": 15,
+    "place": "Nukuʻalofa, Tonga",
+    "lat": -21.14,
+    "lng": -175.2,
+    "iso3": [
+      "TON",
+      "PER",
+      "FJI",
+      "NZL",
+      "JPN"
+    ],
+    "importance": 2,
+    "summary": "Hunga Tonga-Hunga Haʻapai erupts explosively, sending a tsunami across the Pacific and an ash plume into the stratosphere.",
+    "details": "The 15 January 2022 eruption was the largest atmospheric explosion recorded by modern instruments, generating tsunami waves up to 20 metres in Tonga and reaching Peru, Japan and the US. It killed at least four people in Tonga and two in Peru, blanketed Tonga in ash and severed undersea cables.",
+    "whyItMattered": "It produced the biggest volcanic blast since 1991 and exposed how little was known about undersea eruption hazards.",
+    "people": [
+      "Siaosi Sovaleni"
+    ],
+    "source": "https://en.wikipedia.org/wiki/2022_Hunga_Tonga–Hunga_Haʻapai_eruption_and_tsunami"
+  },
+  {
+    "id": "ukraine-refugee-crisis",
+    "title": "Millions flee Ukraine in refugee crisis",
+    "category": "migration",
+    "year": 2022,
+    "month": 2,
+    "endYear": 2026,
+    "place": "Przemyśl, Poland",
+    "lat": 49.78,
+    "lng": 22.77,
+    "iso3": [
+      "UKR",
+      "POL",
+      "ROU",
+      "MDA",
+      "DEU",
+      "CZE"
+    ],
+    "importance": 2,
+    "summary": "Russia's invasion triggers Europe's largest refugee wave since World War II, with millions of Ukrainians displaced abroad.",
+    "details": "By September 2025, UNHCR recorded 5.7 million Ukrainian refugees worldwide, about 90% in Europe, while IOM estimated roughly eight million internally displaced in 2022. Most early arrivals crossed into Poland, Romania, Moldova and Hungary; the crisis intensified Europe's asylum and housing debates.",
+    "whyItMattered": "It revived mass refugee protection in Europe and created lasting pressures on housing, schools and asylum systems.",
+    "people": [
+      "Filippo Grandi"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Ukrainian_refugee_crisis"
   },
   {
     "id": "russia-invasion-ukraine-2022",
@@ -924,57 +1091,6 @@
     "source": "https://en.wikipedia.org/wiki/Bucha_massacre"
   },
   {
-    "id": "ukraine-refugee-crisis",
-    "title": "Millions flee Ukraine in refugee crisis",
-    "category": "migration",
-    "year": 2022,
-    "month": 2,
-    "endYear": 2026,
-    "place": "Przemyśl, Poland",
-    "lat": 49.78,
-    "lng": 22.77,
-    "iso3": [
-      "UKR",
-      "POL",
-      "ROU",
-      "MDA",
-      "DEU",
-      "CZE"
-    ],
-    "importance": 2,
-    "summary": "Russia's invasion triggers Europe's largest refugee wave since World War II, with millions of Ukrainians displaced abroad.",
-    "details": "By September 2025, UNHCR recorded 5.7 million Ukrainian refugees worldwide, about 90% in Europe, while IOM estimated roughly eight million internally displaced in 2022. Most early arrivals crossed into Poland, Romania, Moldova and Hungary; the crisis intensified Europe's asylum and housing debates.",
-    "whyItMattered": "It revived mass refugee protection in Europe and created lasting pressures on housing, schools and asylum systems.",
-    "people": [
-      "Filippo Grandi"
-    ],
-    "source": "https://en.wikipedia.org/wiki/Ukrainian_refugee_crisis"
-  },
-  {
-    "id": "kazakhstan-unrest-2022",
-    "title": "Kazakhstan's Bloody January unrest",
-    "category": "revolution",
-    "year": 2022,
-    "month": 1,
-    "day": 2,
-    "place": "Almaty, Kazakhstan",
-    "lat": 43.24,
-    "lng": 76.89,
-    "iso3": [
-      "KAZ",
-      "RUS"
-    ],
-    "importance": 1,
-    "summary": "Fuel-price protests explode into deadly riots in Almaty, prompting Kazakhstan's president to call in Russian-led troops.",
-    "details": "Protests began on 2 January 2022 over LPG price caps and spread nationwide, with rioting in Almaty on 5 January. Tokayev dismissed Nursultan Nazarbayev, called in the CSTO, and 227 people were killed and nearly 10,000 arrested; the crackdown consolidated Tokayev's power.",
-    "whyItMattered": "It ended the post-Nazarbayev power-sharing era and showed Russia's willingness to intervene militarily in its neighborhood.",
-    "people": [
-      "Kassym-Jomart Tokayev",
-      "Nursultan Nazarbayev"
-    ],
-    "source": "https://en.wikipedia.org/wiki/2022_Kazakh_unrest"
-  },
-  {
     "id": "sri-lanka-aragalaya",
     "title": "Sri Lanka's Aragalaya ousts president",
     "category": "revolution",
@@ -996,80 +1112,6 @@
       "Ranil Wickremesinghe"
     ],
     "source": "https://en.wikipedia.org/wiki/Aragalaya"
-  },
-  {
-    "id": "iran-mahsa-amini-protests",
-    "title": "Iran's Woman, Life, Freedom revolt",
-    "category": "revolution",
-    "year": 2022,
-    "month": 9,
-    "day": 16,
-    "endYear": 2023,
-    "place": "Tehran, Iran",
-    "lat": 35.69,
-    "lng": 51.39,
-    "iso3": [
-      "IRN"
-    ],
-    "importance": 2,
-    "summary": "The death of Mahsa Amini in morality-police custody sparks nationwide protests against the Islamic Republic.",
-    "details": "Amini, 22, died on 16 September 2022 after being detained for alleged hijab violations. Protests under the slogan 'Woman, Life, Freedom' spread across Iran; at least 551 people were killed and nearly 20,000 arrested, and the street movement largely subsided by spring 2023.",
-    "whyItMattered": "It became the most visible challenge to the Islamic Republic since 2009, placing women's rights at the center of Iranian dissent.",
-    "people": [
-      "Mahsa Amini",
-      "Ali Khamenei",
-      "Ebrahim Raisi"
-    ],
-    "source": "https://en.wikipedia.org/wiki/Mahsa_Amini_protests"
-  },
-  {
-    "id": "tonga-volcano-eruption-2022",
-    "title": "Tonga volcano erupts in record explosion",
-    "category": "disaster",
-    "year": 2022,
-    "month": 1,
-    "day": 15,
-    "place": "Nukuʻalofa, Tonga",
-    "lat": -21.14,
-    "lng": -175.2,
-    "iso3": [
-      "TON",
-      "PER",
-      "FJI",
-      "NZL",
-      "JPN"
-    ],
-    "importance": 2,
-    "summary": "Hunga Tonga-Hunga Haʻapai erupts explosively, sending a tsunami across the Pacific and an ash plume into the stratosphere.",
-    "details": "The 15 January 2022 eruption was the largest atmospheric explosion recorded by modern instruments, generating tsunami waves up to 20 metres in Tonga and reaching Peru, Japan and the US. It killed at least four people in Tonga and two in Peru, blanketed Tonga in ash and severed undersea cables.",
-    "whyItMattered": "It produced the biggest volcanic blast since 1991 and exposed how little was known about undersea eruption hazards.",
-    "people": [
-      "Siaosi Sovaleni"
-    ],
-    "source": "https://en.wikipedia.org/wiki/2022_Hunga_Tonga–Hunga_Haʻapai_eruption_and_tsunami"
-  },
-  {
-    "id": "pakistan-floods-2022",
-    "title": "Monsoon floods submerge a third of Pakistan",
-    "category": "disaster",
-    "year": 2022,
-    "month": 8,
-    "day": 25,
-    "place": "Sindh, Pakistan",
-    "lat": 27.7,
-    "lng": 68.86,
-    "iso3": [
-      "PAK"
-    ],
-    "importance": 2,
-    "summary": "Record monsoon rains and glacial melt flood Pakistan, killing 1,739 people and displacing eight million in a climate-driven catastrophe.",
-    "details": "Flooding from 15 June to October 2022 affected 33 million people, destroyed more than two million homes and caused about $40 billion in damage. UN chief António Guterres called it 'climate carnage' and sought billions in aid after Pakistan declared a state of emergency on 25 August.",
-    "whyItMattered": "It turned Pakistan into a leading voice for climate-finance justice and exposed the limits of disaster relief.",
-    "people": [
-      "Shehbaz Sharif",
-      "António Guterres"
-    ],
-    "source": "https://en.wikipedia.org/wiki/2022_Pakistan_floods"
   },
   {
     "id": "james-webb-first-image",
@@ -1097,6 +1139,54 @@
       "Jane Rigby"
     ],
     "source": "https://en.wikipedia.org/wiki/James_Webb_Space_Telescope"
+  },
+  {
+    "id": "pakistan-floods-2022",
+    "title": "Monsoon floods submerge a third of Pakistan",
+    "category": "disaster",
+    "year": 2022,
+    "month": 8,
+    "day": 25,
+    "place": "Sindh, Pakistan",
+    "lat": 27.7,
+    "lng": 68.86,
+    "iso3": [
+      "PAK"
+    ],
+    "importance": 2,
+    "summary": "Record monsoon rains and glacial melt flood Pakistan, killing 1,739 people and displacing eight million in a climate-driven catastrophe.",
+    "details": "Flooding from 15 June to October 2022 affected 33 million people, destroyed more than two million homes and caused about $40 billion in damage. UN chief António Guterres called it 'climate carnage' and sought billions in aid after Pakistan declared a state of emergency on 25 August.",
+    "whyItMattered": "It turned Pakistan into a leading voice for climate-finance justice and exposed the limits of disaster relief.",
+    "people": [
+      "Shehbaz Sharif",
+      "António Guterres"
+    ],
+    "source": "https://en.wikipedia.org/wiki/2022_Pakistan_floods"
+  },
+  {
+    "id": "iran-mahsa-amini-protests",
+    "title": "Iran's Woman, Life, Freedom revolt",
+    "category": "revolution",
+    "year": 2022,
+    "month": 9,
+    "day": 16,
+    "endYear": 2023,
+    "place": "Tehran, Iran",
+    "lat": 35.69,
+    "lng": 51.39,
+    "iso3": [
+      "IRN"
+    ],
+    "importance": 2,
+    "summary": "The death of Mahsa Amini in morality-police custody sparks nationwide protests against the Islamic Republic.",
+    "details": "Amini, 22, died on 16 September 2022 after being detained for alleged hijab violations. Protests under the slogan 'Woman, Life, Freedom' spread across Iran; at least 551 people were killed and nearly 20,000 arrested, and the street movement largely subsided by spring 2023.",
+    "whyItMattered": "It became the most visible challenge to the Islamic Republic since 2009, placing women's rights at the center of Iranian dissent.",
+    "people": [
+      "Mahsa Amini",
+      "Ali Khamenei",
+      "Ebrahim Raisi"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Mahsa_Amini_protests"
   },
   {
     "id": "artemis-1",
@@ -1169,60 +1259,32 @@
     "source": "https://en.wikipedia.org/wiki/2023_Turkey–Syria_earthquakes"
   },
   {
-    "id": "hamas-october-7-attacks",
-    "title": "Hamas attacks Israel, killing 1,195",
-    "category": "war",
+    "id": "sudan-refugee-crisis",
+    "title": "Sudan war drives world's largest displacement",
+    "category": "migration",
     "year": 2023,
-    "month": 10,
-    "day": 7,
-    "place": "Re'im, Israel",
-    "lat": 31.39,
-    "lng": 34.45,
-    "iso3": [
-      "ISR",
-      "PSE"
-    ],
-    "importance": 3,
-    "summary": "Hamas-led militants storm southern Israel from Gaza, killing 1,195 people and taking 251 hostages, triggering the Gaza war.",
-    "details": "The 7 October 2023 assault involved rocket barrages, border breaches and mass killings at communities and the Nova music festival. It was the deadliest day in Israel's history and prompted an Israeli bombardment and invasion of Gaza; about 251 hostages were taken.",
-    "whyItMattered": "It triggered the deadliest war in the Israeli-Palestinian conflict and reshaped Middle East politics.",
-    "people": [
-      "Yahya Sinwar",
-      "Mohammed Deif",
-      "Benjamin Netanyahu"
-    ],
-    "source": "https://en.wikipedia.org/wiki/October_7_attacks"
-  },
-  {
-    "id": "gaza-war",
-    "title": "Gaza war erupts after Hamas attack",
-    "category": "war",
-    "year": 2023,
-    "month": 10,
-    "day": 7,
+    "month": 4,
     "endYear": 2026,
-    "place": "Gaza Strip",
-    "lat": 31.42,
-    "lng": 34.37,
+    "place": "Chad-Sudan border",
+    "lat": 13.5,
+    "lng": 21.5,
     "iso3": [
-      "PSE",
-      "ISR",
+      "SDN",
+      "TCD",
+      "SSD",
       "EGY",
-      "USA",
-      "IRN",
-      "QAT"
+      "ETH",
+      "LBY",
+      "CAF"
     ],
-    "importance": 3,
-    "summary": "Israel launches a devastating war on Gaza to destroy Hamas, killing tens of thousands and displacing most of the strip's 2.3 million people.",
-    "details": "Israel's bombing and ground invasion after 7 October 2023 killed more than 74,000 Palestinians by late 2026, according to Gaza authorities; a January 2025 ceasefire collapsed and an October 2025 truce failed to stop strikes. UN bodies and scholars have alleged genocide, which Israel denies.",
-    "whyItMattered": "It caused the worst humanitarian crisis in the conflict's history, regional war with Iran and Hezbollah, and a landmark genocide case at the ICJ.",
+    "importance": 2,
+    "summary": "Fighting in Sudan forces more than 11 million people from their homes, with millions crossing into Chad, Egypt and South Sudan.",
+    "details": "Since April 2023, the war has displaced over 11.7 million people, including about 4.25 million who fled abroad as of November 2025. Most refugees from Darfur crossed into Chad, where camps near Adré swelled; the UN called it the world's largest displacement crisis.",
+    "whyItMattered": "It created a region-wide refugee emergency and strained already fragile neighbors across the Sahel and Nile basin.",
     "people": [
-      "Benjamin Netanyahu",
-      "Yahya Sinwar",
-      "Mohammed Deif",
-      "Donald Trump"
+      "Filippo Grandi"
     ],
-    "source": "https://en.wikipedia.org/wiki/Gaza_war"
+    "source": "https://en.wikipedia.org/wiki/Sudanese_refugee_crisis"
   },
   {
     "id": "sudan-civil-war",
@@ -1251,24 +1313,25 @@
     "source": "https://en.wikipedia.org/wiki/Sudanese_civil_war_(2023–present)"
   },
   {
-    "id": "derna-dam-collapse",
-    "title": "Derna dams collapse, sweeping away city",
-    "category": "disaster",
+    "id": "deepseek-founded",
+    "title": "Liang Wenfeng founds DeepSeek",
+    "category": "company",
     "year": 2023,
-    "month": 9,
-    "day": 10,
-    "place": "Derna, Libya",
-    "lat": 32.76,
-    "lng": 22.64,
+    "month": 7,
+    "place": "Hangzhou, China",
+    "lat": 30.2741,
+    "lng": 120.1551,
     "iso3": [
-      "LBY"
+      "CHN"
     ],
     "importance": 2,
-    "summary": "Storm Daniel bursts two neglected dams above Derna, killing thousands in one of history's deadliest dam failures.",
-    "details": "On the night of 10-11 September 2023, the Abu Mansour and Derna dams failed after heavy rain, sending a wall of water through the Libyan city. Officials confirmed over 7,800 dead or missing, with independent estimates far higher; decades of neglect and conflict were blamed.",
-    "whyItMattered": "It exposed Libya's divided, failing infrastructure and became a symbol of climate-amplified disaster in fragile states.",
-    "people": [],
-    "source": "https://en.wikipedia.org/wiki/Derna_dam_collapses"
+    "summary": "A hedge-fund founder starts an AI lab in Hangzhou whose open-weight models release powerful reasoning at a fraction of the expected cost.",
+    "details": "DeepSeek is backed by the quantitative fund High-Flyer and focused on efficient open-weight models. Its V3 and R1 releases in late 2024 and early 2025 triggered a global market shock, challenging assumptions about the cost of frontier AI.",
+    "whyItMattered": "It showed that Chinese labs could compete at the AI frontier and that open models could reshape the global AI industry.",
+    "people": [
+      "Liang Wenfeng"
+    ],
+    "source": "https://en.wikipedia.org/wiki/DeepSeek"
   },
   {
     "id": "hawaii-wildfires-2023",
@@ -1315,32 +1378,24 @@
     "source": "https://en.wikipedia.org/wiki/Chandrayaan-3"
   },
   {
-    "id": "sudan-refugee-crisis",
-    "title": "Sudan war drives world's largest displacement",
-    "category": "migration",
+    "id": "derna-dam-collapse",
+    "title": "Derna dams collapse, sweeping away city",
+    "category": "disaster",
     "year": 2023,
-    "month": 4,
-    "endYear": 2026,
-    "place": "Chad-Sudan border",
-    "lat": 13.5,
-    "lng": 21.5,
+    "month": 9,
+    "day": 10,
+    "place": "Derna, Libya",
+    "lat": 32.76,
+    "lng": 22.64,
     "iso3": [
-      "SDN",
-      "TCD",
-      "SSD",
-      "EGY",
-      "ETH",
-      "LBY",
-      "CAF"
+      "LBY"
     ],
     "importance": 2,
-    "summary": "Fighting in Sudan forces more than 11 million people from their homes, with millions crossing into Chad, Egypt and South Sudan.",
-    "details": "Since April 2023, the war has displaced over 11.7 million people, including about 4.25 million who fled abroad as of November 2025. Most refugees from Darfur crossed into Chad, where camps near Adré swelled; the UN called it the world's largest displacement crisis.",
-    "whyItMattered": "It created a region-wide refugee emergency and strained already fragile neighbors across the Sahel and Nile basin.",
-    "people": [
-      "Filippo Grandi"
-    ],
-    "source": "https://en.wikipedia.org/wiki/Sudanese_refugee_crisis"
+    "summary": "Storm Daniel bursts two neglected dams above Derna, killing thousands in one of history's deadliest dam failures.",
+    "details": "On the night of 10-11 September 2023, the Abu Mansour and Derna dams failed after heavy rain, sending a wall of water through the Libyan city. Officials confirmed over 7,800 dead or missing, with independent estimates far higher; decades of neglect and conflict were blamed.",
+    "whyItMattered": "It exposed Libya's divided, failing infrastructure and became a symbol of climate-amplified disaster in fragile states.",
+    "people": [],
+    "source": "https://en.wikipedia.org/wiki/Derna_dam_collapses"
   },
   {
     "id": "nagorno-karabakh-exodus",
@@ -1392,110 +1447,60 @@
     "source": "https://en.wikipedia.org/wiki/Nobel_Prize_in_Physiology_or_Medicine"
   },
   {
-    "id": "trump-elected-2024",
-    "title": "Trump wins historic nonconsecutive second term",
-    "category": "revolution",
-    "year": 2024,
-    "month": 11,
-    "day": 5,
-    "place": "Washington, D.C.",
-    "lat": 38.9,
-    "lng": -77.04,
+    "id": "gaza-war",
+    "title": "Gaza war erupts after Hamas attack",
+    "category": "war",
+    "year": 2023,
+    "month": 10,
+    "day": 7,
+    "endYear": 2026,
+    "place": "Gaza Strip",
+    "lat": 31.42,
+    "lng": 34.37,
     "iso3": [
-      "USA"
+      "PSE",
+      "ISR",
+      "EGY",
+      "USA",
+      "IRN",
+      "QAT"
     ],
     "importance": 3,
-    "summary": "Donald Trump defeats Kamala Harris, becoming the first US president since Grover Cleveland to return after losing re-election.",
-    "details": "Trump won 312 electoral votes to Harris's 226 and carried the popular vote, after Biden withdrew in July 2024. His victory produced a Republican sweep of Congress and a second term built on tariffs, deportations and a break with Biden's foreign policy.",
-    "whyItMattered": "It marked a personal and partisan comeback that reshaped US democracy, trade policy and alliances.",
-    "people": [
-      "Donald Trump",
-      "Kamala Harris",
-      "Joe Biden"
-    ],
-    "source": "https://en.wikipedia.org/wiki/2024_United_States_presidential_election"
-  },
-  {
-    "id": "israel-hezbollah-war-2024",
-    "title": "Israel invades Lebanon, escalating Hezbollah war",
-    "category": "war",
-    "year": 2024,
-    "month": 10,
-    "day": 1,
-    "place": "Southern Lebanon",
-    "lat": 33.27,
-    "lng": 35.2,
-    "iso3": [
-      "LBN",
-      "ISR",
-      "IRN",
-      "USA",
-      "FRA"
-    ],
-    "importance": 2,
-    "summary": "Israel's pager attacks, killing of Hassan Nasrallah and ground invasion devastate Lebanon before a November ceasefire.",
-    "details": "After a year of cross-border fire, Israel detonated Hezbollah pagers on 17-18 September 2024, killed leader Hassan Nasrallah on 27 September and invaded southern Lebanon on 1 October. A ceasefire took effect on 27 November; over 2,700 people were killed in Lebanon and 1.2 million displaced.",
-    "whyItMattered": "It decapitated Hezbollah's leadership, shifted the regional balance and set the stage for renewed war in 2026.",
+    "summary": "Israel launches a devastating war on Gaza to destroy Hamas, killing tens of thousands and displacing most of the strip's 2.3 million people.",
+    "details": "Israel's bombing and ground invasion after 7 October 2023 killed more than 74,000 Palestinians by late 2026, according to Gaza authorities; a January 2025 ceasefire collapsed and an October 2025 truce failed to stop strikes. UN bodies and scholars have alleged genocide, which Israel denies.",
+    "whyItMattered": "It caused the worst humanitarian crisis in the conflict's history, regional war with Iran and Hezbollah, and a landmark genocide case at the ICJ.",
     "people": [
       "Benjamin Netanyahu",
-      "Hassan Nasrallah",
-      "Naim Qassem"
+      "Yahya Sinwar",
+      "Mohammed Deif",
+      "Donald Trump"
     ],
-    "source": "https://en.wikipedia.org/wiki/2024_Lebanon_war"
+    "source": "https://en.wikipedia.org/wiki/Gaza_war"
   },
   {
-    "id": "assad-regime-falls",
-    "title": "Assad regime collapses as rebels take Damascus",
-    "category": "revolution",
-    "year": 2024,
-    "month": 12,
-    "day": 8,
-    "place": "Damascus, Syria",
-    "lat": 33.51,
-    "lng": 36.29,
+    "id": "hamas-october-7-attacks",
+    "title": "Hamas attacks Israel, killing 1,195",
+    "category": "war",
+    "year": 2023,
+    "month": 10,
+    "day": 7,
+    "place": "Re'im, Israel",
+    "lat": 31.39,
+    "lng": 34.45,
     "iso3": [
-      "SYR",
-      "RUS",
-      "TUR",
-      "IRN"
+      "ISR",
+      "PSE"
     ],
     "importance": 3,
-    "summary": "A lightning rebel offensive ends 54 years of Assad family rule, sending Bashar al-Assad into exile in Russia.",
-    "details": "Hay'at Tahrir al-Sham-led forces captured Aleppo, Hama, Homs and Damascus in under two weeks, and Assad fled on 8 December 2024. The Ba'athist regime's fall ended 61 years of one-party rule and opened a fragile transition under Ahmed al-Sharaa.",
-    "whyItMattered": "It severed Iran's land bridge to Hezbollah, transformed the Middle East and allowed millions of Syrian refugees to consider returning.",
+    "summary": "Hamas-led militants storm southern Israel from Gaza, killing 1,195 people and taking 251 hostages, triggering the Gaza war.",
+    "details": "The 7 October 2023 assault involved rocket barrages, border breaches and mass killings at communities and the Nova music festival. It was the deadliest day in Israel's history and prompted an Israeli bombardment and invasion of Gaza; about 251 hostages were taken.",
+    "whyItMattered": "It triggered the deadliest war in the Israeli-Palestinian conflict and reshaped Middle East politics.",
     "people": [
-      "Bashar al-Assad",
-      "Ahmed al-Sharaa"
+      "Yahya Sinwar",
+      "Mohammed Deif",
+      "Benjamin Netanyahu"
     ],
-    "source": "https://en.wikipedia.org/wiki/Fall_of_the_Assad_regime"
-  },
-  {
-    "id": "mpox-emergency-2024",
-    "title": "WHO declares mpox emergency over new clade",
-    "category": "epidemic",
-    "year": 2024,
-    "month": 8,
-    "day": 14,
-    "place": "Kamituga, DR Congo",
-    "lat": -3.34,
-    "lng": 28.43,
-    "iso3": [
-      "COD",
-      "UGA",
-      "BDI",
-      "KEN",
-      "RWA",
-      "SWE"
-    ],
-    "importance": 2,
-    "summary": "A more transmissible clade Ib mpox strain spreads in Central and East Africa, prompting WHO's second mpox emergency in two years.",
-    "details": "On 14 August 2024, WHO declared a public health emergency over clade I mpox, which had spread from eastern DR Congo to Uganda, Burundi, Kenya and beyond. By September 2024, more than 29,000 cases and over 800 deaths were reported, nearly all in DR Congo; the epidemic continued into 2026.",
-    "whyItMattered": "It highlighted how neglected outbreaks in conflict zones can become global health threats and strained vaccine supplies.",
-    "people": [
-      "Tedros Adhanom Ghebreyesus",
-      "Jean Kaseya"
-    ],
-    "source": "https://en.wikipedia.org/wiki/2023–2026_mpox_epidemic"
+    "source": "https://en.wikipedia.org/wiki/October_7_attacks"
   },
   {
     "id": "sudan-famine-2024",
@@ -1544,6 +1549,112 @@
     "source": "https://en.wikipedia.org/wiki/July_Uprising"
   },
   {
+    "id": "mpox-emergency-2024",
+    "title": "WHO declares mpox emergency over new clade",
+    "category": "epidemic",
+    "year": 2024,
+    "month": 8,
+    "day": 14,
+    "place": "Kamituga, DR Congo",
+    "lat": -3.34,
+    "lng": 28.43,
+    "iso3": [
+      "COD",
+      "UGA",
+      "BDI",
+      "KEN",
+      "RWA",
+      "SWE"
+    ],
+    "importance": 2,
+    "summary": "A more transmissible clade Ib mpox strain spreads in Central and East Africa, prompting WHO's second mpox emergency in two years.",
+    "details": "On 14 August 2024, WHO declared a public health emergency over clade I mpox, which had spread from eastern DR Congo to Uganda, Burundi, Kenya and beyond. By September 2024, more than 29,000 cases and over 800 deaths were reported, nearly all in DR Congo; the epidemic continued into 2026.",
+    "whyItMattered": "It highlighted how neglected outbreaks in conflict zones can become global health threats and strained vaccine supplies.",
+    "people": [
+      "Tedros Adhanom Ghebreyesus",
+      "Jean Kaseya"
+    ],
+    "source": "https://en.wikipedia.org/wiki/2023–2026_mpox_epidemic"
+  },
+  {
+    "id": "israel-hezbollah-war-2024",
+    "title": "Israel invades Lebanon, escalating Hezbollah war",
+    "category": "war",
+    "year": 2024,
+    "month": 10,
+    "day": 1,
+    "place": "Southern Lebanon",
+    "lat": 33.27,
+    "lng": 35.2,
+    "iso3": [
+      "LBN",
+      "ISR",
+      "IRN",
+      "USA",
+      "FRA"
+    ],
+    "importance": 2,
+    "summary": "Israel's pager attacks, killing of Hassan Nasrallah and ground invasion devastate Lebanon before a November ceasefire.",
+    "details": "After a year of cross-border fire, Israel detonated Hezbollah pagers on 17-18 September 2024, killed leader Hassan Nasrallah on 27 September and invaded southern Lebanon on 1 October. A ceasefire took effect on 27 November; over 2,700 people were killed in Lebanon and 1.2 million displaced.",
+    "whyItMattered": "It decapitated Hezbollah's leadership, shifted the regional balance and set the stage for renewed war in 2026.",
+    "people": [
+      "Benjamin Netanyahu",
+      "Hassan Nasrallah",
+      "Naim Qassem"
+    ],
+    "source": "https://en.wikipedia.org/wiki/2024_Lebanon_war"
+  },
+  {
+    "id": "trump-elected-2024",
+    "title": "Trump wins historic nonconsecutive second term",
+    "category": "revolution",
+    "year": 2024,
+    "month": 11,
+    "day": 5,
+    "place": "Washington, D.C.",
+    "lat": 38.9,
+    "lng": -77.04,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 3,
+    "summary": "Donald Trump defeats Kamala Harris, becoming the first US president since Grover Cleveland to return after losing re-election.",
+    "details": "Trump won 312 electoral votes to Harris's 226 and carried the popular vote, after Biden withdrew in July 2024. His victory produced a Republican sweep of Congress and a second term built on tariffs, deportations and a break with Biden's foreign policy.",
+    "whyItMattered": "It marked a personal and partisan comeback that reshaped US democracy, trade policy and alliances.",
+    "people": [
+      "Donald Trump",
+      "Kamala Harris",
+      "Joe Biden"
+    ],
+    "source": "https://en.wikipedia.org/wiki/2024_United_States_presidential_election"
+  },
+  {
+    "id": "assad-regime-falls",
+    "title": "Assad regime collapses as rebels take Damascus",
+    "category": "revolution",
+    "year": 2024,
+    "month": 12,
+    "day": 8,
+    "place": "Damascus, Syria",
+    "lat": 33.51,
+    "lng": 36.29,
+    "iso3": [
+      "SYR",
+      "RUS",
+      "TUR",
+      "IRN"
+    ],
+    "importance": 3,
+    "summary": "A lightning rebel offensive ends 54 years of Assad family rule, sending Bashar al-Assad into exile in Russia.",
+    "details": "Hay'at Tahrir al-Sham-led forces captured Aleppo, Hama, Homs and Damascus in under two weeks, and Assad fled on 8 December 2024. The Ba'athist regime's fall ended 61 years of one-party rule and opened a fragile transition under Ahmed al-Sharaa.",
+    "whyItMattered": "It severed Iran's land bridge to Hezbollah, transformed the Middle East and allowed millions of Syrian refugees to consider returning.",
+    "people": [
+      "Bashar al-Assad",
+      "Ahmed al-Sharaa"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Fall_of_the_Assad_regime"
+  },
+  {
     "id": "los-angeles-wildfires-2025",
     "title": "Los Angeles wildfires destroy 20,000 structures",
     "category": "disaster",
@@ -1565,6 +1676,29 @@
       "Gavin Newsom"
     ],
     "source": "https://en.wikipedia.org/wiki/January_2025_Southern_California_wildfires"
+  },
+  {
+    "id": "myanmar-earthquake-2025",
+    "title": "Myanmar quake kills more than 5,400",
+    "category": "disaster",
+    "year": 2025,
+    "month": 3,
+    "day": 28,
+    "place": "Mandalay, Myanmar",
+    "lat": 21.98,
+    "lng": 96.08,
+    "iso3": [
+      "MMR",
+      "THA"
+    ],
+    "importance": 2,
+    "summary": "A magnitude 7.7 earthquake near Mandalay kills over 5,400 people in Myanmar and topples a Bangkok skyscraper under construction.",
+    "details": "The 28 March 2025 quake struck Sagaing Region near Mandalay, killing up to 5,352 people in Myanmar and 103 in Thailand, where a high-rise under construction collapsed in Bangkok. Fighting between the junta and resistance forces hampered rescue, and the junta made a rare appeal for international aid.",
+    "whyItMattered": "It worsened Myanmar's humanitarian crisis and exposed the vulnerability of unchecked urban construction in Thailand.",
+    "people": [
+      "Min Aung Hlaing"
+    ],
+    "source": "https://en.wikipedia.org/wiki/2025_Myanmar_earthquake"
   },
   {
     "id": "israel-iran-twelve-day-war",
@@ -1617,6 +1751,54 @@
     "source": "https://en.wikipedia.org/wiki/Gaza_Strip_famine"
   },
   {
+    "id": "syrian-refugee-returns-2025",
+    "title": "One million Syrian refugees return home",
+    "category": "migration",
+    "year": 2025,
+    "month": 9,
+    "place": "Damascus, Syria",
+    "lat": 33.51,
+    "lng": 36.29,
+    "iso3": [
+      "SYR",
+      "TUR",
+      "LBN",
+      "JOR",
+      "DEU"
+    ],
+    "importance": 1,
+    "summary": "After Assad's fall, about one million Syrian refugees return from abroad by September 2025, reversing a historic exodus.",
+    "details": "UNHCR said in September 2025 that about one million Syrians had returned since December 2024, while Turkey reported nearly 474,000 returns by September and Lebanon over 320,000 by October. Returns raised hopes of recovery but strained housing and services after 14 years of war.",
+    "whyItMattered": "It offered a test of post-war reconstruction and whether refugee returns can be voluntary and sustainable.",
+    "people": [
+      "Filippo Grandi"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Return_of_refugees_of_the_Syrian_civil_war"
+  },
+  {
+    "id": "nepal-gen-z-protests-2025",
+    "title": "Nepal's Gen Z protests topple government",
+    "category": "revolution",
+    "year": 2025,
+    "month": 9,
+    "day": 8,
+    "place": "Kathmandu, Nepal",
+    "lat": 27.72,
+    "lng": 85.32,
+    "iso3": [
+      "NPL"
+    ],
+    "importance": 2,
+    "summary": "Deadly protests over corruption and a social-media ban force Prime Minister K. P. Sharma Oli to resign.",
+    "details": "Triggered by a ban on major social platforms and anger over official graft, demonstrations erupted on 8 September 2025 and killed at least 22 people. Oli resigned the next day, and former chief justice Sushila Karki became interim prime minister ahead of March 2026 elections.",
+    "whyItMattered": "It became a global emblem of Gen Z-led anti-corruption politics and ended Nepal's old party establishment's grip.",
+    "people": [
+      "K. P. Sharma Oli",
+      "Sushila Karki"
+    ],
+    "source": "https://en.wikipedia.org/wiki/2025_Nepalese_Gen_Z_protests"
+  },
+  {
     "id": "gaza-ceasefire-2025",
     "title": "Gaza ceasefire takes effect under Trump plan",
     "category": "war",
@@ -1645,29 +1827,6 @@
     "source": "https://en.wikipedia.org/wiki/Gaza_peace_plan"
   },
   {
-    "id": "nepal-gen-z-protests-2025",
-    "title": "Nepal's Gen Z protests topple government",
-    "category": "revolution",
-    "year": 2025,
-    "month": 9,
-    "day": 8,
-    "place": "Kathmandu, Nepal",
-    "lat": 27.72,
-    "lng": 85.32,
-    "iso3": [
-      "NPL"
-    ],
-    "importance": 2,
-    "summary": "Deadly protests over corruption and a social-media ban force Prime Minister K. P. Sharma Oli to resign.",
-    "details": "Triggered by a ban on major social platforms and anger over official graft, demonstrations erupted on 8 September 2025 and killed at least 22 people. Oli resigned the next day, and former chief justice Sushila Karki became interim prime minister ahead of March 2026 elections.",
-    "whyItMattered": "It became a global emblem of Gen Z-led anti-corruption politics and ended Nepal's old party establishment's grip.",
-    "people": [
-      "K. P. Sharma Oli",
-      "Sushila Karki"
-    ],
-    "source": "https://en.wikipedia.org/wiki/2025_Nepalese_Gen_Z_protests"
-  },
-  {
     "id": "hurricane-melissa-2025",
     "title": "Hurricane Melissa slams Jamaica at Category 5",
     "category": "disaster",
@@ -1691,54 +1850,6 @@
       "Andrew Holness"
     ],
     "source": "https://en.wikipedia.org/wiki/Hurricane_Melissa"
-  },
-  {
-    "id": "myanmar-earthquake-2025",
-    "title": "Myanmar quake kills more than 5,400",
-    "category": "disaster",
-    "year": 2025,
-    "month": 3,
-    "day": 28,
-    "place": "Mandalay, Myanmar",
-    "lat": 21.98,
-    "lng": 96.08,
-    "iso3": [
-      "MMR",
-      "THA"
-    ],
-    "importance": 2,
-    "summary": "A magnitude 7.7 earthquake near Mandalay kills over 5,400 people in Myanmar and topples a Bangkok skyscraper under construction.",
-    "details": "The 28 March 2025 quake struck Sagaing Region near Mandalay, killing up to 5,352 people in Myanmar and 103 in Thailand, where a high-rise under construction collapsed in Bangkok. Fighting between the junta and resistance forces hampered rescue, and the junta made a rare appeal for international aid.",
-    "whyItMattered": "It worsened Myanmar's humanitarian crisis and exposed the vulnerability of unchecked urban construction in Thailand.",
-    "people": [
-      "Min Aung Hlaing"
-    ],
-    "source": "https://en.wikipedia.org/wiki/2025_Myanmar_earthquake"
-  },
-  {
-    "id": "syrian-refugee-returns-2025",
-    "title": "One million Syrian refugees return home",
-    "category": "migration",
-    "year": 2025,
-    "month": 9,
-    "place": "Damascus, Syria",
-    "lat": 33.51,
-    "lng": 36.29,
-    "iso3": [
-      "SYR",
-      "TUR",
-      "LBN",
-      "JOR",
-      "DEU"
-    ],
-    "importance": 1,
-    "summary": "After Assad's fall, about one million Syrian refugees return from abroad by September 2025, reversing a historic exodus.",
-    "details": "UNHCR said in September 2025 that about one million Syrians had returned since December 2024, while Turkey reported nearly 474,000 returns by September and Lebanon over 320,000 by October. Returns raised hopes of recovery but strained housing and services after 14 years of war.",
-    "whyItMattered": "It offered a test of post-war reconstruction and whether refugee returns can be voluntary and sustainable.",
-    "people": [
-      "Filippo Grandi"
-    ],
-    "source": "https://en.wikipedia.org/wiki/Return_of_refugees_of_the_Syrian_civil_war"
   },
   {
     "id": "us-captures-maduro-2026",
@@ -1798,29 +1909,6 @@
     "source": "https://en.wikipedia.org/wiki/2026_Iran_war"
   },
   {
-    "id": "hungary-election-2026",
-    "title": "Hungary's Orbán loses election in landslide",
-    "category": "revolution",
-    "year": 2026,
-    "month": 4,
-    "day": 12,
-    "place": "Budapest, Hungary",
-    "lat": 47.5,
-    "lng": 19.04,
-    "iso3": [
-      "HUN"
-    ],
-    "importance": 1,
-    "summary": "Péter Magyar's Tisza Party wins a two-thirds supermajority, ending Viktor Orbán's 16-year rule in a historic upset.",
-    "details": "On 12 April 2026, Tisza won 141 of 199 seats on record turnout, the largest seat share ever won by a Hungarian party in a free election. Magyar, a former Fidesz insider, campaigned on anti-corruption and restoring ties with the EU, ending Fidesz's 16-year run.",
-    "whyItMattered": "It ended the rule of one of Europe's most prominent nationalist leaders and dealt a major blow to the populist wave.",
-    "people": [
-      "Péter Magyar",
-      "Viktor Orbán"
-    ],
-    "source": "https://en.wikipedia.org/wiki/2026_Hungarian_parliamentary_election"
-  },
-  {
     "id": "artemis-2",
     "title": "Artemis II flies astronauts around the Moon",
     "category": "exploration",
@@ -1845,6 +1933,29 @@
       "Jeremy Hansen"
     ],
     "source": "https://en.wikipedia.org/wiki/Artemis_II"
+  },
+  {
+    "id": "hungary-election-2026",
+    "title": "Hungary's Orbán loses election in landslide",
+    "category": "revolution",
+    "year": 2026,
+    "month": 4,
+    "day": 12,
+    "place": "Budapest, Hungary",
+    "lat": 47.5,
+    "lng": 19.04,
+    "iso3": [
+      "HUN"
+    ],
+    "importance": 1,
+    "summary": "Péter Magyar's Tisza Party wins a two-thirds supermajority, ending Viktor Orbán's 16-year rule in a historic upset.",
+    "details": "On 12 April 2026, Tisza won 141 of 199 seats on record turnout, the largest seat share ever won by a Hungarian party in a free election. Magyar, a former Fidesz insider, campaigned on anti-corruption and restoring ties with the EU, ending Fidesz's 16-year run.",
+    "whyItMattered": "It ended the rule of one of Europe's most prominent nationalist leaders and dealt a major blow to the populist wave.",
+    "people": [
+      "Péter Magyar",
+      "Viktor Orbán"
+    ],
+    "source": "https://en.wikipedia.org/wiki/2026_Hungarian_parliamentary_election"
   },
   {
     "id": "ebola-epidemic-2026",

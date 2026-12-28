@@ -5,7 +5,9 @@ export type CategoryId =
   | 'exploration'
   | 'epidemic'
   | 'disaster'
-  | 'migration';
+  | 'migration'
+  | 'company'
+  | 'city';
 
 export interface EventFlow {
   from: [number, number];

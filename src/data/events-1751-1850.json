@@ -366,6 +366,24 @@
     "source": "https://en.wikipedia.org/wiki/1770%E2%80%931772_Russian_plague"
   },
   {
+    "id": "london-stock-exchange-founded",
+    "title": "London Stock Exchange is established",
+    "category": "company",
+    "year": 1773,
+    "place": "London, England",
+    "lat": 51.5074,
+    "lng": -0.1278,
+    "iso3": [
+      "GBR"
+    ],
+    "importance": 2,
+    "summary": "Stockbrokers meeting at Jonathan’s Coffee House adopt a formal name and rules, creating the London Stock Exchange.",
+    "details": "Brokers had traded shares and government debt in London coffee houses since the 17th century. In 1773 they moved into a purpose-built building in Threadneedle Street and took the name Stock Exchange, later moving to Capel Court and then Paternoster Square.",
+    "whyItMattered": "It provided a regulated market for the capital that financed railways, industry and global trade.",
+    "people": [],
+    "source": "https://en.wikipedia.org/wiki/London_Stock_Exchange"
+  },
+  {
     "id": "american-revolutionary-war",
     "title": "American Revolutionary War begins at Lexington and Concord",
     "category": "war",
@@ -395,6 +413,30 @@
       "Charles Cornwallis"
     ],
     "source": "https://en.wikipedia.org/wiki/American_Revolutionary_War"
+  },
+  {
+    "id": "san-francisco-founded",
+    "title": "Spanish missionaries found San Francisco",
+    "category": "city",
+    "year": 1776,
+    "month": 6,
+    "day": 29,
+    "place": "San Francisco, California",
+    "lat": 37.7749,
+    "lng": -122.4194,
+    "iso3": [
+      "USA",
+      "ESP"
+    ],
+    "importance": 2,
+    "summary": "Mission San Francisco de Asís is founded near the Golden Gate, beginning the Spanish settlement that becomes San Francisco.",
+    "details": "Founded by Father Francisco Palóu under the direction of Junípero Serra, the mission and nearby presidio anchored Spanish control of the bay. The California Gold Rush of 1849 turned the small town into a boom city and the financial centre of the American West.",
+    "whyItMattered": "It grew from a Spanish mission into the gateway to the Pacific and the birthplace of the modern tech industry.",
+    "people": [
+      "Francisco Palóu",
+      "José Joaquín Moraga"
+    ],
+    "source": "https://en.wikipedia.org/wiki/San_Francisco"
   },
   {
     "id": "us-declaration-of-independence",
@@ -517,6 +559,29 @@
       "William Herschel"
     ],
     "source": "https://en.wikipedia.org/wiki/Uranus"
+  },
+  {
+    "id": "los-angeles-founded",
+    "title": "Los Angeles is founded by Spanish settlers",
+    "category": "city",
+    "year": 1781,
+    "month": 9,
+    "day": 4,
+    "place": "Los Angeles, California",
+    "lat": 34.0522,
+    "lng": -118.2437,
+    "iso3": [
+      "USA",
+      "ESP"
+    ],
+    "importance": 3,
+    "summary": "Governor Felipe de Neve founds El Pueblo de Nuestra Señora la Reina de los Ángeles with a small group of settlers from Mexico.",
+    "details": "The settlement began as a farming community beside the Los Angeles River under Spanish, then Mexican, rule. After US annexation in 1848, railroads, oil and the film industry turned it into the largest city in California and the entertainment capital of the world.",
+    "whyItMattered": "It became the second-largest city in the United States and the global centre of film, music and popular culture.",
+    "people": [
+      "Felipe de Neve"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Los_Angeles"
   },
   {
     "id": "great-tenmei-famine",
@@ -657,6 +722,29 @@
     "source": "https://en.wikipedia.org/wiki/French_Revolution"
   },
   {
+    "id": "washington-dc-founded",
+    "title": "Washington, D.C. is chosen as the US capital",
+    "category": "city",
+    "year": 1790,
+    "month": 7,
+    "day": 16,
+    "place": "Washington, D.C., USA",
+    "lat": 38.9072,
+    "lng": -77.0369,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 3,
+    "summary": "George Washington signs the Residence Act, authorising a permanent federal capital on the Potomac River between Maryland and Virginia.",
+    "details": "Pierre L’Enfant drew up a grand plan of broad avenues and public squares, and the city became the seat of government in 1800. It grew from a muddy provincial town in to a world capital of politics, monuments, museums and international institutions.",
+    "whyItMattered": "It gave the United States a purpose-built federal capital and became one of the most recognised cityscapes in the world.",
+    "people": [
+      "George Washington",
+      "Pierre L’Enfant"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Washington,_D.C."
+  },
+  {
     "id": "haitian-revolution",
     "title": "Haitian Revolution",
     "category": "revolution",
@@ -716,6 +804,26 @@
       "Francis II"
     ],
     "source": "https://en.wikipedia.org/wiki/French_Revolutionary_Wars"
+  },
+  {
+    "id": "nyse-buttonwood-agreement",
+    "title": "Buttonwood Agreement founds the New York Stock Exchange",
+    "category": "company",
+    "year": 1792,
+    "month": 5,
+    "day": 17,
+    "place": "New York, USA",
+    "lat": 40.7128,
+    "lng": -74.006,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 3,
+    "summary": "Twenty-four brokers sign an agreement under a buttonwood tree on Wall Street, setting fixed commissions and creating a formal securities market.",
+    "details": "The Buttonwood Agreement established rules for trading government bonds and bank shares and led to the founding of the New York Stock & Exchange Board in 1817. The exchange grew into the largest stock market in the world by market capitalisation.",
+    "whyItMattered": "It became the centre of American capitalism and the main engine for raising capital in the United States.",
+    "people": [],
+    "source": "https://en.wikipedia.org/wiki/New_York_Stock_Exchange"
   },
   {
     "id": "philadelphia-yellow-fever-1793",
@@ -934,6 +1042,28 @@
       "Aimé Bonpland"
     ],
     "source": "https://en.wikipedia.org/wiki/Alexander_von_Humboldt"
+  },
+  {
+    "id": "dupont-founded",
+    "title": "DuPont is founded as a gunpowder maker",
+    "category": "company",
+    "year": 1802,
+    "month": 7,
+    "day": 19,
+    "place": "Wilmington, Delaware",
+    "lat": 39.7447,
+    "lng": -75.5484,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 2,
+    "summary": "French chemist Éleuthère Irénée du Pont starts a gunpowder mill on the Brandywine Creek, laying the foundation for a chemical giant.",
+    "details": "Du Pont had learned powder-making in France and saw that American gunpowder was poor quality. The company supplied the US military and later invented materials such as neoprene, nylon and Teflon, becoming one of the world’s largest chemical firms.",
+    "whyItMattered": "It grew from a frontier mill into a science-driven industrial company whose inventions reshaped everyday life.",
+    "people": [
+      "Éleuthère Irénée du Pont"
+    ],
+    "source": "https://en.wikipedia.org/wiki/DuPont"
   },
   {
     "id": "dalton-atomic-theory",
@@ -1428,6 +1558,30 @@
     "source": "https://en.wikipedia.org/wiki/Chilean_War_of_Independence"
   },
   {
+    "id": "singapore-founded",
+    "title": "Stamford Raffles founds modern Singapore",
+    "category": "city",
+    "year": 1819,
+    "month": 2,
+    "day": 6,
+    "place": "Singapore",
+    "lat": 1.3521,
+    "lng": 103.8198,
+    "iso3": [
+      "SGP",
+      "MYS",
+      "GBR"
+    ],
+    "importance": 3,
+    "summary": "British official Stamford Raffles signs a treaty to set up a trading post on the island of Singapore, then a small Malay fishing and pirate haven.",
+    "details": "Raffles declared Singapore a free port, and its position on the Strait of Malacca made it a magnet for Chinese, Malay, Indian, Arab and European traders. It became a British crown colony, was occupied by Japan in the Second World War and became an independent republic in 1965.",
+    "whyItMattered": "It grew into one of the world’s busiest ports and, after independence, one of its wealthiest and most modern city-states.",
+    "people": [
+      "Stamford Raffles"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Singapore"
+  },
+  {
     "id": "gran-colombia-founded",
     "title": "Gran Colombia proclaimed at Congress of Angostura",
     "category": "revolution",
@@ -1827,6 +1981,48 @@
     "source": "https://en.wikipedia.org/wiki/Representation_of_the_People_Act_1832"
   },
   {
+    "id": "dubai-founded",
+    "title": "Dubai is established as a trading port",
+    "category": "city",
+    "year": 1833,
+    "place": "Dubai, United Arab Emirates",
+    "lat": 25.2048,
+    "lng": 55.2708,
+    "iso3": [
+      "ARE"
+    ],
+    "importance": 2,
+    "summary": "Around 800 members of the Bani Yas tribe, led by the Al Maktoum family, settle at Dubai Creek and establish a fishing and trading town.",
+    "details": "Dubai became a small pearling and trading port under the Trucial States, then a British-protected sheikhdom. After oil was discovered in 1966, Sheikh Rashid bin Saeed Al Maktoum used the revenue to build ports, roads and the World Trade Centre, diversifying into trade, tourism and finance.",
+    "whyItMattered": "It grew from a pearling village into the commercial capital of the Gulf and a global city of skyscrapers and logistics.",
+    "people": [
+      "Maktoum bin Butti"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Dubai"
+  },
+  {
+    "id": "chicago-founded",
+    "title": "Chicago is incorporated as a town",
+    "category": "city",
+    "year": 1833,
+    "month": 8,
+    "day": 12,
+    "place": "Chicago, Illinois",
+    "lat": 41.8781,
+    "lng": -87.6298,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 3,
+    "summary": "A settlement at the portage between the Great Lakes and the Mississippi River is incorporated as the town of Chicago.",
+    "details": "The first permanent settler, Jean Baptiste Point du Sable, had built a trading post at the mouth of the Chicago River in the 1780s. Railroads, the Union Stock Yards and immigration turned Chicago into the industrial heartland of the American Midwest, and it rebuilt after the Great Fire of 1871 into a birthplace of the skyscraper.",
+    "whyItMattered": "It became America’s great inland metropolis and a laboratory for rail, meatpacking, skyscrapers, blues and jazz.",
+    "people": [
+      "Jean Baptiste Point du Sable"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Chicago"
+  },
+  {
     "id": "slavery-abolition-act-1833",
     "title": "Britain abolishes slavery across most of its empire",
     "category": "revolution",
@@ -1878,6 +2074,29 @@
     "whyItMattered": "It created the modern Indian diaspora across sugar colonies and became a template for coerced labour migration after slavery.",
     "people": [],
     "source": "https://en.wikipedia.org/wiki/Indian_indenture_system"
+  },
+  {
+    "id": "melbourne-founded",
+    "title": "John Batman’s party founds Melbourne",
+    "category": "city",
+    "year": 1835,
+    "month": 8,
+    "day": 30,
+    "place": "Melbourne, Australia",
+    "lat": -37.8136,
+    "lng": 144.9631,
+    "iso3": [
+      "AUS",
+      "GBR"
+    ],
+    "importance": 2,
+    "summary": "A group of settlers from Tasmania lands at Port Phillip and establishes a settlement that becomes Melbourne, named after the British prime minister.",
+    "details": "The settlement grew rapidly after the discovery of gold in Victoria in the early 1850s, which brought hundreds of thousands of immigrants. Melbourne became one of the largest cities in the British Empire and served as Australia’s federal capital from 1901 until Canberra took over.",
+    "whyItMattered": "It became Australia’s second-largest city and a major centre of finance, culture and sport.",
+    "people": [
+      "John Batman"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Melbourne"
   },
   {
     "id": "darwin-galapagos",
@@ -2015,6 +2234,29 @@
       "James Busby"
     ],
     "source": "https://en.wikipedia.org/wiki/Treaty_of_Waitangi"
+  },
+  {
+    "id": "hong-kong-founded",
+    "title": "Britain establishes Hong Kong as a trading post",
+    "category": "city",
+    "year": 1841,
+    "month": 1,
+    "day": 26,
+    "place": "Hong Kong",
+    "lat": 22.3193,
+    "lng": 114.1694,
+    "iso3": [
+      "CHN",
+      "GBR"
+    ],
+    "importance": 2,
+    "summary": "British forces raise the Union Jack at Possession Point on Hong Kong Island after the First Opium War, founding a colonial port.",
+    "details": "Britain formally acquired Hong Kong Island in 1842 under the Treaty of Nanking and later added Kowloon and the New Territories. Its deep-water harbour and free-port status made it a global trading and finance hub, and sovereignty returned to China in 1997 under the “one country, two systems” framework.",
+    "whyItMattered": "It became one of the world’s great ports and financial centres and a bridge between China and the world.",
+    "people": [
+      "Charles Elliot"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Hong_Kong"
   },
   {
     "id": "great-fire-hamburg",
@@ -2227,6 +2469,28 @@
     "source": "https://en.wikipedia.org/wiki/Ignaz_Semmelweis"
   },
   {
+    "id": "salt-lake-city-founded",
+    "title": "Mormon pioneers found Salt Lake City",
+    "category": "city",
+    "year": 1847,
+    "month": 7,
+    "day": 24,
+    "place": "Salt Lake City, Utah",
+    "lat": 40.7608,
+    "lng": -111.891,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 2,
+    "summary": "Brigham Young leads thousands of Mormon pioneers into the Salt Lake Valley and lays out Great Salt Lake City beside the desert lake.",
+    "details": "The settlers irrigated the arid valley and built a planned grid of wide streets centred on Temple Square. Salt Lake City became the capital of Utah Territory in 1856 and the headquarters of the Church of Jesus Christ of Latter-day Saints, later hosting the 2002 Winter Olympics.",
+    "whyItMattered": "It became the centre of Mormon settlement and a model of irrigated city-building in the American West.",
+    "people": [
+      "Brigham Young"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Salt_Lake_City"
+  },
+  {
     "id": "liberia-independence",
     "title": "Liberia declares independence as a free Black republic",
     "category": "revolution",
@@ -2249,6 +2513,29 @@
       "Hilary Teage"
     ],
     "source": "https://en.wikipedia.org/wiki/Liberia"
+  },
+  {
+    "id": "siemens-founded",
+    "title": "Siemens & Halske is founded in Berlin",
+    "category": "company",
+    "year": 1847,
+    "month": 10,
+    "day": 12,
+    "place": "Berlin, Germany",
+    "lat": 52.52,
+    "lng": 13.405,
+    "iso3": [
+      "DEU"
+    ],
+    "importance": 2,
+    "summary": "Werner von Siemens and Johann Georg Halske open a telegraph workshop that grows into one of Europe’s great electrical companies.",
+    "details": "The firm’s pointer telegraph attracted early orders and the company built telegraph lines across Europe and beyond. Siemens later moved into power generation, tramways, lighting, trains, medical scanners and industrial automation.",
+    "whyItMattered": "It helped electrify Germany and became a template for the industrial research company.",
+    "people": [
+      "Werner von Siemens",
+      "Johann Georg Halske"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Siemens"
   },
   {
     "id": "revolutions-of-1848",
@@ -2314,6 +2601,27 @@
     "source": "https://en.wikipedia.org/wiki/California_Gold_Rush"
   },
   {
+    "id": "pfizer-founded",
+    "title": "Pfizer opens as a fine-chemicals shop",
+    "category": "company",
+    "year": 1849,
+    "place": "Brooklyn, New York",
+    "lat": 40.6782,
+    "lng": -73.9442,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 2,
+    "summary": "Cousins Charles Pfizer and Charles Erhart start a small chemicals business in Brooklyn making specialty compounds.",
+    "details": "Pfizer began with products such as santonin and citric acid, then became a leading antibiotics maker after mass-producing penicillin during the Second World War. It grew into one of the world’s largest pharmaceutical companies and later partnered on a COVID-19 vaccine.",
+    "whyItMattered": "It became a pillar of modern medicine and the global pharmaceutical industry.",
+    "people": [
+      "Charles Pfizer",
+      "Charles Erhart"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Pfizer"
+  },
+  {
     "id": "britain-annexes-punjab",
     "title": "Britain annexes Punjab after Second Anglo-Sikh War",
     "category": "war",
@@ -2359,5 +2667,29 @@
       "Rudolf Clausius"
     ],
     "source": "https://en.wikipedia.org/wiki/Rudolf_Clausius"
+  },
+  {
+    "id": "american-express-founded",
+    "title": "American Express is founded in Buffalo",
+    "category": "company",
+    "year": 1850,
+    "month": 3,
+    "day": 18,
+    "place": "Buffalo, New York",
+    "lat": 42.8864,
+    "lng": -78.8784,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 2,
+    "summary": "Henry Wells, William Fargo and John Butterfield merge their express-delivery firms to move freight and money across the United States.",
+    "details": "American Express began as a faster, more reliable alternative to the postal service for parcels, securities and cash. It invented the traveller’s cheque in 1891 and launched its first charge card in 1958, becoming a global payments and travel company.",
+    "whyItMattered": "It helped knit together the 19th-century American economy and later created familiar tools of global travel and consumer credit.",
+    "people": [
+      "Henry Wells",
+      "William Fargo",
+      "John Butterfield"
+    ],
+    "source": "https://en.wikipedia.org/wiki/American_Express"
   }
 ]

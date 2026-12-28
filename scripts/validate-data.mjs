@@ -11,8 +11,9 @@ const files = fs
 
 const countries = JSON.parse(fs.readFileSync(path.join(dataDir, 'countries.json'), 'utf8'));
 const validIso = new Set(countries.map((c) => c.iso3));
-const CATEGORIES = ['war', 'revolution', 'science', 'exploration', 'epidemic', 'disaster', 'migration'];
-const IMPACT_CATEGORIES = new Set(['war', 'revolution', 'epidemic', 'disaster', 'migration']);
+const CATEGORIES = ['war', 'revolution', 'science', 'exploration', 'epidemic', 'disaster', 'migration', 'company', 'city'];
+const IMPACT_CATEGORIES = new Set(['war', 'revolution', 'epidemic', 'disaster', 'migration', 'company', 'city']);
+const RESULT_REQUIRED = new Set(['war', 'revolution', 'company', 'city']);
 const errors = [];
 const warnings = [];
 const seenIds = new Map();
@@ -140,7 +141,7 @@ for (const file of files) {
       continue;
     }
     if (!IMPACT_CATEGORIES.has(row.category)) {
-      errors.push(`${where}: impact entry for ${row.category} event (only war, revolution, epidemic, disaster, migration)`);
+      errors.push(`${where}: impact entry for ${row.category} event (only war, revolution, epidemic, disaster, migration, company, city)`);
     }
     const entry = impact[id];
     if (!entry || typeof entry !== 'object' || Array.isArray(entry)) {
@@ -170,8 +171,8 @@ for (const file of files) {
       }
     }
     const hasMetric = ['deaths', 'affected', 'displaced'].some((key) => real(entry[key]));
-    if ((row.category === 'war' || row.category === 'revolution') && !real(entry.result)) {
-      errors.push(`${where}: war/revolution entry needs a result`);
+    if (RESULT_REQUIRED.has(row.category) && !real(entry.result)) {
+      errors.push(`${where}: ${row.category} entry needs a result or legacy line`);
     }
     // Treaties, conferences and declarations filed under war can be result-only; epidemics,
     // disasters and migrations must carry at least one human-toll figure.

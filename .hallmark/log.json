@@ -6,7 +6,7 @@
   "axes": "dark/grotesk-sans/chromatic-amber",
   "nav": "top bar with brand, search combobox and About dialog",
   "signature": "floating Earth with highlighted countries, named city pins, war flames, migration arcs and a scrubbable stacked-event timeline",
-  "imagery": "NASA Blue Marble texture, Natural Earth 110m outlines, 629 sourced historical events, 496 human-impact entries and 114 migration flow routes",
+  "imagery": "NASA Blue Marble texture, Natural Earth 110m outlines, 712 sourced historical events, 582 human-impact, legacy and outcome entries, 114 migration flow routes",
   "photos": [],
   "entry": "turning-point",
   "fingerprint": "app/globe-timeline-ledger/dark/grotesk/restrained",

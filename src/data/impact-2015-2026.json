@@ -1,13 +1,72 @@
 {
-  "paris-climate-agreement": {
-    "deaths": null,
-    "result": "Set a universal pledge-and-review framework to limit warming, though the US withdrew again in 2026."
+  "aleppo-recaptured": {
+    "deaths": "Not reliably recorded",
+    "displaced": "Tens of thousands displaced",
+    "result": "Assad's forces recaptured eastern Aleppo, entrenching his rule for eight more years.",
+    "note": "Casualty toll for the final battle is disputed; evacuation displaced tens of thousands."
   },
-  "nepal-earthquake-2015": {
-    "deaths": "8,964",
-    "affected": "Over 23,000 injured",
-    "result": "Killed nearly 9,000 and flattened villages, exposing Nepal's fragile buildings and slow reconstruction.",
-    "note": "Official Nepal toll; deaths also occurred in India, China and Bangladesh."
+  "anthropic-founded": {
+    "result": "A safety-focused AI startup that became one of the world’s most valuable private technology companies."
+  },
+  "armenian-velvet-revolution": {
+    "deaths": null,
+    "result": "Peaceful protests forced Serzh Sargsyan to resign, bringing Nikol Pashinyan to power."
+  },
+  "assad-regime-falls": {
+    "displaced": "About 1 million refugees returned by September 2025",
+    "result": "Ended 54 years of Assad family rule and opened a fragile transition under Ahmed al-Sharaa."
+  },
+  "australia-bushfires-2019": {
+    "deaths": "33",
+    "affected": "Millions exposed to smoke; over 3,000 buildings destroyed",
+    "result": "Made climate-driven megafires a global touchstone and reshaped Australian disaster response."
+  },
+  "bangladesh-july-uprising": {
+    "deaths": "At least 1,400",
+    "affected": "Thousands injured",
+    "result": "Ended 15 years of Awami League rule, with Muhammad Yunus leading an interim government.",
+    "note": "UN inquiry figure; earlier official tolls were lower."
+  },
+  "beirut-port-explosion": {
+    "deaths": "At least 218",
+    "affected": "7,000 injured",
+    "displaced": "300,000 displaced",
+    "result": "Worsened Lebanon's economic collapse and exposed impunity in its ruling system."
+  },
+  "brexit-referendum": {
+    "deaths": null,
+    "result": "Britain voted to leave the EU and departed on 31 January 2020, reshaping trade, borders and politics."
+  },
+  "bucha-massacre": {
+    "deaths": "At least 419 civilians killed",
+    "result": "Became a symbol of alleged Russian war crimes and strengthened Western support for Ukraine.",
+    "note": "Ukrainian authorities recovered 458 bodies, of which 419 were killed by weapons."
+  },
+  "chile-estallido-social": {
+    "deaths": "At least 30",
+    "affected": "Thousands injured and arrested",
+    "result": "Opened a failed constitutional rewrite and a swing to the left, leaving social demands unresolved.",
+    "note": "Toll counts differ across official and rights-group tallies."
+  },
+  "covid-19-pandemic": {
+    "deaths": "Over 6.9 million officially reported; likely far more",
+    "affected": "Hundreds of millions infected; over 700 million reported cases",
+    "result": "Reshaped global health, work, travel and politics and accelerated mRNA vaccines.",
+    "note": "Official deaths understate the toll; excess mortality estimates exceed 20 million."
+  },
+  "deepseek-founded": {
+    "result": "Its low-cost open models stunned Silicon Valley and intensified the global race to build artificial general intelligence."
+  },
+  "derna-dam-collapse": {
+    "deaths": "Over 7,800 dead or missing",
+    "displaced": "Tens of thousands displaced",
+    "result": "Exposed Libya's divided, failing infrastructure and became a symbol of climate-amplified disaster.",
+    "note": "Officials confirmed over 7,800 dead or missing; independent estimates are far higher."
+  },
+  "ebola-epidemic-2026": {
+    "deaths": "7,066 confirmed in DR Congo",
+    "result": "Became the second-largest Ebola outbreak on record and continued at year's end.",
+    "note": "Confirmed deaths in DR Congo by late December; outbreak was ongoing."
   },
   "europe-migrant-crisis-2015": {
     "deaths": "Thousands drowned crossing the Mediterranean",
@@ -15,51 +74,120 @@
     "result": "Reshaped European politics, fueling anti-immigration parties, border controls and asylum disputes.",
     "note": "More than 3,700 died in the Mediterranean in 2015, according to IOM.",
     "flows": [
-      { "from": [33.51, 36.29], "to": [52.52, 13.4], "label": "Damascus to Berlin" },
-      { "from": [36.2, 37.13], "to": [48.14, 11.58], "label": "Aleppo to Munich" },
-      { "from": [34.53, 69.17], "to": [59.33, 18.07], "label": "Kabul to Stockholm" }
+      {
+        "from": [
+          33.51,
+          36.29
+        ],
+        "to": [
+          52.52,
+          13.4
+        ],
+        "label": "Damascus to Berlin"
+      },
+      {
+        "from": [
+          36.2,
+          37.13
+        ],
+        "to": [
+          48.14,
+          11.58
+        ],
+        "label": "Aleppo to Munich"
+      },
+      {
+        "from": [
+          34.53,
+          69.17
+        ],
+        "to": [
+          59.33,
+          18.07
+        ],
+        "label": "Kabul to Stockholm"
+      }
     ]
   },
-  "saudi-intervention-yemen": {
-    "deaths": "Tens of thousands; over 150,000 including indirect causes",
-    "affected": "Over 20 million needing humanitarian aid",
-    "displaced": "Over 4 million displaced",
-    "result": "Unresolved; ongoing as of 2026",
-    "note": "Estimates vary widely; war and blockade also drove famine and disease."
+  "gaza-ceasefire-2025": {
+    "displaced": "Most of Gaza's 2.3 million residents displaced during the war",
+    "result": "Paused the deadliest phase of the war and freed the last 20 living hostages, but strikes persisted.",
+    "note": "Israel and Hamas signed the 20-point plan on 9 October 2025; strikes and disarmament disputes continued."
   },
-  "brexit-referendum": {
-    "deaths": null,
-    "result": "Britain voted to leave the EU and departed on 31 January 2020, reshaping trade, borders and politics."
-  },
-  "trump-elected-2016": {
-    "result": "Trump won the Electoral College and presidency, marking a populist-nationalist turn in US politics."
-  },
-  "aleppo-recaptured": {
+  "gaza-famine-2025": {
     "deaths": "Not reliably recorded",
-    "displaced": "Tens of thousands displaced",
-    "result": "Assad's forces recaptured eastern Aleppo, entrenching his rule for eight more years.",
-    "note": "Casualty toll for the final battle is disputed; evacuation displaced tens of thousands."
+    "affected": "More than 500,000 facing starvation; all residents face acute food insecurity",
+    "result": "Marked the first formal famine finding in the Middle East, intensifying pressure over Israel's conduct of the war.",
+    "note": "Famine confirmed in Gaza Governorate; starvation deaths are not separately counted."
   },
-  "mosul-recaptured": {
-    "deaths": "Thousands",
-    "displaced": "About 900,000 fled the fighting",
-    "result": "Iraqi forces retook Mosul, breaking ISIS's caliphate in Iraq and leaving much of the city in ruins.",
-    "note": "Civilian death toll estimates vary widely."
+  "gaza-war": {
+    "deaths": "More than 74,000 by late 2026",
+    "affected": "Hundreds of thousands wounded or facing famine",
+    "displaced": "Most of the 2.3 million residents displaced",
+    "result": "Unresolved; a 2025 ceasefire collapsed and an October truce failed to stop strikes.",
+    "note": "Gaza health ministry toll; UN bodies allege genocide, which Israel denies."
   },
-  "rohingya-exodus": {
-    "deaths": "Thousands; estimates above 6,700 killed",
-    "displaced": "Over 740,000 fled to Bangladesh",
-    "result": "Produced the world's largest refugee camp and a landmark genocide case at the ICJ.",
-    "note": "Killings estimates vary; MSF estimated over 6,700 killed in the first month.",
+  "george-floyd-protests": {
+    "affected": "Thousands arrested",
+    "result": "Led to Derek Chauvin's murder conviction and pushed police reform and racial justice onto the global agenda."
+  },
+  "hamas-october-7-attacks": {
+    "deaths": "1,195",
+    "affected": "About 251 taken hostage",
+    "displaced": "Tens of thousands displaced from Israeli communities",
+    "result": "Deadliest day in Israel's history; triggered the Gaza war and reshaped Middle East politics."
+  },
+  "hawaii-wildfires-2023": {
+    "deaths": "At least 102",
+    "affected": "Over 2,200 buildings destroyed, leaving thousands homeless",
+    "result": "Became a warning about climate-driven fire risk and inadequate alert systems."
+  },
+  "honduran-migrant-caravan": {
+    "displaced": "Roughly 5,000 in the first caravan",
+    "result": "Brought climate-driven Central American displacement and asylum politics to the centre of the 2018 US midterms.",
     "flows": [
-      { "from": [20.15, 92.9], "to": [21.43, 91.98], "label": "Sittwe to Cox's Bazar" },
-      { "from": [21.53, 92.23], "to": [21.43, 91.98], "label": "Maungdaw to Cox's Bazar" }
+      {
+        "from": [
+          15.5,
+          -88.03
+        ],
+        "to": [
+          14.63,
+          -90.51
+        ],
+        "label": "San Pedro Sula to Guatemala City"
+      },
+      {
+        "from": [
+          15.5,
+          -88.03
+        ],
+        "to": [
+          19.43,
+          -99.13
+        ],
+        "label": "San Pedro Sula to Mexico City"
+      },
+      {
+        "from": [
+          15.5,
+          -88.03
+        ],
+        "to": [
+          32.51,
+          -117.04
+        ],
+        "label": "San Pedro Sula to Tijuana"
+      }
     ]
   },
-  "mexico-city-earthquake-2017": {
-    "deaths": "370",
-    "affected": "About 6,000 injured",
-    "result": "Exposed building-code gaps and corruption, rallying Mexican civil society around preparedness."
+  "hong-kong-protests-2019": {
+    "affected": "Over 10,000 arrested",
+    "result": "Prompted a sweeping national security crackdown that reshaped Hong Kong's politics and civil society."
+  },
+  "hungary-election-2026": {
+    "deaths": null,
+    "result": "Péter Magyar's Tisza Party won a two-thirds supermajority, ending Viktor Orbán's 16-year rule."
   },
   "hurricane-maria": {
     "deaths": "2,975",
@@ -68,30 +196,247 @@
     "result": "Triggered a humanitarian crisis, mass migration and a debate over climate resilience.",
     "note": "Official toll rose from 64 to 2,975 after independent research in 2018."
   },
-  "yemen-cholera-2017": {
-    "deaths": "Over 2,500 by late 2018",
-    "affected": "Over 1 million suspected cases by December 2017",
-    "result": "Exposed how war, blockade and collapsed health systems can turn a preventable disease into a mass killer."
+  "hurricane-melissa-2025": {
+    "deaths": "95 across the Caribbean",
+    "result": "Demonstrated how warming oceans can produce catastrophic late-season hurricanes far from traditional tracks.",
+    "note": "45 died in Jamaica and 43 in Haiti; over $12 billion in Jamaican losses."
   },
-  "venezuela-exodus": {
-    "displaced": "Over 7 million refugees and migrants",
-    "result": "Reshaped migration across Latin America and became a lasting test of regional solidarity and US asylum policy.",
-    "note": "About 7.1 million had left by October 2022, over 20% of the population.",
-    "flows": [
-      { "from": [10.48, -66.9], "to": [4.71, -74.07], "label": "Caracas to Bogotá" },
-      { "from": [10.48, -66.9], "to": [-12.05, -77.04], "label": "Caracas to Lima" },
-      { "from": [10.48, -66.9], "to": [-33.45, -70.67], "label": "Caracas to Santiago" },
-      { "from": [10.48, -66.9], "to": [-0.18, -78.47], "label": "Caracas to Quito" }
-    ]
+  "iran-mahsa-amini-protests": {
+    "deaths": "At least 551",
+    "affected": "Nearly 20,000 arrested",
+    "result": "Became the largest challenge to the Islamic Republic since 2009 before subsiding by spring 2023."
+  },
+  "iran-war-2026": {
+    "deaths": "Not reliably recorded",
+    "result": "Unresolved; a June ceasefire collapsed in July and the war continued at year's end.",
+    "note": "Khamenei was killed; no verified casualty total is available."
+  },
+  "israel-hezbollah-war-2024": {
+    "deaths": "Over 2,700 in Lebanon",
+    "affected": "Thousands injured in pager attacks",
+    "displaced": "1.2 million displaced in Lebanon",
+    "result": "Ended in a November 2024 ceasefire that decapitated Hezbollah and set the stage for renewed war in 2026."
+  },
+  "israel-iran-twelve-day-war": {
+    "deaths": "About 1,090 to 1,220, mostly in Iran",
+    "affected": "Over 4,000 wounded in Iran",
+    "displaced": "Tens of thousands displaced",
+    "result": "Ended with a US-brokered ceasefire on 24 June, shattering assumptions about Iran's red lines.",
+    "note": "Estimates vary; HRANA counted 1,190 killed in Iran, while Israel reported 28 to 32 dead."
+  },
+  "kazakhstan-unrest-2022": {
+    "deaths": "227",
+    "affected": "Nearly 10,000 arrested",
+    "result": "Tokayev called in CSTO troops and consolidated power, ending the post-Nazarbayev power-sharing era."
   },
   "kivu-ebola-epidemic": {
     "deaths": "2,299",
     "affected": "3,470 cases",
     "result": "Validated ring vaccination and experimental therapies, while showing how armed conflict can defeat public health."
   },
-  "armenian-velvet-revolution": {
+  "los-angeles-wildfires-2025": {
+    "deaths": "31",
+    "displaced": "Over 200,000 evacuated",
+    "result": "Exposed Los Angeles's water, insurance and rebuilding vulnerabilities and sharpened climate adaptation debate.",
+    "note": "At least 31 killed and about 20,000 homes and structures destroyed."
+  },
+  "mexico-city-earthquake-2017": {
+    "deaths": "370",
+    "affected": "About 6,000 injured",
+    "result": "Exposed building-code gaps and corruption, rallying Mexican civil society around preparedness."
+  },
+  "mosul-recaptured": {
+    "deaths": "Thousands",
+    "displaced": "About 900,000 fled the fighting",
+    "result": "Iraqi forces retook Mosul, breaking ISIS's caliphate in Iraq and leaving much of the city in ruins.",
+    "note": "Civilian death toll estimates vary widely."
+  },
+  "mpox-emergency-2024": {
+    "deaths": "Over 800 by September 2024",
+    "affected": "More than 29,000 cases by September 2024",
+    "result": "Continued into 2026, highlighting how neglected outbreaks in conflict zones can become global threats.",
+    "note": "Figures cover clade I mpox up to September 2024; cases and deaths rose later."
+  },
+  "myanmar-coup-2021": {
+    "deaths": "Thousands killed since the coup",
+    "affected": "Over 10,000 arrested",
+    "result": "Overturned the 2020 election, triggering mass resistance and a nationwide civil war.",
+    "note": "Figures cover the crackdown and ensuing civil war and are incomplete."
+  },
+  "myanmar-earthquake-2025": {
+    "deaths": "Over 5,400 in Myanmar and 103 in Thailand",
+    "result": "Worsened Myanmar's humanitarian crisis and exposed unchecked urban construction in Thailand.",
+    "note": "Myanmar toll up to 5,352; fighting hampered rescue efforts."
+  },
+  "nagorno-karabakh-exodus": {
+    "deaths": "Over 200 killed in the offensive and a fuel depot blast",
+    "displaced": "Nearly all 100,000 ethnic Armenians fled",
+    "result": "Ended three decades of Armenian control and left Armenia more isolated.",
+    "note": "Offensive and fuel depot tolls are counted together; 99% of the population fled.",
+    "flows": [
+      {
+        "from": [
+          39.82,
+          46.75
+        ],
+        "to": [
+          40.18,
+          44.51
+        ],
+        "label": "Stepanakert to Yerevan"
+      },
+      {
+        "from": [
+          39.82,
+          46.75
+        ],
+        "to": [
+          39.51,
+          46.34
+        ],
+        "label": "Stepanakert to Goris"
+      }
+    ]
+  },
+  "neom-announced": {
+    "result": "A desert megaproject that has become the boldest test of Saudi Arabia’s attempt to build a post-oil economy."
+  },
+  "nepal-earthquake-2015": {
+    "deaths": "8,964",
+    "affected": "Over 23,000 injured",
+    "result": "Killed nearly 9,000 and flattened villages, exposing Nepal's fragile buildings and slow reconstruction.",
+    "note": "Official Nepal toll; deaths also occurred in India, China and Bangladesh."
+  },
+  "nepal-gen-z-protests-2025": {
+    "deaths": "At least 22",
+    "result": "Forced Prime Minister K. P. Sharma Oli to resign, with Sushila Karki leading an interim government."
+  },
+  "nepal-tibet-floods-2026": {
+    "deaths": "Over 5,400 dead, including 43 in Tibet; 1,370 missing",
+    "result": "One of the deadliest glacier-linked disasters on record, sharpening warnings about Himalayan climate risk.",
+    "note": "Figures as of December 2026."
+  },
+  "nusantara-announced": {
+    "result": "A planned forest capital intended to relieve Jakarta, still under construction as a new chapter in Indonesia’s history."
+  },
+  "openai-founded": {
+    "result": "From a research nonprofit to the maker of ChatGPT, the company that brought generative AI into everyday life."
+  },
+  "pakistan-floods-2022": {
+    "deaths": "1,739",
+    "affected": "33 million affected",
+    "displaced": "8 million displaced",
+    "result": "Turned Pakistan into a leading voice for climate-finance justice after about $40 billion in damage."
+  },
+  "paris-climate-agreement": {
     "deaths": null,
-    "result": "Peaceful protests forced Serzh Sargsyan to resign, bringing Nikol Pashinyan to power."
+    "result": "Set a universal pledge-and-review framework to limit warming, though the US withdrew again in 2026."
+  },
+  "rohingya-exodus": {
+    "deaths": "Thousands; estimates above 6,700 killed",
+    "displaced": "Over 740,000 fled to Bangladesh",
+    "result": "Produced the world's largest refugee camp and a landmark genocide case at the ICJ.",
+    "note": "Killings estimates vary; MSF estimated over 6,700 killed in the first month.",
+    "flows": [
+      {
+        "from": [
+          20.15,
+          92.9
+        ],
+        "to": [
+          21.43,
+          91.98
+        ],
+        "label": "Sittwe to Cox's Bazar"
+      },
+      {
+        "from": [
+          21.53,
+          92.23
+        ],
+        "to": [
+          21.43,
+          91.98
+        ],
+        "label": "Maungdaw to Cox's Bazar"
+      }
+    ]
+  },
+  "russia-invasion-ukraine-2022": {
+    "deaths": "Tens of thousands of soldiers and over 10,000 civilians",
+    "affected": "Over 100,000 wounded; millions deprived of power, water and homes",
+    "displaced": "About 10 million displaced inside and outside Ukraine",
+    "result": "Unresolved; ongoing as of 2026",
+    "note": "Casualty figures are contested and incomplete."
+  },
+  "samoa-measles-2019": {
+    "deaths": "83",
+    "affected": "Over 5,700 cases",
+    "result": "Ended after a mass vaccination campaign that lifted coverage above 90%."
+  },
+  "saudi-intervention-yemen": {
+    "deaths": "Tens of thousands; over 150,000 including indirect causes",
+    "affected": "Over 20 million needing humanitarian aid",
+    "displaced": "Over 4 million displaced",
+    "result": "Unresolved; ongoing as of 2026",
+    "note": "Estimates vary widely; war and blockade also drove famine and disease."
+  },
+  "sri-lanka-aragalaya": {
+    "deaths": null,
+    "result": "Forced President Rajapaksa to flee and resign, leading to an IMF bailout in 2023."
+  },
+  "sudan-civil-war": {
+    "deaths": "Tens of thousands",
+    "affected": "24.6 million acutely hungry by 2025",
+    "displaced": "Over 14 million displaced by 2026",
+    "result": "Unresolved; ongoing as of 2026",
+    "note": "Death toll is widely believed to be underestimated; famine was declared in 2024."
+  },
+  "sudan-famine-2024": {
+    "deaths": "Not reliably recorded",
+    "affected": "24.6 million acutely hungry by 2025; 2 million in famine or at risk",
+    "result": "Confirmed the war's man-made hunger crisis and became a test of humanitarian access.",
+    "note": "Famine confirmed in Zamzam camp; starvation deaths are not reliably counted amid war."
+  },
+  "sudan-refugee-crisis": {
+    "displaced": "Over 11.7 million displaced, including 4.25 million abroad",
+    "result": "Created a region-wide refugee emergency and strained fragile neighbours across the Sahel and Nile basin.",
+    "note": "Figures as of November 2025; most Darfur refugees crossed into Chad.",
+    "flows": [
+      {
+        "from": [
+          15.5,
+          32.56
+        ],
+        "to": [
+          13.45,
+          22.44
+        ],
+        "label": "Khartoum to El Geneina"
+      },
+      {
+        "from": [
+          15.5,
+          32.56
+        ],
+        "to": [
+          24.09,
+          32.9
+        ],
+        "label": "Khartoum to Aswan"
+      },
+      {
+        "from": [
+          15.5,
+          32.56
+        ],
+        "to": [
+          4.85,
+          31.58
+        ],
+        "label": "Khartoum to Juba"
+      }
+    ]
   },
   "sulawesi-earthquake-tsunami": {
     "deaths": "Over 4,300, with hundreds missing",
@@ -99,63 +444,45 @@
     "displaced": "Over 200,000 displaced",
     "result": "Exposed Indonesia's tsunami-warning gaps and prompted reforms to early-warning systems."
   },
-  "honduran-migrant-caravan": {
-    "displaced": "Roughly 5,000 in the first caravan",
-    "result": "Brought climate-driven Central American displacement and asylum politics to the centre of the 2018 US midterms.",
+  "syrian-refugee-returns-2025": {
+    "displaced": "About 1 million refugees returned by September 2025",
+    "result": "Raised hopes of post-war recovery but strained housing and services after 14 years of war.",
+    "note": "Turkey reported nearly 474,000 returns and Lebanon over 320,000.",
     "flows": [
-      { "from": [15.5, -88.03], "to": [14.63, -90.51], "label": "San Pedro Sula to Guatemala City" },
-      { "from": [15.5, -88.03], "to": [19.43, -99.13], "label": "San Pedro Sula to Mexico City" },
-      { "from": [15.5, -88.03], "to": [32.51, -117.04], "label": "San Pedro Sula to Tijuana" }
+      {
+        "from": [
+          33.89,
+          35.5
+        ],
+        "to": [
+          33.51,
+          36.29
+        ],
+        "label": "Beirut to Damascus"
+      },
+      {
+        "from": [
+          31.95,
+          35.93
+        ],
+        "to": [
+          33.51,
+          36.29
+        ],
+        "label": "Amman to Damascus"
+      },
+      {
+        "from": [
+          37.07,
+          37.38
+        ],
+        "to": [
+          36.2,
+          37.13
+        ],
+        "label": "Gaziantep to Aleppo"
+      }
     ]
-  },
-  "hong-kong-protests-2019": {
-    "affected": "Over 10,000 arrested",
-    "result": "Prompted a sweeping national security crackdown that reshaped Hong Kong's politics and civil society."
-  },
-  "chile-estallido-social": {
-    "deaths": "At least 30",
-    "affected": "Thousands injured and arrested",
-    "result": "Opened a failed constitutional rewrite and a swing to the left, leaving social demands unresolved.",
-    "note": "Toll counts differ across official and rights-group tallies."
-  },
-  "australia-bushfires-2019": {
-    "deaths": "33",
-    "affected": "Millions exposed to smoke; over 3,000 buildings destroyed",
-    "result": "Made climate-driven megafires a global touchstone and reshaped Australian disaster response."
-  },
-  "samoa-measles-2019": {
-    "deaths": "83",
-    "affected": "Over 5,700 cases",
-    "result": "Ended after a mass vaccination campaign that lifted coverage above 90%."
-  },
-  "covid-19-pandemic": {
-    "deaths": "Over 6.9 million officially reported; likely far more",
-    "affected": "Hundreds of millions infected; over 700 million reported cases",
-    "result": "Reshaped global health, work, travel and politics and accelerated mRNA vaccines.",
-    "note": "Official deaths understate the toll; excess mortality estimates exceed 20 million."
-  },
-  "tigray-war": {
-    "deaths": "100,000 to 600,000",
-    "affected": "Hundreds of thousands faced famine",
-    "displaced": "Millions displaced",
-    "result": "Ended with the Pretoria peace deal of November 2022, leaving Tigray devastated by war crimes and hunger.",
-    "note": "Estimate includes combatants and civilians; figures are contested."
-  },
-  "beirut-port-explosion": {
-    "deaths": "At least 218",
-    "affected": "7,000 injured",
-    "displaced": "300,000 displaced",
-    "result": "Worsened Lebanon's economic collapse and exposed impunity in its ruling system."
-  },
-  "george-floyd-protests": {
-    "affected": "Thousands arrested",
-    "result": "Led to Derek Chauvin's murder conviction and pushed police reform and racial justice onto the global agenda."
-  },
-  "myanmar-coup-2021": {
-    "deaths": "Thousands killed since the coup",
-    "affected": "Over 10,000 arrested",
-    "result": "Overturned the 2020 election, triggering mass resistance and a nationwide civil war.",
-    "note": "Figures cover the crackdown and ensuing civil war and are incomplete."
   },
   "taliban-capture-kabul": {
     "displaced": "About 120,000 people evacuated by airlift",
@@ -167,59 +494,23 @@
     "result": "Eased only after the 2022 peace deal; East Africa's worst famine since 2011.",
     "note": "Starvation deaths estimated; aid access was blocked."
   },
-  "us-capitol-attack": {
-    "deaths": "5",
-    "affected": "174 police officers injured",
-    "result": "Failed to stop Biden's certification; Trump was impeached but acquitted and later pardoned many charged.",
-    "note": "Toll includes one police officer who died the next day."
-  },
-  "russia-invasion-ukraine-2022": {
-    "deaths": "Tens of thousands of soldiers and over 10,000 civilians",
-    "affected": "Over 100,000 wounded; millions deprived of power, water and homes",
-    "displaced": "About 10 million displaced inside and outside Ukraine",
-    "result": "Unresolved; ongoing as of 2026",
-    "note": "Casualty figures are contested and incomplete."
-  },
-  "bucha-massacre": {
-    "deaths": "At least 419 civilians killed",
-    "result": "Became a symbol of alleged Russian war crimes and strengthened Western support for Ukraine.",
-    "note": "Ukrainian authorities recovered 458 bodies, of which 419 were killed by weapons."
-  },
-  "ukraine-refugee-crisis": {
-    "displaced": "5.7 million refugees; about 8 million internally displaced in 2022",
-    "result": "Revived mass refugee protection in Europe and strained housing, schools and asylum systems.",
-    "note": "UNHCR figure as of September 2025; early arrivals mostly crossed into Poland.",
-    "flows": [
-      { "from": [50.45, 30.52], "to": [52.23, 21.01], "label": "Kyiv to Warsaw" },
-      { "from": [50.45, 30.52], "to": [52.52, 13.4], "label": "Kyiv to Berlin" },
-      { "from": [50.45, 30.52], "to": [50.08, 14.44], "label": "Kyiv to Prague" },
-      { "from": [50.45, 30.52], "to": [44.43, 26.1], "label": "Kyiv to Bucharest" }
-    ]
-  },
-  "kazakhstan-unrest-2022": {
-    "deaths": "227",
-    "affected": "Nearly 10,000 arrested",
-    "result": "Tokayev called in CSTO troops and consolidated power, ending the post-Nazarbayev power-sharing era."
-  },
-  "sri-lanka-aragalaya": {
-    "deaths": null,
-    "result": "Forced President Rajapaksa to flee and resign, leading to an IMF bailout in 2023."
-  },
-  "iran-mahsa-amini-protests": {
-    "deaths": "At least 551",
-    "affected": "Nearly 20,000 arrested",
-    "result": "Became the largest challenge to the Islamic Republic since 2009 before subsiding by spring 2023."
+  "tigray-war": {
+    "deaths": "100,000 to 600,000",
+    "affected": "Hundreds of thousands faced famine",
+    "displaced": "Millions displaced",
+    "result": "Ended with the Pretoria peace deal of November 2022, leaving Tigray devastated by war crimes and hunger.",
+    "note": "Estimate includes combatants and civilians; figures are contested."
   },
   "tonga-volcano-eruption-2022": {
     "deaths": "At least 4 in Tonga and 2 in Peru",
     "affected": "About 84% of Tonga's population affected by ash and tsunami",
     "result": "Produced the biggest volcanic blast since 1991 and exposed gaps in undersea eruption warnings."
   },
-  "pakistan-floods-2022": {
-    "deaths": "1,739",
-    "affected": "33 million affected",
-    "displaced": "8 million displaced",
-    "result": "Turned Pakistan into a leading voice for climate-finance justice after about $40 billion in damage."
+  "trump-elected-2016": {
+    "result": "Trump won the Electoral College and presidency, marking a populist-nationalist turn in US politics."
+  },
+  "trump-elected-2024": {
+    "result": "Trump won 312 electoral votes and the popular vote, producing a Republican sweep of Congress."
   },
   "turkey-syria-earthquake-2023": {
     "deaths": "Over 59,000",
@@ -228,154 +519,67 @@
     "result": "Reshaped Turkish politics ahead of the May 2023 election and deepened Syria's humanitarian crisis.",
     "note": "At least 53,537 died in Turkey and up to 8,476 in Syria."
   },
-  "hamas-october-7-attacks": {
-    "deaths": "1,195",
-    "affected": "About 251 taken hostage",
-    "displaced": "Tens of thousands displaced from Israeli communities",
-    "result": "Deadliest day in Israel's history; triggered the Gaza war and reshaped Middle East politics."
-  },
-  "gaza-war": {
-    "deaths": "More than 74,000 by late 2026",
-    "affected": "Hundreds of thousands wounded or facing famine",
-    "displaced": "Most of the 2.3 million residents displaced",
-    "result": "Unresolved; a 2025 ceasefire collapsed and an October truce failed to stop strikes.",
-    "note": "Gaza health ministry toll; UN bodies allege genocide, which Israel denies."
-  },
-  "sudan-civil-war": {
-    "deaths": "Tens of thousands",
-    "affected": "24.6 million acutely hungry by 2025",
-    "displaced": "Over 14 million displaced by 2026",
-    "result": "Unresolved; ongoing as of 2026",
-    "note": "Death toll is widely believed to be underestimated; famine was declared in 2024."
-  },
-  "derna-dam-collapse": {
-    "deaths": "Over 7,800 dead or missing",
-    "displaced": "Tens of thousands displaced",
-    "result": "Exposed Libya's divided, failing infrastructure and became a symbol of climate-amplified disaster.",
-    "note": "Officials confirmed over 7,800 dead or missing; independent estimates are far higher."
-  },
-  "hawaii-wildfires-2023": {
-    "deaths": "At least 102",
-    "affected": "Over 2,200 buildings destroyed, leaving thousands homeless",
-    "result": "Became a warning about climate-driven fire risk and inadequate alert systems."
-  },
-  "sudan-refugee-crisis": {
-    "displaced": "Over 11.7 million displaced, including 4.25 million abroad",
-    "result": "Created a region-wide refugee emergency and strained fragile neighbours across the Sahel and Nile basin.",
-    "note": "Figures as of November 2025; most Darfur refugees crossed into Chad.",
+  "ukraine-refugee-crisis": {
+    "displaced": "5.7 million refugees; about 8 million internally displaced in 2022",
+    "result": "Revived mass refugee protection in Europe and strained housing, schools and asylum systems.",
+    "note": "UNHCR figure as of September 2025; early arrivals mostly crossed into Poland.",
     "flows": [
-      { "from": [15.5, 32.56], "to": [13.45, 22.44], "label": "Khartoum to El Geneina" },
-      { "from": [15.5, 32.56], "to": [24.09, 32.9], "label": "Khartoum to Aswan" },
-      { "from": [15.5, 32.56], "to": [4.85, 31.58], "label": "Khartoum to Juba" }
+      {
+        "from": [
+          50.45,
+          30.52
+        ],
+        "to": [
+          52.23,
+          21.01
+        ],
+        "label": "Kyiv to Warsaw"
+      },
+      {
+        "from": [
+          50.45,
+          30.52
+        ],
+        "to": [
+          52.52,
+          13.4
+        ],
+        "label": "Kyiv to Berlin"
+      },
+      {
+        "from": [
+          50.45,
+          30.52
+        ],
+        "to": [
+          50.08,
+          14.44
+        ],
+        "label": "Kyiv to Prague"
+      },
+      {
+        "from": [
+          50.45,
+          30.52
+        ],
+        "to": [
+          44.43,
+          26.1
+        ],
+        "label": "Kyiv to Bucharest"
+      }
     ]
   },
-  "nagorno-karabakh-exodus": {
-    "deaths": "Over 200 killed in the offensive and a fuel depot blast",
-    "displaced": "Nearly all 100,000 ethnic Armenians fled",
-    "result": "Ended three decades of Armenian control and left Armenia more isolated.",
-    "note": "Offensive and fuel depot tolls are counted together; 99% of the population fled.",
-    "flows": [
-      { "from": [39.82, 46.75], "to": [40.18, 44.51], "label": "Stepanakert to Yerevan" },
-      { "from": [39.82, 46.75], "to": [39.51, 46.34], "label": "Stepanakert to Goris" }
-    ]
-  },
-  "trump-elected-2024": {
-    "result": "Trump won 312 electoral votes and the popular vote, producing a Republican sweep of Congress."
-  },
-  "israel-hezbollah-war-2024": {
-    "deaths": "Over 2,700 in Lebanon",
-    "affected": "Thousands injured in pager attacks",
-    "displaced": "1.2 million displaced in Lebanon",
-    "result": "Ended in a November 2024 ceasefire that decapitated Hezbollah and set the stage for renewed war in 2026."
-  },
-  "assad-regime-falls": {
-    "displaced": "About 1 million refugees returned by September 2025",
-    "result": "Ended 54 years of Assad family rule and opened a fragile transition under Ahmed al-Sharaa."
-  },
-  "mpox-emergency-2024": {
-    "deaths": "Over 800 by September 2024",
-    "affected": "More than 29,000 cases by September 2024",
-    "result": "Continued into 2026, highlighting how neglected outbreaks in conflict zones can become global threats.",
-    "note": "Figures cover clade I mpox up to September 2024; cases and deaths rose later."
-  },
-  "sudan-famine-2024": {
-    "deaths": "Not reliably recorded",
-    "affected": "24.6 million acutely hungry by 2025; 2 million in famine or at risk",
-    "result": "Confirmed the war's man-made hunger crisis and became a test of humanitarian access.",
-    "note": "Famine confirmed in Zamzam camp; starvation deaths are not reliably counted amid war."
-  },
-  "bangladesh-july-uprising": {
-    "deaths": "At least 1,400",
-    "affected": "Thousands injured",
-    "result": "Ended 15 years of Awami League rule, with Muhammad Yunus leading an interim government.",
-    "note": "UN inquiry figure; earlier official tolls were lower."
-  },
-  "los-angeles-wildfires-2025": {
-    "deaths": "31",
-    "displaced": "Over 200,000 evacuated",
-    "result": "Exposed Los Angeles's water, insurance and rebuilding vulnerabilities and sharpened climate adaptation debate.",
-    "note": "At least 31 killed and about 20,000 homes and structures destroyed."
-  },
-  "israel-iran-twelve-day-war": {
-    "deaths": "About 1,090 to 1,220, mostly in Iran",
-    "affected": "Over 4,000 wounded in Iran",
-    "displaced": "Tens of thousands displaced",
-    "result": "Ended with a US-brokered ceasefire on 24 June, shattering assumptions about Iran's red lines.",
-    "note": "Estimates vary; HRANA counted 1,190 killed in Iran, while Israel reported 28 to 32 dead."
-  },
-  "gaza-famine-2025": {
-    "deaths": "Not reliably recorded",
-    "affected": "More than 500,000 facing starvation; all residents face acute food insecurity",
-    "result": "Marked the first formal famine finding in the Middle East, intensifying pressure over Israel's conduct of the war.",
-    "note": "Famine confirmed in Gaza Governorate; starvation deaths are not separately counted."
-  },
-  "gaza-ceasefire-2025": {
-    "displaced": "Most of Gaza's 2.3 million residents displaced during the war",
-    "result": "Paused the deadliest phase of the war and freed the last 20 living hostages, but strikes persisted.",
-    "note": "Israel and Hamas signed the 20-point plan on 9 October 2025; strikes and disarmament disputes continued."
-  },
-  "nepal-gen-z-protests-2025": {
-    "deaths": "At least 22",
-    "result": "Forced Prime Minister K. P. Sharma Oli to resign, with Sushila Karki leading an interim government."
-  },
-  "hurricane-melissa-2025": {
-    "deaths": "95 across the Caribbean",
-    "result": "Demonstrated how warming oceans can produce catastrophic late-season hurricanes far from traditional tracks.",
-    "note": "45 died in Jamaica and 43 in Haiti; over $12 billion in Jamaican losses."
-  },
-  "myanmar-earthquake-2025": {
-    "deaths": "Over 5,400 in Myanmar and 103 in Thailand",
-    "result": "Worsened Myanmar's humanitarian crisis and exposed unchecked urban construction in Thailand.",
-    "note": "Myanmar toll up to 5,352; fighting hampered rescue efforts."
-  },
-  "syrian-refugee-returns-2025": {
-    "displaced": "About 1 million refugees returned by September 2025",
-    "result": "Raised hopes of post-war recovery but strained housing and services after 14 years of war.",
-    "note": "Turkey reported nearly 474,000 returns and Lebanon over 320,000.",
-    "flows": [
-      { "from": [33.89, 35.5], "to": [33.51, 36.29], "label": "Beirut to Damascus" },
-      { "from": [31.95, 35.93], "to": [33.51, 36.29], "label": "Amman to Damascus" },
-      { "from": [37.07, 37.38], "to": [36.2, 37.13], "label": "Gaziantep to Aleppo" }
-    ]
+  "us-capitol-attack": {
+    "deaths": "5",
+    "affected": "174 police officers injured",
+    "result": "Failed to stop Biden's certification; Trump was impeached but acquitted and later pardoned many charged.",
+    "note": "Toll includes one police officer who died the next day."
   },
   "us-captures-maduro-2026": {
     "deaths": "About 80",
     "result": "Maduro was captured and taken to New York; Delcy Rodríguez became acting president amid a succession crisis.",
     "note": "Death toll is provisional; roughly 80 killed, including Cuban personnel."
-  },
-  "iran-war-2026": {
-    "deaths": "Not reliably recorded",
-    "result": "Unresolved; a June ceasefire collapsed in July and the war continued at year's end.",
-    "note": "Khamenei was killed; no verified casualty total is available."
-  },
-  "hungary-election-2026": {
-    "deaths": null,
-    "result": "Péter Magyar's Tisza Party won a two-thirds supermajority, ending Viktor Orbán's 16-year rule."
-  },
-  "ebola-epidemic-2026": {
-    "deaths": "7,066 confirmed in DR Congo",
-    "result": "Became the second-largest Ebola outbreak on record and continued at year's end.",
-    "note": "Confirmed deaths in DR Congo by late December; outbreak was ongoing."
   },
   "venezuela-earthquakes-2026": {
     "deaths": "About 6,500 officially; independent estimates near 34,800",
@@ -383,9 +587,60 @@
     "result": "Became Venezuela's deadliest earthquake and compounded the political crisis after Maduro's capture.",
     "note": "Official toll is contested; tens of thousands remained missing in December."
   },
-  "nepal-tibet-floods-2026": {
-    "deaths": "Over 5,400 dead, including 43 in Tibet; 1,370 missing",
-    "result": "One of the deadliest glacier-linked disasters on record, sharpening warnings about Himalayan climate risk.",
-    "note": "Figures as of December 2026."
+  "venezuela-exodus": {
+    "displaced": "Over 7 million refugees and migrants",
+    "result": "Reshaped migration across Latin America and became a lasting test of regional solidarity and US asylum policy.",
+    "note": "About 7.1 million had left by October 2022, over 20% of the population.",
+    "flows": [
+      {
+        "from": [
+          10.48,
+          -66.9
+        ],
+        "to": [
+          4.71,
+          -74.07
+        ],
+        "label": "Caracas to Bogotá"
+      },
+      {
+        "from": [
+          10.48,
+          -66.9
+        ],
+        "to": [
+          -12.05,
+          -77.04
+        ],
+        "label": "Caracas to Lima"
+      },
+      {
+        "from": [
+          10.48,
+          -66.9
+        ],
+        "to": [
+          -33.45,
+          -70.67
+        ],
+        "label": "Caracas to Santiago"
+      },
+      {
+        "from": [
+          10.48,
+          -66.9
+        ],
+        "to": [
+          -0.18,
+          -78.47
+        ],
+        "label": "Caracas to Quito"
+      }
+    ]
+  },
+  "yemen-cholera-2017": {
+    "deaths": "Over 2,500 by late 2018",
+    "affected": "Over 1 million suspected cases by December 2017",
+    "result": "Exposed how war, blockade and collapsed health systems can turn a preventable disease into a mass killer."
   }
 }

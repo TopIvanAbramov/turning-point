@@ -298,7 +298,15 @@ export function EventPanel({
           </div>
         ) : (
           <div className="panel-empty">
-            <h2>No {CATEGORY_BY_ID[filter as CategoryId].label.toLowerCase()} events active in {year}</h2>
+            <h2>
+              No{' '}
+              {filter === 'company'
+                ? 'company'
+                : filter === 'city'
+                  ? 'city'
+                  : CATEGORY_BY_ID[filter as CategoryId].label.toLowerCase()}{' '}
+              events active in {year}
+            </h2>
             <p>
               {year} has {countPhrase(allActive.length, 'active')} in other themes. Clear the filter
               to see them, or keep this theme selected and press play to reach the next year that has

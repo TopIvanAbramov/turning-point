@@ -1,6 +1,6 @@
 # Turning Point
 
-An interactive atlas of world history from 1600 to 2026. A floating Earth sits beside a scrubbable timeline: drag through time and the globe updates with the wars, revolutions, discoveries, epidemics, disasters and migrations active in that year. The right-hand panel lists every active entry and opens into a fuller account.
+An interactive atlas of world history from 1600 to 2026. A floating Earth sits beside a scrubbable timeline: drag through time and the globe updates with the wars, revolutions, discoveries, epidemics, disasters, migrations, companies and cities active in that year. The right-hand panel lists every active entry and opens into a fuller account.
 
 Built with React, TypeScript, Vite, `globe.gl` and `three-globe`.
 
@@ -11,6 +11,7 @@ Built with React, TypeScript, Vite, `globe.gl` and `three-globe`.
 - **3D political map.** Every country outline is drawn on the globe at all times. Present-day countries connected to active events are raised, filled and outlined in the colour of their leading event. Hover any country for its name, or a highlighted country for its active-event count and leading event; click a highlighted country to open that event.
 - **Named city pins.** Each active event gets a marker at its place, sized by significance, with a compact label showing the city or place and its country. A collision-aware layout keeps labels readable, hiding only those that cannot fit without overlapping; hovering any marker shows its full headline and leading toll figure, and clicking opens it. Landmark entries carry ripple rings. Space missions are pinned to their Earth launch site.
 - **Human toll and results.** For wars, revolutions, epidemics, disasters and migrations, event rows list the best available estimates of deaths, people affected and people displaced. Opening an event shows the full toll cards, a dedicated Result or Aftermath block, a note when estimates are contested, and the sources. Treaties and conferences show their result without invented casualty numbers. Figures are ranges or approximations and are never summed across overlapping events.
+- **Founding companies and cities.** Two extra lenses follow the founding and reinvention of institutions: chartered giants such as the East India Company and the VOC, banks and industrial firms, and the technology companies of today, alongside cities from New York and Saint Petersburg to Shenzhen, NEOM and Nusantara. Each carries a Legacy line explaining what it became.
 - **Animated conflict and migration layers.** Active war markers carry flickering flames and rising embers. Migration events with known routes draw moving dashed arcs from origin to destination across the globe. Under `prefers-reduced-motion`, embers are hidden and routes become still solid lines.
 - **Event panel with detail.** The giant year readout, active-event count, theme filters and event rows all update with the timeline. Selecting a row or marker opens its description, human toll and result, a short "Why it mattered" note, date, place, key figures and a link to the full source.
 - **Search** across titles, summaries, places, people, themes and years. Start typing or press `/`.
@@ -19,29 +20,31 @@ Built with React, TypeScript, Vite, `globe.gl` and `three-globe`.
 
 ## Dataset
 
-The atlas currently contains **629 curated events** across seven themes. Every entry was checked against an encyclopedia article or a reputable news report; each links to its source.
+The atlas currently contains **712 curated events** across nine themes. Every entry was checked against an encyclopedia article or a reputable news report; each links to its source.
 
 | Theme | Events | What it covers |
 | --- | ---: | --- |
 | War and conflict | 200 | Wars, invasions, major battles, atrocities, peace treaties and major attacks |
 | Revolution and independence | 146 | Revolutions, uprisings, independence, coups, constitutions and political ruptures |
-| Science and technology | 96 | Discoveries, inventions, medicine, computing and technology |
+| Science and technology | 94 | Discoveries, inventions, medicine, computing and technology |
 | Disaster | 61 | Earthquakes, eruptions, floods, fires, storms, industrial accidents and financial crashes |
 | Mass migration | 46 | Refugee crises, forced transfers, deportations and great migrations |
 | Epidemic and famine | 43 | Pandemics, epidemics and mass famines |
-| Exploration and discovery | 37 | Voyages, geographic firsts, polar reaches and space milestones |
+| Exploration and discovery | 36 | Voyages, geographic firsts, polar reaches and space milestones |
+| Companies and trade | 53 | Chartered companies, banks, industrial firms and the technology giants they became |
+| Cities and foundations | 33 | The founding, planning and reinvention of cities that shaped the modern world |
 
 Events are split into seven period files in `src/data/`:
 
 | File | Years | Events |
 | --- | --- | ---: |
-| `events-1600-1750.json` | 1600 to 1750 | 80 |
-| `events-1751-1850.json` | 1751 to 1850 | 95 |
-| `events-1851-1913.json` | 1851 to 1913 | 95 |
-| `events-1914-1945.json` | 1914 to 1945 | 95 |
-| `events-1946-1991.json` | 1946 to 1991 | 98 |
-| `events-1992-2014.json` | 1992 to 2014 | 88 |
-| `events-2015-2026.json` | 2015 to 2026 | 78 |
+| `events-1600-1750.json` | 1600 to 1750 | 94 |
+| `events-1751-1850.json` | 1751 to 1850 | 110 |
+| `events-1851-1913.json` | 1851 to 1913 | 112 |
+| `events-1914-1945.json` | 1914 to 1945 | 102 |
+| `events-1946-1991.json` | 1946 to 1991 | 111 |
+| `events-1992-2014.json` | 1992 to 2014 | 100 |
+| `events-2015-2026.json` | 2015 to 2026 | 83 |
 
 ### How the data works
 
@@ -51,7 +54,7 @@ Each event follows this schema:
 {
   "id": "kebab-case-unique-id",
   "title": "Short headline",
-  "category": "war | revolution | science | exploration | epidemic | disaster | migration",
+  "category": "war | revolution | science | exploration | epidemic | disaster | migration | company | city",
   "year": 1969,
   "month": 7,
   "day": 20,
@@ -72,7 +75,7 @@ Each event follows this schema:
 - `month`, `day` and `endYear` are optional. `endYear` makes an event active for every year from `year` to `endYear`; that is how wars, pandemics and refugee crises persist while scrubbing.
 - `importance` runs from 1 (notable) to 3 (landmark). Landmark rows get a flag, larger markers and ripple rings; all rows can be opened for detail.
 - `iso3` lists present-day ISO 3166-1 alpha-3 country codes connected to the event. These drive the highlighted countries on the globe.
-- Human-impact and outcome data live beside the event files in seven `impact-YYYY-YYYY.json` files keyed by event id. Every war, revolution, epidemic, disaster and migration event has an entry; the atlas currently carries **496 enriched events**, with death figures in every period and **114 migration flow routes**. An entry looks like this:
+- Human-impact and outcome data live beside the event files in seven `impact-YYYY-YYYY.json` files keyed by event id. Every war, revolution, epidemic, disaster, migration, company and city event has an entry; the atlas currently carries **582 enriched events**, with death figures in every period and **114 migration flow routes**. An entry looks like this:
 
 ```json
 {
@@ -93,7 +96,7 @@ Each event follows this schema:
 }
 ```
 
-- `deaths`, `affected` and `displaced` are display strings, not machine totals, because estimates are ranges, overlap, or count different things. `result` is required for every war and revolution entry. `flows` is used only on migration entries and draws the dashed route arcs.
+- `deaths`, `affected` and `displaced` are display strings, not machine totals, because estimates are ranges, overlap, or count different things. `result` is required for every war, revolution, company and city entry; it displays as Result, Aftermath or Legacy depending on the theme. `flows` is used only on migration entries and draws the dashed route arcs.
 - **Caveats:** this is a selective record of turning points, not a complete chronology. Modern borders are used as a reference frame, not as a claim about historic states. Worldwide events are pinned to a representative place; space missions are pinned to their launch site. Dates before 1750 are given to the year or month where sources disagree on the day. Entries for 2026 reflect reporting available in December 2026. Human-toll estimates are contested for many events; use the linked sources and cited notes before quoting a figure as exact.
 
 ## Run it
@@ -125,8 +128,8 @@ src/
     TopBar.tsx             brand, search combobox and About trigger
     AboutDialog.tsx        native dialog with reading notes and credits
   data/
-    events-*.json          the seven period datasets (629 events)
-    impact-*.json          human-toll figures, outcomes and migration flows (496 entries)
+    events-*.json          the seven period datasets (712 events)
+    impact-*.json          human-toll figures, outcomes, legacies and migration flows (582 entries)
     countries.json         ISO codes, names and centroids
   lib/
     categories.ts          theme metadata

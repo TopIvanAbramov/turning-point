@@ -43,6 +43,31 @@
     "source": "https://en.wikipedia.org/wiki/Battle_of_Sekigahara"
   },
   {
+    "id": "east-india-company-founded",
+    "title": "East India Company is chartered",
+    "category": "company",
+    "year": 1600,
+    "month": 12,
+    "day": 31,
+    "place": "London, England",
+    "lat": 51.5074,
+    "lng": -0.1278,
+    "iso3": [
+      "GBR",
+      "IND",
+      "BGD",
+      "PAK"
+    ],
+    "importance": 3,
+    "summary": "Elizabeth I grants a royal charter giving a group of London merchants a monopoly on English trade with the East Indies.",
+    "details": "The Company of Merchants of London trading into the East Indies began as a joint-stock venture seeking spices and textiles. It evolved from a trading firm into a private empire that collected taxes and fought wars in India until the Crown took over in 1858.",
+    "whyItMattered": "It became the first great joint-stock multinational and the vehicle of British conquest in India.",
+    "people": [
+      "Elizabeth I"
+    ],
+    "source": "https://en.wikipedia.org/wiki/East_India_Company"
+  },
+  {
     "id": "russian-famine-1601",
     "title": "Russian famine of 1601 to 1603",
     "category": "epidemic",
@@ -62,6 +87,30 @@
       "Boris Godunov"
     ],
     "source": "https://en.wikipedia.org/wiki/Russian_famine_of_1601%E2%80%931603"
+  },
+  {
+    "id": "dutch-east-india-company-founded",
+    "title": "Dutch East India Company (VOC) is founded",
+    "category": "company",
+    "year": 1602,
+    "month": 3,
+    "day": 20,
+    "place": "Amsterdam, Netherlands",
+    "lat": 52.3676,
+    "lng": 4.9041,
+    "iso3": [
+      "NLD",
+      "IDN",
+      "ZAF"
+    ],
+    "importance": 3,
+    "summary": "The Dutch States-General grants the VOC a 21-year monopoly on trade with Asia, creating the first company to issue tradable shares.",
+    "details": "The Verenigde Oostindische Compagnie pooled capital from merchants and citizens, built forts from the Cape to the Spice Islands and paid dividends for nearly two centuries. It founded Batavia in 1619 and went bankrupt in 1799.",
+    "whyItMattered": "It pioneered the modern corporation, stock trading and Dutch commercial power in Asia.",
+    "people": [
+      "Johan van Oldenbarnevelt"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Dutch_East_India_Company"
   },
   {
     "id": "tokugawa-shogunate-1603",
@@ -131,25 +180,27 @@
     "source": "https://en.wikipedia.org/wiki/Jamestown,_Virginia"
   },
   {
-    "id": "galileo-telescope-1609",
-    "title": "Galileo demonstrates his telescope",
-    "category": "science",
-    "year": 1609,
-    "month": 8,
-    "place": "Venice, Italy",
-    "lat": 45.43,
-    "lng": 12.33,
+    "id": "quebec-city-founded",
+    "title": "Samuel de Champlain founds Quebec City",
+    "category": "city",
+    "year": 1608,
+    "month": 7,
+    "day": 3,
+    "place": "Quebec City, Canada",
+    "lat": 46.8139,
+    "lng": -71.208,
     "iso3": [
-      "ITA"
+      "CAN",
+      "FRA"
     ],
-    "importance": 3,
-    "summary": "Galileo Galilei presents an improved spyglass to Venetian leaders and turns it toward the night sky.",
-    "details": "In August 1609 Galileo demonstrated a three-power telescope to the Venetian Senate, securing his Padua professorship, then built instruments magnifying up to 20 times. His celestial observations soon overturned Aristotelian cosmology and became the emblem of the new experimental science.",
-    "whyItMattered": "The telescope transformed astronomy and became the defining instrument of the scientific revolution.",
+    "importance": 2,
+    "summary": "French explorer Samuel de Champlain establishes a fur-trading post on the St. Lawrence River, creating the first permanent French settlement in Canada.",
+    "details": "Champlain built his habitation at the foot of Cap Diamant and made alliances with the Innu and Algonquin peoples. Quebec became the capital of New France and remained a French-speaking society after Britain took control in 1759.",
+    "whyItMattered": "It is the birthplace of French Canada and is still the only predominantly French-speaking provincial capital in Canada.",
     "people": [
-      "Galileo Galilei"
+      "Samuel de Champlain"
     ],
-    "source": "https://en.wikipedia.org/wiki/Galileo_Galilei"
+    "source": "https://en.wikipedia.org/wiki/Quebec_City"
   },
   {
     "id": "expulsion-moriscos-1609",
@@ -172,6 +223,27 @@
       "Duke of Lerma"
     ],
     "source": "https://en.wikipedia.org/wiki/Expulsion_of_the_Moriscos"
+  },
+  {
+    "id": "galileo-telescope-1609",
+    "title": "Galileo demonstrates his telescope",
+    "category": "science",
+    "year": 1609,
+    "month": 8,
+    "place": "Venice, Italy",
+    "lat": 45.43,
+    "lng": 12.33,
+    "iso3": [
+      "ITA"
+    ],
+    "importance": 3,
+    "summary": "Galileo Galilei presents an improved spyglass to Venetian leaders and turns it toward the night sky.",
+    "details": "In August 1609 Galileo demonstrated a three-power telescope to the Venetian Senate, securing his Padua professorship, then built instruments magnifying up to 20 times. His celestial observations soon overturned Aristotelian cosmology and became the emblem of the new experimental science.",
+    "whyItMattered": "The telescope transformed astronomy and became the defining instrument of the scientific revolution.",
+    "people": [
+      "Galileo Galilei"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Galileo_Galilei"
   },
   {
     "id": "galileo-jupiter-moons-1610",
@@ -310,6 +382,29 @@
     "source": "https://en.wikipedia.org/wiki/Thirty_Years%27_War"
   },
   {
+    "id": "batavia-jakarta-founded",
+    "title": "Batavia, later Jakarta, is founded by the VOC",
+    "category": "city",
+    "year": 1619,
+    "month": 5,
+    "day": 30,
+    "place": "Jakarta, Indonesia",
+    "lat": -6.2088,
+    "lng": 106.8456,
+    "iso3": [
+      "IDN",
+      "NLD"
+    ],
+    "importance": 2,
+    "summary": "Dutch East India Company governor Jan Pieterszoon Coen seizes Jayakarta, destroys it and lays out Batavia as the company’s Asian headquarters.",
+    "details": "Batavia was designed as a Dutch canal city and became the centre of the VOC’s spice trade and later the capital of the Dutch East Indies. After Indonesian independence in 1945 and Dutch recognition in 1949, the city was renamed Jakarta.",
+    "whyItMattered": "It became the seat of Dutch power in Asia and today is Indonesia’s capital and one of the world’s largest urban areas.",
+    "people": [
+      "Jan Pieterszoon Coen"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Jakarta"
+  },
+  {
     "id": "first-africans-virginia-1619",
     "title": "First enslaved Africans arrive in Virginia",
     "category": "migration",
@@ -353,29 +448,6 @@
     "source": "https://en.wikipedia.org/wiki/Mayflower"
   },
   {
-    "id": "osman-ii-deposed-1622",
-    "title": "Sultan Osman II deposed and killed",
-    "category": "revolution",
-    "year": 1622,
-    "month": 5,
-    "day": 20,
-    "place": "Istanbul, Turkey",
-    "lat": 41.01,
-    "lng": 28.98,
-    "iso3": [
-      "TUR"
-    ],
-    "importance": 1,
-    "summary": "Janissaries depose and murder the young Ottoman sultan Osman II, the first regicide in Ottoman history.",
-    "details": "Osman II's plans to reform the Janissary corps and campaign against Poland provoked a military revolt in May 1622. He was imprisoned and strangled on 20 May 1622, and his mentally unstable uncle Mustafa I was restored to the throne.",
-    "whyItMattered": "The regicide exposed the fragility of Ottoman authority and began a period of recurrent coups and Janissary dominance.",
-    "people": [
-      "Osman II",
-      "Mustafa I"
-    ],
-    "source": "https://en.wikipedia.org/wiki/Osman_II"
-  },
-  {
     "id": "hormuz-captured-1622",
     "title": "Anglo-Persian forces capture Hormuz",
     "category": "war",
@@ -401,6 +473,29 @@
     "source": "https://en.wikipedia.org/wiki/Anglo-Persian_capture_of_Hormuz"
   },
   {
+    "id": "osman-ii-deposed-1622",
+    "title": "Sultan Osman II deposed and killed",
+    "category": "revolution",
+    "year": 1622,
+    "month": 5,
+    "day": 20,
+    "place": "Istanbul, Turkey",
+    "lat": 41.01,
+    "lng": 28.98,
+    "iso3": [
+      "TUR"
+    ],
+    "importance": 1,
+    "summary": "Janissaries depose and murder the young Ottoman sultan Osman II, the first regicide in Ottoman history.",
+    "details": "Osman II's plans to reform the Janissary corps and campaign against Poland provoked a military revolt in May 1622. He was imprisoned and strangled on 20 May 1622, and his mentally unstable uncle Mustafa I was restored to the throne.",
+    "whyItMattered": "The regicide exposed the fragility of Ottoman authority and began a period of recurrent coups and Janissary dominance.",
+    "people": [
+      "Osman II",
+      "Mustafa I"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Osman_II"
+  },
+  {
     "id": "dutch-fort-zeelandia-1624",
     "title": "Dutch East India Company founds Fort Zeelandia",
     "category": "exploration",
@@ -422,6 +517,29 @@
     "source": "https://en.wikipedia.org/wiki/Dutch_Formosa"
   },
   {
+    "id": "new-amsterdam-new-york-founded",
+    "title": "New Amsterdam, later New York, is founded",
+    "category": "city",
+    "year": 1624,
+    "month": 5,
+    "place": "New York, USA",
+    "lat": 40.7128,
+    "lng": -74.006,
+    "iso3": [
+      "USA",
+      "NLD"
+    ],
+    "importance": 3,
+    "summary": "The Dutch West India Company sends settlers to Manhattan and founds New Amsterdam, a diverse port town that becomes New York.",
+    "details": "Dutch colonists built Fort Amsterdam at the southern tip of Manhattan and traded furs with the Lenape. England seized the colony in 1664 and renamed it New York after the Duke of York; the city later absorbed millions of immigrants and became the financial and cultural capital of the United States.",
+    "whyItMattered": "It grew from a small Dutch outpost into one of the world’s great cities and a global centre of finance, media and immigration.",
+    "people": [
+      "Cornelis May",
+      "Peter Minuit"
+    ],
+    "source": "https://en.wikipedia.org/wiki/New_Amsterdam"
+  },
+  {
     "id": "harvey-blood-circulation-1628",
     "title": "William Harvey explains blood circulation",
     "category": "science",
@@ -440,6 +558,25 @@
       "William Harvey"
     ],
     "source": "https://en.wikipedia.org/wiki/William_Harvey"
+  },
+  {
+    "id": "deccan-famine-1630",
+    "title": "Deccan famine of 1630 to 1632",
+    "category": "epidemic",
+    "year": 1630,
+    "endYear": 1632,
+    "place": "Gujarat and Deccan, India",
+    "lat": 21.17,
+    "lng": 72.83,
+    "iso3": [
+      "IND"
+    ],
+    "importance": 2,
+    "summary": "Drought and war produce a devastating famine across Gujarat and the Deccan, killing an estimated two million people.",
+    "details": "Failed monsoons, Mughal campaigns, and the disruption of agriculture caused mass starvation and cannibalism in western and central India from 1630 to 1632. Contemporary accounts and Dutch and English merchants recorded millions of deaths and depopulated villages.",
+    "whyItMattered": "It was one of the deadliest famines of the seventeenth century and underscored how war and climate compounded in Mughal India.",
+    "people": [],
+    "source": "https://en.wikipedia.org/wiki/Deccan_famine_of_1630%E2%80%931632"
   },
   {
     "id": "puritan-great-migration-1630",
@@ -464,23 +601,26 @@
     "source": "https://en.wikipedia.org/wiki/Puritan_migration_to_New_England_(1620%E2%80%931640)"
   },
   {
-    "id": "deccan-famine-1630",
-    "title": "Deccan famine of 1630 to 1632",
-    "category": "epidemic",
+    "id": "boston-founded",
+    "title": "Puritan colonists found Boston",
+    "category": "city",
     "year": 1630,
-    "endYear": 1632,
-    "place": "Gujarat and Deccan, India",
-    "lat": 21.17,
-    "lng": 72.83,
+    "month": 9,
+    "place": "Boston, Massachusetts",
+    "lat": 42.3601,
+    "lng": -71.0589,
     "iso3": [
-      "IND"
+      "USA",
+      "GBR"
     ],
     "importance": 2,
-    "summary": "Drought and war produce a devastating famine across Gujarat and the Deccan, killing an estimated two million people.",
-    "details": "Failed monsoons, Mughal campaigns, and the disruption of agriculture caused mass starvation and cannibalism in western and central India from 1630 to 1632. Contemporary accounts and Dutch and English merchants recorded millions of deaths and depopulated villages.",
-    "whyItMattered": "It was one of the deadliest famines of the seventeenth century and underscored how war and climate compounded in Mughal India.",
-    "people": [],
-    "source": "https://en.wikipedia.org/wiki/Deccan_famine_of_1630%E2%80%931632"
+    "summary": "John Winthrop’s Puritan settlers establish Boston on the Shawmut Peninsula, naming it after the English town of Boston in Lincolnshire.",
+    "details": "Boston quickly became the capital of the Massachusetts Bay Colony and a centre of trade, shipbuilding and education, home to Harvard College and the Boston Tea Party. In the 19th century it became a major destination for Irish and Italian immigrants.",
+    "whyItMattered": "It was a cradle of the American Revolution and grew into a leading centre of learning, medicine and finance.",
+    "people": [
+      "John Winthrop"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Boston"
   },
   {
     "id": "sack-of-magdeburg-1631",
@@ -505,6 +645,27 @@
     "source": "https://en.wikipedia.org/wiki/Sack_of_Magdeburg"
   },
   {
+    "id": "ethiopia-orthodoxy-restored-1632",
+    "title": "Fasilides restores Ethiopian Orthodoxy",
+    "category": "revolution",
+    "year": 1632,
+    "place": "Ethiopia",
+    "lat": 12.6,
+    "lng": 37.47,
+    "iso3": [
+      "ETH"
+    ],
+    "importance": 1,
+    "summary": "Emperor Fasilides ends his father's Catholic experiment, restores Ethiopian Orthodox Christianity, and expels the Jesuits.",
+    "details": "Susenyos I had converted to Roman Catholicism in 1622, provoking civil strife. When Fasilides succeeded him in 1632, he restored the Ethiopian Orthodox Tewahedo Church, expelled Portuguese Jesuits, and later made Gondar the imperial capital.",
+    "whyItMattered": "It kept Ethiopia within the Orthodox Christian world and limited European missionary influence for two centuries.",
+    "people": [
+      "Fasilides",
+      "Susenyos I"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Fasilides"
+  },
+  {
     "id": "galileo-dialogue-1632",
     "title": "Galileo publishes Dialogue on the two world systems",
     "category": "science",
@@ -525,27 +686,6 @@
       "Galileo Galilei"
     ],
     "source": "https://en.wikipedia.org/wiki/Dialogue_Concerning_the_Two_Chief_World_Systems"
-  },
-  {
-    "id": "ethiopia-orthodoxy-restored-1632",
-    "title": "Fasilides restores Ethiopian Orthodoxy",
-    "category": "revolution",
-    "year": 1632,
-    "place": "Ethiopia",
-    "lat": 12.6,
-    "lng": 37.47,
-    "iso3": [
-      "ETH"
-    ],
-    "importance": 1,
-    "summary": "Emperor Fasilides ends his father's Catholic experiment, restores Ethiopian Orthodox Christianity, and expels the Jesuits.",
-    "details": "Susenyos I had converted to Roman Catholicism in 1622, provoking civil strife. When Fasilides succeeded him in 1632, he restored the Ethiopian Orthodox Tewahedo Church, expelled Portuguese Jesuits, and later made Gondar the imperial capital.",
-    "whyItMattered": "It kept Ethiopia within the Orthodox Christian world and limited European missionary influence for two centuries.",
-    "people": [
-      "Fasilides",
-      "Susenyos I"
-    ],
-    "source": "https://en.wikipedia.org/wiki/Fasilides"
   },
   {
     "id": "galileo-trial-1633",
@@ -682,6 +822,30 @@
     "source": "https://en.wikipedia.org/wiki/Siege_of_Malacca_(1640%E2%80%931641)"
   },
   {
+    "id": "montreal-founded",
+    "title": "Ville-Marie, later Montreal, is founded",
+    "category": "city",
+    "year": 1642,
+    "month": 5,
+    "day": 17,
+    "place": "Montreal, Canada",
+    "lat": 45.5017,
+    "lng": -73.5673,
+    "iso3": [
+      "CAN",
+      "FRA"
+    ],
+    "importance": 2,
+    "summary": "Paul de Chomedey de Maisonneuve and Jeanne Mance establish Ville-Marie, a Catholic mission on the island of Montreal.",
+    "details": "The settlement began as a missionary colony and grew into a fur-trade hub at the confluence of the Ottawa and St. Lawrence rivers. Montreal later became the largest city in Canada and the commercial capital of Quebec.",
+    "whyItMattered": "It became the economic and cultural metropolis of French Canada and one of North America’s most bilingual cities.",
+    "people": [
+      "Paul de Chomedey de Maisonneuve",
+      "Jeanne Mance"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Montreal"
+  },
+  {
     "id": "english-civil-war-1642",
     "title": "English Civil War begins",
     "category": "war",
@@ -755,6 +919,28 @@
     "source": "https://en.wikipedia.org/wiki/Transition_from_Ming_to_Qing"
   },
   {
+    "id": "dezhnev-bering-strait-1648",
+    "title": "Dezhnyov sails through Bering Strait",
+    "category": "exploration",
+    "year": 1648,
+    "place": "Bering Strait, Russia",
+    "lat": 65.5,
+    "lng": -169.5,
+    "iso3": [
+      "RUS",
+      "USA"
+    ],
+    "importance": 2,
+    "summary": "Russian Cossack Semyon Dezhnyov sails from the Arctic to the Pacific, showing that Asia and North America are separated.",
+    "details": "In 1648 Dezhnyov and Fedot Alekseyev led a small fleet from the Kolyma River around the Chukchi Peninsula. Most vessels were lost, but Dezhnyov reached the Anadyr River, providing the first documented passage through the strait later named for Bering.",
+    "whyItMattered": "It proved that Asia was not joined to North America, a geographic fact European cartographers only accepted much later.",
+    "people": [
+      "Semyon Dezhnev",
+      "Fedot Alekseyev"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Semyon_Dezhnev"
+  },
+  {
     "id": "peace-of-westphalia-1648",
     "title": "Peace of Westphalia ends the Thirty Years' War",
     "category": "war",
@@ -782,28 +968,6 @@
       "Cardinal Mazarin"
     ],
     "source": "https://en.wikipedia.org/wiki/Peace_of_Westphalia"
-  },
-  {
-    "id": "dezhnev-bering-strait-1648",
-    "title": "Dezhnyov sails through Bering Strait",
-    "category": "exploration",
-    "year": 1648,
-    "place": "Bering Strait, Russia",
-    "lat": 65.5,
-    "lng": -169.5,
-    "iso3": [
-      "RUS",
-      "USA"
-    ],
-    "importance": 2,
-    "summary": "Russian Cossack Semyon Dezhnyov sails from the Arctic to the Pacific, showing that Asia and North America are separated.",
-    "details": "In 1648 Dezhnyov and Fedot Alekseyev led a small fleet from the Kolyma River around the Chukchi Peninsula. Most vessels were lost, but Dezhnyov reached the Anadyr River, providing the first documented passage through the strait later named for Bering.",
-    "whyItMattered": "It proved that Asia was not joined to North America, a geographic fact European cartographers only accepted much later.",
-    "people": [
-      "Semyon Dezhnev",
-      "Fedot Alekseyev"
-    ],
-    "source": "https://en.wikipedia.org/wiki/Semyon_Dezhnev"
   },
   {
     "id": "charles-i-executed-1649",
@@ -963,6 +1127,28 @@
     "source": "https://en.wikipedia.org/wiki/Siege_of_Fort_Zeelandia"
   },
   {
+    "id": "french-east-india-company-founded",
+    "title": "French East India Company is founded",
+    "category": "company",
+    "year": 1664,
+    "place": "Paris, France",
+    "lat": 48.8566,
+    "lng": 2.3522,
+    "iso3": [
+      "FRA",
+      "IND"
+    ],
+    "importance": 1,
+    "summary": "Jean-Baptiste Colbert creates a state-backed company to challenge Dutch and English trade in Asia.",
+    "details": "The Compagnie française pour le commerce des Indes orientales was funded by the Crown and investors to trade in spices, cotton and porcelain. It established Pondicherry and Chandernagore in India but lost its Indian bases to Britain in the 18th century and was dissolved in 1794.",
+    "whyItMattered": "It marked France’s bid for Asian trade and left a small foothold in India until the Napoleonic era.",
+    "people": [
+      "Jean-Baptiste Colbert",
+      "Louis XIV"
+    ],
+    "source": "https://en.wikipedia.org/wiki/French_East_India_Company"
+  },
+  {
     "id": "great-plague-london-1665",
     "title": "Great Plague of London",
     "category": "epidemic",
@@ -980,6 +1166,26 @@
     "whyItMattered": "It was England's final great plague and prompted lasting changes in public health and urban regulation.",
     "people": [],
     "source": "https://en.wikipedia.org/wiki/Great_Plague_of_London"
+  },
+  {
+    "id": "newtons-annus-mirabilis-1666",
+    "title": "Newton's annus mirabilis",
+    "category": "science",
+    "year": 1666,
+    "place": "Woolsthorpe, England",
+    "lat": 52.81,
+    "lng": -0.73,
+    "iso3": [
+      "GBR"
+    ],
+    "importance": 3,
+    "summary": "Isaac Newton spends his plague year at Woolsthorpe developing calculus, the theory of light, and ideas on gravity.",
+    "details": "Fleeing Cambridge because of the plague, Newton made revolutionary advances in 1666 on fluxions (calculus), the nature of colors, and the inverse-square idea of gravitation. He later called this period his annus mirabilis, though he published most results in the 1680s and 1690s.",
+    "whyItMattered": "Newton's plague-year breakthroughs supplied the mathematical and physical foundations of classical science.",
+    "people": [
+      "Isaac Newton"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Isaac_Newton"
   },
   {
     "id": "great-fire-london-1666",
@@ -1006,29 +1212,9 @@
     "source": "https://en.wikipedia.org/wiki/Great_Fire_of_London"
   },
   {
-    "id": "newtons-annus-mirabilis-1666",
-    "title": "Newton's annus mirabilis",
-    "category": "science",
-    "year": 1666,
-    "place": "Woolsthorpe, England",
-    "lat": 52.81,
-    "lng": -0.73,
-    "iso3": [
-      "GBR"
-    ],
-    "importance": 3,
-    "summary": "Isaac Newton spends his plague year at Woolsthorpe developing calculus, the theory of light, and ideas on gravity.",
-    "details": "Fleeing Cambridge because of the plague, Newton made revolutionary advances in 1666 on fluxions (calculus), the nature of colors, and the inverse-square idea of gravitation. He later called this period his annus mirabilis, though he published most results in the 1680s and 1690s.",
-    "whyItMattered": "Newton's plague-year breakthroughs supplied the mathematical and physical foundations of classical science.",
-    "people": [
-      "Isaac Newton"
-    ],
-    "source": "https://en.wikipedia.org/wiki/Isaac_Newton"
-  },
-  {
     "id": "hudsons-bay-company-1670",
     "title": "Hudson's Bay Company chartered",
-    "category": "exploration",
+    "category": "company",
     "year": 1670,
     "month": 5,
     "day": 2,
@@ -1073,6 +1259,30 @@
       "Johan de Witt"
     ],
     "source": "https://en.wikipedia.org/wiki/Franco-Dutch_War"
+  },
+  {
+    "id": "royal-african-company-founded",
+    "title": "Royal African Company is chartered",
+    "category": "company",
+    "year": 1672,
+    "place": "London, England",
+    "lat": 51.5074,
+    "lng": -0.1278,
+    "iso3": [
+      "GBR",
+      "GHA",
+      "NGA",
+      "JAM"
+    ],
+    "importance": 2,
+    "summary": "Charles II grants a London syndicate a monopoly on English trade along the West African coast, including the slave trade.",
+    "details": "The company built fortified posts such as Cape Coast Castle and transported tens of thousands of enslaved Africans to English colonies in the Caribbean and North America. Its monopoly was challenged and ended by Parliament in 1698, opening the trade to other English merchants.",
+    "whyItMattered": "It deepened England’s role in the Atlantic slave trade and helped build the wealth of ports such as London, Bristol and Liverpool.",
+    "people": [
+      "Charles II",
+      "James II"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Royal_African_Company"
   },
   {
     "id": "shivaji-crowned-1674",
@@ -1211,28 +1421,24 @@
     "source": "https://en.wikipedia.org/wiki/Philosophi%C3%A6_Naturalis_Principia_Mathematica"
   },
   {
-    "id": "glorious-revolution-1688",
-    "title": "Glorious Revolution",
-    "category": "revolution",
+    "id": "lloyds-coffee-house-opens",
+    "title": "Edward Lloyd opens his coffee house",
+    "category": "company",
     "year": 1688,
-    "month": 11,
     "place": "London, England",
-    "lat": 51.51,
-    "lng": -0.13,
+    "lat": 51.5074,
+    "lng": -0.1278,
     "iso3": [
-      "GBR",
-      "NLD"
+      "GBR"
     ],
-    "importance": 3,
-    "summary": "William of Orange lands in England with Dutch forces, and James II flees, enabling a Protestant constitutional settlement.",
-    "details": "William III landed at Brixham on 5 November 1688 and advanced on London as James II's support collapsed; James fled in December. The Convention Parliament offered the crown to William and Mary on condition of the 1689 Bill of Rights, making the monarchy subject to Parliament.",
-    "whyItMattered": "It established constitutional monarchy in Britain and is a landmark in the global history of parliamentary government.",
+    "importance": 2,
+    "summary": "A coffee house in Tower Street becomes a meeting place for shipowners and merchants, giving rise to the Lloyd’s insurance market.",
+    "details": "Lloyd supplied shipping news to customers, and marine underwriters and brokers began gathering there. The business moved to Lombard Street and evolved into Lloyd’s of London, while Lloyd’s Register began classifying ships in 1760.",
+    "whyItMattered": "It became the birthplace of modern marine insurance and a pillar of global shipping and risk markets.",
     "people": [
-      "William III of England",
-      "Mary II of England",
-      "James II of England"
+      "Edward Lloyd"
     ],
-    "source": "https://en.wikipedia.org/wiki/Glorious_Revolution"
+    "source": "https://en.wikipedia.org/wiki/Lloyd%27s_of_London"
   },
   {
     "id": "siamese-revolution-1688",
@@ -1258,6 +1464,30 @@
     "source": "https://en.wikipedia.org/wiki/Siamese_revolution_of_1688"
   },
   {
+    "id": "glorious-revolution-1688",
+    "title": "Glorious Revolution",
+    "category": "revolution",
+    "year": 1688,
+    "month": 11,
+    "place": "London, England",
+    "lat": 51.51,
+    "lng": -0.13,
+    "iso3": [
+      "GBR",
+      "NLD"
+    ],
+    "importance": 3,
+    "summary": "William of Orange lands in England with Dutch forces, and James II flees, enabling a Protestant constitutional settlement.",
+    "details": "William III landed at Brixham on 5 November 1688 and advanced on London as James II's support collapsed; James fled in December. The Convention Parliament offered the crown to William and Mary on condition of the 1689 Bill of Rights, making the monarchy subject to Parliament.",
+    "whyItMattered": "It established constitutional monarchy in Britain and is a landmark in the global history of parliamentary government.",
+    "people": [
+      "William III of England",
+      "Mary II of England",
+      "James II of England"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Glorious_Revolution"
+  },
+  {
     "id": "port-royal-earthquake-1692",
     "title": "Port Royal earthquake sinks Jamaica's pirate capital",
     "category": "disaster",
@@ -1276,6 +1506,29 @@
     "whyItMattered": "It destroyed the Caribbean's most notorious buccaneer port and prompted British colonial rebuilding at Kingston.",
     "people": [],
     "source": "https://en.wikipedia.org/wiki/1692_Jamaica_earthquake"
+  },
+  {
+    "id": "bank-of-england-founded",
+    "title": "Bank of England is founded",
+    "category": "company",
+    "year": 1694,
+    "month": 7,
+    "day": 27,
+    "place": "London, England",
+    "lat": 51.5074,
+    "lng": -0.1278,
+    "iso3": [
+      "GBR"
+    ],
+    "importance": 3,
+    "summary": "Parliament creates a joint-stock bank to lend the government money for its war with France, with subscribers putting up £1.2 million.",
+    "details": "The Bank of England Act 1694 incorporated a group led by William Paterson and Charles Montagu. The bank issued notes, managed the national debt and helped finance the state’s rise as a global power, becoming a central bank in the 19th century.",
+    "whyItMattered": "It provided the financial machinery for Britain’s rise and became a model for central banks.",
+    "people": [
+      "William Paterson",
+      "Charles Montagu"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Bank_of_England"
   },
   {
     "id": "great-famine-estonia-1695",
@@ -1382,6 +1635,28 @@
       "John Churchill, 1st Duke of Marlborough"
     ],
     "source": "https://en.wikipedia.org/wiki/War_of_the_Spanish_Succession"
+  },
+  {
+    "id": "saint-petersburg-founded",
+    "title": "Peter the Great founds Saint Petersburg",
+    "category": "city",
+    "year": 1703,
+    "month": 5,
+    "day": 27,
+    "place": "Saint Petersburg, Russia",
+    "lat": 59.9343,
+    "lng": 30.3351,
+    "iso3": [
+      "RUS"
+    ],
+    "importance": 3,
+    "summary": "Peter the Great lays the foundation of a new capital at the mouth of the Neva River, on marshland just captured from Sweden, to open Russia to Europe.",
+    "details": "Built with conscripted labour and foreign engineers, Saint Petersburg became the Russian capital in 1712 and remained so for two centuries. Its canals, palaces and grid plan made it a symbol of imperial ambition, and it was renamed Leningrad under the Soviets before reverting in 1991.",
+    "whyItMattered": "It turned Russia toward Europe and became one of the most beautiful planned cities in the world.",
+    "people": [
+      "Peter the Great"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Saint_Petersburg"
   },
   {
     "id": "acts-of-union-1707",
@@ -1500,6 +1775,29 @@
     "source": "https://en.wikipedia.org/wiki/Peace_of_Utrecht"
   },
   {
+    "id": "new-orleans-founded",
+    "title": "New Orleans is founded by the French",
+    "category": "city",
+    "year": 1718,
+    "month": 5,
+    "day": 7,
+    "place": "New Orleans, Louisiana",
+    "lat": 29.9511,
+    "lng": -90.0715,
+    "iso3": [
+      "USA",
+      "FRA"
+    ],
+    "importance": 2,
+    "summary": "Jean-Baptiste Le Moyne de Bienville founds La Nouvelle-Orléans on the Mississippi River, named after the Duke of Orléans.",
+    "details": "The settlement grew around the French Quarter and became a major port for sugar, cotton and enslaved people. Its mix of French, Spanish, African, Caribbean and American influences created jazz, Creole cuisine and a distinctive culture, tested repeatedly by hurricanes and floods.",
+    "whyItMattered": "It became the great port of the Mississippi valley and a birthplace of jazz and American multicultural life.",
+    "people": [
+      "Jean-Baptiste Le Moyne de Bienville"
+    ],
+    "source": "https://en.wikipedia.org/wiki/New_Orleans"
+  },
+  {
     "id": "plague-of-marseille-1720",
     "title": "Great Plague of Marseille",
     "category": "epidemic",
@@ -1615,6 +1913,29 @@
     "source": "https://en.wikipedia.org/wiki/War_of_the_Polish_Succession"
   },
   {
+    "id": "savannah-founded",
+    "title": "James Oglethorpe founds Savannah",
+    "category": "city",
+    "year": 1733,
+    "month": 2,
+    "day": 12,
+    "place": "Savannah, Georgia",
+    "lat": 32.0809,
+    "lng": -81.0912,
+    "iso3": [
+      "USA",
+      "GBR"
+    ],
+    "importance": 1,
+    "summary": "General James Oglethorpe lands with English colonists to found Savannah, the first settlement of the new colony of Georgia.",
+    "details": "Savannah was laid out on a planned grid of wards and public squares surrounded by trust lots, a design still visible in its historic district. It became a major cotton port and the first colonial capital of Georgia.",
+    "whyItMattered": "It established Britain’s last mainland colony and is one of the best-preserved examples of colonial town planning in the United States.",
+    "people": [
+      "James Oglethorpe"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Savannah,_Georgia"
+  },
+  {
     "id": "linnaeus-systema-naturae-1735",
     "title": "Linnaeus publishes Systema Naturae",
     "category": "science",
@@ -1682,6 +2003,26 @@
     "source": "https://en.wikipedia.org/wiki/Nader_Shah%27s_invasion_of_India"
   },
   {
+    "id": "irish-famine-1740",
+    "title": "Irish Famine of 1740 to 1741",
+    "category": "epidemic",
+    "year": 1740,
+    "endYear": 1741,
+    "place": "Ireland",
+    "lat": 53.35,
+    "lng": -7,
+    "iso3": [
+      "IRL",
+      "GBR"
+    ],
+    "importance": 1,
+    "summary": "An unprecedented frost followed by failed harvests kills a fifth of Ireland's population in 1740 to 1741.",
+    "details": "The Great Frost of 1739-40 and subsequent cold, wet seasons destroyed potato and grain crops. Known as Bliain an Áir, the Year of Slaughter, the famine killed an estimated 300,000 to 480,000 people, a higher proportion of the population than the 1840s famine.",
+    "whyItMattered": "It was one of the deadliest recorded famines in Irish history and revealed the fragility of rural subsistence.",
+    "people": [],
+    "source": "https://en.wikipedia.org/wiki/Irish_Famine_(1740%E2%80%931741)"
+  },
+  {
     "id": "war-austrian-succession-1740",
     "title": "War of the Austrian Succession",
     "category": "war",
@@ -1707,26 +2048,6 @@
       "Frederick the Great"
     ],
     "source": "https://en.wikipedia.org/wiki/War_of_the_Austrian_Succession"
-  },
-  {
-    "id": "irish-famine-1740",
-    "title": "Irish Famine of 1740 to 1741",
-    "category": "epidemic",
-    "year": 1740,
-    "endYear": 1741,
-    "place": "Ireland",
-    "lat": 53.35,
-    "lng": -7,
-    "iso3": [
-      "IRL",
-      "GBR"
-    ],
-    "importance": 1,
-    "summary": "An unprecedented frost followed by failed harvests kills a fifth of Ireland's population in 1740 to 1741.",
-    "details": "The Great Frost of 1739-40 and subsequent cold, wet seasons destroyed potato and grain crops. Known as Bliain an Áir, the Year of Slaughter, the famine killed an estimated 300,000 to 480,000 people, a higher proportion of the population than the 1840s famine.",
-    "whyItMattered": "It was one of the deadliest recorded famines in Irish history and revealed the fragility of rural subsistence.",
-    "people": [],
-    "source": "https://en.wikipedia.org/wiki/Irish_Famine_(1740%E2%80%931741)"
   },
   {
     "id": "bering-alaska-1741",

@@ -328,6 +328,28 @@
     "source": "https://en.wikipedia.org/wiki/Battle_of_the_Somme"
   },
   {
+    "id": "boeing-founded",
+    "title": "William Boeing founds Boeing in Seattle",
+    "category": "company",
+    "year": 1916,
+    "month": 7,
+    "day": 15,
+    "place": "Seattle, Washington",
+    "lat": 47.6062,
+    "lng": -122.3321,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 3,
+    "summary": "A timber businessman and a Navy engineer start an aircraft company that will build the first modern airliners and jetliners.",
+    "details": "Boeing began as Pacific Aero Products, building seaplanes in a Seattle boathouse. It created the 247 and the B-17, then the 707, 747 and 737, which made air travel mass-market and helped turn Seattle into an aerospace hub.",
+    "whyItMattered": "It became one of the two great builders of commercial jet aircraft and a pillar of American aerospace.",
+    "people": [
+      "William E. Boeing"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Boeing"
+  },
+  {
     "id": "february-revolution",
     "title": "February Revolution begins in Petrograd",
     "category": "revolution",
@@ -429,6 +451,32 @@
     "source": "https://en.wikipedia.org/wiki/October_Revolution"
   },
   {
+    "id": "spanish-flu-pandemic-begins",
+    "title": "Spanish flu pandemic begins",
+    "category": "epidemic",
+    "year": 1918,
+    "month": 3,
+    "endYear": 1920,
+    "place": "Fort Riley, Kansas",
+    "lat": 39.06,
+    "lng": -96.8,
+    "iso3": [
+      "USA",
+      "ESP",
+      "FRA",
+      "GBR",
+      "IND",
+      "DEU",
+      "BRA"
+    ],
+    "importance": 3,
+    "summary": "A lethal H1N1 influenza pandemic emerges amid World War I and spreads worldwide, killing tens of millions between 1918 and 1920.",
+    "details": "The first major outbreak was recorded at Camp Funston, Fort Riley, Kansas, in March 1918; wartime troop movements carried the virus across continents. Three waves killed an estimated 17 to 50 million people, and perhaps up to 100 million, with unusual mortality among young adults.",
+    "whyItMattered": "The pandemic exposed the fragility of wartime public health and left lasting lessons about disease surveillance, censorship and global preparedness.",
+    "people": [],
+    "source": "https://en.wikipedia.org/wiki/Spanish_flu"
+  },
+  {
     "id": "treaty-of-brest-litovsk",
     "title": "Treaty of Brest-Litovsk ends Russian war",
     "category": "war",
@@ -460,32 +508,6 @@
       "Grigori Sokolnikov"
     ],
     "source": "https://en.wikipedia.org/wiki/Treaty_of_Brest-Litovsk"
-  },
-  {
-    "id": "spanish-flu-pandemic-begins",
-    "title": "Spanish flu pandemic begins",
-    "category": "epidemic",
-    "year": 1918,
-    "month": 3,
-    "endYear": 1920,
-    "place": "Fort Riley, Kansas",
-    "lat": 39.06,
-    "lng": -96.8,
-    "iso3": [
-      "USA",
-      "ESP",
-      "FRA",
-      "GBR",
-      "IND",
-      "DEU",
-      "BRA"
-    ],
-    "importance": 3,
-    "summary": "A lethal H1N1 influenza pandemic emerges amid World War I and spreads worldwide, killing tens of millions between 1918 and 1920.",
-    "details": "The first major outbreak was recorded at Camp Funston, Fort Riley, Kansas, in March 1918; wartime troop movements carried the virus across continents. Three waves killed an estimated 17 to 50 million people, and perhaps up to 100 million, with unusual mortality among young adults.",
-    "whyItMattered": "The pandemic exposed the fragility of wartime public health and left lasting lessons about disease surveillance, censorship and global preparedness.",
-    "people": [],
-    "source": "https://en.wikipedia.org/wiki/Spanish_flu"
   },
   {
     "id": "armistice-ends-world-war-i",
@@ -955,6 +977,51 @@
     "source": "https://en.wikipedia.org/wiki/Great_Kant%C5%8D_Earthquake"
   },
   {
+    "id": "ankara-becomes-capital",
+    "title": "Ankara becomes the capital of the Turkish Republic",
+    "category": "city",
+    "year": 1923,
+    "month": 10,
+    "day": 13,
+    "place": "Ankara, Turkey",
+    "lat": 39.9334,
+    "lng": 32.8597,
+    "iso3": [
+      "TUR"
+    ],
+    "importance": 2,
+    "summary": "The Grand National Assembly declares Ankara the capital of the new Turkish Republic, replacing Istanbul, the old Ottoman imperial seat.",
+    "details": "Mustafa Kemal Atatürk had made Ankara the headquarters of the nationalist movement during the War of Independence. The ancient Anatolian city was rebuilt as a modern capital with embassies, ministries and wide avenues, symbolising the break with the Ottoman past.",
+    "whyItMattered": "It anchored the Turkish Republic in Anatolia and became the political centre of a modernising nation.",
+    "people": [
+      "Mustafa Kemal Atatürk"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Ankara"
+  },
+  {
+    "id": "disney-founded",
+    "title": "Walt and Roy Disney found their cartoon studio",
+    "category": "company",
+    "year": 1923,
+    "month": 10,
+    "day": 16,
+    "place": "Los Angeles, California",
+    "lat": 34.0522,
+    "lng": -118.2437,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 3,
+    "summary": "Brothers Walt and Roy Disney open Disney Brothers Cartoon Studio, the seed of the world’s largest entertainment company.",
+    "details": "The studio struck gold with Mickey Mouse in 1928 and the first feature-length animated film, Snow White and the Seven Dwarfs, in 1937. Disney later expanded into television, Disneyland, Pixar, Marvel, Star Wars and streaming, shaping global popular culture.",
+    "whyItMattered": "It turned animation into a major art form and built a media empire that defines family entertainment worldwide.",
+    "people": [
+      "Walt Disney",
+      "Roy O. Disney"
+    ],
+    "source": "https://en.wikipedia.org/wiki/The_Walt_Disney_Company"
+  },
+  {
     "id": "death-of-vladimir-lenin",
     "title": "Death of Vladimir Lenin",
     "category": "revolution",
@@ -1116,6 +1183,25 @@
     "source": "https://en.wikipedia.org/wiki/Wall_Street_crash_of_1929"
   },
   {
+    "id": "dust-bowl-migration-begins",
+    "title": "Dust Bowl drives mass migration west",
+    "category": "migration",
+    "year": 1930,
+    "endYear": 1940,
+    "place": "Great Plains, USA",
+    "lat": 36,
+    "lng": -100,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 2,
+    "summary": "Drought and catastrophic dust storms devastate the southern Plains, forcing hundreds of thousands of families to migrate west.",
+    "details": "From 1930 to 1940, severe drought and decades of poor soil management turned parts of Kansas, Oklahoma, Texas, Colorado and New Mexico into the Dust Bowl. An estimated 2.5 million people left the Plains, with many 'Okies' moving to California in search of farm work.",
+    "whyItMattered": "The disaster spurred federal soil conservation and relief programs and became a lasting symbol of environmental collapse and climate-driven migration.",
+    "people": [],
+    "source": "https://en.wikipedia.org/wiki/Dust_Bowl"
+  },
+  {
     "id": "salt-march-begins",
     "title": "Gandhi begins the Salt March",
     "category": "revolution",
@@ -1139,25 +1225,6 @@
       "Lord Irwin"
     ],
     "source": "https://en.wikipedia.org/wiki/Salt_March"
-  },
-  {
-    "id": "dust-bowl-migration-begins",
-    "title": "Dust Bowl drives mass migration west",
-    "category": "migration",
-    "year": 1930,
-    "endYear": 1940,
-    "place": "Great Plains, USA",
-    "lat": 36,
-    "lng": -100,
-    "iso3": [
-      "USA"
-    ],
-    "importance": 2,
-    "summary": "Drought and catastrophic dust storms devastate the southern Plains, forcing hundreds of thousands of families to migrate west.",
-    "details": "From 1930 to 1940, severe drought and decades of poor soil management turned parts of Kansas, Oklahoma, Texas, Colorado and New Mexico into the Dust Bowl. An estimated 2.5 million people left the Plains, with many 'Okies' moving to California in search of farm work.",
-    "whyItMattered": "The disaster spurred federal soil conservation and relief programs and became a lasting symbol of environmental collapse and climate-driven migration.",
-    "people": [],
-    "source": "https://en.wikipedia.org/wiki/Dust_Bowl"
   },
   {
     "id": "china-floods-1931",
@@ -1206,6 +1273,31 @@
     "source": "https://en.wikipedia.org/wiki/Japanese_invasion_of_Manchuria"
   },
   {
+    "id": "holodomor-begins",
+    "title": "Holodomor famine devastates Soviet Ukraine",
+    "category": "epidemic",
+    "year": 1932,
+    "endYear": 1933,
+    "place": "Ukraine",
+    "lat": 50.45,
+    "lng": 30.52,
+    "iso3": [
+      "UKR",
+      "RUS",
+      "KAZ"
+    ],
+    "importance": 3,
+    "summary": "Collectivization, grain requisitions and famine policies kill millions in Soviet Ukraine during 1932 to 1933.",
+    "details": "Under Stalin's forced collectivization and unrealistic grain quotas, Soviet authorities seized food from Ukrainian villages while restricting movement and aid. Modern scholarship estimates 3.5 to 5 million deaths in Ukraine; the Holodomor is recognized as a genocide by Ukraine and over 30 states, while Russia rejects that label.",
+    "whyItMattered": "The Holodomor became a defining trauma in Ukrainian identity and a stark example of how state policy can weaponize famine.",
+    "people": [
+      "Joseph Stalin",
+      "Lazar Kaganovich",
+      "Vyacheslav Molotov"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Holodomor"
+  },
+  {
     "id": "chadwick-discovers-neutron",
     "title": "James Chadwick discovers the neutron",
     "category": "science",
@@ -1251,31 +1343,6 @@
       "Daniel Salamanca Urey"
     ],
     "source": "https://en.wikipedia.org/wiki/Chaco_War"
-  },
-  {
-    "id": "holodomor-begins",
-    "title": "Holodomor famine devastates Soviet Ukraine",
-    "category": "epidemic",
-    "year": 1932,
-    "endYear": 1933,
-    "place": "Ukraine",
-    "lat": 50.45,
-    "lng": 30.52,
-    "iso3": [
-      "UKR",
-      "RUS",
-      "KAZ"
-    ],
-    "importance": 3,
-    "summary": "Collectivization, grain requisitions and famine policies kill millions in Soviet Ukraine during 1932 to 1933.",
-    "details": "Under Stalin's forced collectivization and unrealistic grain quotas, Soviet authorities seized food from Ukrainian villages while restricting movement and aid. Modern scholarship estimates 3.5 to 5 million deaths in Ukraine; the Holodomor is recognized as a genocide by Ukraine and over 30 states, while Russia rejects that label.",
-    "whyItMattered": "The Holodomor became a defining trauma in Ukrainian identity and a stark example of how state policy can weaponize famine.",
-    "people": [
-      "Joseph Stalin",
-      "Lazar Kaganovich",
-      "Vyacheslav Molotov"
-    ],
-    "source": "https://en.wikipedia.org/wiki/Holodomor"
   },
   {
     "id": "hitler-appointed-chancellor",
@@ -1535,6 +1602,29 @@
     "source": "https://en.wikipedia.org/wiki/Second_Sino-Japanese_War"
   },
   {
+    "id": "toyota-founded",
+    "title": "Toyota Motor Company is established",
+    "category": "company",
+    "year": 1937,
+    "month": 8,
+    "day": 28,
+    "place": "Toyota City, Japan",
+    "lat": 35.0824,
+    "lng": 137.1565,
+    "iso3": [
+      "JPN"
+    ],
+    "importance": 3,
+    "summary": "Kiichiro Toyoda spins the automotive division out of his father’s loom company, creating Toyota Motor Co. and launching Japan’s car industry.",
+    "details": "Toyota built its first passenger car in 1936 and became an independent company in 1937. Its Toyota Production System, developed by Taiichi Ohno, pioneered lean manufacturing and just-in-time production, which the world’s factories later copied.",
+    "whyItMattered": "It became the world’s largest automaker and exported Japanese manufacturing methods across the globe.",
+    "people": [
+      "Kiichiro Toyoda",
+      "Sakichi Toyoda"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Toyota"
+  },
+  {
     "id": "nanjing-massacre",
     "title": "Nanjing Massacre begins in China",
     "category": "war",
@@ -1559,6 +1649,28 @@
       "John Rabe"
     ],
     "source": "https://en.wikipedia.org/wiki/Nanjing_Massacre"
+  },
+  {
+    "id": "samsung-founded",
+    "title": "Lee Byung-chul founds Samsung in Daegu",
+    "category": "company",
+    "year": 1938,
+    "month": 3,
+    "day": 1,
+    "place": "Daegu, South Korea",
+    "lat": 35.8714,
+    "lng": 128.6014,
+    "iso3": [
+      "KOR"
+    ],
+    "importance": 2,
+    "summary": "A young entrepreneur starts a trading company exporting dried fish, vegetables and noodles from Korea to China and Manchuria.",
+    "details": "Samsung expanded into sugar, textiles, insurance and electronics, founding Samsung Electronics in 1969. It became South Korea’s largest chaebol and a world leader in memory chips, displays and smartphones, helping drive the country’s economic miracle.",
+    "whyItMattered": "It grew from a small trading firm into a technology giant that symbolises South Korea’s rise.",
+    "people": [
+      "Lee Byung-chul"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Samsung"
   },
   {
     "id": "anschluss",
@@ -1666,6 +1778,29 @@
       "Otto Frisch"
     ],
     "source": "https://en.wikipedia.org/wiki/Discovery_of_nuclear_fission"
+  },
+  {
+    "id": "hp-founded",
+    "title": "Hewlett-Packard starts in a Palo Alto garage",
+    "category": "company",
+    "year": 1939,
+    "month": 1,
+    "day": 1,
+    "place": "Palo Alto, California",
+    "lat": 37.4419,
+    "lng": -122.143,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 2,
+    "summary": "Engineers Bill Hewlett and Dave Packard found HP in a rented garage, often cited as the birthplace of Silicon Valley.",
+    "details": "Their first product was an audio oscillator, and early customers included Walt Disney Studios. HP grew into a giant maker of test equipment, calculators, printers and computers, and its informal management style influenced generations of technology firms.",
+    "whyItMattered": "It helped create the engineering culture and venture capital ecosystem that made Silicon Valley the world’s tech capital.",
+    "people": [
+      "Bill Hewlett",
+      "Dave Packard"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Hewlett-Packard"
   },
   {
     "id": "einstein-szilard-letter",
@@ -1833,39 +1968,6 @@
     "source": "https://en.wikipedia.org/wiki/Lascaux"
   },
   {
-    "id": "operation-barbarossa",
-    "title": "Germany invades the Soviet Union",
-    "category": "war",
-    "year": 1941,
-    "month": 6,
-    "day": 22,
-    "place": "Brest, Belarus",
-    "lat": 52.1,
-    "lng": 23.73,
-    "iso3": [
-      "RUS",
-      "BLR",
-      "UKR",
-      "DEU",
-      "ROU",
-      "FIN",
-      "HUN",
-      "ITA",
-      "SVK"
-    ],
-    "importance": 3,
-    "summary": "Nazi Germany and its Axis allies launch Operation Barbarossa, the largest invasion in history, attacking the Soviet Union.",
-    "details": "On 22 June 1941, more than 3.8 million Axis troops invaded the Soviet Union along a 2,900-kilometer front, aiming to destroy the Red Army and seize land up to the Arkhangelsk-Astrakhan line. The offensive initially routed Soviet forces but stalled before Moscow in December, opening the war's deadliest theater.",
-    "whyItMattered": "Barbarossa brought the USSR into the Allied camp and opened the Eastern Front, where Nazi Germany ultimately suffered most of its military losses.",
-    "people": [
-      "Adolf Hitler",
-      "Franz Halder",
-      "Georgy Zhukov",
-      "Joseph Stalin"
-    ],
-    "source": "https://en.wikipedia.org/wiki/Operation_Barbarossa"
-  },
-  {
     "id": "holocaust-begins",
     "title": "The Holocaust: Nazi genocide of the Jews",
     "category": "war",
@@ -1899,6 +2001,39 @@
       "Adolf Eichmann"
     ],
     "source": "https://en.wikipedia.org/wiki/The_Holocaust"
+  },
+  {
+    "id": "operation-barbarossa",
+    "title": "Germany invades the Soviet Union",
+    "category": "war",
+    "year": 1941,
+    "month": 6,
+    "day": 22,
+    "place": "Brest, Belarus",
+    "lat": 52.1,
+    "lng": 23.73,
+    "iso3": [
+      "RUS",
+      "BLR",
+      "UKR",
+      "DEU",
+      "ROU",
+      "FIN",
+      "HUN",
+      "ITA",
+      "SVK"
+    ],
+    "importance": 3,
+    "summary": "Nazi Germany and its Axis allies launch Operation Barbarossa, the largest invasion in history, attacking the Soviet Union.",
+    "details": "On 22 June 1941, more than 3.8 million Axis troops invaded the Soviet Union along a 2,900-kilometer front, aiming to destroy the Red Army and seize land up to the Arkhangelsk-Astrakhan line. The offensive initially routed Soviet forces but stalled before Moscow in December, opening the war's deadliest theater.",
+    "whyItMattered": "Barbarossa brought the USSR into the Allied camp and opened the Eastern Front, where Nazi Germany ultimately suffered most of its military losses.",
+    "people": [
+      "Adolf Hitler",
+      "Franz Halder",
+      "Georgy Zhukov",
+      "Joseph Stalin"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Operation_Barbarossa"
   },
   {
     "id": "siege-of-leningrad-begins",
@@ -2137,6 +2272,51 @@
     "source": "https://en.wikipedia.org/wiki/Battle_of_Stalingrad"
   },
   {
+    "id": "bengal-famine-begins",
+    "title": "Bengal famine kills millions",
+    "category": "epidemic",
+    "year": 1943,
+    "endYear": 1944,
+    "place": "Bengal, India",
+    "lat": 22.57,
+    "lng": 88.36,
+    "iso3": [
+      "IND",
+      "BGD",
+      "GBR"
+    ],
+    "importance": 3,
+    "summary": "Famine and disease sweep British India's Bengal province during World War II, killing an estimated two to three million people.",
+    "details": "The Bengal famine of 1943 followed rice shortages, cyclone and flood damage, the Japanese occupation of Burma and British wartime priorities. Deaths from starvation, malaria and cholera continued into 1944; estimates range from 0.8 to 3.8 million, and Churchill's government was criticized for refusing to divert food.",
+    "whyItMattered": "The famine exposed the human cost of colonial wartime policy and remains central to debates over Churchill's legacy and Britain's role in India.",
+    "people": [
+      "Winston Churchill",
+      "Archibald Wavell",
+      "Leopold Amery"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Bengal_famine_of_1943"
+  },
+  {
+    "id": "ikea-founded",
+    "title": "Ingvar Kamprad founds IKEA",
+    "category": "company",
+    "year": 1943,
+    "place": "Älmhult, Sweden",
+    "lat": 56.5515,
+    "lng": 14.1426,
+    "iso3": [
+      "SWE"
+    ],
+    "importance": 2,
+    "summary": "At 17, Ingvar Kamprad starts a mail-order business selling pens, wallets and picture frames; it grows into the world’s largest furniture retailer.",
+    "details": "IKEA began selling flat-pack furniture in 1956 and opened its first showroom in Älmhult in 1958. Its self-assembly kits, catalogue and store layout made affordable Scandinavian design a global phenomenon.",
+    "whyItMattered": "It revolutionised furniture retailing and brought mass-produced modern design into millions of homes.",
+    "people": [
+      "Ingvar Kamprad"
+    ],
+    "source": "https://en.wikipedia.org/wiki/IKEA"
+  },
+  {
     "id": "warsaw-ghetto-uprising",
     "title": "Warsaw Ghetto Uprising begins",
     "category": "war",
@@ -2186,31 +2366,6 @@
       "Günther von Kluge"
     ],
     "source": "https://en.wikipedia.org/wiki/Battle_of_Kursk"
-  },
-  {
-    "id": "bengal-famine-begins",
-    "title": "Bengal famine kills millions",
-    "category": "epidemic",
-    "year": 1943,
-    "endYear": 1944,
-    "place": "Bengal, India",
-    "lat": 22.57,
-    "lng": 88.36,
-    "iso3": [
-      "IND",
-      "BGD",
-      "GBR"
-    ],
-    "importance": 3,
-    "summary": "Famine and disease sweep British India's Bengal province during World War II, killing an estimated two to three million people.",
-    "details": "The Bengal famine of 1943 followed rice shortages, cyclone and flood damage, the Japanese occupation of Burma and British wartime priorities. Deaths from starvation, malaria and cholera continued into 1944; estimates range from 0.8 to 3.8 million, and Churchill's government was criticized for refusing to divert food.",
-    "whyItMattered": "The famine exposed the human cost of colonial wartime policy and remains central to debates over Churchill's legacy and Britain's role in India.",
-    "people": [
-      "Winston Churchill",
-      "Archibald Wavell",
-      "Leopold Amery"
-    ],
-    "source": "https://en.wikipedia.org/wiki/Bengal_famine_of_1943"
   },
   {
     "id": "tehran-conference",

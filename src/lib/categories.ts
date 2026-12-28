@@ -58,6 +58,20 @@ export const CATEGORIES: CategoryMeta[] = [
     blurb: 'Discoveries, inventions, medicine, computing and new technologies.',
     priority: 7,
   },
+  {
+    id: 'company',
+    label: 'Companies',
+    fullLabel: 'Companies and trade',
+    blurb: 'Chartered companies, banks, industrial firms and the technology giants they became.',
+    priority: 8,
+  },
+  {
+    id: 'city',
+    label: 'Cities',
+    fullLabel: 'Cities and foundations',
+    blurb: 'The founding, planning and reinvention of cities that shaped the modern world.',
+    priority: 9,
+  },
 ];
 
 export const CATEGORY_BY_ID = Object.fromEntries(CATEGORIES.map((c) => [c.id, c])) as Record<

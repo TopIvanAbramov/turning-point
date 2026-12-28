@@ -1,367 +1,9 @@
 {
-  "partition-mass-migration": {
-    "deaths": "Several hundred thousand to 2 million",
-    "affected": "Millions left destitute",
-    "displaced": "Up to 15 million displaced",
-    "result": "Partition uprooted millions and left a refugee crisis that still marks India and Pakistan.",
-    "note": "Death estimates range from several hundred thousand to 2 million.",
-    "flows": [
-      { "from": [31.55, 74.34], "to": [31.63, 74.87], "label": "Lahore to Amritsar" },
-      { "from": [31.63, 74.87], "to": [31.55, 74.34], "label": "Amritsar to Lahore" },
-      { "from": [23.81, 90.41], "to": [22.57, 88.36], "label": "Dhaka to Kolkata" },
-      { "from": [28.61, 77.21], "to": [24.86, 67.01], "label": "Delhi to Karachi" }
-    ]
+  "abuja-becomes-capital": {
+    "result": "A planned capital in the middle of Nigeria that grew rapidly into a major African political and business centre."
   },
-  "partition-of-india": {
-    "deaths": "Several hundred thousand to 2 million",
-    "affected": "Millions uprooted",
-    "displaced": "Up to 15 million displaced",
-    "result": "British India split into independent India and Pakistan, ending British rule but leaving Kashmir disputed.",
-    "note": "Communal violence accompanied the 1947 partition."
-  },
-  "nakba-palestinian-exodus": {
-    "deaths": null,
-    "affected": null,
-    "displaced": "About 700,000 refugees",
-    "result": "About 700,000 Palestinians became refugees and UNRWA was created; the displacement remains unresolved.",
-    "note": "Some 400 villages were depopulated during the 1948 war.",
-    "flows": [
-      { "from": [32.05, 34.75], "to": [31.50, 34.47], "label": "Jaffa to Gaza" },
-      { "from": [32.79, 34.99], "to": [33.89, 35.50], "label": "Haifa to Beirut" },
-      { "from": [31.77, 35.21], "to": [31.95, 35.93], "label": "Jerusalem to Amman" }
-    ]
-  },
-  "berlin-blockade": {
-    "deaths": "About 100 airlift personnel",
-    "affected": "Over 2 million West Berliners cut off",
-    "displaced": null,
-    "result": "The Soviet blockade failed; the Western airlift kept Berlin supplied and the city became a Cold War symbol.",
-    "note": null
-  },
-  "nato-founded": {
-    "deaths": "None directly",
-    "affected": null,
-    "displaced": null,
-    "result": "Twelve Western states formed a collective-defense alliance against the Soviet Union.",
-    "note": "Peacetime alliance; Article 5 pledged a common response to attack."
-  },
-  "prc-founded": {
-    "deaths": "None directly",
-    "affected": null,
-    "displaced": null,
-    "result": "Mao Zedong proclaimed the People's Republic of China as the Nationalists retreated to Taiwan.",
-    "note": "Followed the Chinese Civil War, whose death toll ran into millions."
-  },
-  "indonesia-independence-recognized": {
-    "deaths": "Tens of thousands",
-    "affected": null,
-    "displaced": null,
-    "result": "The Dutch transferred sovereignty to Indonesia; Sukarno became president of a federal state soon made unitary.",
-    "note": "Deaths occurred during the 1945-49 independence war."
-  },
-  "korean-war-begins": {
-    "deaths": "2.5 to 4 million",
-    "affected": "Millions wounded or separated",
-    "displaced": "Millions displaced",
-    "result": "An armistice left Korea divided near the 38th parallel; no peace treaty was ever signed.",
-    "note": "Estimates vary; includes civilian deaths and famine."
-  },
-  "refugee-convention-adopted": {
-    "deaths": "None directly",
-    "affected": null,
-    "displaced": null,
-    "result": "The convention established the legal definition of a refugee and the principle of non-refoulement.",
-    "note": "Set international refugee law; no direct casualties."
-  },
-  "mau-mau-rebellion": {
-    "deaths": "Over 10,000",
-    "affected": "Over 100,000 detained",
-    "displaced": null,
-    "result": "The uprising was crushed, but Kenya won independence in 1963 under Jomo Kenyatta.",
-    "note": "Kenyan deaths estimated at 12,000 to 20,000; most were Mau Mau fighters."
-  },
-  "great-smog-london": {
-    "deaths": "4,000 to 12,000",
-    "affected": "About 100,000 made ill",
-    "displaced": null,
-    "result": "The disaster led to the Clean Air Act of 1956.",
-    "note": "Official toll 4,000; later research suggests 10,000 to 12,000."
-  },
-  "guatemalan-coup": {
-    "deaths": "Not reliably recorded",
-    "affected": null,
-    "displaced": null,
-    "result": "Arbenz was ousted and military rule installed, deepening anti-US sentiment ahead of a long civil war.",
-    "note": "Coup violence was poorly documented; military rule led to civil war from 1960."
-  },
-  "warsaw-pact-founded": {
-    "deaths": "None directly",
-    "affected": null,
-    "displaced": null,
-    "result": "The Soviet bloc formed a mutual-defense treaty cementing Europe's Cold War divide.",
-    "note": "Peacetime alliance; dissolved in 1991."
-  },
-  "hungarian-revolution": {
-    "deaths": "About 2,500",
-    "affected": null,
-    "displaced": "Some 200,000 fled",
-    "result": "Soviet tanks crushed the uprising and installed a loyal government.",
-    "note": null
-  },
-  "suez-crisis": {
-    "deaths": "2,000 to 3,000",
-    "affected": null,
-    "displaced": null,
-    "result": "Anglo-French forces withdrew under US and Soviet pressure; Nasser grew stronger and Eden resigned.",
-    "note": "Mostly Egyptian military and civilian deaths."
-  },
-  "asian-flu-pandemic": {
-    "deaths": "1 to 4 million",
-    "affected": null,
-    "displaced": null,
-    "result": "A vaccine was produced within months; the H2N2 strain circulated until 1968.",
-    "note": "Estimates vary widely; about 70,000 died in the United States."
-  },
-  "ghana-independence": {
-    "deaths": "None directly",
-    "affected": null,
-    "displaced": null,
-    "result": "Ghana became independent under Kwame Nkrumah, inspiring African decolonization.",
-    "note": "Won through nationalist agitation and negotiations, not armed conflict."
-  },
-  "great-leap-famine": {
-    "deaths": "15 to 45 million",
-    "affected": "Tens of millions malnourished",
-    "displaced": null,
-    "result": "The famine devastated rural China; the party never officially acknowledged the toll.",
-    "note": "Estimates vary widely and remain politically sensitive in China."
-  },
-  "cuban-revolution": {
-    "deaths": "Thousands killed",
-    "affected": null,
-    "displaced": null,
-    "result": "Castro seized power as Batista fled; Cuba soon allied with the Soviet Union.",
-    "note": "Includes guerrilla and reprisal killings during the 1950s insurgency."
-  },
-  "sharpeville-massacre": {
-    "deaths": "69 to 91",
-    "affected": "About 180 wounded",
-    "displaced": null,
-    "result": "The government banned the ANC and PAC and declared a state of emergency.",
-    "note": "Official toll 69; later research suggests 91 or more."
-  },
-  "valdivia-earthquake": {
-    "deaths": "1,000 to 6,000",
-    "affected": "About 2 million left homeless",
-    "displaced": null,
-    "result": "Tsunamis crossed the Pacific; Chile rebuilt and strengthened seismic monitoring.",
-    "note": "Includes tsunami deaths in Hawaii and Japan."
-  },
-  "congo-crisis": {
-    "deaths": "About 100,000",
-    "affected": null,
-    "displaced": null,
-    "result": "Mobutu seized power in 1965 after a Cold War proxy struggle in which Lumumba was killed.",
-    "note": "Estimates vary; includes political killings and famine."
-  },
-  "algerian-independence": {
-    "deaths": "Up to 1 million",
-    "affected": null,
-    "displaced": "Millions displaced",
-    "result": "Algeria proclaimed independence after the Evian Accords; about one million European settlers fled.",
-    "note": "Estimates vary; Algerian deaths commonly put at 300,000 to 1 million."
-  },
-  "cuban-missile-crisis": {
-    "deaths": "None directly",
-    "affected": null,
-    "displaced": null,
-    "result": "Khrushchev withdrew Soviet missiles in exchange for a US no-invasion pledge and removal of missiles from Turkey.",
-    "note": "Thirteen-day standoff; a U-2 shootdown killed one US pilot."
-  },
-  "march-on-washington": {
-    "deaths": null,
-    "affected": null,
-    "displaced": null,
-    "result": "The march built pressure for the Civil Rights Act of 1964 and the Voting Rights Act of 1965.",
-    "note": "Peaceful rally of about 250,000 people; no direct casualties."
-  },
-  "civil-rights-act-1964": {
-    "deaths": null,
-    "affected": null,
-    "displaced": null,
-    "result": "The Act outlawed segregation and discrimination, and the Voting Rights Act followed in 1965.",
-    "note": "Landmark civil rights law; no direct casualties."
-  },
-  "vietnam-war-escalation": {
-    "deaths": "2 to 3 million",
-    "affected": "Millions wounded",
-    "displaced": "Millions displaced",
-    "result": "US forces withdrew in 1973 and Saigon fell in 1975, reunifying Vietnam under communist rule.",
-    "note": "Includes civilians on both sides and deaths in Laos and Cambodia."
-  },
-  "indonesian-mass-killings": {
-    "deaths": "500,000 to over 1 million",
-    "affected": "Hundreds of thousands detained",
-    "displaced": null,
-    "result": "Suharto took power and the PKI was destroyed as Sukarno was sidelined.",
-    "note": "Estimates of the dead range widely."
-  },
-  "cultural-revolution": {
-    "deaths": "500,000 to 2 million",
-    "affected": "Millions persecuted",
-    "displaced": "Tens of millions relocated",
-    "result": "Mao's campaign ended with his death in 1976 and the arrest of the Gang of Four.",
-    "note": "Estimates vary; includes deaths from persecution and factional violence."
-  },
-  "cambodian-civil-war": {
-    "deaths": "About 2 million",
-    "affected": null,
-    "displaced": "Millions displaced",
-    "result": "The Khmer Rouge captured Phnom Penh in 1975; Vietnam invaded in 1978 and ousted the regime.",
-    "note": "Includes war and Khmer Rouge deaths; overlaps with the genocide entry."
-  },
-  "six-day-war": {
-    "deaths": "15,000 to 25,000",
-    "affected": null,
-    "displaced": "Hundreds of thousands displaced",
-    "result": "Israel captured Sinai, Gaza, the West Bank and Golan; UN Resolution 242 called for land for peace.",
-    "note": "Mostly Arab soldiers; Israeli deaths were about 1,000."
-  },
-  "biafran-war": {
-    "deaths": "500,000 to 2 million",
-    "affected": "Millions starving",
-    "displaced": "Millions displaced",
-    "result": "Biafra surrendered on 15 January 1970; Ojukwu fled and Nigeria remained united.",
-    "note": "Most deaths were civilians from famine and disease."
-  },
-  "prague-spring": {
-    "deaths": "Dozens killed",
-    "affected": null,
-    "displaced": null,
-    "result": "Warsaw Pact armies invaded and ended the reforms; Dubcek was removed and the Brezhnev Doctrine proclaimed.",
-    "note": "Invasion casualties were relatively small; reforms were reversed."
-  },
-  "may-68-protests": {
-    "deaths": "A few killed",
-    "affected": null,
-    "displaced": null,
-    "result": "Protests and a general strike shook the government, but de Gaulle won a June landslide.",
-    "note": "Unrest was largely peaceful; de Gaulle dissolved parliament and won new elections."
-  },
-  "hong-kong-flu-pandemic": {
-    "deaths": "1 to 4 million",
-    "affected": null,
-    "displaced": null,
-    "result": "The H3N2 strain spread worldwide and still circulates in seasonal flu.",
-    "note": "Estimates vary; H3N2 remains a seasonal flu strain."
-  },
-  "ancash-earthquake": {
-    "deaths": "66,800 to 70,000",
-    "affected": "Hundreds of thousands injured or left homeless",
-    "displaced": null,
-    "result": "Yungay was buried; Peru's worst natural disaster prompted stronger disaster-response institutions.",
-    "note": "Official toll about 66,800 to 70,000."
-  },
-  "bangladesh-liberation-war": {
-    "deaths": "300,000 to 3 million",
-    "affected": null,
-    "displaced": "About 10 million refugees",
-    "result": "Pakistan surrendered in December 1971 and Bangladesh became independent with Indian intervention.",
-    "note": "Estimates vary widely; includes killings and famine deaths."
-  },
-  "ugandan-asians-expelled": {
-    "deaths": null,
-    "affected": "About 80,000 stripped of property",
-    "displaced": "About 80,000 expelled",
-    "result": "About 80,000 Asians left; Britain admitted about 27,000 and Uganda's economy suffered.",
-    "note": "Expulsion and expropriation, not mass killing.",
-    "flows": [
-      { "from": [0.35, 32.58], "to": [51.51, -0.13], "label": "Kampala to London" },
-      { "from": [0.35, 32.58], "to": [19.08, 72.88], "label": "Kampala to Mumbai" },
-      { "from": [0.35, 32.58], "to": [43.65, -79.38], "label": "Kampala to Toronto" }
-    ]
-  },
-  "yom-kippur-war": {
-    "deaths": "About 20,000",
-    "affected": null,
-    "displaced": null,
-    "result": "Ceasefires led to the 1979 Egypt-Israel peace treaty; the war exposed Israeli intelligence failures.",
-    "note": "Total military deaths were roughly 15,000 to 20,000."
-  },
-  "lebanese-civil-war": {
-    "deaths": "100,000 to 150,000",
-    "affected": null,
-    "displaced": "Millions displaced",
-    "result": "The Taif Agreement ended fighting in 1990; Syria kept influence and Israel left the south in 2000.",
-    "note": "Estimates vary; includes civilians and militia fighters."
-  },
-  "khmer-rouge-genocide": {
-    "deaths": "1.5 to 2 million",
-    "affected": "Millions persecuted",
-    "displaced": "Millions forced into countryside",
-    "result": "Vietnam invaded in December 1978 and ousted the Khmer Rouge after about two million deaths.",
-    "note": "Often described as roughly a quarter of Cambodia's population."
-  },
-  "angolan-civil-war": {
-    "deaths": "Hundreds of thousands",
-    "affected": null,
-    "displaced": "Millions displaced",
-    "result": "The MPLA government prevailed after 27 years; Savimbi's death in 2002 ended the war.",
-    "note": "Estimates vary; war lasted intermittently from 1975 to 2002."
-  },
-  "soweto-uprising": {
-    "deaths": "More than 700 nationwide",
-    "affected": "Thousands detained",
-    "displaced": null,
-    "result": "The uprising radicalized a generation and strengthened international sanctions against apartheid.",
-    "note": "At least 176 died in Soweto alone."
-  },
-  "tangshan-earthquake": {
-    "deaths": "About 242,000",
-    "affected": "Over 160,000 injured",
-    "displaced": "Millions left homeless",
-    "result": "The city was rebuilt, but the government initially downplayed the disaster and rejected foreign aid.",
-    "note": "Official toll about 242,000; some estimates put it far higher."
-  },
-  "ebola-outbreak-1976": {
-    "deaths": "431",
-    "affected": "602 infected",
-    "displaced": null,
-    "result": "Ebola was identified for the first time; the outbreak ended without a vaccine or treatment.",
-    "note": "280 died in Zaire and 151 in Sudan."
-  },
-  "mozambican-civil-war": {
-    "deaths": "About 1 million",
-    "affected": null,
-    "displaced": "About 4 million displaced",
-    "result": "The 1992 Rome peace accord ended 15 years of war; RENAMO became a political party.",
-    "note": null
-  },
-  "ogaden-war": {
-    "deaths": "Tens of thousands",
-    "affected": null,
-    "displaced": "Hundreds of thousands displaced",
-    "result": "Somalia withdrew by March 1978; Ethiopia kept the Ogaden with Soviet and Cuban support.",
-    "note": null
-  },
-  "vietnamese-boat-people": {
-    "deaths": "200,000 to 400,000 at sea",
-    "affected": null,
-    "displaced": "About 3 million refugees",
-    "result": "Nearly 800,000 fled by mid-1979; a UN plan resettled or returned about three million by 1995.",
-    "note": "Deaths at sea are estimates; many resettled in the US, Australia and elsewhere.",
-    "flows": [
-      { "from": [10.82, 106.63], "to": [22.32, 114.17], "label": "Ho Chi Minh City to Hong Kong" },
-      { "from": [10.82, 106.63], "to": [1.35, 103.82], "label": "Ho Chi Minh City to Singapore" },
-      { "from": [10.82, 106.63], "to": [3.14, 101.69], "label": "Ho Chi Minh City to Kuala Lumpur" }
-    ]
-  },
-  "china-reform-opening": {
-    "deaths": null,
-    "affected": null,
-    "displaced": null,
-    "result": "Market reforms opened China and lifted hundreds of millions from poverty, while fuelling corruption and the 1989 protests.",
-    "note": null
+  "adidas-founded": {
+    "result": "A Bavarian shoe workshop that became a global sportswear giant, and the sibling rival of Puma."
   },
   "afghan-refugees": {
     "deaths": null,
@@ -370,83 +12,40 @@
     "result": "By 1990 more than six million Afghans lived abroad, most in camps in Pakistan and Iran.",
     "note": "World's largest refugee population for decades.",
     "flows": [
-      { "from": [34.53, 69.17], "to": [33.68, 73.05], "label": "Kabul to Islamabad" },
-      { "from": [34.53, 69.17], "to": [34.01, 71.58], "label": "Kabul to Peshawar" },
-      { "from": [34.53, 69.17], "to": [35.69, 51.39], "label": "Kabul to Tehran" }
+      {
+        "from": [
+          34.53,
+          69.17
+        ],
+        "to": [
+          33.68,
+          73.05
+        ],
+        "label": "Kabul to Islamabad"
+      },
+      {
+        "from": [
+          34.53,
+          69.17
+        ],
+        "to": [
+          34.01,
+          71.58
+        ],
+        "label": "Kabul to Peshawar"
+      },
+      {
+        "from": [
+          34.53,
+          69.17
+        ],
+        "to": [
+          35.69,
+          51.39
+        ],
+        "label": "Kabul to Tehran"
+      }
     ]
-  },
-  "iranian-revolution": {
-    "deaths": "Hundreds to thousands",
-    "affected": null,
-    "displaced": null,
-    "result": "The Shah fled and Khomeini's followers founded an Islamic republic, reversing Iran's Western alignment.",
-    "note": "Casualty estimates vary; opposition and security forces both suffered deaths."
-  },
-  "three-mile-island": {
-    "deaths": "None directly",
-    "affected": "About 140,000 evacuated",
-    "displaced": null,
-    "result": "Tighter regulation froze US reactor construction for decades.",
-    "note": "No acute radiation injuries recorded."
-  },
-  "nicaraguan-revolution": {
-    "deaths": "Tens of thousands",
-    "affected": null,
-    "displaced": null,
-    "result": "Somoza fled and the Sandinistas took power; Daniel Ortega became president in 1985.",
-    "note": "Insurrection death estimates vary widely."
-  },
-  "soviet-afghan-war": {
-    "deaths": "1 million to 2 million",
-    "affected": null,
-    "displaced": "Over 5 million refugees",
-    "result": "Soviet troops withdrew in February 1989; the mujahideen took Kabul in 1992.",
-    "note": "Includes Afghan civilians and fighters; about 15,000 Soviet troops died."
-  },
-  "mariel-boatlift": {
-    "deaths": null,
-    "affected": null,
-    "displaced": "About 125,000 refugees",
-    "result": "The influx changed Miami's politics and demographics and became an issue in the 1980 election.",
-    "note": null,
-    "flows": [
-      { "from": [23.03, -82.75], "to": [25.76, -80.19], "label": "Mariel to Miami" }
-    ]
-  },
-  "smallpox-eradicated": {
-    "deaths": "None directly",
-    "affected": null,
-    "displaced": null,
-    "result": "Smallpox became the first human disease eradicated, though virus stocks remain in labs.",
-    "note": "Declared eradicated; smallpox had killed hundreds of millions over history."
-  },
-  "mount-st-helens-eruption": {
-    "deaths": "57",
-    "affected": null,
-    "displaced": null,
-    "result": "The blast flattened 230 square miles of forest and sent ash across 11 states.",
-    "note": null
-  },
-  "solidarity-founded": {
-    "deaths": "None directly",
-    "affected": null,
-    "displaced": null,
-    "result": "Independent union Solidarity was legalized, crushed under martial law in 1981, and returned to power in 1989.",
-    "note": "Peaceful trade-union movement; no direct casualties at founding."
-  },
-  "iran-iraq-war": {
-    "deaths": "500,000 to 1 million",
-    "affected": "Hundreds of thousands wounded",
-    "displaced": "Millions displaced",
-    "result": "A UN-brokered ceasefire took effect in August 1988, restoring prewar borders at heavy cost to both sides.",
-    "note": "Estimates vary; includes military and civilian deaths."
-  },
-  "contras-war": {
-    "deaths": "Tens of thousands",
-    "affected": null,
-    "displaced": "Hundreds of thousands displaced",
-    "result": "The 1990 peace settlement disarmed the Contras after the Sandinistas lost an election.",
-    "note": "Estimates vary; many deaths were from reprisal killings."
   },
   "aids-first-reported": {
     "deaths": "Tens of millions worldwide",
@@ -455,29 +54,50 @@
     "result": "HIV was identified in 1983 and the pandemic became a global health crisis.",
     "note": "Cumulative global toll since 1981; the first US cases were reported in 1981."
   },
-  "falklands-war": {
-    "deaths": "904",
+  "algerian-independence": {
+    "deaths": "Up to 1 million",
+    "affected": null,
+    "displaced": "Millions displaced",
+    "result": "Algeria proclaimed independence after the Evian Accords; about one million European settlers fled.",
+    "note": "Estimates vary; Algerian deaths commonly put at 300,000 to 1 million."
+  },
+  "ancash-earthquake": {
+    "deaths": "66,800 to 70,000",
+    "affected": "Hundreds of thousands injured or left homeless",
+    "displaced": null,
+    "result": "Yungay was buried; Peru's worst natural disaster prompted stronger disaster-response institutions.",
+    "note": "Official toll about 66,800 to 70,000."
+  },
+  "angolan-civil-war": {
+    "deaths": "Hundreds of thousands",
+    "affected": null,
+    "displaced": "Millions displaced",
+    "result": "The MPLA government prevailed after 27 years; Savimbi's death in 2002 ended the war.",
+    "note": "Estimates vary; war lasted intermittently from 1975 to 2002."
+  },
+  "apple-founded": {
+    "result": "From a garage-built computer board to the world’s most valuable company and maker of the iPhone, Mac and iPad."
+  },
+  "asian-flu-pandemic": {
+    "deaths": "1 to 4 million",
     "affected": null,
     "displaced": null,
-    "result": "British forces retook the islands on 14 June; Argentina's junta fell and Thatcher's standing rose.",
-    "note": "649 Argentines and 255 Britons killed."
+    "result": "A vaccine was produced within months; the H2N2 strain circulated until 1968.",
+    "note": "Estimates vary widely; about 70,000 died in the United States."
   },
-  "ethiopian-famine": {
-    "deaths": "Up to 1.2 million",
-    "affected": "Millions affected by famine",
-    "displaced": "Millions displaced",
-    "result": "Band Aid and Live Aid raised hundreds of millions for relief; displacement and food insecurity persisted.",
-    "note": "Estimates vary; famine was worsened by war and forced resettlement."
-  },
-  "ethiopian-famine-refugees": {
-    "deaths": null,
+  "bangladesh-liberation-war": {
+    "deaths": "300,000 to 3 million",
     "affected": null,
-    "displaced": "300,000 to 400,000 refugees",
-    "result": "Refugees crowded camps in eastern Sudan; many later returned home.",
-    "note": "Millions more were displaced inside Ethiopia.",
-    "flows": [
-      { "from": [13.50, 39.47], "to": [15.39, 36.40], "label": "Tigray to eastern Sudan" }
-    ]
+    "displaced": "About 10 million refugees",
+    "result": "Pakistan surrendered in December 1971 and Bangladesh became independent with Indian intervention.",
+    "note": "Estimates vary widely; includes killings and famine deaths."
+  },
+  "berlin-blockade": {
+    "deaths": "About 100 airlift personnel",
+    "affected": "Over 2 million West Berliners cut off",
+    "displaced": null,
+    "result": "The Soviet blockade failed; the Western airlift kept Berlin supplied and the city became a Cold War symbol.",
+    "note": null
   },
   "bhopal-disaster": {
     "deaths": "2,000 to over 15,000",
@@ -486,19 +106,22 @@
     "result": "The disaster led to tougher Indian industrial safety rules and years of litigation against Union Carbide.",
     "note": "Official toll over 2,000; later estimates exceed 15,000."
   },
-  "gorbachev-general-secretary": {
-    "deaths": null,
-    "affected": null,
-    "displaced": null,
-    "result": "Glasnost and perestroika eased repression and led to the Soviet Union's collapse in 1991.",
-    "note": "Reformist leader; no direct casualty toll."
+  "biafran-war": {
+    "deaths": "500,000 to 2 million",
+    "affected": "Millions starving",
+    "displaced": "Millions displaced",
+    "result": "Biafra surrendered on 15 January 1970; Ojukwu fled and Nigeria remained united.",
+    "note": "Most deaths were civilians from famine and disease."
   },
-  "nevado-del-ruiz-eruption": {
-    "deaths": "Over 23,000",
+  "brasilia-inaugurated": {
+    "result": "A city built in four years became Brazil’s capital and a UNESCO World Heritage Site of modernist architecture."
+  },
+  "cambodian-civil-war": {
+    "deaths": "About 2 million",
     "affected": null,
-    "displaced": null,
-    "result": "Armero was buried; Colombia strengthened volcano monitoring afterward.",
-    "note": "Colombia's worst natural disaster."
+    "displaced": "Millions displaced",
+    "result": "The Khmer Rouge captured Phnom Penh in 1975; Vietnam invaded in 1978 and ousted the regime.",
+    "note": "Includes war and Khmer Rouge deaths; overlaps with the genocide entry."
   },
   "challenger-disaster": {
     "deaths": "7",
@@ -514,36 +137,102 @@
     "result": "Fallout spread across Europe; Soviet secrecy deepened distrust of the regime.",
     "note": "Long-term deaths remain disputed; hundreds of thousands were exposed."
   },
-  "inf-treaty-signed": {
-    "deaths": "None directly",
+  "china-reform-opening": {
+    "deaths": null,
     "affected": null,
     "displaced": null,
-    "result": "The treaty eliminated an entire class of nuclear missiles and introduced on-site verification.",
-    "note": "Arms-control treaty; the US withdrew in 2019."
-  },
-  "halabja-massacre": {
-    "deaths": "3,200 to 5,000",
-    "affected": "Thousands injured",
-    "displaced": null,
-    "result": "The attack became a symbol of the Anfal campaign and was cited in calls to prosecute Saddam Hussein.",
+    "result": "Market reforms opened China and lifted hundreds of millions from poverty, while fuelling corruption and the 1989 protests.",
     "note": null
   },
-  "tiananmen-crackdown": {
-    "deaths": "Hundreds to thousands",
-    "affected": "Thousands arrested",
+  "civil-rights-act-1964": {
+    "deaths": null,
+    "affected": null,
     "displaced": null,
-    "result": "The crackdown brought international sanctions and a lasting taboo at home.",
-    "note": "Death toll estimates vary widely; no official figure released."
+    "result": "The Act outlawed segregation and discrimination, and the Voting Rights Act followed in 1965.",
+    "note": "Landmark civil rights law; no direct casualties."
   },
-  "pan-european-picnic": {
+  "congo-crisis": {
+    "deaths": "About 100,000",
+    "affected": null,
+    "displaced": null,
+    "result": "Mobutu seized power in 1965 after a Cold War proxy struggle in which Lumumba was killed.",
+    "note": "Estimates vary; includes political killings and famine."
+  },
+  "contras-war": {
+    "deaths": "Tens of thousands",
+    "affected": null,
+    "displaced": "Hundreds of thousands displaced",
+    "result": "The 1990 peace settlement disarmed the Contras after the Sandinistas lost an election.",
+    "note": "Estimates vary; many deaths were from reprisal killings."
+  },
+  "cuban-missile-crisis": {
     "deaths": "None directly",
     "affected": null,
-    "displaced": "About 70,000 East Germans escaped",
-    "result": "The border opening at Sopron foreshadowed the fall of the Iron Curtain.",
-    "note": "Peaceful border event; no casualties.",
+    "displaced": null,
+    "result": "Khrushchev withdrew Soviet missiles in exchange for a US no-invasion pledge and removal of missiles from Turkey.",
+    "note": "Thirteen-day standoff; a U-2 shootdown killed one US pilot."
+  },
+  "cuban-revolution": {
+    "deaths": "Thousands killed",
+    "affected": null,
+    "displaced": null,
+    "result": "Castro seized power as Batista fled; Cuba soon allied with the Soviet Union.",
+    "note": "Includes guerrilla and reprisal killings during the 1950s insurgency."
+  },
+  "cultural-revolution": {
+    "deaths": "500,000 to 2 million",
+    "affected": "Millions persecuted",
+    "displaced": "Tens of millions relocated",
+    "result": "Mao's campaign ended with his death in 1976 and the arrest of the Gang of Four.",
+    "note": "Estimates vary; includes deaths from persecution and factional violence."
+  },
+  "dissolution-soviet-union": {
+    "deaths": "None directly",
+    "affected": null,
+    "displaced": null,
+    "result": "Fifteen independent states emerged and the Cold War ended.",
+    "note": "Dissolution was largely peaceful; conflicts erupted in some former republics."
+  },
+  "ebola-outbreak-1976": {
+    "deaths": "431",
+    "affected": "602 infected",
+    "displaced": null,
+    "result": "Ebola was identified for the first time; the outbreak ended without a vaccine or treatment.",
+    "note": "280 died in Zaire and 151 in Sudan."
+  },
+  "ethiopian-famine": {
+    "deaths": "Up to 1.2 million",
+    "affected": "Millions affected by famine",
+    "displaced": "Millions displaced",
+    "result": "Band Aid and Live Aid raised hundreds of millions for relief; displacement and food insecurity persisted.",
+    "note": "Estimates vary; famine was worsened by war and forced resettlement."
+  },
+  "ethiopian-famine-refugees": {
+    "deaths": null,
+    "affected": null,
+    "displaced": "300,000 to 400,000 refugees",
+    "result": "Refugees crowded camps in eastern Sudan; many later returned home.",
+    "note": "Millions more were displaced inside Ethiopia.",
     "flows": [
-      { "from": [47.68, 16.59], "to": [48.21, 16.37], "label": "Sopron to Vienna" }
+      {
+        "from": [
+          13.5,
+          39.47
+        ],
+        "to": [
+          15.39,
+          36.4
+        ],
+        "label": "Tigray to eastern Sudan"
+      }
     ]
+  },
+  "falklands-war": {
+    "deaths": "904",
+    "affected": null,
+    "displaced": null,
+    "result": "British forces retook the islands on 14 June; Argentina's junta fell and Thatcher's standing rose.",
+    "note": "649 Argentines and 255 Britons killed."
   },
   "fall-of-berlin-wall": {
     "deaths": "None directly",
@@ -552,12 +241,47 @@
     "result": "The Wall opened after a bungled press conference; German reunification followed in October 1990.",
     "note": "Peaceful crossing; no deaths on the night the Wall fell."
   },
-  "mandela-released": {
+  "german-reunification": {
     "deaths": null,
     "affected": null,
     "displaced": null,
-    "result": "Mandela's release set South Africa on a path to multiracial democracy; he became president in 1994.",
-    "note": "Peaceful transition; no direct casualty toll."
+    "result": "East and West Germany merged into one sovereign state on 3 October 1990.",
+    "note": null
+  },
+  "ghana-independence": {
+    "deaths": "None directly",
+    "affected": null,
+    "displaced": null,
+    "result": "Ghana became independent under Kwame Nkrumah, inspiring African decolonization.",
+    "note": "Won through nationalist agitation and negotiations, not armed conflict."
+  },
+  "gorbachev-general-secretary": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Glasnost and perestroika eased repression and led to the Soviet Union's collapse in 1991.",
+    "note": "Reformist leader; no direct casualty toll."
+  },
+  "great-leap-famine": {
+    "deaths": "15 to 45 million",
+    "affected": "Tens of millions malnourished",
+    "displaced": null,
+    "result": "The famine devastated rural China; the party never officially acknowledged the toll.",
+    "note": "Estimates vary widely and remain politically sensitive in China."
+  },
+  "great-smog-london": {
+    "deaths": "4,000 to 12,000",
+    "affected": "About 100,000 made ill",
+    "displaced": null,
+    "result": "The disaster led to the Clean Air Act of 1956.",
+    "note": "Official toll 4,000; later research suggests 10,000 to 12,000."
+  },
+  "guatemalan-coup": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": null,
+    "result": "Arbenz was ousted and military rule installed, deepening anti-US sentiment ahead of a long civil war.",
+    "note": "Coup violence was poorly documented; military rule led to civil war from 1960."
   },
   "gulf-war": {
     "deaths": "25,000 to 35,000",
@@ -566,6 +290,334 @@
     "result": "Coalition forces expelled Iraq from Kuwait in February 1991; Saddam Hussein remained in power.",
     "note": "Mostly Iraqi troops; about 300 coalition troops died."
   },
+  "halabja-massacre": {
+    "deaths": "3,200 to 5,000",
+    "affected": "Thousands injured",
+    "displaced": null,
+    "result": "The attack became a symbol of the Anfal campaign and was cited in calls to prosecute Saddam Hussein.",
+    "note": null
+  },
+  "hong-kong-flu-pandemic": {
+    "deaths": "1 to 4 million",
+    "affected": null,
+    "displaced": null,
+    "result": "The H3N2 strain spread worldwide and still circulates in seasonal flu.",
+    "note": "Estimates vary; H3N2 remains a seasonal flu strain."
+  },
+  "huawei-founded": {
+    "result": "A small switch reseller that became the world’s largest telecom-equipment maker and a central player in the US-China tech conflict."
+  },
+  "hungarian-revolution": {
+    "deaths": "About 2,500",
+    "affected": null,
+    "displaced": "Some 200,000 fled",
+    "result": "Soviet tanks crushed the uprising and installed a loyal government.",
+    "note": null
+  },
+  "indonesia-independence-recognized": {
+    "deaths": "Tens of thousands",
+    "affected": null,
+    "displaced": null,
+    "result": "The Dutch transferred sovereignty to Indonesia; Sukarno became president of a federal state soon made unitary.",
+    "note": "Deaths occurred during the 1945-49 independence war."
+  },
+  "indonesian-mass-killings": {
+    "deaths": "500,000 to over 1 million",
+    "affected": "Hundreds of thousands detained",
+    "displaced": null,
+    "result": "Suharto took power and the PKI was destroyed as Sukarno was sidelined.",
+    "note": "Estimates of the dead range widely."
+  },
+  "inf-treaty-signed": {
+    "deaths": "None directly",
+    "affected": null,
+    "displaced": null,
+    "result": "The treaty eliminated an entire class of nuclear missiles and introduced on-site verification.",
+    "note": "Arms-control treaty; the US withdrew in 2019."
+  },
+  "intel-founded": {
+    "result": "The company behind the 4004 and x86 chips became the world’s best-known semiconductor maker, though it later lost ground in AI chips."
+  },
+  "iran-iraq-war": {
+    "deaths": "500,000 to 1 million",
+    "affected": "Hundreds of thousands wounded",
+    "displaced": "Millions displaced",
+    "result": "A UN-brokered ceasefire took effect in August 1988, restoring prewar borders at heavy cost to both sides.",
+    "note": "Estimates vary; includes military and civilian deaths."
+  },
+  "iranian-revolution": {
+    "deaths": "Hundreds to thousands",
+    "affected": null,
+    "displaced": null,
+    "result": "The Shah fled and Khomeini's followers founded an Islamic republic, reversing Iran's Western alignment.",
+    "note": "Casualty estimates vary; opposition and security forces both suffered deaths."
+  },
+  "islamabad-founded": {
+    "result": "A purpose-built capital at the foot of the Himalayas that became Pakistan’s seat of government and a fast-growing metropolis."
+  },
+  "khmer-rouge-genocide": {
+    "deaths": "1.5 to 2 million",
+    "affected": "Millions persecuted",
+    "displaced": "Millions forced into countryside",
+    "result": "Vietnam invaded in December 1978 and ousted the Khmer Rouge after about two million deaths.",
+    "note": "Often described as roughly a quarter of Cambodia's population."
+  },
+  "korean-war-begins": {
+    "deaths": "2.5 to 4 million",
+    "affected": "Millions wounded or separated",
+    "displaced": "Millions displaced",
+    "result": "An armistice left Korea divided near the 38th parallel; no peace treaty was ever signed.",
+    "note": "Estimates vary; includes civilian deaths and famine."
+  },
+  "lebanese-civil-war": {
+    "deaths": "100,000 to 150,000",
+    "affected": null,
+    "displaced": "Millions displaced",
+    "result": "The Taif Agreement ended fighting in 1990; Syria kept influence and Israel left the south in 2000.",
+    "note": "Estimates vary; includes civilians and militia fighters."
+  },
+  "mandela-released": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Mandela's release set South Africa on a path to multiracial democracy; he became president in 1994.",
+    "note": "Peaceful transition; no direct casualty toll."
+  },
+  "march-on-washington": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "The march built pressure for the Civil Rights Act of 1964 and the Voting Rights Act of 1965.",
+    "note": "Peaceful rally of about 250,000 people; no direct casualties."
+  },
+  "mariel-boatlift": {
+    "deaths": null,
+    "affected": null,
+    "displaced": "About 125,000 refugees",
+    "result": "The influx changed Miami's politics and demographics and became an issue in the 1980 election.",
+    "note": null,
+    "flows": [
+      {
+        "from": [
+          23.03,
+          -82.75
+        ],
+        "to": [
+          25.76,
+          -80.19
+        ],
+        "label": "Mariel to Miami"
+      }
+    ]
+  },
+  "mau-mau-rebellion": {
+    "deaths": "Over 10,000",
+    "affected": "Over 100,000 detained",
+    "displaced": null,
+    "result": "The uprising was crushed, but Kenya won independence in 1963 under Jomo Kenyatta.",
+    "note": "Kenyan deaths estimated at 12,000 to 20,000; most were Mau Mau fighters."
+  },
+  "may-68-protests": {
+    "deaths": "A few killed",
+    "affected": null,
+    "displaced": null,
+    "result": "Protests and a general strike shook the government, but de Gaulle won a June landslide.",
+    "note": "Unrest was largely peaceful; de Gaulle dissolved parliament and won new elections."
+  },
+  "mcdonalds-franchise-founded": {
+    "result": "One franchise in Illinois became the world’s largest restaurant chain, serving tens of millions of people every day."
+  },
+  "microsoft-founded": {
+    "result": "A tiny Albuquerque software firm that became the defining company of the PC era and a global cloud and AI giant."
+  },
+  "mount-st-helens-eruption": {
+    "deaths": "57",
+    "affected": null,
+    "displaced": null,
+    "result": "The blast flattened 230 square miles of forest and sent ash across 11 states.",
+    "note": null
+  },
+  "mozambican-civil-war": {
+    "deaths": "About 1 million",
+    "affected": null,
+    "displaced": "About 4 million displaced",
+    "result": "The 1992 Rome peace accord ended 15 years of war; RENAMO became a political party.",
+    "note": null
+  },
+  "nakba-palestinian-exodus": {
+    "deaths": null,
+    "affected": null,
+    "displaced": "About 700,000 refugees",
+    "result": "About 700,000 Palestinians became refugees and UNRWA was created; the displacement remains unresolved.",
+    "note": "Some 400 villages were depopulated during the 1948 war.",
+    "flows": [
+      {
+        "from": [
+          32.05,
+          34.75
+        ],
+        "to": [
+          31.5,
+          34.47
+        ],
+        "label": "Jaffa to Gaza"
+      },
+      {
+        "from": [
+          32.79,
+          34.99
+        ],
+        "to": [
+          33.89,
+          35.5
+        ],
+        "label": "Haifa to Beirut"
+      },
+      {
+        "from": [
+          31.77,
+          35.21
+        ],
+        "to": [
+          31.95,
+          35.93
+        ],
+        "label": "Jerusalem to Amman"
+      }
+    ]
+  },
+  "nato-founded": {
+    "deaths": "None directly",
+    "affected": null,
+    "displaced": null,
+    "result": "Twelve Western states formed a collective-defense alliance against the Soviet Union.",
+    "note": "Peacetime alliance; Article 5 pledged a common response to attack."
+  },
+  "nevado-del-ruiz-eruption": {
+    "deaths": "Over 23,000",
+    "affected": null,
+    "displaced": null,
+    "result": "Armero was buried; Colombia strengthened volcano monitoring afterward.",
+    "note": "Colombia's worst natural disaster."
+  },
+  "nicaraguan-revolution": {
+    "deaths": "Tens of thousands",
+    "affected": null,
+    "displaced": null,
+    "result": "Somoza fled and the Sandinistas took power; Daniel Ortega became president in 1985.",
+    "note": "Insurrection death estimates vary widely."
+  },
+  "ogaden-war": {
+    "deaths": "Tens of thousands",
+    "affected": null,
+    "displaced": "Hundreds of thousands displaced",
+    "result": "Somalia withdrew by March 1978; Ethiopia kept the Ogaden with Soviet and Cuban support.",
+    "note": null
+  },
+  "oracle-founded": {
+    "result": "A three-person software startup that became the world’s largest database company and a major cloud and AI infrastructure provider."
+  },
+  "pan-european-picnic": {
+    "deaths": "None directly",
+    "affected": null,
+    "displaced": "About 70,000 East Germans escaped",
+    "result": "The border opening at Sopron foreshadowed the fall of the Iron Curtain.",
+    "note": "Peaceful border event; no casualties.",
+    "flows": [
+      {
+        "from": [
+          47.68,
+          16.59
+        ],
+        "to": [
+          48.21,
+          16.37
+        ],
+        "label": "Sopron to Vienna"
+      }
+    ]
+  },
+  "partition-mass-migration": {
+    "deaths": "Several hundred thousand to 2 million",
+    "affected": "Millions left destitute",
+    "displaced": "Up to 15 million displaced",
+    "result": "Partition uprooted millions and left a refugee crisis that still marks India and Pakistan.",
+    "note": "Death estimates range from several hundred thousand to 2 million.",
+    "flows": [
+      {
+        "from": [
+          31.55,
+          74.34
+        ],
+        "to": [
+          31.63,
+          74.87
+        ],
+        "label": "Lahore to Amritsar"
+      },
+      {
+        "from": [
+          31.63,
+          74.87
+        ],
+        "to": [
+          31.55,
+          74.34
+        ],
+        "label": "Amritsar to Lahore"
+      },
+      {
+        "from": [
+          23.81,
+          90.41
+        ],
+        "to": [
+          22.57,
+          88.36
+        ],
+        "label": "Dhaka to Kolkata"
+      },
+      {
+        "from": [
+          28.61,
+          77.21
+        ],
+        "to": [
+          24.86,
+          67.01
+        ],
+        "label": "Delhi to Karachi"
+      }
+    ]
+  },
+  "partition-of-india": {
+    "deaths": "Several hundred thousand to 2 million",
+    "affected": "Millions uprooted",
+    "displaced": "Up to 15 million displaced",
+    "result": "British India split into independent India and Pakistan, ending British rule but leaving Kashmir disputed.",
+    "note": "Communal violence accompanied the 1947 partition."
+  },
+  "prague-spring": {
+    "deaths": "Dozens killed",
+    "affected": null,
+    "displaced": null,
+    "result": "Warsaw Pact armies invaded and ended the reforms; Dubcek was removed and the Brezhnev Doctrine proclaimed.",
+    "note": "Invasion casualties were relatively small; reforms were reversed."
+  },
+  "prc-founded": {
+    "deaths": "None directly",
+    "affected": null,
+    "displaced": null,
+    "result": "Mao Zedong proclaimed the People's Republic of China as the Nationalists retreated to Taiwan.",
+    "note": "Followed the Chinese Civil War, whose death toll ran into millions."
+  },
+  "refugee-convention-adopted": {
+    "deaths": "None directly",
+    "affected": null,
+    "displaced": null,
+    "result": "The convention established the legal definition of a refugee and the principle of non-refoulement.",
+    "note": "Set international refugee law; no direct casualties."
+  },
   "rwandan-civil-war": {
     "deaths": "About 800,000 to 1 million",
     "affected": null,
@@ -573,12 +625,196 @@
     "result": "The Arusha Accords failed; Habyarimana's assassination unleashed the 1994 genocide and the RPF seized power.",
     "note": "Toll includes the 1994 genocide; estimates vary."
   },
-  "german-reunification": {
-    "deaths": null,
+  "sharpeville-massacre": {
+    "deaths": "69 to 91",
+    "affected": "About 180 wounded",
+    "displaced": null,
+    "result": "The government banned the ANC and PAC and declared a state of emergency.",
+    "note": "Official toll 69; later research suggests 91 or more."
+  },
+  "shenzhen-special-economic-zone": {
+    "result": "A fishing and farming border county that became a megacity of more than 17 million and China’s Silicon Valley."
+  },
+  "six-day-war": {
+    "deaths": "15,000 to 25,000",
+    "affected": null,
+    "displaced": "Hundreds of thousands displaced",
+    "result": "Israel captured Sinai, Gaza, the West Bank and Golan; UN Resolution 242 called for land for peace.",
+    "note": "Mostly Arab soldiers; Israeli deaths were about 1,000."
+  },
+  "smallpox-eradicated": {
+    "deaths": "None directly",
     "affected": null,
     "displaced": null,
-    "result": "East and West Germany merged into one sovereign state on 3 October 1990.",
-    "note": null
+    "result": "Smallpox became the first human disease eradicated, though virus stocks remain in labs.",
+    "note": "Declared eradicated; smallpox had killed hundreds of millions over history."
+  },
+  "solidarity-founded": {
+    "deaths": "None directly",
+    "affected": null,
+    "displaced": null,
+    "result": "Independent union Solidarity was legalized, crushed under martial law in 1981, and returned to power in 1989.",
+    "note": "Peaceful trade-union movement; no direct casualties at founding."
+  },
+  "sony-founded": {
+    "result": "A post-war Tokyo workshop that became the company behind the Walkman, PlayStation and some of the world’s biggest music and film studios."
+  },
+  "soviet-afghan-war": {
+    "deaths": "1 million to 2 million",
+    "affected": null,
+    "displaced": "Over 5 million refugees",
+    "result": "Soviet troops withdrew in February 1989; the mujahideen took Kabul in 1992.",
+    "note": "Includes Afghan civilians and fighters; about 15,000 Soviet troops died."
+  },
+  "soweto-uprising": {
+    "deaths": "More than 700 nationwide",
+    "affected": "Thousands detained",
+    "displaced": null,
+    "result": "The uprising radicalized a generation and strengthened international sanctions against apartheid.",
+    "note": "At least 176 died in Soweto alone."
+  },
+  "suez-crisis": {
+    "deaths": "2,000 to 3,000",
+    "affected": null,
+    "displaced": null,
+    "result": "Anglo-French forces withdrew under US and Soviet pressure; Nasser grew stronger and Eden resigned.",
+    "note": "Mostly Egyptian military and civilian deaths."
+  },
+  "tangshan-earthquake": {
+    "deaths": "About 242,000",
+    "affected": "Over 160,000 injured",
+    "displaced": "Millions left homeless",
+    "result": "The city was rebuilt, but the government initially downplayed the disaster and rejected foreign aid.",
+    "note": "Official toll about 242,000; some estimates put it far higher."
+  },
+  "three-mile-island": {
+    "deaths": "None directly",
+    "affected": "About 140,000 evacuated",
+    "displaced": null,
+    "result": "Tighter regulation froze US reactor construction for decades.",
+    "note": "No acute radiation injuries recorded."
+  },
+  "tiananmen-crackdown": {
+    "deaths": "Hundreds to thousands",
+    "affected": "Thousands arrested",
+    "displaced": null,
+    "result": "The crackdown brought international sanctions and a lasting taboo at home.",
+    "note": "Death toll estimates vary widely; no official figure released."
+  },
+  "ugandan-asians-expelled": {
+    "deaths": null,
+    "affected": "About 80,000 stripped of property",
+    "displaced": "About 80,000 expelled",
+    "result": "About 80,000 Asians left; Britain admitted about 27,000 and Uganda's economy suffered.",
+    "note": "Expulsion and expropriation, not mass killing.",
+    "flows": [
+      {
+        "from": [
+          0.35,
+          32.58
+        ],
+        "to": [
+          51.51,
+          -0.13
+        ],
+        "label": "Kampala to London"
+      },
+      {
+        "from": [
+          0.35,
+          32.58
+        ],
+        "to": [
+          19.08,
+          72.88
+        ],
+        "label": "Kampala to Mumbai"
+      },
+      {
+        "from": [
+          0.35,
+          32.58
+        ],
+        "to": [
+          43.65,
+          -79.38
+        ],
+        "label": "Kampala to Toronto"
+      }
+    ]
+  },
+  "valdivia-earthquake": {
+    "deaths": "1,000 to 6,000",
+    "affected": "About 2 million left homeless",
+    "displaced": null,
+    "result": "Tsunamis crossed the Pacific; Chile rebuilt and strengthened seismic monitoring.",
+    "note": "Includes tsunami deaths in Hawaii and Japan."
+  },
+  "vietnam-war-escalation": {
+    "deaths": "2 to 3 million",
+    "affected": "Millions wounded",
+    "displaced": "Millions displaced",
+    "result": "US forces withdrew in 1973 and Saigon fell in 1975, reunifying Vietnam under communist rule.",
+    "note": "Includes civilians on both sides and deaths in Laos and Cambodia."
+  },
+  "vietnamese-boat-people": {
+    "deaths": "200,000 to 400,000 at sea",
+    "affected": null,
+    "displaced": "About 3 million refugees",
+    "result": "Nearly 800,000 fled by mid-1979; a UN plan resettled or returned about three million by 1995.",
+    "note": "Deaths at sea are estimates; many resettled in the US, Australia and elsewhere.",
+    "flows": [
+      {
+        "from": [
+          10.82,
+          106.63
+        ],
+        "to": [
+          22.32,
+          114.17
+        ],
+        "label": "Ho Chi Minh City to Hong Kong"
+      },
+      {
+        "from": [
+          10.82,
+          106.63
+        ],
+        "to": [
+          1.35,
+          103.82
+        ],
+        "label": "Ho Chi Minh City to Singapore"
+      },
+      {
+        "from": [
+          10.82,
+          106.63
+        ],
+        "to": [
+          3.14,
+          101.69
+        ],
+        "label": "Ho Chi Minh City to Kuala Lumpur"
+      }
+    ]
+  },
+  "walmart-founded": {
+    "result": "A single discount store in Arkansas grew into the world’s largest retailer and largest private employer."
+  },
+  "warsaw-pact-founded": {
+    "deaths": "None directly",
+    "affected": null,
+    "displaced": null,
+    "result": "The Soviet bloc formed a mutual-defense treaty cementing Europe's Cold War divide.",
+    "note": "Peacetime alliance; dissolved in 1991."
+  },
+  "yom-kippur-war": {
+    "deaths": "About 20,000",
+    "affected": null,
+    "displaced": null,
+    "result": "Ceasefires led to the 1979 Egypt-Israel peace treaty; the war exposed Israeli intelligence failures.",
+    "note": "Total military deaths were roughly 15,000 to 20,000."
   },
   "yugoslav-wars": {
     "deaths": "130,000 to 140,000",
@@ -586,12 +822,5 @@
     "displaced": "Millions displaced",
     "result": "Yugoslavia dissolved into seven states after a decade of wars that ended by 2001.",
     "note": "Includes the Srebrenica genocide and Kosovo war."
-  },
-  "dissolution-soviet-union": {
-    "deaths": "None directly",
-    "affected": null,
-    "displaced": null,
-    "result": "Fifteen independent states emerged and the Cold War ended.",
-    "note": "Dissolution was largely peaceful; conflicts erupted in some former republics."
   }
 }

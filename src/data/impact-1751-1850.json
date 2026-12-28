@@ -1,24 +1,41 @@
 {
-  "siege-of-arcot": {
-    "deaths": "A few hundred",
+  "american-express-founded": {
+    "result": "An express-mail company that invented the traveller’s cheque and charge card and became a worldwide payments network."
+  },
+  "american-revolutionary-war": {
+    "deaths": "About 25,000 to 50,000",
+    "affected": "Tens of thousands wounded",
+    "displaced": "About 60,000 Loyalist refugees",
+    "result": "Treaty of Paris in 1783 recognized U.S. independence; Britain ceded territory east of the Mississippi and France regained Caribbean islands.",
+    "note": "Estimates vary; includes deaths from disease and prison ships."
+  },
+  "argentina-independence-1816": {
+    "deaths": null,
     "affected": null,
     "displaced": null,
-    "result": "British East India Company holds Arcot, securing British influence in the Carnatic and making Clive a rising commander.",
-    "note": "Exact casualties are not reliably recorded."
+    "result": "Congress of Tucumán declares the United Provinces of the Río de la Plata independent from Spain; San Martín's campaigns secure it.",
+    "note": "Political declaration; independence war deaths are counted elsewhere."
   },
-  "lisbon-earthquake-1755": {
-    "deaths": "30,000 to 50,000",
-    "affected": "Tens of thousands injured or homeless",
-    "displaced": "Tens of thousands left homeless",
-    "result": "Lisbon is rebuilt under the Marquis of Pombal, and the disaster prompts early systematic disaster surveys.",
-    "note": "Estimates vary; includes deaths in Portugal, Morocco and from the tsunami."
-  },
-  "seven-years-war": {
-    "deaths": "750,000 to 1.4 million",
-    "affected": null,
+  "battle-of-ayacucho": {
+    "deaths": "About 2,000 to 3,000 killed",
+    "affected": "About 1,500 wounded",
     "displaced": null,
-    "result": "Treaty of Paris in 1763 confirmed Britain as the leading colonial power and reshaped empires in Europe, North America and India.",
-    "note": "Estimates vary; includes military and civilian deaths."
+    "result": "Sucre's victory ends Spanish royalist power in South America and leads to the creation of Bolivia.",
+    "note": "Casualty figures vary."
+  },
+  "battle-of-leipzig-1813": {
+    "deaths": "About 25,000 to 35,000",
+    "affected": "About 80,000 wounded or captured",
+    "displaced": null,
+    "result": "Napoleon is defeated and forced back across the Rhine, ending French power in Germany and leading to his abdication in 1814.",
+    "note": "Casualty estimates vary widely."
+  },
+  "battle-of-navarino-1827": {
+    "deaths": "About 3,000 to 4,000 killed",
+    "affected": "About 4,000 wounded",
+    "displaced": null,
+    "result": "Allied victory destroys the Ottoman-Egyptian fleet, helping Greece win international recognition in 1830.",
+    "note": "Mostly Ottoman and Egyptian casualties."
   },
   "battle-of-plassey": {
     "deaths": "About 500",
@@ -34,26 +51,185 @@
     "result": "British capture Quebec, leading to the conquest of New France and the fall of French power in Canada.",
     "note": "Both commanding generals, Wolfe and Montcalm, died of wounds."
   },
-  "third-battle-of-panipat": {
-    "deaths": "About 40,000 to 70,000",
-    "affected": "Tens of thousands wounded or captured",
+  "battle-of-saratoga-1777": {
+    "deaths": "About 500 to 600 killed",
+    "affected": "About 6,000 captured",
     "displaced": null,
-    "result": "Ahmad Shah Durrani's victory checked Maratha expansion northward for a decade but did not end Maratha power.",
-    "note": "Estimates vary widely; includes camp followers and civilians."
+    "result": "Burgoyne's surrender convinced France to recognize the United States and enter the war, turning a colonial revolt into a world conflict.",
+    "note": "Casualty estimates vary."
   },
-  "treaty-of-paris-1763": {
+  "battle-of-trafalgar": {
+    "deaths": "About 4,000 killed",
+    "affected": "About 5,000 wounded or captured",
+    "displaced": null,
+    "result": "Nelson's victory destroys the Franco-Spanish fleet, ends Napoleon's invasion plans and secures British naval supremacy for a century.",
+    "note": "Most of the dead were French and Spanish sailors."
+  },
+  "battle-of-waterloo": {
+    "deaths": "About 10,000 to 15,000",
+    "affected": "About 35,000 wounded",
+    "displaced": null,
+    "result": "Wellington and Blücher defeat Napoleon, ending the Hundred Days and closing the Napoleonic Wars.",
+    "note": "Estimates vary; excludes prisoners."
+  },
+  "brazilian-independence": {
+    "deaths": "A few thousand",
+    "affected": "Tens of thousands displaced by fighting",
+    "displaced": null,
+    "result": "Pedro proclaims Brazil independent and becomes emperor, ending Portuguese rule while preserving monarchy and slavery.",
+    "note": "Relatively limited fighting; estimates vary."
+  },
+  "britain-annexes-punjab": {
+    "deaths": "About 5,000 to 10,000",
+    "affected": "About 15,000 wounded",
+    "displaced": null,
+    "result": "Britain defeats the Sikh Empire and annexes Punjab, completing its conquest of the subcontinent's northwest.",
+    "note": "Estimates vary; includes soldiers and civilians."
+  },
+  "britain-captures-cape-colony": {
+    "deaths": "About 100 to 300",
+    "affected": "About 300 wounded",
+    "displaced": null,
+    "result": "Britain takes the Cape Colony, confirmed at the Congress of Vienna in 1814, shaping modern South Africa.",
+    "note": "Casualty estimates are uncertain."
+  },
+  "california-gold-rush": {
+    "deaths": "Thousands of Native Californians",
+    "affected": "About 300,000 migrants arrived",
+    "displaced": "Native Californians dispossessed of lands",
+    "result": "Some 300,000 Forty-Niners arrive, speeding California's statehood in 1850 and devastating Native Californians.",
+    "note": "Native population fell sharply from violence, disease and land loss.",
+    "flows": [
+      {
+        "from": [
+          40.71,
+          -74
+        ],
+        "to": [
+          37.77,
+          -122.42
+        ],
+        "label": "New York to San Francisco"
+      },
+      {
+        "from": [
+          19.43,
+          -99.13
+        ],
+        "to": [
+          37.77,
+          -122.42
+        ],
+        "label": "Mexico City to San Francisco"
+      },
+      {
+        "from": [
+          23.13,
+          113.26
+        ],
+        "to": [
+          37.77,
+          -122.42
+        ],
+        "label": "Guangzhou to San Francisco"
+      },
+      {
+        "from": [
+          -33.05,
+          -71.62
+        ],
+        "to": [
+          37.77,
+          -122.42
+        ],
+        "label": "Valparaíso to San Francisco"
+      }
+    ]
+  },
+  "caracas-earthquake-1812": {
+    "deaths": "15,000 to 20,000",
+    "affected": "Tens of thousands injured or homeless",
+    "displaced": null,
+    "result": "The disaster weakens the patriot cause during Venezuela's independence war and precedes Miranda's capitulation months later.",
+    "note": "Royalist clergy portrayed the quake as divine punishment of the revolution."
+  },
+  "chicago-founded": {
+    "result": "A lakeside town that became the third-largest city in the United States and the birthplace of the modern skyscraper."
+  },
+  "chile-independence-1818": {
     "deaths": null,
     "affected": null,
     "displaced": null,
-    "result": "Ends the Seven Years' War; Britain gains Canada and territories east of the Mississippi, becoming the leading colonial power.",
-    "note": "Peace treaty; war deaths are counted under the Seven Years' War."
+    "result": "O'Higgins proclaims Chile's independence; San Martín's victory at Maipú ends royalist power in central Chile.",
+    "note": "Political declaration; independence war deaths are counted elsewhere."
   },
-  "stamp-act-1765": {
+  "congress-of-vienna": {
     "deaths": null,
     "affected": null,
     "displaced": null,
-    "result": "Parliament repeals the Stamp Act in 1766 but asserts its authority in the Declaratory Act, deepening colonial resistance.",
-    "note": "Protests and boycotts without mass casualties."
+    "result": "Restored monarchies, redrew Europe's borders and created the Concert of Europe, preserving a balance of power for decades.",
+    "note": "Peace congress; no direct deaths. See Napoleonic Wars for wartime toll."
+  },
+  "dubai-founded": {
+    "result": "A creek-side trading settlement that became the Middle East’s business and tourism hub, home to the Burj Khalifa."
+  },
+  "dupont-founded": {
+    "result": "A gunpowder mill that became a global chemicals and materials giant, later merging with Dow and then splitting into three companies."
+  },
+  "first-fleet-arrives": {
+    "deaths": "About 50 died on the voyage",
+    "affected": "About 1,400 convicts, sailors and officials landed",
+    "displaced": "Eora and neighbouring Aboriginal nations displaced",
+    "result": "First Fleet lands at Sydney Cove, beginning British colonization and dispossessing Eora and other Aboriginal nations.",
+    "note": "About 730 of the arrivals were convicts.",
+    "flows": [
+      {
+        "from": [
+          50.82,
+          -1.09
+        ],
+        "to": [
+          -33.87,
+          151.21
+        ],
+        "label": "Portsmouth to Sydney Cove"
+      }
+    ]
+  },
+  "french-capture-algiers": {
+    "deaths": "About 1,000 to 3,000",
+    "affected": null,
+    "displaced": null,
+    "result": "France captures Algiers, ending Ottoman rule and beginning 132 years of French Algeria; resistance continues for decades.",
+    "note": "Estimates vary; includes soldiers and civilians."
+  },
+  "french-invasion-of-russia": {
+    "deaths": "About 400,000 to 500,000",
+    "affected": "About 100,000 wounded",
+    "displaced": null,
+    "result": "Napoleon's army is destroyed by battle, hunger, cold and disease, ending his dominance in Europe and emboldening the Sixth Coalition.",
+    "note": "Estimates vary; includes French allies and civilians."
+  },
+  "french-revolution-begins": {
+    "deaths": "About 17,000 executed under the Terror",
+    "affected": null,
+    "displaced": "About 150,000 refugees fled France",
+    "result": "Storming the Bastille ignites a revolution that abolishes feudalism and the monarchy, leads to the Terror and ends with Napoleon's 1799 coup.",
+    "note": "Death figure covers executions during the Terror, not war deaths."
+  },
+  "french-revolutionary-wars": {
+    "deaths": "About 1.5 to 2.5 million",
+    "affected": null,
+    "displaced": null,
+    "result": "Peace of Amiens in 1802 ended the wars temporarily; French armies spread reforms and Napoleon's rise reshaped Europe.",
+    "note": "Estimates vary; includes military and civilian deaths across Europe."
+  },
+  "gran-colombia-founded": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Congress of Angostura creates Gran Colombia uniting present-day Colombia, Venezuela, Ecuador and Panama under Bolívar.",
+    "note": "Regional rivalries led Venezuela and Ecuador to secede in 1830."
   },
   "great-bengal-famine-1770": {
     "deaths": "About 10 million",
@@ -62,33 +238,19 @@
     "result": "The famine kills about a third of Bengal's population and exposes the East India Company's harsh revenue demands.",
     "note": "Estimates vary; includes deaths from smallpox and starvation."
   },
-  "russian-plague-1770-1772": {
-    "deaths": "52,000 to 100,000",
-    "affected": "Tens of thousands infected",
-    "displaced": null,
-    "result": "Epidemic fades by 1772 after quarantine; the Plague Riot is suppressed by Grigory Orlov.",
-    "note": "Death toll covers Moscow; estimates vary."
+  "great-famine-ireland": {
+    "deaths": "About 1 million",
+    "affected": "Millions left hungry or destitute",
+    "displaced": "About 1 million emigrated, mostly to Britain and North America",
+    "result": "Famine and typhus kill about a million and transform Irish landownership, fueling mass emigration and lasting bitterness toward Britain.",
+    "note": "Estimates vary; deaths from starvation and disease, 1845 to 1852."
   },
-  "american-revolutionary-war": {
-    "deaths": "About 25,000 to 50,000",
-    "affected": "Tens of thousands wounded",
-    "displaced": "About 60,000 Loyalist refugees",
-    "result": "Treaty of Paris in 1783 recognized U.S. independence; Britain ceded territory east of the Mississippi and France regained Caribbean islands.",
-    "note": "Estimates vary; includes deaths from disease and prison ships."
-  },
-  "us-declaration-of-independence": {
-    "deaths": null,
-    "affected": null,
-    "displaced": null,
-    "result": "Continental Congress adopts the Declaration of Independence, grounding U.S. separation in natural rights and the consent of the governed.",
-    "note": "Political declaration; deaths are counted under the Revolutionary War."
-  },
-  "battle-of-saratoga-1777": {
-    "deaths": "About 500 to 600 killed",
-    "affected": "About 6,000 captured",
-    "displaced": null,
-    "result": "Burgoyne's surrender convinced France to recognize the United States and enter the war, turning a colonial revolt into a world conflict.",
-    "note": "Casualty estimates vary."
+  "great-fire-hamburg": {
+    "deaths": "51",
+    "affected": "Thousands injured or made homeless",
+    "displaced": "About 20,000 left homeless",
+    "result": "Fire destroys about a third of the old city and prompts rebuilding and improvements in water supply and firefighting.",
+    "note": "Homeless estimate; about 1,700 homes were destroyed."
   },
   "great-hurricane-1780": {
     "deaths": "About 22,000",
@@ -104,207 +266,47 @@
     "result": "Famine and rural unrest prompt Edo-period relief reforms and population loss in northern Japan.",
     "note": "Official records report about 20,000 deaths but likely undercount the toll."
   },
-  "laki-eruption": {
-    "deaths": "About 10,000 to 12,500 in Iceland",
-    "affected": "Millions affected by crop failures across Europe",
-    "displaced": null,
-    "result": "Toxic haze weakens monsoons and causes crop failures across Europe and beyond; Iceland's population falls by about a quarter.",
-    "note": "Iceland's toll includes famine and disease caused by toxic ash and fluoride."
-  },
-  "us-constitution": {
-    "deaths": null,
+  "great-trek-begins": {
+    "deaths": "Thousands from clashes and disease",
     "affected": null,
-    "displaced": null,
-    "result": "Delegates sign a new federal Constitution that creates a republic with separated powers, later ratified in 1788.",
-    "note": "No direct deaths; political founding document."
-  },
-  "first-fleet-arrives": {
-    "deaths": "About 50 died on the voyage",
-    "affected": "About 1,400 convicts, sailors and officials landed",
-    "displaced": "Eora and neighbouring Aboriginal nations displaced",
-    "result": "First Fleet lands at Sydney Cove, beginning British colonization and dispossessing Eora and other Aboriginal nations.",
-    "note": "About 730 of the arrivals were convicts.",
+    "displaced": "African communities displaced across the interior",
+    "result": "Voortrekkers found Natalia, the Orange Free State and the Transvaal, displacing African communities and clashing with the Zulu.",
+    "note": "Deaths from clashes, disease and famine are not reliably recorded.",
     "flows": [
-      { "from": [50.82, -1.09], "to": [-33.87, 151.21], "label": "Portsmouth to Sydney Cove" }
+      {
+        "from": [
+          -33.3,
+          26.53
+        ],
+        "to": [
+          -29.6,
+          30.38
+        ],
+        "label": "Eastern Cape to Natal"
+      },
+      {
+        "from": [
+          -33.3,
+          26.53
+        ],
+        "to": [
+          -29.12,
+          26.21
+        ],
+        "label": "Eastern Cape to Orange Free State"
+      },
+      {
+        "from": [
+          -33.3,
+          26.53
+        ],
+        "to": [
+          -25.75,
+          28.19
+        ],
+        "label": "Eastern Cape to Transvaal"
+      }
     ]
-  },
-  "french-revolution-begins": {
-    "deaths": "About 17,000 executed under the Terror",
-    "affected": null,
-    "displaced": "About 150,000 refugees fled France",
-    "result": "Storming the Bastille ignites a revolution that abolishes feudalism and the monarchy, leads to the Terror and ends with Napoleon's 1799 coup.",
-    "note": "Death figure covers executions during the Terror, not war deaths."
-  },
-  "haitian-revolution": {
-    "deaths": "About 100,000 to 200,000",
-    "affected": "Tens of thousands wounded or freed",
-    "displaced": "About 10,000 planters and others fled",
-    "result": "Enslaved forces defeat French, Spanish and British armies, end slavery and create independent Haiti in 1804.",
-    "note": "Estimates vary widely; includes civilians and combatants."
-  },
-  "french-revolutionary-wars": {
-    "deaths": "About 1.5 to 2.5 million",
-    "affected": null,
-    "displaced": null,
-    "result": "Peace of Amiens in 1802 ended the wars temporarily; French armies spread reforms and Napoleon's rise reshaped Europe.",
-    "note": "Estimates vary; includes military and civilian deaths across Europe."
-  },
-  "philadelphia-yellow-fever-1793": {
-    "deaths": "About 5,000",
-    "affected": "Roughly 17,000 fell ill",
-    "displaced": "About 20,000 fled the city",
-    "result": "The epidemic spurs creation of Philadelphia's Board of Health and fuels debates over contagion and quarantine.",
-    "note": "Killed roughly 10% of the city's residents."
-  },
-  "irish-rebellion-1798": {
-    "deaths": "10,000 to 30,000",
-    "affected": "Tens of thousands wounded or displaced",
-    "displaced": null,
-    "result": "British forces crush the rebellion within months, and the rising helps push Britain toward the Act of Union in 1800.",
-    "note": "Estimates vary; includes rebels, militia and civilians."
-  },
-  "napoleon-egyptian-campaign": {
-    "deaths": "About 30,000 to 50,000",
-    "affected": "Tens of thousands wounded",
-    "displaced": null,
-    "result": "French occupy Egypt until 1801, then withdraw under British and Ottoman pressure; their scholars found modern Egyptology.",
-    "note": "Estimates vary; includes combatants and civilians."
-  },
-  "ranjit-singh-captures-lahore": {
-    "deaths": "Not reliably recorded",
-    "affected": null,
-    "displaced": null,
-    "result": "Ranjit Singh takes Lahore, founding the Sikh Empire that came to dominate the Punjab.",
-    "note": "Small-scale fighting; casualty figures are not reliably recorded."
-  },
-  "sokoto-caliphate-founded": {
-    "deaths": "Not reliably recorded",
-    "affected": null,
-    "displaced": null,
-    "result": "Usman dan Fodio's followers defeat the Hausa states and establish the Sokoto Caliphate, West Africa's largest 19th-century state.",
-    "note": "Casualty figures for the jihad are not reliably recorded."
-  },
-  "napoleonic-code": {
-    "deaths": null,
-    "affected": null,
-    "displaced": null,
-    "result": "The code guarantees equality before the law, property rights and secular civil institutions and becomes a model for many legal systems.",
-    "note": "No deaths; a legal reform that also limited women's rights."
-  },
-  "battle-of-trafalgar": {
-    "deaths": "About 4,000 killed",
-    "affected": "About 5,000 wounded or captured",
-    "displaced": null,
-    "result": "Nelson's victory destroys the Franco-Spanish fleet, ends Napoleon's invasion plans and secures British naval supremacy for a century.",
-    "note": "Most of the dead were French and Spanish sailors."
-  },
-  "britain-captures-cape-colony": {
-    "deaths": "About 100 to 300",
-    "affected": "About 300 wounded",
-    "displaced": null,
-    "result": "Britain takes the Cape Colony, confirmed at the Congress of Vienna in 1814, shaping modern South Africa.",
-    "note": "Casualty estimates are uncertain."
-  },
-  "slave-trade-act-1807": {
-    "deaths": null,
-    "affected": null,
-    "displaced": null,
-    "result": "Britain bans its subjects and ships from the Atlantic slave trade and begins naval enforcement.",
-    "note": "Abolition law; slavery in British colonies continued until 1834."
-  },
-  "portuguese-court-moves-to-brazil": {
-    "deaths": null,
-    "affected": null,
-    "displaced": "About 10,000 courtiers and officials relocated",
-    "result": "The court opens Brazilian ports to foreign trade and creates institutions in Rio, elevating Brazil to a kingdom in 1815.",
-    "note": "About 10,000 people sailed in November 1807 and arrived in March 1808.",
-    "flows": [
-      { "from": [38.72, -9.14], "to": [-22.91, -43.17], "label": "Lisbon to Rio de Janeiro" }
-    ]
-  },
-  "mexican-war-of-independence": {
-    "deaths": "About 100,000 to 250,000",
-    "affected": "Tens of thousands wounded or displaced",
-    "displaced": null,
-    "result": "Hidalgo's revolt launches an 11-year war that ends Spanish rule; Agustín de Iturbide secures independence in 1821.",
-    "note": "Estimates vary widely; includes civilians and combatants."
-  },
-  "caracas-earthquake-1812": {
-    "deaths": "15,000 to 20,000",
-    "affected": "Tens of thousands injured or homeless",
-    "displaced": null,
-    "result": "The disaster weakens the patriot cause during Venezuela's independence war and precedes Miranda's capitulation months later.",
-    "note": "Royalist clergy portrayed the quake as divine punishment of the revolution."
-  },
-  "war-of-1812": {
-    "deaths": "About 15,000 to 20,000",
-    "affected": "Tens of thousands wounded",
-    "displaced": null,
-    "result": "Treaty of Ghent in 1814 restored prewar borders; the war boosted U.S. nationalism and weakened Native American resistance.",
-    "note": "Deaths were mostly from disease, not battle."
-  },
-  "french-invasion-of-russia": {
-    "deaths": "About 400,000 to 500,000",
-    "affected": "About 100,000 wounded",
-    "displaced": null,
-    "result": "Napoleon's army is destroyed by battle, hunger, cold and disease, ending his dominance in Europe and emboldening the Sixth Coalition.",
-    "note": "Estimates vary; includes French allies and civilians."
-  },
-  "battle-of-leipzig-1813": {
-    "deaths": "About 25,000 to 35,000",
-    "affected": "About 80,000 wounded or captured",
-    "displaced": null,
-    "result": "Napoleon is defeated and forced back across the Rhine, ending French power in Germany and leading to his abdication in 1814.",
-    "note": "Casualty estimates vary widely."
-  },
-  "congress-of-vienna": {
-    "deaths": null,
-    "affected": null,
-    "displaced": null,
-    "result": "Restored monarchies, redrew Europe's borders and created the Concert of Europe, preserving a balance of power for decades.",
-    "note": "Peace congress; no direct deaths. See Napoleonic Wars for wartime toll."
-  },
-  "mount-tambora-eruption": {
-    "deaths": "About 70,000 including famine and disease",
-    "affected": "Millions affected by 1816 crop failures",
-    "displaced": "Tens of thousands displaced on Sumbawa",
-    "result": "Regional eruption toll reaches about 70,000, and sulfate aerosols cause the 1816 Year Without a Summer.",
-    "note": "Deaths include famine and disease; direct eruption deaths were in the thousands."
-  },
-  "battle-of-waterloo": {
-    "deaths": "About 10,000 to 15,000",
-    "affected": "About 35,000 wounded",
-    "displaced": null,
-    "result": "Wellington and Blücher defeat Napoleon, ending the Hundred Days and closing the Napoleonic Wars.",
-    "note": "Estimates vary; excludes prisoners."
-  },
-  "argentina-independence-1816": {
-    "deaths": null,
-    "affected": null,
-    "displaced": null,
-    "result": "Congress of Tucumán declares the United Provinces of the Río de la Plata independent from Spain; San Martín's campaigns secure it.",
-    "note": "Political declaration; independence war deaths are counted elsewhere."
-  },
-  "third-anglo-maratha-war": {
-    "deaths": "About 10,000 to 20,000",
-    "affected": "Tens of thousands wounded or displaced",
-    "displaced": null,
-    "result": "East India Company defeats the Maratha rulers and annexes most of central and western India, leaving Company dominance except Punjab and Sindh.",
-    "note": "Estimates vary; includes combatants and civilians."
-  },
-  "chile-independence-1818": {
-    "deaths": null,
-    "affected": null,
-    "displaced": null,
-    "result": "O'Higgins proclaims Chile's independence; San Martín's victory at Maipú ends royalist power in central Chile.",
-    "note": "Political declaration; independence war deaths are counted elsewhere."
-  },
-  "gran-colombia-founded": {
-    "deaths": null,
-    "affected": null,
-    "displaced": null,
-    "result": "Congress of Angostura creates Gran Colombia uniting present-day Colombia, Venezuela, Ecuador and Panama under Bolívar.",
-    "note": "Regional rivalries led Venezuela and Ecuador to secede in 1830."
   },
   "greek-war-of-independence": {
     "deaths": "About 150,000 to 300,000",
@@ -313,75 +315,15 @@
     "result": "Greece wins independence from the Ottoman Empire after eight years, with British, French and Russian intervention and the 1830 London Protocol.",
     "note": "Estimates vary widely; includes massacres and wartime famine."
   },
-  "brazilian-independence": {
-    "deaths": "A few thousand",
-    "affected": "Tens of thousands displaced by fighting",
-    "displaced": null,
-    "result": "Pedro proclaims Brazil independent and becomes emperor, ending Portuguese rule while preserving monarchy and slavery.",
-    "note": "Relatively limited fighting; estimates vary."
+  "haitian-revolution": {
+    "deaths": "About 100,000 to 200,000",
+    "affected": "Tens of thousands wounded or freed",
+    "displaced": "About 10,000 planters and others fled",
+    "result": "Enslaved forces defeat French, Spanish and British armies, end slavery and create independent Haiti in 1804.",
+    "note": "Estimates vary widely; includes civilians and combatants."
   },
-  "battle-of-ayacucho": {
-    "deaths": "About 2,000 to 3,000 killed",
-    "affected": "About 1,500 wounded",
-    "displaced": null,
-    "result": "Sucre's victory ends Spanish royalist power in South America and leads to the creation of Bolivia.",
-    "note": "Casualty figures vary."
-  },
-  "java-war": {
-    "deaths": "About 200,000",
-    "affected": null,
-    "displaced": null,
-    "result": "Dutch forces capture Diponegoro in 1830 and end the war; Java remains under Dutch colonial rule at heavy cost.",
-    "note": "Toll includes Javanese killed by famine and disease."
-  },
-  "battle-of-navarino-1827": {
-    "deaths": "About 3,000 to 4,000 killed",
-    "affected": "About 4,000 wounded",
-    "displaced": null,
-    "result": "Allied victory destroys the Ottoman-Egyptian fleet, helping Greece win international recognition in 1830.",
-    "note": "Mostly Ottoman and Egyptian casualties."
-  },
-  "shaka-zulu-assassinated": {
-    "deaths": "Not reliably recorded",
-    "affected": null,
-    "displaced": null,
-    "result": "Shaka is killed at KwaDukuza; Dingane seizes the Zulu throne and later faces growing Boer pressure.",
-    "note": "Deaths in the succession violence are not reliably recorded."
-  },
-  "french-capture-algiers": {
-    "deaths": "About 1,000 to 3,000",
-    "affected": null,
-    "displaced": null,
-    "result": "France captures Algiers, ending Ottoman rule and beginning 132 years of French Algeria; resistance continues for decades.",
-    "note": "Estimates vary; includes soldiers and civilians."
-  },
-  "july-revolution-1830": {
-    "deaths": "About 1,000 to 2,000",
-    "affected": "About 4,000 wounded",
-    "displaced": null,
-    "result": "Charles X abdicates and Louis-Philippe becomes Citizen King, restoring constitutional monarchy and inspiring revolts in Belgium, Poland and Italy.",
-    "note": "Figures cover the Three Glorious Days in Paris."
-  },
-  "second-cholera-pandemic-europe": {
-    "deaths": "Hundreds of thousands in Europe",
-    "affected": "Millions infected",
-    "displaced": null,
-    "result": "The outbreak spurs quarantine, sanitation reforms and the first international sanitary conferences.",
-    "note": "Global toll was much higher, especially in India."
-  },
-  "reform-act-1832": {
-    "deaths": null,
-    "affected": null,
-    "displaced": null,
-    "result": "The Great Reform Act redraws constituencies and adds some 300,000 voters, weakening rotten boroughs and starting parliamentary reform.",
-    "note": "No direct deaths; a political reform that still excluded most workers and all women."
-  },
-  "slavery-abolition-act-1833": {
-    "deaths": null,
-    "affected": "About 800,000 enslaved people freed",
-    "displaced": null,
-    "result": "Slavery is abolished across most of the British Empire from 1834, with £20 million paid to owners rather than freed people.",
-    "note": "Company-ruled India and Ceylon were excluded."
+  "hong-kong-founded": {
+    "result": "A colonial trading post that became a global financial centre and returned to Chinese sovereignty in 1997."
   },
   "indian-indenture-system": {
     "deaths": "Tens of thousands",
@@ -390,75 +332,79 @@
     "result": "Indenture spreads from Mauritius to the Caribbean, Fiji and Africa, binding over 1.6 million Indians in coercive labour contracts.",
     "note": "Many faced coercion, harsh contracts and high mortality.",
     "flows": [
-      { "from": [22.57, 88.36], "to": [-20.16, 57.50], "label": "Kolkata to Mauritius" },
-      { "from": [13.08, 80.27], "to": [-20.16, 57.50], "label": "Chennai to Mauritius" },
-      { "from": [22.57, 88.36], "to": [6.80, -58.16], "label": "Kolkata to British Guiana" },
-      { "from": [22.57, 88.36], "to": [-17.71, 178.07], "label": "Kolkata to Fiji" }
+      {
+        "from": [
+          22.57,
+          88.36
+        ],
+        "to": [
+          -20.16,
+          57.5
+        ],
+        "label": "Kolkata to Mauritius"
+      },
+      {
+        "from": [
+          13.08,
+          80.27
+        ],
+        "to": [
+          -20.16,
+          57.5
+        ],
+        "label": "Chennai to Mauritius"
+      },
+      {
+        "from": [
+          22.57,
+          88.36
+        ],
+        "to": [
+          6.8,
+          -58.16
+        ],
+        "label": "Kolkata to British Guiana"
+      },
+      {
+        "from": [
+          22.57,
+          88.36
+        ],
+        "to": [
+          -17.71,
+          178.07
+        ],
+        "label": "Kolkata to Fiji"
+      }
     ]
   },
-  "great-trek-begins": {
-    "deaths": "Thousands from clashes and disease",
-    "affected": null,
-    "displaced": "African communities displaced across the interior",
-    "result": "Voortrekkers found Natalia, the Orange Free State and the Transvaal, displacing African communities and clashing with the Zulu.",
-    "note": "Deaths from clashes, disease and famine are not reliably recorded.",
-    "flows": [
-      { "from": [-33.30, 26.53], "to": [-29.60, 30.38], "label": "Eastern Cape to Natal" },
-      { "from": [-33.30, 26.53], "to": [-29.12, 26.21], "label": "Eastern Cape to Orange Free State" },
-      { "from": [-33.30, 26.53], "to": [-25.75, 28.19], "label": "Eastern Cape to Transvaal" }
-    ]
+  "irish-rebellion-1798": {
+    "deaths": "10,000 to 30,000",
+    "affected": "Tens of thousands wounded or displaced",
+    "displaced": null,
+    "result": "British forces crush the rebellion within months, and the rising helps push Britain toward the Act of Union in 1800.",
+    "note": "Estimates vary; includes rebels, militia and civilians."
   },
-  "trail-of-tears": {
-    "deaths": "About 4,000 Cherokee",
-    "affected": "About 16,000 Cherokee forced west",
-    "displaced": "About 16,000 Cherokee removed; some 60,000 Native Americans expelled by 1850",
-    "result": "U.S. troops force the Cherokee west to Indian Territory despite a Supreme Court ruling, part of a broader ethnic cleansing.",
-    "note": "Deaths from disease, exposure and hunger; estimates vary.",
-    "flows": [
-      { "from": [35.07, -84.13], "to": [35.91, -94.97], "label": "Cherokee homelands to Tahlequah" }
-    ]
-  },
-  "tanzimat-reforms": {
-    "deaths": null,
+  "java-war": {
+    "deaths": "About 200,000",
     "affected": null,
     "displaced": null,
-    "result": "The Edict of Gülhane launches reforms promising legal equality, property rights and modern administration, though implementation was uneven.",
-    "note": "Political reform; no direct death toll."
+    "result": "Dutch forces capture Diponegoro in 1830 and end the war; Java remains under Dutch colonial rule at heavy cost.",
+    "note": "Toll includes Javanese killed by famine and disease."
   },
-  "treaty-of-waitangi": {
-    "deaths": null,
-    "affected": null,
+  "july-revolution-1830": {
+    "deaths": "About 1,000 to 2,000",
+    "affected": "About 4,000 wounded",
     "displaced": null,
-    "result": "British officials and Māori chiefs sign the treaty, establishing British rule and becoming the contested founding document of modern New Zealand.",
-    "note": "Māori and English texts differed on sovereignty; conflict over land followed."
+    "result": "Charles X abdicates and Louis-Philippe becomes Citizen King, restoring constitutional monarchy and inspiring revolts in Belgium, Poland and Italy.",
+    "note": "Figures cover the Three Glorious Days in Paris."
   },
-  "great-fire-hamburg": {
-    "deaths": "51",
-    "affected": "Thousands injured or made homeless",
-    "displaced": "About 20,000 left homeless",
-    "result": "Fire destroys about a third of the old city and prompts rebuilding and improvements in water supply and firefighting.",
-    "note": "Homeless estimate; about 1,700 homes were destroyed."
-  },
-  "treaty-of-nanking": {
-    "deaths": "About 20,000 to 30,000",
-    "affected": null,
+  "laki-eruption": {
+    "deaths": "About 10,000 to 12,500 in Iceland",
+    "affected": "Millions affected by crop failures across Europe",
     "displaced": null,
-    "result": "Ends the First Opium War; China cedes Hong Kong Island, opens five treaty ports and pays 21 million dollars in indemnities.",
-    "note": "War deaths; mostly Chinese soldiers and civilians."
-  },
-  "great-famine-ireland": {
-    "deaths": "About 1 million",
-    "affected": "Millions left hungry or destitute",
-    "displaced": "About 1 million emigrated, mostly to Britain and North America",
-    "result": "Famine and typhus kill about a million and transform Irish landownership, fueling mass emigration and lasting bitterness toward Britain.",
-    "note": "Estimates vary; deaths from starvation and disease, 1845 to 1852."
-  },
-  "mexican-american-war": {
-    "deaths": "About 25,000 to 40,000",
-    "affected": "Tens of thousands wounded",
-    "displaced": null,
-    "result": "Treaty of Guadalupe Hidalgo gives the United States California and much of the Southwest, and Mexico cedes 55% of its territory.",
-    "note": "Deaths mostly from disease; estimates vary."
+    "result": "Toxic haze weakens monsoons and causes crop failures across Europe and beyond; Iceland's population falls by about a quarter.",
+    "note": "Iceland's toll includes famine and disease caused by toxic ash and fluoride."
   },
   "liberia-independence": {
     "deaths": null,
@@ -467,6 +413,104 @@
     "result": "Liberia declares independence as Africa's first Black republic, with an Americo-Liberian elite dominating Indigenous peoples.",
     "note": "Political independence; no direct death toll."
   },
+  "lisbon-earthquake-1755": {
+    "deaths": "30,000 to 50,000",
+    "affected": "Tens of thousands injured or homeless",
+    "displaced": "Tens of thousands left homeless",
+    "result": "Lisbon is rebuilt under the Marquis of Pombal, and the disaster prompts early systematic disaster surveys.",
+    "note": "Estimates vary; includes deaths in Portugal, Morocco and from the tsunami."
+  },
+  "london-stock-exchange-founded": {
+    "result": "One of the world’s oldest and largest exchanges, still listing many of Europe’s biggest companies."
+  },
+  "los-angeles-founded": {
+    "result": "A small Spanish pueblo that grew into the entertainment capital of the world and the second-largest city in the United States."
+  },
+  "melbourne-founded": {
+    "result": "A Port Phillip settlement that boomed in the gold rush and became Australia’s cultural and sporting capital."
+  },
+  "mexican-american-war": {
+    "deaths": "About 25,000 to 40,000",
+    "affected": "Tens of thousands wounded",
+    "displaced": null,
+    "result": "Treaty of Guadalupe Hidalgo gives the United States California and much of the Southwest, and Mexico cedes 55% of its territory.",
+    "note": "Deaths mostly from disease; estimates vary."
+  },
+  "mexican-war-of-independence": {
+    "deaths": "About 100,000 to 250,000",
+    "affected": "Tens of thousands wounded or displaced",
+    "displaced": null,
+    "result": "Hidalgo's revolt launches an 11-year war that ends Spanish rule; Agustín de Iturbide secures independence in 1821.",
+    "note": "Estimates vary widely; includes civilians and combatants."
+  },
+  "mount-tambora-eruption": {
+    "deaths": "About 70,000 including famine and disease",
+    "affected": "Millions affected by 1816 crop failures",
+    "displaced": "Tens of thousands displaced on Sumbawa",
+    "result": "Regional eruption toll reaches about 70,000, and sulfate aerosols cause the 1816 Year Without a Summer.",
+    "note": "Deaths include famine and disease; direct eruption deaths were in the thousands."
+  },
+  "napoleon-egyptian-campaign": {
+    "deaths": "About 30,000 to 50,000",
+    "affected": "Tens of thousands wounded",
+    "displaced": null,
+    "result": "French occupy Egypt until 1801, then withdraw under British and Ottoman pressure; their scholars found modern Egyptology.",
+    "note": "Estimates vary; includes combatants and civilians."
+  },
+  "napoleonic-code": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "The code guarantees equality before the law, property rights and secular civil institutions and becomes a model for many legal systems.",
+    "note": "No deaths; a legal reform that also limited women's rights."
+  },
+  "nyse-buttonwood-agreement": {
+    "result": "From a curb-side pact by 24 brokers to the world’s largest stock exchange, the NYSE came to symbolise Wall Street."
+  },
+  "pfizer-founded": {
+    "result": "From a Brooklyn chemicals shop to a global pharmaceutical giant whose penicillin and COVID-19 vaccine reached millions."
+  },
+  "philadelphia-yellow-fever-1793": {
+    "deaths": "About 5,000",
+    "affected": "Roughly 17,000 fell ill",
+    "displaced": "About 20,000 fled the city",
+    "result": "The epidemic spurs creation of Philadelphia's Board of Health and fuels debates over contagion and quarantine.",
+    "note": "Killed roughly 10% of the city's residents."
+  },
+  "portuguese-court-moves-to-brazil": {
+    "deaths": null,
+    "affected": null,
+    "displaced": "About 10,000 courtiers and officials relocated",
+    "result": "The court opens Brazilian ports to foreign trade and creates institutions in Rio, elevating Brazil to a kingdom in 1815.",
+    "note": "About 10,000 people sailed in November 1807 and arrived in March 1808.",
+    "flows": [
+      {
+        "from": [
+          38.72,
+          -9.14
+        ],
+        "to": [
+          -22.91,
+          -43.17
+        ],
+        "label": "Lisbon to Rio de Janeiro"
+      }
+    ]
+  },
+  "ranjit-singh-captures-lahore": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": null,
+    "result": "Ranjit Singh takes Lahore, founding the Sikh Empire that came to dominate the Punjab.",
+    "note": "Small-scale fighting; casualty figures are not reliably recorded."
+  },
+  "reform-act-1832": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "The Great Reform Act redraws constituencies and adds some 300,000 voters, weakening rotten boroughs and starting parliamentary reform.",
+    "note": "No direct deaths; a political reform that still excluded most workers and all women."
+  },
   "revolutions-of-1848": {
     "deaths": "About 10,000 to 20,000",
     "affected": "Tens of thousands wounded or displaced",
@@ -474,24 +518,165 @@
     "result": "Most uprisings are crushed by 1849, but feudal obligations end in much of Europe and nationalism deepens across the continent.",
     "note": "Estimates vary widely; includes revolutionary and counter-revolutionary violence."
   },
-  "california-gold-rush": {
-    "deaths": "Thousands of Native Californians",
-    "affected": "About 300,000 migrants arrived",
-    "displaced": "Native Californians dispossessed of lands",
-    "result": "Some 300,000 Forty-Niners arrive, speeding California's statehood in 1850 and devastating Native Californians.",
-    "note": "Native population fell sharply from violence, disease and land loss.",
+  "russian-plague-1770-1772": {
+    "deaths": "52,000 to 100,000",
+    "affected": "Tens of thousands infected",
+    "displaced": null,
+    "result": "Epidemic fades by 1772 after quarantine; the Plague Riot is suppressed by Grigory Orlov.",
+    "note": "Death toll covers Moscow; estimates vary."
+  },
+  "salt-lake-city-founded": {
+    "result": "A desert settlement founded by religious migrants that became Utah’s capital and a Winter Olympics host."
+  },
+  "san-francisco-founded": {
+    "result": "A Spanish mission town that boomed in the Gold Rush and later became the hub of the internet and technology revolutions."
+  },
+  "second-cholera-pandemic-europe": {
+    "deaths": "Hundreds of thousands in Europe",
+    "affected": "Millions infected",
+    "displaced": null,
+    "result": "The outbreak spurs quarantine, sanitation reforms and the first international sanitary conferences.",
+    "note": "Global toll was much higher, especially in India."
+  },
+  "seven-years-war": {
+    "deaths": "750,000 to 1.4 million",
+    "affected": null,
+    "displaced": null,
+    "result": "Treaty of Paris in 1763 confirmed Britain as the leading colonial power and reshaped empires in Europe, North America and India.",
+    "note": "Estimates vary; includes military and civilian deaths."
+  },
+  "shaka-zulu-assassinated": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": null,
+    "result": "Shaka is killed at KwaDukuza; Dingane seizes the Zulu throne and later faces growing Boer pressure.",
+    "note": "Deaths in the succession violence are not reliably recorded."
+  },
+  "siege-of-arcot": {
+    "deaths": "A few hundred",
+    "affected": null,
+    "displaced": null,
+    "result": "British East India Company holds Arcot, securing British influence in the Carnatic and making Clive a rising commander.",
+    "note": "Exact casualties are not reliably recorded."
+  },
+  "siemens-founded": {
+    "result": "A small Berlin telegraph workshop that became a global industrial and technology conglomerate still headquartered in Munich."
+  },
+  "singapore-founded": {
+    "result": "A free port on a swampy island that became a global shipping, finance and technology hub and one of the world’s richest countries."
+  },
+  "slave-trade-act-1807": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Britain bans its subjects and ships from the Atlantic slave trade and begins naval enforcement.",
+    "note": "Abolition law; slavery in British colonies continued until 1834."
+  },
+  "slavery-abolition-act-1833": {
+    "deaths": null,
+    "affected": "About 800,000 enslaved people freed",
+    "displaced": null,
+    "result": "Slavery is abolished across most of the British Empire from 1834, with £20 million paid to owners rather than freed people.",
+    "note": "Company-ruled India and Ceylon were excluded."
+  },
+  "sokoto-caliphate-founded": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": null,
+    "result": "Usman dan Fodio's followers defeat the Hausa states and establish the Sokoto Caliphate, West Africa's largest 19th-century state.",
+    "note": "Casualty figures for the jihad are not reliably recorded."
+  },
+  "stamp-act-1765": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Parliament repeals the Stamp Act in 1766 but asserts its authority in the Declaratory Act, deepening colonial resistance.",
+    "note": "Protests and boycotts without mass casualties."
+  },
+  "tanzimat-reforms": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "The Edict of Gülhane launches reforms promising legal equality, property rights and modern administration, though implementation was uneven.",
+    "note": "Political reform; no direct death toll."
+  },
+  "third-anglo-maratha-war": {
+    "deaths": "About 10,000 to 20,000",
+    "affected": "Tens of thousands wounded or displaced",
+    "displaced": null,
+    "result": "East India Company defeats the Maratha rulers and annexes most of central and western India, leaving Company dominance except Punjab and Sindh.",
+    "note": "Estimates vary; includes combatants and civilians."
+  },
+  "third-battle-of-panipat": {
+    "deaths": "About 40,000 to 70,000",
+    "affected": "Tens of thousands wounded or captured",
+    "displaced": null,
+    "result": "Ahmad Shah Durrani's victory checked Maratha expansion northward for a decade but did not end Maratha power.",
+    "note": "Estimates vary widely; includes camp followers and civilians."
+  },
+  "trail-of-tears": {
+    "deaths": "About 4,000 Cherokee",
+    "affected": "About 16,000 Cherokee forced west",
+    "displaced": "About 16,000 Cherokee removed; some 60,000 Native Americans expelled by 1850",
+    "result": "U.S. troops force the Cherokee west to Indian Territory despite a Supreme Court ruling, part of a broader ethnic cleansing.",
+    "note": "Deaths from disease, exposure and hunger; estimates vary.",
     "flows": [
-      { "from": [40.71, -74.00], "to": [37.77, -122.42], "label": "New York to San Francisco" },
-      { "from": [19.43, -99.13], "to": [37.77, -122.42], "label": "Mexico City to San Francisco" },
-      { "from": [23.13, 113.26], "to": [37.77, -122.42], "label": "Guangzhou to San Francisco" },
-      { "from": [-33.05, -71.62], "to": [37.77, -122.42], "label": "Valparaíso to San Francisco" }
+      {
+        "from": [
+          35.07,
+          -84.13
+        ],
+        "to": [
+          35.91,
+          -94.97
+        ],
+        "label": "Cherokee homelands to Tahlequah"
+      }
     ]
   },
-  "britain-annexes-punjab": {
-    "deaths": "About 5,000 to 10,000",
-    "affected": "About 15,000 wounded",
+  "treaty-of-nanking": {
+    "deaths": "About 20,000 to 30,000",
+    "affected": null,
     "displaced": null,
-    "result": "Britain defeats the Sikh Empire and annexes Punjab, completing its conquest of the subcontinent's northwest.",
-    "note": "Estimates vary; includes soldiers and civilians."
+    "result": "Ends the First Opium War; China cedes Hong Kong Island, opens five treaty ports and pays 21 million dollars in indemnities.",
+    "note": "War deaths; mostly Chinese soldiers and civilians."
+  },
+  "treaty-of-paris-1763": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Ends the Seven Years' War; Britain gains Canada and territories east of the Mississippi, becoming the leading colonial power.",
+    "note": "Peace treaty; war deaths are counted under the Seven Years' War."
+  },
+  "treaty-of-waitangi": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "British officials and Māori chiefs sign the treaty, establishing British rule and becoming the contested founding document of modern New Zealand.",
+    "note": "Māori and English texts differed on sovereignty; conflict over land followed."
+  },
+  "us-constitution": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Delegates sign a new federal Constitution that creates a republic with separated powers, later ratified in 1788.",
+    "note": "No direct deaths; political founding document."
+  },
+  "us-declaration-of-independence": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Continental Congress adopts the Declaration of Independence, grounding U.S. separation in natural rights and the consent of the governed.",
+    "note": "Political declaration; deaths are counted under the Revolutionary War."
+  },
+  "war-of-1812": {
+    "deaths": "About 15,000 to 20,000",
+    "affected": "Tens of thousands wounded",
+    "displaced": null,
+    "result": "Treaty of Ghent in 1814 restored prewar borders; the war boosted U.S. nationalism and weakened Native American resistance.",
+    "note": "Deaths were mostly from disease, not battle."
+  },
+  "washington-dc-founded": {
+    "result": "A planned capital that became the seat of the US government, the Smithsonian and the World Bank."
   }
 }

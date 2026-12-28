@@ -1,17 +1,166 @@
 {
-  "taiping-rebellion": {
-    "deaths": "20 to 30 million",
-    "affected": "Millions more uprooted or made destitute",
-    "displaced": null,
-    "result": "Qing forces crushed the Taiping Heavenly Kingdom by 1864, leaving China devastated and the dynasty weakened.",
-    "note": "Estimates vary widely; most deaths came from famine and disease."
+  "american-civil-war": {
+    "deaths": "620,000 to 750,000 soldiers",
+    "affected": "About 500,000 wounded",
+    "displaced": "Hundreds of thousands displaced",
+    "result": "Union victory preserved the United States and led to the abolition of slavery.",
+    "note": "Soldier deaths include disease; civilian deaths are not fully counted."
   },
-  "second-french-empire": {
+  "anglo-egyptian-war": {
+    "deaths": "About 2,000 to 4,000",
+    "affected": null,
+    "displaced": null,
+    "result": "British victory led to the occupation of Egypt and decades of de facto British rule.",
+    "note": "Most deaths were Egyptian; British losses were small."
+  },
+  "anglo-zulu-war": {
+    "deaths": "About 8,000 to 12,000",
+    "affected": null,
+    "displaced": null,
+    "result": "British victory; Zululand was annexed and the power of the Zulu state broken.",
+    "note": "Most deaths were Zulu; British losses were much smaller."
+  },
+  "anti-jewish-pogroms": {
+    "deaths": "Not reliably recorded",
+    "affected": "Thousands injured or made destitute",
+    "displaced": "About 2 million emigrated by 1914",
+    "result": "Drove mass Jewish emigration and hardened tsarist restrictions on Jewish life.",
+    "note": "Violence killed dozens in 1881 to 1884; no reliable death total exists.",
+    "flows": [
+      {
+        "from": [
+          50.45,
+          30.52
+        ],
+        "to": [
+          40.71,
+          -74
+        ],
+        "label": "Kyiv to New York"
+      },
+      {
+        "from": [
+          46.48,
+          30.73
+        ],
+        "to": [
+          40.71,
+          -74
+        ],
+        "label": "Odessa to New York"
+      },
+      {
+        "from": [
+          54.69,
+          25.28
+        ],
+        "to": [
+          40.71,
+          -74
+        ],
+        "label": "Vilnius to New York"
+      },
+      {
+        "from": [
+          52.23,
+          21.01
+        ],
+        "to": [
+          40.71,
+          -74
+        ],
+        "label": "Warsaw to New York"
+      }
+    ]
+  },
+  "balkan-wars": {
+    "deaths": "About 100,000 to 150,000",
+    "affected": "Hundreds of thousands displaced",
+    "displaced": "Hundreds of thousands displaced",
+    "result": "The Balkan League defeated the Ottomans; the Second Balkan War left Serbia enlarged and Albania independent.",
+    "note": null
+  },
+  "battle-adwa": {
+    "deaths": "About 10,000 to 12,000",
+    "affected": null,
+    "displaced": null,
+    "result": "Ethiopian victory; the Treaty of Addis Ababa recognised Ethiopian sovereignty.",
+    "note": "Most of the dead were Italian soldiers and colonial troops."
+  },
+  "benin-expedition": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": null,
+    "result": "British victory; Benin City was burned, King Ovonramwen exiled and the Benin Bronzes looted.",
+    "note": "British losses were small; Benin casualties are poorly documented."
+  },
+  "boxer-rebellion": {
+    "deaths": "About 30,000 to 100,000",
+    "affected": null,
+    "displaced": null,
+    "result": "Eight-Nation Alliance victory; the Boxer Protocol imposed a huge indemnity and foreign troops on China.",
+    "note": "Mostly Chinese dead; estimates vary widely."
+  },
+  "brazil-republic": {
     "deaths": null,
     "affected": null,
     "displaced": null,
-    "result": "Louis-Napoleon proclaimed himself Emperor Napoleon III, founding the Second Empire, which fell in 1870.",
-    "note": "Established by coup and plebiscite rather than armed uprising."
+    "result": "A military coup deposed Emperor Pedro II and established the United States of Brazil.",
+    "note": null
+  },
+  "budapest-unified": {
+    "result": "A three-town merger that produced one of Europe’s great imperial capitals, famed for its Danube views and thermal baths."
+  },
+  "canadian-confederation": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "United Ontario, Quebec, Nova Scotia and New Brunswick into the self-governing Dominion of Canada.",
+    "note": null
+  },
+  "canberra-founded": {
+    "result": "A planned capital in the bush, designed by the Griffins, that became the seat of Australia’s federal government."
+  },
+  "chinese-exclusion-act": {
+    "deaths": null,
+    "affected": "About 105,000 Chinese residents barred from naturalisation",
+    "displaced": null,
+    "result": "Suspended Chinese labour immigration for ten years and barred Chinese immigrants from naturalisation.",
+    "note": null,
+    "flows": [
+      {
+        "from": [
+          23.13,
+          113.26
+        ],
+        "to": [
+          37.77,
+          -122.42
+        ],
+        "label": "Guangzhou to San Francisco"
+      },
+      {
+        "from": [
+          22.32,
+          114.17
+        ],
+        "to": [
+          37.77,
+          -122.42
+        ],
+        "label": "Hong Kong to San Francisco"
+      }
+    ]
+  },
+  "coca-cola-company-founded": {
+    "result": "A regional syrup business that grew into the world’s largest non-alcoholic beverage company, sold in more than 200 countries."
+  },
+  "congo-free-state": {
+    "deaths": "About 5 to 10 million",
+    "affected": "Millions more maimed, enslaved or terrorised",
+    "displaced": null,
+    "result": "International outrage forced Belgium to annex the Congo in 1908, though forced labour continued.",
+    "note": "Estimates vary widely and include deaths from famine and disease."
   },
   "crimean-war": {
     "deaths": "About 400,000 to 700,000",
@@ -20,51 +169,57 @@
     "result": "Treaty of Paris 1856: Russia defeated, the Black Sea neutralised and Ottoman integrity guaranteed.",
     "note": "Most deaths were from disease rather than battle."
   },
-  "third-plague-pandemic": {
-    "deaths": "At least 15 million",
-    "affected": null,
-    "displaced": null,
-    "result": "Killed at least 15 million and drove quarantine and sanitation reforms across Asia and the Pacific.",
-    "note": "Lasted from 1855 to 1959 and reached every inhabited continent."
-  },
-  "second-opium-war": {
-    "deaths": "Not reliably recorded",
-    "affected": null,
-    "displaced": null,
-    "result": "Treaties of Tianjin and Beijing legalised opium, opened more ports and ceded Kowloon to Britain.",
-    "note": "Military and civilian casualties are poorly documented."
-  },
-  "indian-rebellion-1857": {
-    "deaths": "About 100,000 to 800,000",
-    "affected": "Millions more displaced or dispossessed",
-    "displaced": null,
-    "result": "British victory; the rebellion was crushed, the Mughal emperor exiled and Crown rule imposed in 1858.",
-    "note": "Estimates vary widely; includes civilians killed in reprisals."
-  },
-  "expedition-of-the-thousand": {
-    "deaths": "About 2,000 to 5,000",
-    "affected": null,
-    "displaced": null,
-    "result": "Garibaldi's victory brought southern Italy into a unified Kingdom of Italy in 1861.",
-    "note": "Fighting was brief and casualty estimates are uncertain."
-  },
-  "american-civil-war": {
-    "deaths": "620,000 to 750,000 soldiers",
-    "affected": "About 500,000 wounded",
-    "displaced": "Hundreds of thousands displaced",
-    "result": "Union victory preserved the United States and led to the abolition of slavery.",
-    "note": "Soldier deaths include disease; civilian deaths are not fully counted."
-  },
-  "homestead-act": {
+  "ellis-island": {
     "deaths": null,
-    "affected": "About 1.6 million homestead claims filed",
+    "affected": "Over 12 million immigrants processed",
     "displaced": null,
-    "result": "Encouraged westward settlement, often at the expense of Native Americans.",
+    "result": "Processed over 12 million immigrants before closing in 1954 and became a symbol of American immigration.",
     "note": null,
     "flows": [
-      { "from": [40.71, -74.0], "to": [41.26, -95.93], "label": "New York to Omaha" },
-      { "from": [41.88, -87.63], "to": [39.74, -104.99], "label": "Chicago to Denver" },
-      { "from": [38.63, -90.2], "to": [39.1, -94.58], "label": "St. Louis to Kansas City" }
+      {
+        "from": [
+          53.35,
+          -6.26
+        ],
+        "to": [
+          40.7,
+          -74.01
+        ],
+        "label": "Dublin to New York"
+      },
+      {
+        "from": [
+          40.84,
+          14.25
+        ],
+        "to": [
+          40.7,
+          -74.01
+        ],
+        "label": "Naples to New York"
+      },
+      {
+        "from": [
+          53.55,
+          9.99
+        ],
+        "to": [
+          40.7,
+          -74.01
+        ],
+        "label": "Hamburg to New York"
+      },
+      {
+        "from": [
+          38.12,
+          13.36
+        ],
+        "to": [
+          40.7,
+          -74.01
+        ],
+        "label": "Palermo to New York"
+      }
     ]
   },
   "emancipation-proclamation": {
@@ -74,103 +229,19 @@
     "result": "Declared enslaved people in rebel states free and opened the Union Army to Black soldiers.",
     "note": "Applied only to Confederate-held territory at first."
   },
-  "paraguayan-war": {
-    "deaths": "About 300,000 to 400,000",
-    "affected": "Much of Paraguay's population uprooted",
+  "expedition-of-the-thousand": {
+    "deaths": "About 2,000 to 5,000",
+    "affected": null,
     "displaced": null,
-    "result": "Triple Alliance victory; Paraguay was devastated, losing territory and much of its population.",
-    "note": "Paraguay's population losses were especially severe."
+    "result": "Garibaldi's victory brought southern Italy into a unified Kingdom of Italy in 1861.",
+    "note": "Fighting was brief and casualty estimates are uncertain."
   },
-  "thirteenth-amendment": {
+  "finnish-parliament-1907": {
     "deaths": null,
-    "affected": "About 4 million enslaved people freed",
+    "affected": "19 women elected as the world's first female legislators",
     "displaced": null,
-    "result": "Abolished slavery and involuntary servitude across the United States.",
-    "note": "Ratified in December 1865."
-  },
-  "canadian-confederation": {
-    "deaths": null,
-    "affected": null,
-    "displaced": null,
-    "result": "United Ontario, Quebec, Nova Scotia and New Brunswick into the self-governing Dominion of Canada.",
+    "result": "Elected the world's first 19 women legislators after Finland granted full suffrage in 1906.",
     "note": null
-  },
-  "meiji-restoration": {
-    "deaths": "About 5,000 to 10,000",
-    "affected": null,
-    "displaced": null,
-    "result": "Imperial victory ended the Tokugawa shogunate and launched rapid industrial and military modernisation.",
-    "note": "Includes deaths in the Boshin War that followed."
-  },
-  "franco-prussian-war": {
-    "deaths": "About 180,000",
-    "affected": "About 400,000 wounded",
-    "displaced": null,
-    "result": "German victory led to German unification, the fall of Napoleon III and the cession of Alsace-Lorraine.",
-    "note": "Deaths include disease; French losses were much higher."
-  },
-  "paris-commune": {
-    "deaths": "About 10,000 to 20,000",
-    "affected": "Tens of thousands arrested",
-    "displaced": "About 10,000 deported or exiled",
-    "result": "Government forces crushed the Commune during the Bloody Week, ending the uprising.",
-    "note": "Includes summary executions during and after the fighting."
-  },
-  "herzegovina-uprising": {
-    "deaths": "Not reliably recorded",
-    "affected": null,
-    "displaced": null,
-    "result": "Ottoman forces suppressed the revolt; the crisis led to the Russo-Turkish War and the Treaty of Berlin.",
-    "note": "Fighting and reprisals killed thousands, but no reliable total exists."
-  },
-  "great-famine-1876": {
-    "deaths": "About 5.5 million or more",
-    "affected": "Millions left destitute",
-    "displaced": null,
-    "result": "Fuelled Indian critiques of colonial economic policy and prompted later famine relief reforms.",
-    "note": "Drought was worsened by colonial free-trade and anti-charity policies."
-  },
-  "little-bighorn": {
-    "deaths": "Over 300",
-    "affected": null,
-    "displaced": null,
-    "result": "Lakota victory was reversed by US retaliation, which ended the Great Sioux War and seized the Black Hills.",
-    "note": "Includes about 268 US soldiers and dozens of Native warriors."
-  },
-  "russo-turkish-war-1877": {
-    "deaths": "About 200,000 to 300,000",
-    "affected": "Hundreds of thousands displaced or made refugees",
-    "displaced": null,
-    "result": "Russian victory; the Treaty of Berlin created Bulgaria and recognised Balkan independence.",
-    "note": null
-  },
-  "second-anglo-afghan-war": {
-    "deaths": "About 10,000 to 20,000",
-    "affected": null,
-    "displaced": null,
-    "result": "British victory; the Treaty of Gandamak gave Britain control of Afghan foreign affairs.",
-    "note": "Afghan casualties are poorly documented."
-  },
-  "yellow-fever-1878": {
-    "deaths": "About 20,000",
-    "affected": "Over 100,000 infected",
-    "displaced": null,
-    "result": "Spurred creation of the US National Board of Health and modern quarantine measures.",
-    "note": "Memphis was especially devastated by the outbreak."
-  },
-  "war-of-the-pacific": {
-    "deaths": "About 10,000 to 20,000",
-    "affected": null,
-    "displaced": null,
-    "result": "Chilean victory; the Treaty of Ancon gave Chile nitrate-rich land and left Bolivia landlocked.",
-    "note": null
-  },
-  "anglo-zulu-war": {
-    "deaths": "About 8,000 to 12,000",
-    "affected": null,
-    "displaced": null,
-    "result": "British victory; Zululand was annexed and the power of the Zulu state broken.",
-    "note": "Most deaths were Zulu; British losses were much smaller."
   },
   "first-boer-war": {
     "deaths": "About 450",
@@ -179,84 +250,12 @@
     "result": "Boer victory; the Pretoria Convention restored Transvaal self-government under British suzerainty.",
     "note": "British losses were far higher than Boer losses."
   },
-  "anti-jewish-pogroms": {
-    "deaths": "Not reliably recorded",
-    "affected": "Thousands injured or made destitute",
-    "displaced": "About 2 million emigrated by 1914",
-    "result": "Drove mass Jewish emigration and hardened tsarist restrictions on Jewish life.",
-    "note": "Violence killed dozens in 1881 to 1884; no reliable death total exists.",
-    "flows": [
-      { "from": [50.45, 30.52], "to": [40.71, -74.0], "label": "Kyiv to New York" },
-      { "from": [46.48, 30.73], "to": [40.71, -74.0], "label": "Odessa to New York" },
-      { "from": [54.69, 25.28], "to": [40.71, -74.0], "label": "Vilnius to New York" },
-      { "from": [52.23, 21.01], "to": [40.71, -74.0], "label": "Warsaw to New York" }
-    ]
-  },
-  "chinese-exclusion-act": {
-    "deaths": null,
-    "affected": "About 105,000 Chinese residents barred from naturalisation",
-    "displaced": null,
-    "result": "Suspended Chinese labour immigration for ten years and barred Chinese immigrants from naturalisation.",
-    "note": null,
-    "flows": [
-      { "from": [23.13, 113.26], "to": [37.77, -122.42], "label": "Guangzhou to San Francisco" },
-      { "from": [22.32, 114.17], "to": [37.77, -122.42], "label": "Hong Kong to San Francisco" }
-    ]
-  },
-  "anglo-egyptian-war": {
-    "deaths": "About 2,000 to 4,000",
+  "first-sino-japanese-war": {
+    "deaths": "About 20,000 to 40,000",
     "affected": null,
     "displaced": null,
-    "result": "British victory led to the occupation of Egypt and decades of de facto British rule.",
-    "note": "Most deaths were Egyptian; British losses were small."
-  },
-  "krakatoa": {
-    "deaths": "Over 36,000",
-    "affected": "Thousands more injured",
-    "displaced": "Tens of thousands left homeless",
-    "result": "Tsunamis devastated Java and Sumatra, and ash cooled global temperatures for years.",
-    "note": "Most deaths were caused by tsunamis rather than the blast."
-  },
-  "congo-free-state": {
-    "deaths": "About 5 to 10 million",
-    "affected": "Millions more maimed, enslaved or terrorised",
-    "displaced": null,
-    "result": "International outrage forced Belgium to annex the Congo in 1908, though forced labour continued.",
-    "note": "Estimates vary widely and include deaths from famine and disease."
-  },
-  "indian-national-congress": {
-    "deaths": null,
-    "affected": null,
-    "displaced": null,
-    "result": "Founded a national political movement that later led India to independence in 1947.",
-    "note": null
-  },
-  "witwatersrand-gold-rush": {
-    "deaths": null,
-    "affected": "Tens of thousands of migrant labourers and prospectors",
-    "displaced": "Tens of thousands recruited as migrant workers",
-    "result": "Created Johannesburg and intensified British-Boer rivalry over mineral wealth.",
-    "note": null,
-    "flows": [
-      { "from": [51.51, -0.13], "to": [-26.2, 28.05], "label": "London to Johannesburg" },
-      { "from": [-33.92, 18.42], "to": [-26.2, 28.05], "label": "Cape Town to Johannesburg" },
-      { "from": [-25.97, 32.57], "to": [-26.2, 28.05], "label": "Maputo to Johannesburg" },
-      { "from": [19.08, 72.88], "to": [-26.2, 28.05], "label": "Mumbai to Johannesburg" }
-    ]
-  },
-  "yellow-river-flood-1887": {
-    "deaths": "At least 900,000",
-    "affected": "Millions left destitute",
-    "displaced": "Millions made homeless",
-    "result": "Inundated the North China Plain and ranks among the deadliest natural disasters on record.",
-    "note": "Death toll estimates range up to about 2 million."
-  },
-  "lei-aurea": {
-    "deaths": null,
-    "affected": "About 700,000 enslaved people freed",
-    "displaced": null,
-    "result": "Abolished slavery in Brazil, the last country in the Americas to do so.",
-    "note": null
+    "result": "Japanese victory; the Treaty of Shimonoseki ceded Taiwan and recognised Korean independence.",
+    "note": "Disease caused many of the Japanese and Chinese deaths."
   },
   "flu-pandemic-1889": {
     "deaths": "About 1 million",
@@ -265,39 +264,234 @@
     "result": "Spread rapidly along rail and shipping routes and prompted early public health surveillance.",
     "note": "Some researchers argue the cause was a coronavirus rather than influenza."
   },
-  "brazil-republic": {
-    "deaths": null,
+  "ford-motor-company-founded": {
+    "result": "The company that built the Model T and the assembly line became one of the world’s largest automakers and an icon of industrial mass production."
+  },
+  "franco-prussian-war": {
+    "deaths": "About 180,000",
+    "affected": "About 400,000 wounded",
+    "displaced": null,
+    "result": "German victory led to German unification, the fall of Napoleon III and the cession of Alsace-Lorraine.",
+    "note": "Deaths include disease; French losses were much higher."
+  },
+  "galveston-hurricane": {
+    "deaths": "6,000 to 12,000",
+    "affected": "Thousands more injured",
+    "displaced": "Tens of thousands left homeless",
+    "result": "Led to construction of a seawall and adoption of commission-form city government.",
+    "note": "Deadliest natural disaster in US history."
+  },
+  "general-electric-formed": {
+    "result": "An electrical merger that grew into one of the largest industrial companies in the world before splitting into three public companies in 2024."
+  },
+  "general-motors-founded": {
+    "result": "From a Flint holding company to the world’s largest automaker for decades, and later a leader in electric and self-driving vehicles."
+  },
+  "goldman-sachs-founded": {
+    "result": "A one-man commercial-paper business that became one of the world’s most powerful investment banks."
+  },
+  "great-famine-1876": {
+    "deaths": "About 5.5 million or more",
+    "affected": "Millions left destitute",
+    "displaced": null,
+    "result": "Fuelled Indian critiques of colonial economic policy and prompted later famine relief reforms.",
+    "note": "Drought was worsened by colonial free-trade and anti-charity policies."
+  },
+  "greater-new-york-consolidated": {
+    "result": "The five-borough merger produced the New York City of today, a global metropolis of more than eight million people."
+  },
+  "herero-nama-genocide": {
+    "deaths": "About 50,000 to 90,000",
+    "affected": "Many more imprisoned and enslaved",
+    "displaced": "Tens of thousands displaced",
+    "result": "German forces crushed the uprising; survivors were imprisoned and their land seized.",
+    "note": "About 40,000 to 80,000 Herero and 10,000 Nama died."
+  },
+  "herzegovina-uprising": {
+    "deaths": "Not reliably recorded",
     "affected": null,
     "displaced": null,
-    "result": "A military coup deposed Emperor Pedro II and established the United States of Brazil.",
-    "note": null
+    "result": "Ottoman forces suppressed the revolt; the crisis led to the Russo-Turkish War and the Treaty of Berlin.",
+    "note": "Fighting and reprisals killed thousands, but no reliable total exists."
   },
-  "wounded-knee": {
-    "deaths": "150 to 300",
-    "affected": null,
-    "displaced": null,
-    "result": "The massacre ended the Ghost Dance movement and marked the last major Plains Indian War.",
-    "note": "Victims included many Lakota women and children."
-  },
-  "russian-famine": {
-    "deaths": "About 375,000 to 500,000",
-    "affected": "Millions left hungry or destitute",
-    "displaced": null,
-    "result": "Fuelled public anger at the tsarist government and revolutionary discontent.",
-    "note": "Caused by drought and continued grain exports."
-  },
-  "ellis-island": {
+  "homestead-act": {
     "deaths": null,
-    "affected": "Over 12 million immigrants processed",
+    "affected": "About 1.6 million homestead claims filed",
     "displaced": null,
-    "result": "Processed over 12 million immigrants before closing in 1954 and became a symbol of American immigration.",
+    "result": "Encouraged westward settlement, often at the expense of Native Americans.",
     "note": null,
     "flows": [
-      { "from": [53.35, -6.26], "to": [40.7, -74.01], "label": "Dublin to New York" },
-      { "from": [40.84, 14.25], "to": [40.7, -74.01], "label": "Naples to New York" },
-      { "from": [53.55, 9.99], "to": [40.7, -74.01], "label": "Hamburg to New York" },
-      { "from": [38.12, 13.36], "to": [40.7, -74.01], "label": "Palermo to New York" }
+      {
+        "from": [
+          40.71,
+          -74
+        ],
+        "to": [
+          41.26,
+          -95.93
+        ],
+        "label": "New York to Omaha"
+      },
+      {
+        "from": [
+          41.88,
+          -87.63
+        ],
+        "to": [
+          39.74,
+          -104.99
+        ],
+        "label": "Chicago to Denver"
+      },
+      {
+        "from": [
+          38.63,
+          -90.2
+        ],
+        "to": [
+          39.1,
+          -94.58
+        ],
+        "label": "St. Louis to Kansas City"
+      }
     ]
+  },
+  "ibm-ctr-founded": {
+    "result": "A merger of office-machine firms that became IBM, the company that dominated mainframes, created the PC standard and now sells enterprise AI and cloud services."
+  },
+  "indian-national-congress": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Founded a national political movement that later led India to independence in 1947.",
+    "note": null
+  },
+  "indian-rebellion-1857": {
+    "deaths": "About 100,000 to 800,000",
+    "affected": "Millions more displaced or dispossessed",
+    "displaced": null,
+    "result": "British victory; the rebellion was crushed, the Mughal emperor exiled and Crown rule imposed in 1858.",
+    "note": "Estimates vary widely; includes civilians killed in reprisals."
+  },
+  "japan-annexes-korea": {
+    "deaths": "Not reliably recorded",
+    "affected": "About 13 million Koreans placed under colonial rule",
+    "displaced": null,
+    "result": "Japan formally annexed Korea, beginning thirty-five years of colonial rule until 1945.",
+    "note": "Annexation was largely peaceful; later resistance was violently suppressed."
+  },
+  "klondike-gold-rush": {
+    "deaths": "Not reliably recorded",
+    "affected": "About 100,000 prospectors",
+    "displaced": null,
+    "result": "Created the boomtown of Dawson City and accelerated development of the Yukon territory.",
+    "note": "Dozens died on the passes and rivers, but no reliable total exists.",
+    "flows": [
+      {
+        "from": [
+          47.61,
+          -122.33
+        ],
+        "to": [
+          64.06,
+          -139.43
+        ],
+        "label": "Seattle to Dawson City"
+      },
+      {
+        "from": [
+          37.77,
+          -122.42
+        ],
+        "to": [
+          59.46,
+          -135.31
+        ],
+        "label": "San Francisco to Skagway"
+      },
+      {
+        "from": [
+          49.28,
+          -123.12
+        ],
+        "to": [
+          59.46,
+          -135.31
+        ],
+        "label": "Vancouver to Skagway"
+      }
+    ]
+  },
+  "krakatoa": {
+    "deaths": "Over 36,000",
+    "affected": "Thousands more injured",
+    "displaced": "Tens of thousands left homeless",
+    "result": "Tsunamis devastated Java and Sumatra, and ash cooled global temperatures for years.",
+    "note": "Most deaths were caused by tsunamis rather than the blast."
+  },
+  "lei-aurea": {
+    "deaths": null,
+    "affected": "About 700,000 enslaved people freed",
+    "displaced": null,
+    "result": "Abolished slavery in Brazil, the last country in the Americas to do so.",
+    "note": null
+  },
+  "little-bighorn": {
+    "deaths": "Over 300",
+    "affected": null,
+    "displaced": null,
+    "result": "Lakota victory was reversed by US retaliation, which ended the Great Sioux War and seized the Black Hills.",
+    "note": "Includes about 268 US soldiers and dozens of Native warriors."
+  },
+  "meiji-restoration": {
+    "deaths": "About 5,000 to 10,000",
+    "affected": null,
+    "displaced": null,
+    "result": "Imperial victory ended the Tokugawa shogunate and launched rapid industrial and military modernisation.",
+    "note": "Includes deaths in the Boshin War that followed."
+  },
+  "messina-earthquake": {
+    "deaths": "About 80,000",
+    "affected": "Tens of thousands injured",
+    "displaced": "Tens of thousands left homeless",
+    "result": "Destroyed Messina and Reggio Calabria and led to new seismic building codes in Italy.",
+    "note": "Most deaths were caused by building collapses and the tsunami."
+  },
+  "mexican-revolution": {
+    "deaths": "Over 1 million",
+    "affected": "Millions more displaced or impoverished",
+    "displaced": "Hundreds of thousands fled to the United States",
+    "result": "Overthrew Porfirio Diaz and produced the 1917 Constitution with land reform and labour rights.",
+    "note": "Includes combat deaths, famine and disease."
+  },
+  "mitsubishi-founded": {
+    "result": "A steamship firm that grew into a Japanese industrial empire whose companies still include Mitsubishi Motors, Mitsubishi Electric and Mitsubishi UFJ."
+  },
+  "mount-pelee": {
+    "deaths": "Nearly 28,000",
+    "affected": "Only a handful of survivors in the city",
+    "displaced": null,
+    "result": "Destroyed Saint-Pierre and became a landmark in volcanology and pyroclastic flow research.",
+    "note": "Almost all residents of Saint-Pierre died."
+  },
+  "nairobi-founded": {
+    "result": "A railway siding that became Kenya’s capital and East Africa’s leading centre of business, diplomacy and technology."
+  },
+  "nestle-founded": {
+    "result": "A Swiss infant-food workshop that became the world’s largest food and nutrition company."
+  },
+  "new-delhi-announced": {
+    "result": "The imperial capital designed by Lutyens became the seat of the government of independent India."
+  },
+  "nintendo-founded": {
+    "result": "From handmade playing cards to Mario, the Game Boy and the Switch, Nintendo became one of the world’s best-known video-game companies."
+  },
+  "norway-independence": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Norway peacefully dissolved its union with Sweden and became an independent kingdom under Haakon VII.",
+    "note": null
   },
   "nz-women-suffrage": {
     "deaths": null,
@@ -313,88 +507,6 @@
     "result": "Queen Lili'uokalani was deposed by a provisional government, leading to US annexation in 1898.",
     "note": "Backed by US marines and American businessmen."
   },
-  "first-sino-japanese-war": {
-    "deaths": "About 20,000 to 40,000",
-    "affected": null,
-    "displaced": null,
-    "result": "Japanese victory; the Treaty of Shimonoseki ceded Taiwan and recognised Korean independence.",
-    "note": "Disease caused many of the Japanese and Chinese deaths."
-  },
-  "battle-adwa": {
-    "deaths": "About 10,000 to 12,000",
-    "affected": null,
-    "displaced": null,
-    "result": "Ethiopian victory; the Treaty of Addis Ababa recognised Ethiopian sovereignty.",
-    "note": "Most of the dead were Italian soldiers and colonial troops."
-  },
-  "klondike-gold-rush": {
-    "deaths": "Not reliably recorded",
-    "affected": "About 100,000 prospectors",
-    "displaced": null,
-    "result": "Created the boomtown of Dawson City and accelerated development of the Yukon territory.",
-    "note": "Dozens died on the passes and rivers, but no reliable total exists.",
-    "flows": [
-      { "from": [47.61, -122.33], "to": [64.06, -139.43], "label": "Seattle to Dawson City" },
-      { "from": [37.77, -122.42], "to": [59.46, -135.31], "label": "San Francisco to Skagway" },
-      { "from": [49.28, -123.12], "to": [59.46, -135.31], "label": "Vancouver to Skagway" }
-    ]
-  },
-  "philippine-revolution": {
-    "deaths": "About 10,000 to 30,000",
-    "affected": null,
-    "displaced": "Hundreds of thousands displaced",
-    "result": "Spanish rule ended in 1898, but the Philippines came under US control after the Spanish-American War.",
-    "note": "Estimates vary and exclude the later Philippine-American War."
-  },
-  "benin-expedition": {
-    "deaths": "Not reliably recorded",
-    "affected": null,
-    "displaced": null,
-    "result": "British victory; Benin City was burned, King Ovonramwen exiled and the Benin Bronzes looted.",
-    "note": "British losses were small; Benin casualties are poorly documented."
-  },
-  "spanish-american-war": {
-    "deaths": "About 5,000 to 10,000",
-    "affected": null,
-    "displaced": null,
-    "result": "US victory; the Treaty of Paris ceded Puerto Rico, Guam and the Philippines to the United States.",
-    "note": "Disease caused far more deaths than combat."
-  },
-  "philippine-american-war": {
-    "deaths": "About 200,000 to 600,000",
-    "affected": null,
-    "displaced": "Hundreds of thousands displaced",
-    "result": "US victory; the Philippines became a US colony, with resistance continuing until 1913.",
-    "note": "Most deaths were Filipino civilians; estimates vary widely."
-  },
-  "second-boer-war": {
-    "deaths": "About 50,000 to 70,000",
-    "affected": "Tens of thousands interned in camps",
-    "displaced": "Tens of thousands confined to concentration camps",
-    "result": "British victory; the Boer republics were annexed and later joined the Union of South Africa.",
-    "note": "Includes over 20,000 Boer women and children who died in British camps."
-  },
-  "boxer-rebellion": {
-    "deaths": "About 30,000 to 100,000",
-    "affected": null,
-    "displaced": null,
-    "result": "Eight-Nation Alliance victory; the Boxer Protocol imposed a huge indemnity and foreign troops on China.",
-    "note": "Mostly Chinese dead; estimates vary widely."
-  },
-  "galveston-hurricane": {
-    "deaths": "6,000 to 12,000",
-    "affected": "Thousands more injured",
-    "displaced": "Tens of thousands left homeless",
-    "result": "Led to construction of a seawall and adoption of commission-form city government.",
-    "note": "Deadliest natural disaster in US history."
-  },
-  "mount-pelee": {
-    "deaths": "Nearly 28,000",
-    "affected": "Only a handful of survivors in the city",
-    "displaced": null,
-    "result": "Destroyed Saint-Pierre and became a landmark in volcanology and pyroclastic flow research.",
-    "note": "Almost all residents of Saint-Pierre died."
-  },
   "panama-independence": {
     "deaths": "Fewer than 100",
     "affected": null,
@@ -402,40 +514,19 @@
     "result": "Panama seceded from Colombia and granted the US control of the Canal Zone.",
     "note": "Secession was backed by US naval forces."
   },
-  "russo-japanese-war": {
-    "deaths": "About 100,000 to 150,000",
-    "affected": "Hundreds of thousands wounded",
+  "paraguayan-war": {
+    "deaths": "About 300,000 to 400,000",
+    "affected": "Much of Paraguay's population uprooted",
     "displaced": null,
-    "result": "Japanese victory; the Treaty of Portsmouth gave Japan Liaodong, southern Sakhalin and sway over Korea.",
-    "note": "Disease and combat deaths were heavy on both sides."
+    "result": "Triple Alliance victory; Paraguay was devastated, losing territory and much of its population.",
+    "note": "Paraguay's population losses were especially severe."
   },
-  "herero-nama-genocide": {
-    "deaths": "About 50,000 to 90,000",
-    "affected": "Many more imprisoned and enslaved",
-    "displaced": "Tens of thousands displaced",
-    "result": "German forces crushed the uprising; survivors were imprisoned and their land seized.",
-    "note": "About 40,000 to 80,000 Herero and 10,000 Nama died."
-  },
-  "russian-revolution-1905": {
-    "deaths": "About 1,000 to 3,000",
-    "affected": "Tens of thousands arrested or exiled",
-    "displaced": null,
-    "result": "Nicholas II granted the October Manifesto and a Duma, but the regime reasserted control by 1907.",
-    "note": "Includes Bloody Sunday and subsequent repression."
-  },
-  "norway-independence": {
-    "deaths": null,
-    "affected": null,
-    "displaced": null,
-    "result": "Norway peacefully dissolved its union with Sweden and became an independent kingdom under Haakon VII.",
-    "note": null
-  },
-  "sf-earthquake": {
-    "deaths": "Over 3,000",
-    "affected": "Tens of thousands injured",
-    "displaced": "About 225,000 left homeless",
-    "result": "Destroyed over 80 percent of San Francisco and spurred earthquake science and rebuilding.",
-    "note": "Official toll was about 3,000; some estimates are higher."
+  "paris-commune": {
+    "deaths": "About 10,000 to 20,000",
+    "affected": "Tens of thousands arrested",
+    "displaced": "About 10,000 deported or exiled",
+    "result": "Government forces crushed the Commune during the Bloody Week, ending the uprising.",
+    "note": "Includes summary executions during and after the fighting."
   },
   "persian-constitutional-revolution": {
     "deaths": "Not reliably recorded",
@@ -444,47 +535,116 @@
     "result": "Established a constitution and Majlis, though Russian intervention in 1911 curtailed the movement.",
     "note": "Clashes and the 1908 bombardment killed hundreds, but totals are uncertain."
   },
-  "young-turk-revolution": {
+  "philippine-american-war": {
+    "deaths": "About 200,000 to 600,000",
+    "affected": null,
+    "displaced": "Hundreds of thousands displaced",
+    "result": "US victory; the Philippines became a US colony, with resistance continuing until 1913.",
+    "note": "Most deaths were Filipino civilians; estimates vary widely."
+  },
+  "philippine-revolution": {
+    "deaths": "About 10,000 to 30,000",
+    "affected": null,
+    "displaced": "Hundreds of thousands displaced",
+    "result": "Spanish rule ended in 1898, but the Philippines came under US control after the Spanish-American War.",
+    "note": "Estimates vary and exclude the later Philippine-American War."
+  },
+  "russian-famine": {
+    "deaths": "About 375,000 to 500,000",
+    "affected": "Millions left hungry or destitute",
+    "displaced": null,
+    "result": "Fuelled public anger at the tsarist government and revolutionary discontent.",
+    "note": "Caused by drought and continued grain exports."
+  },
+  "russian-revolution-1905": {
+    "deaths": "About 1,000 to 3,000",
+    "affected": "Tens of thousands arrested or exiled",
+    "displaced": null,
+    "result": "Nicholas II granted the October Manifesto and a Duma, but the regime reasserted control by 1907.",
+    "note": "Includes Bloody Sunday and subsequent repression."
+  },
+  "russo-japanese-war": {
+    "deaths": "About 100,000 to 150,000",
+    "affected": "Hundreds of thousands wounded",
+    "displaced": null,
+    "result": "Japanese victory; the Treaty of Portsmouth gave Japan Liaodong, southern Sakhalin and sway over Korea.",
+    "note": "Disease and combat deaths were heavy on both sides."
+  },
+  "russo-turkish-war-1877": {
+    "deaths": "About 200,000 to 300,000",
+    "affected": "Hundreds of thousands displaced or made refugees",
+    "displaced": null,
+    "result": "Russian victory; the Treaty of Berlin created Bulgaria and recognised Balkan independence.",
+    "note": null
+  },
+  "second-anglo-afghan-war": {
+    "deaths": "About 10,000 to 20,000",
+    "affected": null,
+    "displaced": null,
+    "result": "British victory; the Treaty of Gandamak gave Britain control of Afghan foreign affairs.",
+    "note": "Afghan casualties are poorly documented."
+  },
+  "second-boer-war": {
+    "deaths": "About 50,000 to 70,000",
+    "affected": "Tens of thousands interned in camps",
+    "displaced": "Tens of thousands confined to concentration camps",
+    "result": "British victory; the Boer republics were annexed and later joined the Union of South Africa.",
+    "note": "Includes over 20,000 Boer women and children who died in British camps."
+  },
+  "second-french-empire": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Louis-Napoleon proclaimed himself Emperor Napoleon III, founding the Second Empire, which fell in 1870.",
+    "note": "Established by coup and plebiscite rather than armed uprising."
+  },
+  "second-opium-war": {
     "deaths": "Not reliably recorded",
     "affected": null,
     "displaced": null,
-    "result": "Sultan Abdul Hamid II restored the 1876 constitution and parliament, ending thirty years of absolutism.",
-    "note": "Largely bloodless coup; the 1909 counter-revolution killed thousands."
+    "result": "Treaties of Tianjin and Beijing legalised opium, opened more ports and ceded Kowloon to Britain.",
+    "note": "Military and civilian casualties are poorly documented."
   },
-  "messina-earthquake": {
-    "deaths": "About 80,000",
+  "sf-earthquake": {
+    "deaths": "Over 3,000",
     "affected": "Tens of thousands injured",
-    "displaced": "Tens of thousands left homeless",
-    "result": "Destroyed Messina and Reggio Calabria and led to new seismic building codes in Italy.",
-    "note": "Most deaths were caused by building collapses and the tsunami."
+    "displaced": "About 225,000 left homeless",
+    "result": "Destroyed over 80 percent of San Francisco and spurred earthquake science and rebuilding.",
+    "note": "Official toll was about 3,000; some estimates are higher."
   },
-  "japan-annexes-korea": {
-    "deaths": "Not reliably recorded",
-    "affected": "About 13 million Koreans placed under colonial rule",
-    "displaced": null,
-    "result": "Japan formally annexed Korea, beginning thirty-five years of colonial rule until 1945.",
-    "note": "Annexation was largely peaceful; later resistance was violently suppressed."
-  },
-  "mexican-revolution": {
-    "deaths": "Over 1 million",
-    "affected": "Millions more displaced or impoverished",
-    "displaced": "Hundreds of thousands fled to the United States",
-    "result": "Overthrew Porfirio Diaz and produced the 1917 Constitution with land reform and labour rights.",
-    "note": "Includes combat deaths, famine and disease."
-  },
-  "xinhai-revolution": {
-    "deaths": "Tens of thousands",
+  "spanish-american-war": {
+    "deaths": "About 5,000 to 10,000",
     "affected": null,
     "displaced": null,
-    "result": "The Qing dynasty abdicated and the Republic of China was founded.",
-    "note": "Fighting and unrest caused tens of thousands of deaths; totals are uncertain."
+    "result": "US victory; the Treaty of Paris ceded Puerto Rico, Guam and the Philippines to the United States.",
+    "note": "Disease caused far more deaths than combat."
   },
-  "triangle-fire": {
-    "deaths": "146",
-    "affected": "About 70 injured",
+  "standard-oil-founded": {
+    "result": "The trust dominated US oil and was broken up in 1911; its successor companies became some of the world’s largest energy firms."
+  },
+  "taiping-rebellion": {
+    "deaths": "20 to 30 million",
+    "affected": "Millions more uprooted or made destitute",
     "displaced": null,
-    "result": "Galvanised the labour movement and led to sweeping workplace safety and fire-code reforms.",
-    "note": "Most victims were immigrant women garment workers."
+    "result": "Qing forces crushed the Taiping Heavenly Kingdom by 1864, leaving China devastated and the dynasty weakened.",
+    "note": "Estimates vary widely; most deaths came from famine and disease."
+  },
+  "tel-aviv-founded": {
+    "result": "A garden suburb on sand dunes that grew into Israel’s financial capital and a UNESCO-listed showcase of Bauhaus architecture."
+  },
+  "third-plague-pandemic": {
+    "deaths": "At least 15 million",
+    "affected": null,
+    "displaced": null,
+    "result": "Killed at least 15 million and drove quarantine and sanitation reforms across Asia and the Pacific.",
+    "note": "Lasted from 1855 to 1959 and reached every inhabited continent."
+  },
+  "thirteenth-amendment": {
+    "deaths": null,
+    "affected": "About 4 million enslaved people freed",
+    "displaced": null,
+    "result": "Abolished slavery and involuntary servitude across the United States.",
+    "note": "Ratified in December 1865."
   },
   "titanic": {
     "deaths": "About 1,500",
@@ -493,18 +653,109 @@
     "result": "Led to the first International Convention for the Safety of Life at Sea.",
     "note": "Too few lifeboats contributed to the high death toll."
   },
-  "balkan-wars": {
-    "deaths": "About 100,000 to 150,000",
-    "affected": "Hundreds of thousands displaced",
-    "displaced": "Hundreds of thousands displaced",
-    "result": "The Balkan League defeated the Ottomans; the Second Balkan War left Serbia enlarged and Albania independent.",
+  "tokyo-city-established": {
+    "result": "The former Edo grew into Tokyo, the world’s largest metropolitan area and the host of the 1964 and 2020 Olympic Games."
+  },
+  "triangle-fire": {
+    "deaths": "146",
+    "affected": "About 70 injured",
+    "displaced": null,
+    "result": "Galvanised the labour movement and led to sweeping workplace safety and fire-code reforms.",
+    "note": "Most victims were immigrant women garment workers."
+  },
+  "war-of-the-pacific": {
+    "deaths": "About 10,000 to 20,000",
+    "affected": null,
+    "displaced": null,
+    "result": "Chilean victory; the Treaty of Ancon gave Chile nitrate-rich land and left Bolivia landlocked.",
     "note": null
   },
-  "finnish-parliament-1907": {
+  "witwatersrand-gold-rush": {
     "deaths": null,
-    "affected": "19 women elected as the world's first female legislators",
+    "affected": "Tens of thousands of migrant labourers and prospectors",
+    "displaced": "Tens of thousands recruited as migrant workers",
+    "result": "Created Johannesburg and intensified British-Boer rivalry over mineral wealth.",
+    "note": null,
+    "flows": [
+      {
+        "from": [
+          51.51,
+          -0.13
+        ],
+        "to": [
+          -26.2,
+          28.05
+        ],
+        "label": "London to Johannesburg"
+      },
+      {
+        "from": [
+          -33.92,
+          18.42
+        ],
+        "to": [
+          -26.2,
+          28.05
+        ],
+        "label": "Cape Town to Johannesburg"
+      },
+      {
+        "from": [
+          -25.97,
+          32.57
+        ],
+        "to": [
+          -26.2,
+          28.05
+        ],
+        "label": "Maputo to Johannesburg"
+      },
+      {
+        "from": [
+          19.08,
+          72.88
+        ],
+        "to": [
+          -26.2,
+          28.05
+        ],
+        "label": "Mumbai to Johannesburg"
+      }
+    ]
+  },
+  "wounded-knee": {
+    "deaths": "150 to 300",
+    "affected": null,
     "displaced": null,
-    "result": "Elected the world's first 19 women legislators after Finland granted full suffrage in 1906.",
-    "note": null
+    "result": "The massacre ended the Ghost Dance movement and marked the last major Plains Indian War.",
+    "note": "Victims included many Lakota women and children."
+  },
+  "xinhai-revolution": {
+    "deaths": "Tens of thousands",
+    "affected": null,
+    "displaced": null,
+    "result": "The Qing dynasty abdicated and the Republic of China was founded.",
+    "note": "Fighting and unrest caused tens of thousands of deaths; totals are uncertain."
+  },
+  "yellow-fever-1878": {
+    "deaths": "About 20,000",
+    "affected": "Over 100,000 infected",
+    "displaced": null,
+    "result": "Spurred creation of the US National Board of Health and modern quarantine measures.",
+    "note": "Memphis was especially devastated by the outbreak."
+  },
+  "yellow-river-flood-1887": {
+    "deaths": "At least 900,000",
+    "affected": "Millions left destitute",
+    "displaced": "Millions made homeless",
+    "result": "Inundated the North China Plain and ranks among the deadliest natural disasters on record.",
+    "note": "Death toll estimates range up to about 2 million."
+  },
+  "young-turk-revolution": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": null,
+    "result": "Sultan Abdul Hamid II restored the 1876 constitution and parliament, ending thirty years of absolutism.",
+    "note": "Largely bloodless coup; the 1909 counter-revolution killed thousands."
   }
 }

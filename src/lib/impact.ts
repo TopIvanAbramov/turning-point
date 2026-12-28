@@ -51,7 +51,9 @@ export function impactNote(event: HistoricalEvent): string | null {
 }
 
 export function impactResultLabel(event: HistoricalEvent): string {
-  return event.category === 'war' || event.category === 'revolution' ? 'Result' : 'Aftermath';
+  if (event.category === 'war' || event.category === 'revolution') return 'Result';
+  if (event.category === 'company' || event.category === 'city') return 'Legacy';
+  return 'Aftermath';
 }
 
 export function migrationFlows(event: HistoricalEvent): EventFlow[] {

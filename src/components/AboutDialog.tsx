@@ -72,8 +72,9 @@ export function AboutDialog({ open, totalEvents, onClose }: AboutDialogProps) {
               For wars, revolutions, epidemics, disasters and migrations, event rows list the best
               available estimate of deaths, people affected and people displaced. Opening an event
               shows the full figures, the result or aftermath, and a note when estimates are
-              contested. Figures are ranges or approximations, not precise counts, and are never
-              added together across overlapping events.
+              contested. Company and city entries carry a Legacy line instead of toll cards. Figures
+              are ranges or approximations, not precise counts, and are never added together across
+              overlapping events.
             </p>
             <p>
               Fires rise from active war markers, and moving dashed arcs trace refugee and migration
@@ -83,7 +84,7 @@ export function AboutDialog({ open, totalEvents, onClose }: AboutDialogProps) {
           </section>
 
           <section>
-            <h3>Seven lenses</h3>
+            <h3>Nine lenses</h3>
             <ul className="about__categories">
               {CATEGORIES.map((category) => (
                 <li key={category.id}>

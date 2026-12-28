@@ -41,7 +41,7 @@
   --color-ok: oklch(76% 0.15 150); --color-ok-soft: oklch(24.5% 0.03 150); --color-bad: oklch(70% 0.17 25); --color-bad-soft: oklch(24.5% 0.035 25);
   --color-scrim: oklch(8% 0.01 250 / 0.76); --color-selection: oklch(82% 0.15 80 / 0.24); --color-shadow: oklch(5% 0.01 250 / 0.5);
 
-  /* Seven lenses. Each hue is reserved for its theme across chips, rows, markers and countries. */
+  /* Nine lenses. Each hue is reserved for its theme across chips, rows, markers and countries. */
   --cat-war: oklch(70% 0.19 26);
   --cat-revolution: oklch(82% 0.11 195);
   --cat-disaster: oklch(78% 0.15 55);
@@ -49,6 +49,8 @@
   --cat-migration: oklch(84% 0.14 122);
   --cat-exploration: oklch(80% 0.13 155);
   --cat-science: oklch(78% 0.12 240);
+  --cat-city: oklch(80% 0.1 285);
+  --cat-company: oklch(82% 0.15 348);
 
   /* The globe reads its colours from tokens too. */
   --globe-atmosphere: oklch(75% 0.12 245);
