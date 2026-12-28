@@ -2,6 +2,13 @@ import { useEffect, useMemo, useRef, type CSSProperties } from 'react';
 import { ChevronDown, ExternalLink } from 'lucide-react';
 import { CATEGORIES, CATEGORY_BY_ID } from '../lib/categories';
 import { eventDateLabel, isOngoing, MAX_YEAR, MIN_YEAR } from '../lib/dates';
+import {
+  impactMetrics,
+  impactNote,
+  impactResult,
+  impactResultLabel,
+  impactRowMetrics,
+} from '../lib/impact';
 import { nearestEventYears } from '../lib/scene';
 import type { CategoryId, HistoricalEvent } from '../types';
 
@@ -143,6 +150,11 @@ export function EventPanel({
               const meta = CATEGORY_BY_ID[event.category];
               const detailsId = `event-details-${event.id}`;
               const ongoing = isOngoing(event);
+              const rowMetrics = impactRowMetrics(event);
+              const metrics = impactMetrics(event);
+              const result = impactResult(event);
+              const note = impactNote(event);
+              const resultLabel = impactResultLabel(event);
               return (
                 <li
                   key={event.id}
@@ -174,6 +186,15 @@ export function EventPanel({
                     </span>
                     <span className="event-row__title">{event.title}</span>
                     <span className="event-row__summary">{event.summary}</span>
+                    {rowMetrics.length > 0 && (
+                      <span className="event-row__impact">
+                        {rowMetrics.map((metric) => (
+                          <span key={metric.key}>
+                            <b>{metric.label}</b> {metric.value}
+                          </span>
+                        ))}
+                      </span>
+                    )}
                   </button>
 
                   {isOpen && (
@@ -184,6 +205,30 @@ export function EventPanel({
                       aria-label={`${event.title} details`}
                     >
                       <p className="event-details__text">{event.details}</p>
+                      {(metrics.length > 0 || result || note) && (
+                        <section className="event-impact" aria-label="Human toll and result">
+                          {metrics.length > 0 && (
+                            <div className="event-impact__group">
+                              <span className="event-details__label">Human toll</span>
+                              <dl className="event-impact__metrics">
+                                {metrics.map((metric) => (
+                                  <div key={metric.key}>
+                                    <dt>{metric.label}</dt>
+                                    <dd>{metric.value}</dd>
+                                  </div>
+                                ))}
+                              </dl>
+                            </div>
+                          )}
+                          {result && (
+                            <div className="event-result">
+                              <span className="event-details__label">{resultLabel}</span>
+                              <p>{result}</p>
+                            </div>
+                          )}
+                          {note && <p className="event-impact__note">{note}</p>}
+                        </section>
+                      )}
                       <div className="event-details__legacy">
                         <span className="event-details__label">Why it mattered</span>
                         <p>{event.whyItMattered}</p>

@@ -67,6 +67,22 @@ export function AboutDialog({ open, totalEvents, onClose }: AboutDialogProps) {
           </section>
 
           <section>
+            <h3>Human toll and results</h3>
+            <p>
+              For wars, revolutions, epidemics, disasters and migrations, event rows list the best
+              available estimate of deaths, people affected and people displaced. Opening an event
+              shows the full figures, the result or aftermath, and a note when estimates are
+              contested. Figures are ranges or approximations, not precise counts, and are never
+              added together across overlapping events.
+            </p>
+            <p>
+              Fires rise from active war markers, and moving dashed arcs trace refugee and migration
+              routes where a direction is known. With reduced motion enabled, embers are hidden and
+              routes appear as still lines. Hovering any marker shows its leading human-toll figure.
+            </p>
+          </section>
+
+          <section>
             <h3>Seven lenses</h3>
             <ul className="about__categories">
               {CATEGORIES.map((category) => (

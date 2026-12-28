@@ -1,0 +1,547 @@
+{
+  "bosnian-war": {
+    "deaths": "More than 100,000",
+    "affected": null,
+    "displaced": "Over 2 million",
+    "result": "Dayton Accords ended the fighting and split Bosnia into two entities; NATO intervention forced Serb concessions.",
+    "note": "Estimates range from about 100,000 to 110,000 dead; includes civilians on all sides."
+  },
+  "mozambique-peace-accords": {
+    "deaths": "Over 1 million",
+    "affected": null,
+    "displaced": "About 5 million",
+    "result": "Rome General Peace Accords ended 16 years of civil war; demobilization led to 1994 multiparty elections.",
+    "note": "Toll covers the 1977 to 1992 civil war."
+  },
+  "burundian-civil-war": {
+    "deaths": "About 300,000",
+    "affected": null,
+    "displaced": null,
+    "result": "Peace deals and the 2005 inauguration of Pierre Nkurunziza formally ended the 12-year civil war.",
+    "note": "Fighting was marked by massacres and child soldiers."
+  },
+  "rwandan-genocide": {
+    "deaths": "500,000 to 662,000 Tutsi, plus moderate Hutus",
+    "affected": null,
+    "displaced": "Over 2 million refugees",
+    "result": "RPF captured Kigali, ended the genocide and installed a Tutsi-led government; Hutu militants fled into exile.",
+    "note": "Scholarly estimates of Tutsi deaths range from 500,000 to 662,000."
+  },
+  "first-chechen-war": {
+    "deaths": "Tens of thousands",
+    "affected": null,
+    "displaced": "About 250,000 displaced",
+    "result": "Khasavyurt Accord deferred Chechnya's status and left it de facto independent, a humiliating setback for Russia.",
+    "note": "The assault on Grozny devastated the city and killed many civilians."
+  },
+  "srebrenica-massacre": {
+    "deaths": "Over 8,000",
+    "affected": null,
+    "displaced": "About 25,000 to 30,000 expelled",
+    "result": "Massacre galvanized NATO intervention and led to war crimes convictions at The Hague.",
+    "note": "Europe's worst massacre since WWII; Dutch UN peacekeepers did not stop the killings."
+  },
+  "nepalese-civil-war": {
+    "deaths": "Over 17,000",
+    "affected": null,
+    "displaced": "Over 100,000 displaced",
+    "result": "2006 Comprehensive Peace Accord brought Maoists into mainstream politics and led to the 2008 abolition of the monarchy.",
+    "note": "Marked by abductions, disappearances and extrajudicial killings by both sides."
+  },
+  "first-congo-war": {
+    "deaths": "Tens of thousands",
+    "affected": null,
+    "displaced": "Hundreds of thousands displaced",
+    "result": "Rebels captured Kinshasa in May 1997; Mobutu fled and Laurent-Desire Kabila became president of renamed DR Congo.",
+    "note": "Backed by Rwanda, Uganda, Burundi and Angola."
+  },
+  "oil-for-food-programme": {
+    "deaths": null,
+    "affected": "Millions of Iraqis reliant on rations",
+    "displaced": null,
+    "result": "Programme let Iraq sell oil for food and medicine under UN escrow until 2003; later tarnished by corruption allegations.",
+    "note": "Humanitarian programme, not a combat event; sanctions were still in force."
+  },
+  "kosovo-war": {
+    "deaths": "About 10,000",
+    "affected": null,
+    "displaced": "About 800,000 fled",
+    "result": "NATO air campaign forced Serbian forces out; UN Resolution 1244 put Kosovo under UN administration pending final status.",
+    "note": "Figures cover the 1998 to 1999 conflict; estimates vary."
+  },
+  "eritrean-ethiopian-war": {
+    "deaths": "70,000 to 300,000",
+    "affected": null,
+    "displaced": "Hundreds of thousands displaced",
+    "result": "Algiers Agreement ended the war and created a boundary commission; Ethiopia long refused to implement its ruling.",
+    "note": "Combined death estimates vary widely; trench warfare and mass assaults were common."
+  },
+  "second-congo-war": {
+    "deaths": "About 5.4 million",
+    "affected": null,
+    "displaced": "Millions displaced",
+    "result": "2002 power-sharing deal and 2003 transitional government formally ended the war; violence persisted in the east.",
+    "note": "Estimate covers 1998 to 2007 excess deaths, mostly from disease and hunger."
+  },
+  "second-chechen-war": {
+    "deaths": "Tens of thousands",
+    "affected": null,
+    "displaced": "About 300,000 displaced",
+    "result": "Russia ended its counter-terrorism operation in April 2009; Grozny was destroyed and a long insurgency persisted.",
+    "note": "Includes many civilians killed in the 1999 to 2000 assault on Grozny."
+  },
+  "second-intifada": {
+    "deaths": "About 4,000",
+    "affected": "Tens of thousands wounded",
+    "displaced": null,
+    "result": "Sharm el-Sheikh summit largely ended hostilities; Israel built a separation barrier and reoccupied West Bank cities.",
+    "note": "Roughly 3,000 Palestinians, 1,000 Israelis and 64 foreign nationals were killed."
+  },
+  "september-11-attacks": {
+    "deaths": "2,977",
+    "affected": null,
+    "displaced": null,
+    "result": "US launched the global War on Terror and invaded Afghanistan within weeks.",
+    "note": "Includes 19 hijackers; most victims were civilians in the Twin Towers."
+  },
+  "war-on-terror": {
+    "deaths": "At least 900,000",
+    "affected": null,
+    "displaced": "Over 38 million displaced",
+    "result": "Open-ended campaign expanded from Afghanistan to Guantanamo Bay, domestic surveillance and the 2003 invasion of Iraq.",
+    "note": "Direct war deaths from 2001 to 2021; indirect toll estimated in the millions."
+  },
+  "war-in-afghanistan": {
+    "deaths": "176,000 to 212,000",
+    "affected": null,
+    "displaced": "Millions displaced or refugees",
+    "result": "Taliban retook power in August 2021 as US forces withdrew, ending America's longest war.",
+    "note": "Includes 46,319 civilians killed; the war lasted from 2001 to 2021."
+  },
+  "sierra-leone-civil-war-ends": {
+    "deaths": "50,000 to 70,000",
+    "affected": "Thousands maimed in amputations",
+    "displaced": "2.5 million displaced",
+    "result": "Kabbah declared the war over after UN and British forces defeated the RUF and disarmament ended.",
+    "note": "Toll and displacement cover the 1991 to 2002 civil war; child soldiers were widely used."
+  },
+  "angolan-civil-war-ends": {
+    "deaths": "500,000 to 800,000",
+    "affected": null,
+    "displaced": "Over 1 million displaced",
+    "result": "Luanda Memorandum ended 27 years of war after Savimbi's death; UNITA disarmed and entered politics.",
+    "note": "Figures cover the 1975 to 2002 civil war."
+  },
+  "bali-bombings": {
+    "deaths": "202",
+    "affected": "Over 200 injured",
+    "displaced": null,
+    "result": "Exposed al-Qaeda-linked militancy in Indonesia and triggered a regional counterterrorism crackdown.",
+    "note": "Most victims were foreign tourists, including 88 Australians and 38 Indonesians."
+  },
+  "war-in-darfur": {
+    "deaths": "About 300,000",
+    "affected": null,
+    "displaced": "About 2.7 million displaced",
+    "result": "ICC charged Omar al-Bashir with genocide; a 2020 peace deal failed and full-scale war returned in 2023.",
+    "note": "UN estimate; other counts differ and violence continued after the 2020 deal."
+  },
+  "iraq-war": {
+    "deaths": "Hundreds of thousands",
+    "affected": null,
+    "displaced": "Millions displaced",
+    "result": "US troops withdrew in December 2011, leaving a fragile and deeply divided Iraq.",
+    "note": "Includes civilians killed in sectarian violence; estimates vary widely."
+  },
+  "second-liberian-civil-war-ends": {
+    "deaths": "Tens of thousands",
+    "affected": null,
+    "displaced": "Over 1 million displaced",
+    "result": "Accra Comprehensive Peace Agreement ended the war and sent Charles Taylor into exile in Nigeria.",
+    "note": "Toll estimates vary; UN peacekeepers helped pave the way for 2005 elections."
+  },
+  "madrid-train-bombings": {
+    "deaths": "193",
+    "affected": "About 2,500 injured",
+    "displaced": null,
+    "result": "Al-Qaeda-inspired cell struck before elections; voters turned out the governing party and Spanish troops soon left Iraq.",
+    "note": "Europe's deadliest modern terrorist attack."
+  },
+  "london-bombings": {
+    "deaths": "52",
+    "affected": "About 700 injured",
+    "displaced": null,
+    "result": "Britain's deadliest terrorism since Lockerbie; a second attempted bombing failed on July 21.",
+    "note": "Four suicide bombers struck three Underground trains and a double-decker bus."
+  },
+  "ethiopian-invasion-somalia": {
+    "deaths": "Thousands",
+    "affected": null,
+    "displaced": "Over 1 million displaced",
+    "result": "Ethiopian forces withdrew in January 2009 under a UN-brokered deal, leaving a protracted al-Shabaab insurgency.",
+    "note": "Estimates vary; the intervention triggered one of Somalia's largest displacement crises."
+  },
+  "russia-georgia-war": {
+    "deaths": "Hundreds",
+    "affected": null,
+    "displaced": "About 200,000 displaced",
+    "result": "EU-brokered ceasefire left Abkhazia and South Ossetia under Russian control; Russia recognized both as independent.",
+    "note": "Includes civilians in South Ossetia; death toll estimates vary."
+  },
+  "sri-lankan-civil-war-ends": {
+    "deaths": "Up to 40,000 in final months",
+    "affected": null,
+    "displaced": "About 300,000 displaced",
+    "result": "Government forces crushed the LTTE; accountability for wartime abuses remained unresolved.",
+    "note": "Total 26-year war toll estimates run from 80,000 to over 100,000."
+  },
+  "libyan-civil-war": {
+    "deaths": "About 15,000 to 30,000",
+    "affected": null,
+    "displaced": "Over 1 million displaced or fled",
+    "result": "Rebels seized Tripoli and killed Gaddafi in October 2011; Libya fractured into rival militias and governments.",
+    "note": "Toll estimates vary; includes combatants and civilians."
+  },
+  "syrian-civil-war": {
+    "deaths": "Hundreds of thousands",
+    "affected": null,
+    "displaced": "More than 12 million displaced",
+    "result": "Assad's fall in December 2024 ended his rule and a transitional government took over.",
+    "note": "UN documented over 350,000 killed by 2021; the actual toll is likely far higher."
+  },
+  "ghouta-chemical-attack": {
+    "deaths": "Hundreds",
+    "affected": null,
+    "displaced": null,
+    "result": "Attack led to a US-Russian deal for Syria to join the Chemical Weapons Convention and surrender its arsenal.",
+    "note": "Estimates range from 281 to 1,729 dead; US intelligence cited 1,429."
+  },
+  "annexation-crimea": {
+    "deaths": null,
+    "affected": null,
+    "displaced": "Thousands displaced",
+    "result": "Russia annexed Crimea; the UN General Assembly declared the referendum invalid and Western sanctions followed.",
+    "note": "The takeover involved little fighting; some deaths and detentions were reported."
+  },
+  "isis-captures-mosul": {
+    "deaths": "Hundreds killed in the offensive",
+    "affected": null,
+    "displaced": "About 500,000 fled Mosul",
+    "result": "ISIS proclaimed a caliphate and seized swaths of Iraq and Syria; a US-led coalition intervened.",
+    "note": "The group freed prisoners, seized US-supplied weapons and targeted Yazidis."
+  },
+  "gaza-war-2014": {
+    "deaths": "About 2,200",
+    "affected": "Over 10,000 wounded",
+    "displaced": "About 500,000 displaced",
+    "result": "Ceasefire on August 26 ended the war; Hamas remained armed and Gaza remained blockaded.",
+    "note": "About 2,100 Palestinians and 73 Israelis killed, including 67 Israeli soldiers."
+  },
+  "oslo-accords": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Israel and the PLO recognized each other and agreed interim Palestinian self-rule; final-status issues remained unresolved.",
+    "note": "Oslo I was signed in 1993; Oslo II followed in 1995."
+  },
+  "mandela-elected": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Ended apartheid and white-minority rule; Mandela became South Africa's first Black president.",
+    "note": "The ANC won 62.65% in the first all-race election."
+  },
+  "hong-kong-handover": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Hong Kong became a Special Administrative Region of China under 'one country, two systems' for 50 years.",
+    "note": "Britain returned Hong Kong after 156 years of colonial rule."
+  },
+  "good-friday-agreement": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Created a devolved Northern Ireland assembly with cross-community power-sharing; approved by referendums in May 1998.",
+    "note": "Hume and Trimble won the Nobel Peace Prize for the deal."
+  },
+  "euro-introduced": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Eleven EU countries adopted the euro; notes and coins entered circulation in 2002 and it became a major reserve currency.",
+    "note": "The European Central Bank in Frankfurt set monetary policy for the eurozone."
+  },
+  "wto-protests-seattle": {
+    "deaths": null,
+    "affected": "Hundreds arrested",
+    "displaced": null,
+    "result": "Protests forced the WTO talks to collapse; the Doha Round launched in 2001 instead.",
+    "note": "Tens of thousands of labor, environmental and anti-globalization protesters took part."
+  },
+  "eu-enlargement-2004": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Ten countries joined the EU on 1 May 2004, ending Europe's Cold War division and prompting east-to-west migration.",
+    "note": "Largest enlargement in EU history; seven new members were from the former Eastern Bloc."
+  },
+  "saffron-revolution": {
+    "deaths": "Dozens",
+    "affected": "Thousands jailed",
+    "displaced": null,
+    "result": "Junta crushed the protests, killed dozens and jailed thousands; the movement failed to topple military rule.",
+    "note": "Security forces raided monasteries and shot demonstrators in late September 2007."
+  },
+  "obama-elected": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Obama became the first African American elected US president, winning 365 electoral votes and 52.9% of the vote.",
+    "note": "He was inaugurated on January 20, 2009, amid the financial crisis."
+  },
+  "iran-green-movement": {
+    "deaths": "Dozens",
+    "affected": "Thousands jailed",
+    "displaced": null,
+    "result": "Security forces crushed weeks of protests; the Green Movement failed to change the system.",
+    "note": "The state declared Ahmadinejad the winner; casualty estimates vary."
+  },
+  "tunisia-arab-spring-trigger": {
+    "deaths": "Dozens",
+    "affected": null,
+    "displaced": null,
+    "result": "Anger over unemployment and corruption spread nationwide; President Ben Ali fled on 14 January 2011.",
+    "note": "Bouazizi died on 4 January 2011; protests spread from Sidi Bouzid within weeks."
+  },
+  "tunisian-revolution": {
+    "deaths": "About 300",
+    "affected": null,
+    "displaced": null,
+    "result": "Ben Ali fled to Saudi Arabia on 14 January 2011; Tunisia held free elections in 2011 and adopted a democratic constitution in 2014.",
+    "note": "Toll estimates range from about 220 to 340 killed during the uprising."
+  },
+  "yemeni-revolution": {
+    "deaths": "About 2,000",
+    "affected": null,
+    "displaced": null,
+    "result": "Saleh stepped down in February 2012 under a Gulf-brokered deal; Houthi rebels seized Sanaa in 2014.",
+    "note": "Estimates vary; includes protesters killed by security forces."
+  },
+  "egyptian-revolution": {
+    "deaths": "About 850",
+    "affected": "Over 6,000 injured",
+    "displaced": null,
+    "result": "Mubarak resigned after 18 days; the army took power and Egypt's democratic opening proved short-lived after the 2013 coup.",
+    "note": "About 850 killed and over 6,000 injured during the 18-day uprising."
+  },
+  "bahraini-uprising": {
+    "deaths": "35",
+    "affected": "Hundreds arrested",
+    "displaced": null,
+    "result": "Saudi and Emirati troops helped the monarchy clear the Pearl Roundabout; the main opposition party was later banned.",
+    "note": "Bahrain's Independent Commission linked 35 deaths to the unrest."
+  },
+  "south-sudan-independence": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "South Sudan became the world's newest nation and joined the UN on 14 July 2011; civil war erupted in 2013.",
+    "note": "Nearly 99% of voters chose secession in the January 2011 referendum."
+  },
+  "euromaidan": {
+    "deaths": "108 protesters and 13 police",
+    "affected": null,
+    "displaced": null,
+    "result": "Yanukovych fled on 22 February 2014 and a pro-Western government took power.",
+    "note": "Hundreds of thousands camped on Kyiv's Maidan during the Revolution of Dignity."
+  },
+  "iran-interim-nuclear-deal": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Set a six-month framework for negotiations and eased some sanctions, paving the way for the 2015 JCPOA.",
+    "note": "First formal US-Iran agreement in 34 years."
+  },
+  "sars-global-alert": {
+    "deaths": "774",
+    "affected": "Over 8,000 infected",
+    "displaced": null,
+    "result": "Strict quarantine and isolation contained the outbreak by July 2003.",
+    "note": "The virus spread from southern China to 30 countries."
+  },
+  "pepfar-launched": {
+    "deaths": null,
+    "affected": "Millions reached with treatment and care",
+    "displaced": null,
+    "result": "Became the largest global health programme for a single disease; US credits it with saving over 25 million lives by 2023.",
+    "note": "A programme launch, not an outbreak; credited with saving millions of lives."
+  },
+  "h1n1-pandemic": {
+    "deaths": "About 284,000",
+    "affected": "Millions infected",
+    "displaced": null,
+    "result": "The pandemic proved milder than feared; the WHO later faced criticism over its response and severity warnings.",
+    "note": "Only 18,449 deaths were lab-confirmed; the total is an estimate."
+  },
+  "somali-famine-2011": {
+    "deaths": "About 260,000",
+    "affected": "Millions needing aid",
+    "displaced": "About 1 million displaced",
+    "result": "Famine spread beyond Lower Shabelle and Bakool; about half the dead were children under five.",
+    "note": "Al-Shabaab barred many Western aid groups, worsening the crisis."
+  },
+  "ebola-west-africa": {
+    "deaths": "Over 11,300",
+    "affected": "28,616 cases reported",
+    "displaced": null,
+    "result": "The epidemic was declared over in 2016; weak health systems and early international delay let the virus spread to cities.",
+    "note": "Cases and deaths span Guinea, Liberia and Sierra Leone."
+  },
+  "izmit-earthquake": {
+    "deaths": "Over 18,000",
+    "affected": "About 49,000 injured",
+    "displaced": "Hundreds of thousands left homeless",
+    "result": "Public anger at the slow response exposed failures in Turkey's construction and disaster systems.",
+    "note": "Official toll: at least 18,373 dead and 48,901 injured."
+  },
+  "gujarat-earthquake": {
+    "deaths": "Over 20,000",
+    "affected": "About 166,000 injured",
+    "displaced": "About 1 million left homeless",
+    "result": "Destroyed about 400,000 buildings and reshaped Kutch's economy during rebuilding.",
+    "note": "Official death toll was at least 20,023."
+  },
+  "bam-earthquake": {
+    "deaths": "26,000 to 34,000",
+    "affected": "About 200,000 injured",
+    "displaced": null,
+    "result": "Destroyed the ancient Arg-e Bam citadel; more than 100 countries sent rescue teams.",
+    "note": "Iranian officials reported 34,000 dead and 200,000 injured; other tallies were lower."
+  },
+  "indian-ocean-tsunami": {
+    "deaths": "About 228,000",
+    "affected": "Millions affected",
+    "displaced": "Over 1.7 million displaced",
+    "result": "Unprecedented international aid effort; the disaster helped speed a 2005 Aceh peace deal.",
+    "note": "Killed people in 14 countries; Aceh was hardest hit."
+  },
+  "kashmir-earthquake": {
+    "deaths": "Over 87,000",
+    "affected": "Millions affected",
+    "displaced": "Over 2 million homeless",
+    "result": "The quake struck ahead of winter; international aid and military helicopters reached remote mountain villages.",
+    "note": "At least 87,350 dead in Pakistan and 1,360 in India."
+  },
+  "sichuan-earthquake": {
+    "deaths": "Nearly 70,000",
+    "affected": "About 374,000 injured",
+    "displaced": "About 5 million left homeless",
+    "result": "Tens of thousands of troops deployed; anger over shoddy school construction became a rare outlet for dissent.",
+    "note": "Official toll: 69,227 dead and 17,923 missing."
+  },
+  "lehman-collapse": {
+    "deaths": null,
+    "affected": "Millions of jobs lost worldwide",
+    "displaced": null,
+    "result": "Governments bailed out banks and cut interest rates; the ensuing Great Recession cost millions of jobs worldwide.",
+    "note": "Financial crisis, not a natural disaster; deaths not applicable."
+  },
+  "haiti-earthquake": {
+    "deaths": "100,000 to 316,000",
+    "affected": "Over 300,000 injured",
+    "displaced": "About 1.5 million displaced",
+    "result": "Much of Port-au-Prince was destroyed; a cholera epidemic broke out in October 2010, probably brought by UN peacekeepers.",
+    "note": "Haitian estimates reached 316,000; other tallies were lower."
+  },
+  "deepwater-horizon-spill": {
+    "deaths": "11",
+    "affected": "Thousands of cleanup workers and fishers affected",
+    "displaced": null,
+    "result": "The well was sealed in September 2010; BP paid more than $65 billion in cleanup, damages and penalties.",
+    "note": "Released about 4.9 million barrels of oil over 87 days."
+  },
+  "tohoku-earthquake-fukushima": {
+    "deaths": "About 20,000",
+    "affected": null,
+    "displaced": "At least 164,000 displaced",
+    "result": "The tsunami caused triple meltdowns at Fukushima Daiichi; Japan's nuclear policy was reshaped.",
+    "note": "Includes 19,759 dead and 2,553 missing; some deaths later linked to evacuation."
+  },
+  "typhoon-haiyan": {
+    "deaths": "At least 6,300",
+    "affected": "About 11 million affected",
+    "displaced": "About 4 million displaced",
+    "result": "The slow relief effort became a political scandal; rebuilding followed across the central Philippines.",
+    "note": "Winds reached 315 km/h at landfall; storm surge flattened Tacloban."
+  },
+  "bosnian-refugee-crisis": {
+    "deaths": null,
+    "affected": null,
+    "displaced": "About 2.6 million refugees or displaced",
+    "result": "By June 1992 about 2.6 million were refugees or displaced; many resettled in Germany, Austria and other European states.",
+    "note": "Europe's largest refugee crisis since World War II; Croatia sheltered over 300,000.",
+    "flows": [
+      { "from": [43.8563, 18.4131], "to": [45.815, 15.9819], "label": "Sarajevo to Zagreb" },
+      { "from": [44.7722, 17.191], "to": [44.7866, 20.4489], "label": "Banja Luka to Belgrade" },
+      { "from": [43.8563, 18.4131], "to": [50.1109, 8.6821], "label": "Sarajevo to Frankfurt" }
+    ]
+  },
+  "rwandan-refugee-crisis": {
+    "deaths": "Over 50,000",
+    "affected": null,
+    "displaced": "Over 2 million refugees",
+    "result": "Overcrowded camps became bases for militants and helped trigger the First Congo War.",
+    "note": "Most deaths were from cholera in Goma; over 800,000 crossed there in days.",
+    "flows": [
+      { "from": [-1.9441, 30.0619], "to": [-1.6771, 29.2289], "label": "Kigali to Goma" },
+      { "from": [-1.9441, 30.0619], "to": [-2.5083, 28.8608], "label": "Kigali to Bukavu" },
+      { "from": [-1.9441, 30.0619], "to": [-4.8761, 29.6303], "label": "Kigali to Kigoma" }
+    ]
+  },
+  "darfur-refugee-crisis": {
+    "deaths": null,
+    "affected": null,
+    "displaced": "About 2.7 million displaced; 200,000 in Chad",
+    "result": "Refugee camps along the Chad border grew into a protracted humanitarian crisis.",
+    "note": "By 2005 about 2.7 million were displaced inside Darfur; 200,000 fled to Chad.",
+    "flows": [
+      { "from": [13.6279, 25.3494], "to": [12.1348, 15.0557], "label": "El Fasher to N'Djamena" },
+      { "from": [13.4525, 22.4469], "to": [13.7972, 20.9692], "label": "Geneina to Adre" }
+    ]
+  },
+  "iraqi-refugee-crisis": {
+    "deaths": null,
+    "affected": null,
+    "displaced": "About 4 million refugees or displaced",
+    "result": "By 2007 about 2 million had fled abroad, mostly to Syria and Jordan; host cities were strained.",
+    "note": "Nearly 2 million more were internally displaced within Iraq.",
+    "flows": [
+      { "from": [33.3152, 44.3661], "to": [33.5138, 36.2765], "label": "Baghdad to Damascus" },
+      { "from": [33.3152, 44.3661], "to": [31.9539, 35.9106], "label": "Baghdad to Amman" },
+      { "from": [33.3152, 44.3661], "to": [30.0444, 31.2357], "label": "Baghdad to Cairo" }
+    ]
+  },
+  "syrian-refugee-crisis": {
+    "deaths": null,
+    "affected": null,
+    "displaced": "Over 4 million refugees by 2015",
+    "result": "Turkey, Lebanon and Jordan absorbed most refugees; the crisis reshaped European politics.",
+    "note": "Camps such as Zaatari opened in 2012 as the flow became an exodus.",
+    "flows": [
+      { "from": [33.5138, 36.2765], "to": [33.8938, 35.5018], "label": "Damascus to Beirut" },
+      { "from": [33.5138, 36.2765], "to": [31.9539, 35.9106], "label": "Damascus to Amman" },
+      { "from": [33.5138, 36.2765], "to": [41.0082, 28.9784], "label": "Damascus to Istanbul" }
+    ]
+  },
+  "lampedusa-shipwreck": {
+    "deaths": "More than 360",
+    "affected": "155 rescued",
+    "displaced": null,
+    "result": "Italy launched Operation Mare Nostrum; the deaths pushed migration onto the EU agenda.",
+    "note": "The boat carried Eritreans, Somalis and Ghanaians from Libya.",
+    "flows": [
+      { "from": [32.8872, 13.1913], "to": [35.503, 12.606], "label": "Tripoli to Lampedusa" }
+    ]
+  }
+}

@@ -7,6 +7,21 @@ export type CategoryId =
   | 'disaster'
   | 'migration';
 
+export interface EventFlow {
+  from: [number, number];
+  to: [number, number];
+  label?: string;
+}
+
+export interface EventImpact {
+  deaths?: string | null;
+  affected?: string | null;
+  displaced?: string | null;
+  result?: string | null;
+  note?: string | null;
+  flows?: EventFlow[] | null;
+}
+
 export interface HistoricalEvent {
   id: string;
   title: string;
@@ -25,6 +40,7 @@ export interface HistoricalEvent {
   whyItMattered: string;
   people: string[];
   source: string;
+  impact?: EventImpact;
 }
 
 export interface CountryRow {

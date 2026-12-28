@@ -13,6 +13,7 @@ import { CATEGORY_BY_ID } from '../lib/categories';
 import { categoryColor, tokenRgba } from '../lib/color';
 import { eventDateLabel } from '../lib/dates';
 import { countryName, loadCountryFeatures } from '../lib/geo';
+import { impactMetrics, migrationFlows } from '../lib/impact';
 import {
   buildHighlights,
   buildMarkers,
@@ -43,6 +44,16 @@ interface LabelRect {
   bottom: number;
 }
 
+interface MigrationArc {
+  key: string;
+  fromLat: number;
+  fromLng: number;
+  toLat: number;
+  toLng: number;
+  color: string;
+  delay: number;
+}
+
 function escapeHtml(value: string): string {
   return value
     .replaceAll('&', '&amp;')
@@ -68,6 +79,10 @@ function markerTooltip(marker: MarkerGroup): string {
     marker.count > 1
       ? `<span class="globe-tip__more">${marker.count} events at this place</span>`
       : '';
+  const toll = impactMetrics(marker.top)[0];
+  const tollLine = toll
+    ? `<span class="globe-tip__toll">${escapeHtml(toll.label)}: ${escapeHtml(toll.value)}</span>`
+    : '';
   return `
     <div class="globe-tip">
       <span class="globe-tip__meta"><i style="background: var(--cat-${marker.top.category})"></i>${escapeHtml(
@@ -77,6 +92,7 @@ function markerTooltip(marker: MarkerGroup): string {
       <span class="globe-tip__meta">${escapeHtml(eventDateLabel(marker.top))}, ${escapeHtml(
         marker.top.place
       )}</span>
+      ${tollLine}
       ${extra}
       <span class="globe-tip__hint">Click to open details</span>
     </div>`;
@@ -147,6 +163,23 @@ export function GlobeScene({
     () => (selectedEvent ? markers.find((marker) => marker.selected) ?? null : null),
     [markers, selectedEvent]
   );
+  const migrationArcs = useMemo(() => {
+    const arcs: MigrationArc[] = [];
+    for (const event of events) {
+      for (const flow of migrationFlows(event)) {
+        arcs.push({
+          key: `${event.id}-${arcs.length}`,
+          fromLat: flow.from[0],
+          fromLng: flow.from[1],
+          toLat: flow.to[0],
+          toLng: flow.to[1],
+          color: categoryColor('migration', 0.96),
+          delay: (arcs.length % 8) * 0.16,
+        });
+      }
+    }
+    return arcs;
+  }, [events]);
 
   // Country outlines load separately so a missing network request never blocks the globe.
   useEffect(() => {
@@ -213,6 +246,19 @@ export function GlobeScene({
           .ringPropagationSpeed('speed')
           .ringRepeatPeriod('period')
           .ringColor((ring: object) => (ring as MarkerGroup & { ringColors: string[] }).ringColors)
+          .arcsData([])
+          .arcStartLat('fromLat')
+          .arcStartLng('fromLng')
+          .arcEndLat('toLat')
+          .arcEndLng('toLng')
+          .arcColor('color')
+          .arcAltitudeAutoScale(0.85)
+          .arcStroke(0.7)
+          .arcDashLength(0.42)
+          .arcDashGap(1.0)
+          .arcDashInitialGap('delay')
+          .arcDashAnimateTime(3800)
+          .arcsTransitionDuration(0)
           .polygonAltitude(0.004)
           .polygonCapColor(() => 'rgba(0,0,0,0)')
           .polygonSideColor(() => 'rgba(0,0,0,0)')
@@ -370,6 +416,17 @@ export function GlobeScene({
       .pointsData(markers);
   }, [globe, markers, reducedMotion]);
 
+  // Migration routes: moving dashes travel from origin to destination (solid and still under reduced motion).
+  useEffect(() => {
+    if (!globe) return;
+    globe
+      .arcsTransitionDuration(0)
+      .arcDashLength(reducedMotion ? 1 : 0.42)
+      .arcDashGap(reducedMotion ? 0 : 1.0)
+      .arcDashAnimateTime(reducedMotion ? 0 : 3200)
+      .arcsData(migrationArcs);
+  }, [globe, migrationArcs, reducedMotion]);
+
   // Ripple rings under every landmark marker and the open event.
   useEffect(() => {
     if (!globe) return;
@@ -429,7 +486,8 @@ export function GlobeScene({
         );
 
       for (const { element, marker } of anchors) {
-        const label = element.firstElementChild as HTMLElement | null;
+        // War anchors also hold a fire effect before the label, so select the label explicitly.
+        const label = element.querySelector<HTMLElement>('.globe-label, .globe-pin__card');
         if (!label) continue;
 
         const lat = (marker.lat * Math.PI) / 180;
@@ -690,6 +748,15 @@ export function GlobeScene({
           const colorStyle = { '--pin-color': `var(--cat-${marker.top.category})` } as CSSProperties;
           return (
             <div key={marker.key} className="globe-label-anchor" data-marker-key={marker.key}>
+              {marker.top.category === 'war' && (
+                <span className="globe-fire" aria-hidden="true">
+                  <i />
+                  <i />
+                  <i />
+                  <i />
+                  <i />
+                </span>
+              )}
               {marker.selected ? (
                 <div className="globe-pin__card" style={colorStyle}>
                   <span className="globe-pin__kicker">
