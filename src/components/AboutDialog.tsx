@@ -50,10 +50,13 @@ export function AboutDialog({ open, totalEvents, onClose }: AboutDialogProps) {
           <section>
             <h3>Reading the globe</h3>
             <p>
-              Drag the globe to rotate it, and scroll or pinch to zoom. Coloured countries are those
-              connected to events active in the selected year; the fill follows the leading event in
-              each country. Markers sit at the place of each event. Hover for the headline, then
-              click to open its details and turn the globe toward it.
+              Drag the globe to rotate it, and scroll or pinch to zoom. Country borders are drawn
+              across the planet. Countries connected to active events are raised, filled and
+              outlined in their theme colour; hover any country for its name and click a highlighted
+              country to open its leading event. Each active place gets a marker and a city label
+              with its country; labels that cannot fit without overlap step aside, and hovering any
+              marker shows its full headline. Click a marker to open its details, turn the globe
+              toward it and keep its card in view.
             </p>
             <p>
               Rings mark landmark entries. A country can carry several active events, but it shows

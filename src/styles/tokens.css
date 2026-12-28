@@ -55,6 +55,7 @@
   --globe-ambient: oklch(92% 0.01 250);
   --globe-sun: oklch(98% 0.015 95);
   --globe-specular: oklch(72% 0.04 245);
+  --globe-border: oklch(96% 0.01 250);
   --star-ink: oklch(88% 0.02 250);
   --star-ink-warm: oklch(88% 0.04 85);
 

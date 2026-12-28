@@ -1,11 +1,18 @@
-import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import {
+  useCallback,
+  useEffect,
+  useMemo,
+  useRef,
+  useState,
+  type CSSProperties,
+} from 'react';
 import Globe, { type GlobeInstance } from 'globe.gl';
 import { AmbientLight, Color, DirectionalLight, MeshPhongMaterial, PerspectiveCamera } from 'three';
 import { Starfield } from './Starfield';
 import { CATEGORY_BY_ID } from '../lib/categories';
 import { categoryColor, tokenRgba } from '../lib/color';
 import { eventDateLabel } from '../lib/dates';
-import { loadCountryFeatures } from '../lib/geo';
+import { countryName, loadCountryFeatures } from '../lib/geo';
 import {
   buildHighlights,
   buildMarkers,
@@ -29,6 +36,13 @@ interface GlobeSceneProps {
   onSelectMarker: (event: HistoricalEvent) => void;
 }
 
+interface LabelRect {
+  left: number;
+  top: number;
+  right: number;
+  bottom: number;
+}
+
 function escapeHtml(value: string): string {
   return value
     .replaceAll('&', '&amp;')
@@ -36,6 +50,16 @@ function escapeHtml(value: string): string {
     .replaceAll('>', '&gt;')
     .replaceAll('"', '&quot;')
     .replaceAll("'", '&#39;');
+}
+
+/** "Moscow, Russia" becomes city "Moscow", region "Russia"; a lone place keeps its name. */
+function placeParts(place: string): { city: string; region: string } {
+  const comma = place.indexOf(',');
+  if (comma === -1) return { city: place.trim(), region: '' };
+  return {
+    city: place.slice(0, comma).trim(),
+    region: place.slice(comma + 1).trim(),
+  };
 }
 
 function markerTooltip(marker: MarkerGroup): string {
@@ -58,28 +82,27 @@ function markerTooltip(marker: MarkerGroup): string {
     </div>`;
 }
 
-function buildPinElement(marker: MarkerGroup): HTMLElement {
-  const anchor = document.createElement('div');
-  anchor.className = 'globe-pin';
-  const card = document.createElement('div');
-  card.className = 'globe-pin__card';
-  card.style.setProperty('--pin-color', `var(--cat-${marker.top.category})`);
-
-  const kicker = document.createElement('span');
-  kicker.className = 'globe-pin__kicker';
-  kicker.textContent = CATEGORY_BY_ID[marker.top.category].fullLabel;
-
-  const title = document.createElement('strong');
-  title.className = 'globe-pin__title';
-  title.textContent = marker.top.title;
-
-  const place = document.createElement('span');
-  place.className = 'globe-pin__place';
-  place.textContent = `${eventDateLabel(marker.top)}, ${marker.top.place}`;
-
-  card.append(kicker, title, place);
-  anchor.append(card);
-  return anchor;
+function countryTooltip(feature: GeoFeature, info: CountryHighlight | undefined): string {
+  const name = feature.iso3 ? countryName(feature.iso3) : feature.properties?.name ?? 'Country';
+  if (!info) {
+    return `
+      <div class="globe-tip">
+        <strong class="globe-tip__title">${escapeHtml(name)}</strong>
+        <span class="globe-tip__meta">No recorded event active in this year</span>
+      </div>`;
+  }
+  const meta = CATEGORY_BY_ID[info.category];
+  const count = info.count;
+  return `
+    <div class="globe-tip">
+      <span class="globe-tip__meta"><i style="background: var(--cat-${info.category})"></i>${escapeHtml(
+        meta.fullLabel
+      )}</span>
+      <strong class="globe-tip__title">${escapeHtml(name)}</strong>
+      <span class="globe-tip__meta">${count} active ${count === 1 ? 'event' : 'events'} connected to this country</span>
+      <span class="globe-tip__more">Leading event: ${escapeHtml(info.top.title)}</span>
+      <span class="globe-tip__hint">Click the country to open the leading event</span>
+    </div>`;
 }
 
 export function GlobeScene({
@@ -93,6 +116,7 @@ export function GlobeScene({
   onSelectMarker,
 }: GlobeSceneProps) {
   const hostRef = useRef<HTMLDivElement | null>(null);
+  const labelsRef = useRef<HTMLDivElement | null>(null);
   const globeRef = useRef<GlobeInstance | null>(null);
   const selectRef = useRef(onSelectMarker);
   selectRef.current = onSelectMarker;
@@ -113,6 +137,8 @@ export function GlobeScene({
   const [features, setFeatures] = useState<GeoFeature[]>([]);
 
   const highlights = useMemo(() => buildHighlights(events), [events]);
+  const highlightsRef = useRef(highlights);
+  highlightsRef.current = highlights;
   const markers = useMemo(
     () => buildMarkers(events, selectedEvent?.id ?? null),
     [events, selectedEvent?.id]
@@ -164,7 +190,12 @@ export function GlobeScene({
           .showAtmosphere(true)
           .atmosphereColor(tokenRgba('--globe-atmosphere'))
           .atmosphereAltitude(0.18)
-          .showPointerCursor((type) => type === 'point')
+          .showPointerCursor((type, data) => {
+            if (type === 'point') return true;
+            if (type !== 'polygon' || !data) return false;
+            const iso3 = (data as GeoFeature).iso3;
+            return Boolean(iso3 && highlightsRef.current.has(iso3));
+          })
           .pointsMerge(false)
           .pointLat('lat')
           .pointLng('lng')
@@ -182,15 +213,16 @@ export function GlobeScene({
           .ringPropagationSpeed('speed')
           .ringRepeatPeriod('period')
           .ringColor((ring: object) => (ring as MarkerGroup & { ringColors: string[] }).ringColors)
-          .htmlLat('lat')
-          .htmlLng('lng')
-          .htmlAltitude(0.045)
-          .htmlTransitionDuration(0)
-          .htmlElement((marker) => buildPinElement(marker as MarkerGroup))
-          .polygonAltitude(0.008)
+          .polygonAltitude(0.004)
           .polygonCapColor(() => 'rgba(0,0,0,0)')
           .polygonSideColor(() => 'rgba(0,0,0,0)')
-          .polygonStrokeColor(() => 'rgba(0,0,0,0)')
+          .polygonStrokeColor(() => tokenRgba('--globe-border', 0.5))
+          .polygonLabel((feature) => countryTooltip(feature as GeoFeature, undefined))
+          .onPolygonClick((polygon) => {
+            const geo = polygon as GeoFeature;
+            const info = geo.iso3 ? highlightsRef.current.get(geo.iso3) : undefined;
+            if (info) selectRef.current(info.top);
+          })
           .polygonsData([]);
 
         const camera = instance.camera() as PerspectiveCamera;
@@ -265,12 +297,9 @@ export function GlobeScene({
     };
   }, []);
 
-  // Country fills and borders.
+  // The political map: every country outline stays visible, active countries are raised and filled.
   useEffect(() => {
     if (!globe) return;
-    const active = features.filter(
-      (item): item is GeoFeature & { iso3: string } => Boolean(item.iso3 && highlights.has(item.iso3))
-    );
     const selectedIso = new Set(selectedEvent?.iso3 ?? []);
     const selectedCategory = selectedEvent?.category;
     // Countries of the open event take its colour so the fill agrees with the pin and panel row.
@@ -278,15 +307,22 @@ export function GlobeScene({
       const iso3 = feature.iso3;
       if (!iso3) return undefined;
       if (selectedEvent && selectedCategory && selectedIso.has(iso3)) {
-        return { category: selectedCategory, top: selectedEvent, count: highlights.get(iso3)?.count ?? 1 };
+        return {
+          category: selectedCategory,
+          top: selectedEvent,
+          count: highlights.get(iso3)?.count ?? 1,
+        };
       }
       return highlights.get(iso3);
     };
 
     globe
+      .polygonLabel((feature) => countryTooltip(feature as GeoFeature, highlightFor(feature as GeoFeature)))
       .polygonAltitude((feature) => {
-        const iso3 = (feature as GeoFeature).iso3;
-        return iso3 && selectedIso.has(iso3) ? 0.017 : 0.008;
+        const geo = feature as GeoFeature;
+        const iso3 = geo.iso3;
+        if (!iso3 || !highlights.has(iso3)) return 0.004;
+        return selectedIso.has(iso3) ? 0.017 : 0.011;
       })
       .polygonCapColor((feature) => {
         const geo = feature as GeoFeature;
@@ -303,10 +339,12 @@ export function GlobeScene({
         return categoryColor(info.category, isSelected ? 0.2 : 0.15);
       })
       .polygonStrokeColor((feature) => {
-        const info = highlightFor(feature as GeoFeature);
-        return info ? categoryColor(info.category, 0.95) : 'rgba(0,0,0,0)';
+        const geo = feature as GeoFeature;
+        const info = highlightFor(geo);
+        if (info) return categoryColor(info.category, 0.95);
+        return tokenRgba('--globe-border', 0.5);
       })
-      .polygonsData(active);
+      .polygonsData(features);
   }, [globe, features, highlights, selectedEvent]);
 
   // Markers.
@@ -316,10 +354,10 @@ export function GlobeScene({
       .pointsTransitionDuration(reducedMotion ? 0 : 320)
       .pointRadius((marker) => {
         const item = marker as MarkerGroup;
-        if (item.selected) return 1.3;
-        if (item.importance === 3) return 0.9;
-        if (item.importance === 2) return 0.7;
-        return 0.56;
+        if (item.selected) return 1.35;
+        if (item.importance === 3) return 0.95;
+        if (item.importance === 2) return 0.74;
+        return 0.6;
       })
       .pointAltitude((marker) => {
         const item = marker as MarkerGroup;
@@ -332,7 +370,7 @@ export function GlobeScene({
       .pointsData(markers);
   }, [globe, markers, reducedMotion]);
 
-  // Ripple rings only under landmark markers and the open event.
+  // Ripple rings under every landmark marker and the open event.
   useEffect(() => {
     if (!globe) return;
     if (reducedMotion) {
@@ -358,11 +396,174 @@ export function GlobeScene({
     globe.ringsData(rings);
   }, [globe, markers, selectedMarker, reducedMotion]);
 
-  // One labelled pin for the open event.
+  // City labels: one named pin per active place, placed on screen with collision avoidance.
   useEffect(() => {
-    if (!globe) return;
-    globe.htmlElementsData(selectedMarker ? [selectedMarker] : []);
-  }, [globe, selectedMarker]);
+    const overlay = labelsRef.current;
+    if (!globe || !overlay) return;
+    const markerByKey = new Map(markers.map((marker) => [marker.key, marker]));
+    const controls = globe.controls();
+    let frame = 0;
+
+    const layout = () => {
+      frame = 0;
+      const box = overlay.getBoundingClientRect();
+      const width = box.width;
+      const height = box.height;
+      if (width < 10 || height < 10) return;
+
+      const camera = globe.camera();
+      const cameraPosition = camera.position;
+      const cameraDistance = Math.hypot(cameraPosition.x, cameraPosition.y, cameraPosition.z) || 1;
+      const globeRadius = globe.getGlobeRadius();
+      const horizon = globeRadius / cameraDistance + 0.025;
+      const placed: LabelRect[] = [];
+
+      const anchors = [...overlay.querySelectorAll<HTMLElement>('.globe-label-anchor')]
+        .map((element) => ({ element, marker: markerByKey.get(element.dataset.markerKey ?? '') }))
+        .filter((entry): entry is { element: HTMLElement; marker: MarkerGroup } => Boolean(entry.marker))
+        .sort(
+          (a, b) =>
+            Number(b.marker.selected) - Number(a.marker.selected) ||
+            b.marker.importance - a.marker.importance ||
+            b.marker.count - a.marker.count
+        );
+
+      for (const { element, marker } of anchors) {
+        const label = element.firstElementChild as HTMLElement | null;
+        if (!label) continue;
+
+        const lat = (marker.lat * Math.PI) / 180;
+        const lng = (marker.lng * Math.PI) / 180;
+        // Matches three-globe's polar-to-cartesian mapping: x = cos(lat) sin(lng), z = cos(lat) cos(lng).
+        const facing =
+          (Math.cos(lat) * Math.sin(lng) * cameraPosition.x +
+            Math.sin(lat) * cameraPosition.y +
+            Math.cos(lat) * Math.cos(lng) * cameraPosition.z) /
+          cameraDistance;
+        if (facing < horizon) {
+          element.style.opacity = '0';
+          continue;
+        }
+
+        const point = globe.getScreenCoords(marker.lat, marker.lng, 0.045);
+        const labelWidth = label.offsetWidth;
+        const labelHeight = label.offsetHeight;
+        if (!labelWidth || !labelHeight) {
+          element.style.opacity = '0';
+          continue;
+        }
+
+        // Try the right side first, then left, above and below, with diagonal fallbacks.
+        const gap = marker.selected ? 20 : 13;
+        const candidates = marker.selected
+          ? [
+              { dx: gap, dy: -labelHeight / 2 },
+              { dx: -labelWidth - gap, dy: -labelHeight / 2 },
+              { dx: -labelWidth / 2, dy: -labelHeight - 14 },
+              { dx: -labelWidth / 2, dy: 14 },
+              { dx: gap, dy: -labelHeight - 10 },
+              { dx: -labelWidth - gap, dy: -labelHeight - 10 },
+              { dx: gap, dy: 10 },
+              { dx: -labelWidth - gap, dy: 10 },
+            ]
+          : [
+              { dx: gap, dy: -labelHeight / 2 },
+              { dx: -labelWidth - gap, dy: -labelHeight / 2 },
+              { dx: -labelWidth / 2, dy: -labelHeight - 12 },
+              { dx: -labelWidth / 2, dy: 12 },
+              { dx: 8, dy: -labelHeight - 8 },
+              { dx: 8, dy: 8 },
+              { dx: -labelWidth - 8, dy: -labelHeight - 8 },
+              { dx: -labelWidth - 8, dy: 8 },
+            ];
+
+        const margin = 8;
+        const padding = 4;
+        let best: { dx: number; dy: number; rect: LabelRect } | null = null;
+        let bestScore = Number.POSITIVE_INFINITY;
+
+        for (const candidate of candidates) {
+          const left = point.x + candidate.dx;
+          const top = point.y + candidate.dy;
+          const rect: LabelRect = {
+            left,
+            top,
+            right: left + labelWidth,
+            bottom: top + labelHeight,
+          };
+          const outside =
+            Math.max(0, margin - rect.left) +
+            Math.max(0, rect.right - (width - margin)) +
+            Math.max(0, margin - rect.top) +
+            Math.max(0, rect.bottom - (height - margin));
+          let overlap = 0;
+          for (const other of placed) {
+            const overlapX =
+              Math.min(rect.right + padding, other.right + padding) -
+              Math.max(rect.left - padding, other.left - padding);
+            const overlapY =
+              Math.min(rect.bottom + padding, other.bottom + padding) -
+              Math.max(rect.top - padding, other.top - padding);
+            if (overlapX > 0 && overlapY > 0) overlap += overlapX * overlapY;
+          }
+          const score = outside * 1000 + overlap;
+          if (score < bestScore) {
+            bestScore = score;
+            best = { ...candidate, rect };
+          }
+          if (score === 0) break;
+        }
+
+        if (!best) {
+          element.style.opacity = '0';
+          continue;
+        }
+
+        if (marker.selected) {
+          // The open event never disappears; nudge its card back inside the globe area if needed.
+          if (best.rect.left < margin) best.dx += margin - best.rect.left;
+          if (best.rect.right > width - margin) best.dx -= best.rect.right - (width - margin);
+          if (best.rect.top < margin) best.dy += margin - best.rect.top;
+          if (best.rect.bottom > height - margin) best.dy -= best.rect.bottom - (height - margin);
+          if (best.dx !== candidates[0].dx || best.dy !== candidates[0].dy) {
+            best.rect = {
+              left: point.x + best.dx,
+              top: point.y + best.dy,
+              right: point.x + best.dx + labelWidth,
+              bottom: point.y + best.dy + labelHeight,
+            };
+          }
+        } else if (bestScore > 0) {
+          // A compact label that cannot fit cleanly stays hidden; its 3D marker and hover tip remain.
+          element.style.opacity = '0';
+          continue;
+        }
+
+        label.style.left = `${Math.round(best.dx)}px`;
+        label.style.top = `${Math.round(best.dy)}px`;
+        element.style.transform = `translate3d(${point.x.toFixed(1)}px, ${point.y.toFixed(1)}px, 0)`;
+        element.style.opacity = '1';
+        placed.push(best.rect);
+      }
+    };
+
+    const schedule = () => {
+      if (!frame) frame = requestAnimationFrame(layout);
+    };
+
+    controls.addEventListener('change', schedule);
+    window.addEventListener('resize', schedule);
+    const observer = new ResizeObserver(schedule);
+    observer.observe(overlay);
+    schedule();
+
+    return () => {
+      cancelAnimationFrame(frame);
+      controls.removeEventListener('change', schedule);
+      window.removeEventListener('resize', schedule);
+      observer.disconnect();
+    };
+  }, [globe, markers, selectedEvent]);
 
   // Automatic rotation yields whenever an event is open.
   useEffect(() => {
@@ -417,47 +618,50 @@ export function GlobeScene({
     return () => window.clearTimeout(timer);
   }, [globe, resetSignal, reducedMotion]);
 
-  const handleKeyDown = useCallback((event: React.KeyboardEvent<HTMLDivElement>) => {
-    const instance = globeRef.current;
-    if (!instance) return;
-    const current = instance.pointOfView();
-    const step = event.shiftKey ? 20 : 8;
-    let next: { lat: number; lng: number; altitude: number } | null = null;
+  const handleKeyDown = useCallback(
+    (event: React.KeyboardEvent<HTMLDivElement>) => {
+      const instance = globeRef.current;
+      if (!instance) return;
+      const current = instance.pointOfView();
+      const step = event.shiftKey ? 20 : 8;
+      let next: { lat: number; lng: number; altitude: number } | null = null;
 
-    switch (event.key) {
-      case 'ArrowLeft':
-        next = { ...current, lng: current.lng - step };
-        break;
-      case 'ArrowRight':
-        next = { ...current, lng: current.lng + step };
-        break;
-      case 'ArrowUp':
-        next = { ...current, lat: Math.min(82, current.lat + step) };
-        break;
-      case 'ArrowDown':
-        next = { ...current, lat: Math.max(-82, current.lat - step) };
-        break;
-      case '+':
-      case '=':
-        next = { ...current, altitude: Math.max(1.1, current.altitude - 0.22) };
-        break;
-      case '-':
-      case '_':
-        next = { ...current, altitude: Math.min(4, current.altitude + 0.22) };
-        break;
-      case 'Home':
-        instance.pointOfView(HOME_POV, reducedMotion ? 0 : 600);
+      switch (event.key) {
+        case 'ArrowLeft':
+          next = { ...current, lng: current.lng - step };
+          break;
+        case 'ArrowRight':
+          next = { ...current, lng: current.lng + step };
+          break;
+        case 'ArrowUp':
+          next = { ...current, lat: Math.min(82, current.lat + step) };
+          break;
+        case 'ArrowDown':
+          next = { ...current, lat: Math.max(-82, current.lat - step) };
+          break;
+        case '+':
+        case '=':
+          next = { ...current, altitude: Math.max(1.1, current.altitude - 0.22) };
+          break;
+        case '-':
+        case '_':
+          next = { ...current, altitude: Math.min(4, current.altitude + 0.22) };
+          break;
+        case 'Home':
+          instance.pointOfView(HOME_POV, reducedMotion ? 0 : 600);
+          event.preventDefault();
+          return;
+        default:
+          return;
+      }
+      if (next) {
         event.preventDefault();
-        return;
-      default:
-        return;
-    }
-    if (next) {
-      event.preventDefault();
-      event.stopPropagation();
-      instance.pointOfView(next, reducedMotion ? 0 : 260);
-    }
-  }, [reducedMotion]);
+        event.stopPropagation();
+        instance.pointOfView(next, reducedMotion ? 0 : 260);
+      }
+    },
+    [reducedMotion]
+  );
 
   const ariaLabel =
     events.length === 0
@@ -466,7 +670,7 @@ export function GlobeScene({
           events.length === 1 ? 'event' : 'events'
         } across ${highlights.size} highlighted ${
           highlights.size === 1 ? 'country' : 'countries'
-        }. Use arrow keys to rotate, plus and minus to zoom.`;
+        }. Arrow keys rotate the globe; plus and minus zoom; Home resets the view.`;
 
   return (
     <div className="globe-scene">
@@ -480,6 +684,35 @@ export function GlobeScene({
         data-keys="globe"
         onKeyDown={handleKeyDown}
       />
+      <div className="globe-labels" ref={labelsRef} aria-hidden="true">
+        {markers.map((marker) => {
+          const parts = placeParts(marker.top.place);
+          const colorStyle = { '--pin-color': `var(--cat-${marker.top.category})` } as CSSProperties;
+          return (
+            <div key={marker.key} className="globe-label-anchor" data-marker-key={marker.key}>
+              {marker.selected ? (
+                <div className="globe-pin__card" style={colorStyle}>
+                  <span className="globe-pin__kicker">
+                    {CATEGORY_BY_ID[marker.top.category].fullLabel}
+                  </span>
+                  <strong className="globe-pin__title">{marker.top.title}</strong>
+                  <span className="globe-pin__place">
+                    {eventDateLabel(marker.top)}, {parts.city}
+                    {parts.region ? `, ${parts.region}` : ''}
+                  </span>
+                </div>
+              ) : (
+                <div className="globe-label" style={colorStyle}>
+                  <i aria-hidden="true" />
+                  <span className="globe-label__city">{parts.city}</span>
+                  {parts.region && <span className="globe-label__region">{parts.region}</span>}
+                  {marker.count > 1 && <span className="globe-label__count">{marker.count}</span>}
+                </div>
+              )}
+            </div>
+          );
+        })}
+      </div>
       {status === 'loading' && (
         <div className="globe-status" role="status">
           <span className="globe-spinner" aria-hidden="true" />

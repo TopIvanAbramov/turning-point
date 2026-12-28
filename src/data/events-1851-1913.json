@@ -246,7 +246,7 @@
     "month": 5,
     "day": 10,
     "endYear": 1858,
-    "place": "Meerut & Delhi, India",
+    "place": "Meerut, India",
     "lat": 28.98,
     "lng": 77.71,
     "iso3": [
@@ -733,7 +733,7 @@
     "category": "epidemic",
     "year": 1876,
     "endYear": 1878,
-    "place": "Madras & Bombay, India",
+    "place": "Madras, India",
     "lat": 13.0827,
     "lng": 80.2707,
     "iso3": [

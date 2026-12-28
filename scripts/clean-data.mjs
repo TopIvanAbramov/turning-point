@@ -106,6 +106,28 @@ const PLACE_FIXES = {
 const MONTHS =
   'January|February|March|April|May|June|July|August|September|October|November|December';
 
+// Shorter, cleaner place names for map labels when several sites or a whole region were listed.
+const PLACE_TEXT_FIXES = {
+  'hong-kong-flu-pandemic': 'Hong Kong, worldwide',
+  'biafran-war': 'Biafra, Nigeria',
+  'arpanet-first-message': 'Los Angeles, USA',
+  'recombinant-dna-created': 'San Francisco, USA',
+  'aids-first-reported': 'Los Angeles, USA',
+  'atomic-bombings-hiroshima-nagasaki': 'Hiroshima, Japan',
+  'great-kanto-earthquake': 'Tokyo, Japan',
+  'partition-of-india': 'New Delhi, India',
+  'indonesia-independence-recognized': 'Jakarta, Indonesia',
+  'indian-rebellion-1857': 'Meerut, India',
+  'great-famine-1876': 'Madras, India',
+  'stamp-act-1765': 'London, United Kingdom',
+  'cuban-missile-crisis': 'Havana, Cuba',
+  'gulf-war': 'Kuwait City, Kuwait',
+  'green-revolution': 'Mexico, worldwide',
+  'yom-kippur-war': 'Sinai, Egypt',
+  'ethiopian-famine-refugees': 'Tigray, Ethiopia',
+  'bangladesh-liberation-war': 'Dhaka, East Pakistan',
+};
+
 function cleanCopy(value) {
   return value
     // Day ranges before a month read best with a hyphen: 26-27 August.
@@ -145,6 +167,10 @@ for (const file of files) {
           }
         }
       }
+    }
+    if (PLACE_TEXT_FIXES[row.id] && row.place !== PLACE_TEXT_FIXES[row.id]) {
+      row.place = PLACE_TEXT_FIXES[row.id];
+      fileChanged = true;
     }
     if (PLACE_FIXES[row.id]) {
       const fix = PLACE_FIXES[row.id];

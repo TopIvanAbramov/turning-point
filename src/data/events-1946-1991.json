@@ -53,7 +53,7 @@
     "year": 1947,
     "month": 8,
     "day": 15,
-    "place": "New Delhi and Karachi",
+    "place": "New Delhi, India",
     "lat": 28.6139,
     "lng": 77.209,
     "iso3": [
@@ -245,7 +245,7 @@
     "year": 1949,
     "month": 12,
     "day": 27,
-    "place": "Amsterdam and Jakarta",
+    "place": "Jakarta, Indonesia",
     "lat": -6.2088,
     "lng": 106.8456,
     "iso3": [
@@ -831,7 +831,7 @@
     "year": 1962,
     "month": 10,
     "day": 16,
-    "place": "Cuba and the Caribbean",
+    "place": "Havana, Cuba",
     "lat": 22,
     "lng": -79.5,
     "iso3": [
@@ -1040,7 +1040,7 @@
     "month": 7,
     "day": 6,
     "endYear": 1970,
-    "place": "Biafra and Nigeria",
+    "place": "Biafra, Nigeria",
     "lat": 6.4584,
     "lng": 7.5464,
     "iso3": [
@@ -1061,7 +1061,7 @@
     "title": "Green Revolution transforms global agriculture",
     "category": "science",
     "year": 1968,
-    "place": "Mexico and South Asia",
+    "place": "Mexico, worldwide",
     "lat": 19.4326,
     "lng": -99.1332,
     "iso3": [
@@ -1136,7 +1136,7 @@
     "month": 7,
     "day": 13,
     "endYear": 1970,
-    "place": "Hong Kong and worldwide",
+    "place": "Hong Kong, worldwide",
     "lat": 22.3193,
     "lng": 114.1694,
     "iso3": [
@@ -1184,7 +1184,7 @@
     "year": 1969,
     "month": 10,
     "day": 29,
-    "place": "Los Angeles and Stanford",
+    "place": "Los Angeles, USA",
     "lat": 34.0689,
     "lng": -118.4452,
     "iso3": [
@@ -1229,7 +1229,7 @@
     "year": 1971,
     "month": 3,
     "day": 26,
-    "place": "East Pakistan and India",
+    "place": "Dhaka, East Pakistan",
     "lat": 23.8103,
     "lng": 90.4125,
     "iso3": [
@@ -1278,7 +1278,7 @@
     "title": "Recombinant DNA technology created",
     "category": "science",
     "year": 1973,
-    "place": "San Francisco and Stanford",
+    "place": "San Francisco, USA",
     "lat": 37.7749,
     "lng": -122.4194,
     "iso3": [
@@ -1302,7 +1302,7 @@
     "year": 1973,
     "month": 10,
     "day": 6,
-    "place": "Sinai and Golan Heights",
+    "place": "Sinai, Egypt",
     "lat": 30,
     "lng": 33.5,
     "iso3": [
@@ -1920,7 +1920,7 @@
     "year": 1981,
     "month": 6,
     "day": 5,
-    "place": "Los Angeles and New York",
+    "place": "Los Angeles, USA",
     "lat": 34.0522,
     "lng": -118.2437,
     "iso3": [
@@ -1992,7 +1992,7 @@
     "category": "migration",
     "year": 1984,
     "endYear": 1985,
-    "place": "Tigray and Sudan",
+    "place": "Tigray, Ethiopia",
     "lat": 13.5,
     "lng": 39.5,
     "iso3": [
@@ -2301,7 +2301,7 @@
     "month": 8,
     "day": 2,
     "endYear": 1991,
-    "place": "Kuwait, Iraq and Saudi Arabia",
+    "place": "Kuwait City, Kuwait",
     "lat": 29.3117,
     "lng": 47.4818,
     "iso3": [
