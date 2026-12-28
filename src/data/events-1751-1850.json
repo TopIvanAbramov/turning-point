@@ -1,0 +1,2363 @@
+[
+  {
+    "id": "siege-of-arcot",
+    "title": "Siege of Arcot",
+    "category": "war",
+    "year": 1751,
+    "month": 9,
+    "day": 23,
+    "place": "Arcot, India",
+    "lat": 12.9005,
+    "lng": 79.32,
+    "iso3": [
+      "IND",
+      "GBR",
+      "FRA"
+    ],
+    "importance": 1,
+    "summary": "Robert Clive's small British force holds Arcot against a larger French-backed army, securing British influence in India.",
+    "details": "The siege lasted from 23 September to 14 November 1751 during the Second Carnatic War. Clive's outnumbered East India Company troops and Indian allies defended Arcot against Chanda Sahib's forces, then stormed their camp. The victory made Clive a rising star and strengthened British power in the Carnatic.",
+    "whyItMattered": "It established Clive's reputation and helped Britain win its struggle with France for dominance in southern India.",
+    "people": [
+      "Robert Clive",
+      "Chanda Sahib",
+      "Muhammad Ali Khan Wallajah"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Siege_of_Arcot"
+  },
+  {
+    "id": "franklin-kite-experiment",
+    "title": "Franklin's kite experiment shows lightning is electricity",
+    "category": "science",
+    "year": 1752,
+    "month": 6,
+    "place": "Philadelphia, Pennsylvania",
+    "lat": 39.9526,
+    "lng": -75.1652,
+    "iso3": [
+      "USA",
+      "GBR"
+    ],
+    "importance": 2,
+    "summary": "Benjamin Franklin flies a kite during a thunderstorm, using a key to draw sparks and show that lightning is electrical.",
+    "details": "In June 1752 Franklin reportedly conducted the experiment with his son William in Philadelphia. The wet string and metal key captured charge from thunderclouds, supporting his proposal that lightning and electricity are the same phenomenon. The work inspired lightning rods across the Atlantic world.",
+    "whyItMattered": "It linked lightning to electricity and led directly to the lightning rod, transforming both science and building safety.",
+    "people": [
+      "Benjamin Franklin",
+      "William Franklin"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Kite_experiment"
+  },
+  {
+    "id": "lisbon-earthquake-1755",
+    "title": "Great Lisbon earthquake and tsunami devastate Portugal",
+    "category": "disaster",
+    "year": 1755,
+    "month": 11,
+    "day": 1,
+    "place": "Lisbon, Portugal",
+    "lat": 38.7223,
+    "lng": -9.1393,
+    "iso3": [
+      "PRT",
+      "ESP",
+      "MAR"
+    ],
+    "importance": 3,
+    "summary": "On All Saints' Day, a massive earthquake, tsunami and fires destroy Lisbon, killing tens of thousands and shocking Europe.",
+    "details": "The earthquake struck off Portugal's coast on the morning of 1 November 1755 and was felt across Europe and North Africa. Fires and a tsunami destroyed most of Lisbon, with estimates of 30,000 to 50,000 deaths in Portugal. The Marquis of Pombal led the rebuilding and ordered systematic surveys of the disaster.",
+    "whyItMattered": "It prompted modern seismic science, earthquake-resistant rebuilding and Enlightenment debates about divine providence and natural evil.",
+    "people": [
+      "Marquis of Pombal"
+    ],
+    "source": "https://en.wikipedia.org/wiki/1755_Lisbon_earthquake"
+  },
+  {
+    "id": "seven-years-war",
+    "title": "Seven Years' War begins across Europe and overseas colonies",
+    "category": "war",
+    "year": 1756,
+    "month": 5,
+    "day": 17,
+    "endYear": 1763,
+    "place": "Saxony, Central Europe",
+    "lat": 51.05,
+    "lng": 13.74,
+    "iso3": [
+      "GBR",
+      "FRA",
+      "DEU",
+      "AUT",
+      "RUS",
+      "SWE",
+      "ESP",
+      "PRT",
+      "IND",
+      "CAN"
+    ],
+    "importance": 3,
+    "summary": "Britain and Prussia fight France, Austria, Russia and allies in the first truly global war, spanning Europe, the Americas and India.",
+    "details": "The war began in May 1756 and soon spread to North America, the Caribbean, West Africa, India and the Philippines. Prussia survived against Austria, Russia and France while Britain captured Canada and French Caribbean islands. The 1763 Treaty of Paris confirmed Britain's leading imperial position.",
+    "whyItMattered": "It redrew the global imperial map, making Britain the dominant overseas power and setting the stage for the American Revolution.",
+    "people": [
+      "Frederick the Great",
+      "Maria Theresa",
+      "William Pitt",
+      "Louis XV"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Seven_Years%27_War"
+  },
+  {
+    "id": "battle-of-plassey",
+    "title": "Battle of Plassey",
+    "category": "war",
+    "year": 1757,
+    "month": 6,
+    "day": 23,
+    "place": "Palashi, Bengal",
+    "lat": 23.8,
+    "lng": 88.25,
+    "iso3": [
+      "IND",
+      "GBR",
+      "FRA"
+    ],
+    "importance": 3,
+    "summary": "Robert Clive's East India Company force defeats the Nawab of Bengal, opening Bengal to British control.",
+    "details": "On 23 June 1757 Clive's small army defeated Siraj-ud-Daulah, thanks partly to Mir Jafar's defection. The victory gave the Company control of Bengal's revenues, and French influence in the province declined. Plassey became a founding legend of British rule in India.",
+    "whyItMattered": "It began British political dominance in Bengal, the revenue base for the Company's later conquest of most of India.",
+    "people": [
+      "Robert Clive",
+      "Siraj ud-Daulah",
+      "Mir Jafar"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Plassey"
+  },
+  {
+    "id": "battle-of-quebec-1759",
+    "title": "British take Quebec on the Plains of Abraham",
+    "category": "war",
+    "year": 1759,
+    "month": 9,
+    "day": 13,
+    "place": "Quebec City, New France",
+    "lat": 46.801,
+    "lng": -71.245,
+    "iso3": [
+      "CAN",
+      "GBR",
+      "FRA"
+    ],
+    "importance": 2,
+    "summary": "British troops under James Wolfe defeat the French outside Quebec, and both commanders die in the brief battle.",
+    "details": "Wolfe scaled the cliffs above the St. Lawrence and drew Louis-Joseph de Montcalm into battle on the Plains of Abraham on 13 September 1759. Both generals were mortally wounded; the British took Quebec and went on to conquer New France.",
+    "whyItMattered": "It decided the fate of France’s North American empire and helped make Britain the dominant power in eastern North America.",
+    "people": [
+      "James Wolfe",
+      "Louis-Joseph de Montcalm"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Battle_of_the_Plains_of_Abraham"
+  },
+  {
+    "id": "third-battle-of-panipat",
+    "title": "Third Battle of Panipat",
+    "category": "war",
+    "year": 1761,
+    "month": 1,
+    "day": 14,
+    "place": "Panipat, India",
+    "lat": 29.39,
+    "lng": 76.97,
+    "iso3": [
+      "IND",
+      "AFG",
+      "PAK"
+    ],
+    "importance": 2,
+    "summary": "Ahmad Shah Durrani's Afghan army defeats the Maratha Empire in one of the bloodiest battles of 18th-century India.",
+    "details": "On 14 January 1761 the Durrani ruler Ahmad Shah Durrani, allied with Indian Muslim powers, destroyed a large Maratha army under Sadashivrao Bhau. Tens of thousands died in the battle and its aftermath. The defeat checked Maratha expansion northward for a decade but did not end Maratha power.",
+    "whyItMattered": "It halted Maratha supremacy in northern India and changed the balance among the Mughal, Maratha, Afghan and rising British powers.",
+    "people": [
+      "Ahmad Shah Durrani",
+      "Sadashivrao Bhau",
+      "Najib-ud-Daula"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Third_Battle_of_Panipat"
+  },
+  {
+    "id": "treaty-of-paris-1763",
+    "title": "Treaty of Paris ends the Seven Years' War",
+    "category": "war",
+    "year": 1763,
+    "month": 2,
+    "day": 10,
+    "place": "Paris, France",
+    "lat": 48.8566,
+    "lng": 2.3522,
+    "iso3": [
+      "GBR",
+      "FRA",
+      "ESP",
+      "PRT"
+    ],
+    "importance": 3,
+    "summary": "Britain, France and Spain sign the Treaty of Paris, ending the Seven Years' War and reshaping colonial empires.",
+    "details": "Signed on 10 February 1763, the treaty confirmed Britain's gains of Canada and territories east of the Mississippi, while France kept Caribbean sugar islands and fishing rights. Spain ceded Florida to Britain and received French Louisiana. The settlement left Britain as the world's leading colonial power.",
+    "whyItMattered": "It confirmed British global primacy, removed France from mainland North America and helped provoke later colonial tensions.",
+    "people": [
+      "William Pitt",
+      "Étienne François de Choiseul",
+      "John Russell, 4th Duke of Bedford"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Treaty_of_Paris_(1763)"
+  },
+  {
+    "id": "spinning-jenny-1764",
+    "title": "James Hargreaves builds the spinning jenny",
+    "category": "science",
+    "year": 1764,
+    "place": "Stanhill, Lancashire",
+    "lat": 53.77,
+    "lng": -2.4,
+    "iso3": [
+      "GBR"
+    ],
+    "importance": 2,
+    "summary": "A hand-powered frame lets one worker spin several threads at once, breaking the bottleneck of textile production.",
+    "details": "Hargreaves, a Lancashire weaver and carpenter, built the spinning jenny around 1764 and patented it in 1770. It multiplied the output of cotton yarn, angered hand-spinners who destroyed early machines, and helped move spinning from cottages into factories.",
+    "whyItMattered": "It opened the way to mechanised textile production, one of the first great leaps of the Industrial Revolution.",
+    "people": [
+      "James Hargreaves"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Spinning_jenny"
+  },
+  {
+    "id": "stamp-act-1765",
+    "title": "Britain’s Stamp Act ignites colonial protest",
+    "category": "revolution",
+    "year": 1765,
+    "month": 3,
+    "day": 22,
+    "place": "London and the American colonies",
+    "lat": 51.5074,
+    "lng": -0.1278,
+    "iso3": [
+      "GBR",
+      "USA"
+    ],
+    "importance": 1,
+    "summary": "Parliament’s first direct tax on the American colonies provokes riots, boycotts and the cry of no taxation without representation.",
+    "details": "The Stamp Act of 1765 required printed documents in the colonies to carry revenue stamps. Protesters forced stamp distributors to resign, and delegates from nine colonies met in New York. Parliament repealed the tax in 1766 but asserted its authority in the Declaratory Act.",
+    "whyItMattered": "It turned colonial grievances into organised resistance and set the American colonies on the road to revolution.",
+    "people": [
+      "George Grenville",
+      "Patrick Henry"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Stamp_Act_1765"
+  },
+  {
+    "id": "cavendish-hydrogen",
+    "title": "Henry Cavendish discovers hydrogen as a distinct substance",
+    "category": "science",
+    "year": 1766,
+    "place": "London, England",
+    "lat": 51.5074,
+    "lng": -0.1278,
+    "iso3": [
+      "GBR"
+    ],
+    "importance": 2,
+    "summary": "Cavendish isolates 'inflammable air' that burns to form water, the first recognition of hydrogen as a distinct substance.",
+    "details": "In a 1766 paper Cavendish described experiments producing a flammable gas by reacting metals with acids. He measured its density and showed that burning it produced water. Antoine Lavoisier later named the element hydrogen and used the discovery to help overturn phlogiston theory.",
+    "whyItMattered": "It identified the lightest element and gave chemists a key tool for understanding combustion, water and chemical elements.",
+    "people": [
+      "Henry Cavendish"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Henry_Cavendish"
+  },
+  {
+    "id": "cooks-first-voyage",
+    "title": "James Cook's first voyage charts New Zealand and Australia",
+    "category": "exploration",
+    "year": 1768,
+    "month": 8,
+    "day": 26,
+    "endYear": 1771,
+    "place": "Tahiti, Society Islands",
+    "lat": -17.65,
+    "lng": -149.45,
+    "iso3": [
+      "GBR",
+      "PYF",
+      "NZL",
+      "AUS"
+    ],
+    "importance": 3,
+    "summary": "HMS Endeavour sails under James Cook to observe Venus from Tahiti, then charts New Zealand and Australia's eastern coast.",
+    "details": "The Royal Navy and Royal Society expedition left Plymouth in August 1768 and reached Tahiti in April 1769. Cook then circumnavigated New Zealand and charted Australia's east coast, nearly wrecking on the Great Barrier Reef, before returning in July 1771. Joseph Banks collected thousands of plant and animal specimens.",
+    "whyItMattered": "It transformed European knowledge of the Pacific and prepared the way for British colonization of Australia and New Zealand.",
+    "people": [
+      "James Cook",
+      "Joseph Banks",
+      "Tupaia"
+    ],
+    "source": "https://en.wikipedia.org/wiki/First_voyage_of_James_Cook"
+  },
+  {
+    "id": "watt-separate-condenser-1769",
+    "title": "James Watt patents the separate condenser",
+    "category": "science",
+    "year": 1769,
+    "month": 1,
+    "day": 5,
+    "place": "Glasgow, Scotland",
+    "lat": 55.8642,
+    "lng": -4.2518,
+    "iso3": [
+      "GBR"
+    ],
+    "importance": 2,
+    "summary": "Watt’s separate condenser spares the steam cylinder from constant reheating, making steam engines dramatically more efficient.",
+    "details": "While repairing a Newcomen engine at the University of Glasgow, Watt saw that cooling the cylinder in every stroke wasted most of its steam. His separate condenser cut fuel use and, with Matthew Boulton, he built engines that powered factories, mines and mills.",
+    "whyItMattered": "Efficient steam power became the workhorse of industrial cities, railways and ships, and Watt’s name became the unit of power.",
+    "people": [
+      "James Watt",
+      "Matthew Boulton"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Watt_steam_engine"
+  },
+  {
+    "id": "great-bengal-famine-1770",
+    "title": "Great Bengal famine kills millions",
+    "category": "epidemic",
+    "year": 1770,
+    "place": "Bengal, India",
+    "lat": 22.5726,
+    "lng": 88.3639,
+    "iso3": [
+      "IND",
+      "BGD"
+    ],
+    "importance": 2,
+    "summary": "Crop failure and smallpox combine with harsh East India Company taxation to kill an estimated 10 million people in Bengal and Bihar.",
+    "details": "The famine followed poor harvests in 1768 and 1769 and spread through Bengal and Bihar in 1770. The East India Company, which had gained the right to collect Bengal's revenue in 1765, continued demanding taxes while food prices soared. Roughly one-third of the region's population is thought to have died.",
+    "whyItMattered": "It exposed the human cost of Company rule and became a warning about colonial revenue extraction during environmental crisis.",
+    "people": [],
+    "source": "https://en.wikipedia.org/wiki/Great_Bengal_famine_of_1770"
+  },
+  {
+    "id": "russian-plague-1770-1772",
+    "title": "Bubonic plague epidemic peaks in Moscow",
+    "category": "epidemic",
+    "year": 1771,
+    "place": "Moscow, Russia",
+    "lat": 55.7558,
+    "lng": 37.6173,
+    "iso3": [
+      "RUS"
+    ],
+    "importance": 2,
+    "summary": "Plague kills tens of thousands in Moscow and triggers the Plague Riot, the last major outbreak of the disease in central Russia.",
+    "details": "Originating in the theatre of the Russo-Turkish War, bubonic plague reached Moscow in 1771 and killed between 52,000 and 100,000 people in the city. Quarantine measures caused panic, and a riot on 15-17 September 1771 attacked hospitals and officials. Grigory Orlov restored order and the epidemic faded by 1772.",
+    "whyItMattered": "It marked the last large plague outbreak in central Russia and accelerated urban reforms, including new cemeteries and hospital controls.",
+    "people": [
+      "Grigory Orlov"
+    ],
+    "source": "https://en.wikipedia.org/wiki/1770%E2%80%931772_Russian_plague"
+  },
+  {
+    "id": "american-revolutionary-war",
+    "title": "American Revolutionary War begins at Lexington and Concord",
+    "category": "war",
+    "year": 1775,
+    "month": 4,
+    "day": 19,
+    "endYear": 1783,
+    "place": "Lexington, Massachusetts",
+    "lat": 42.4473,
+    "lng": -71.23,
+    "iso3": [
+      "USA",
+      "GBR",
+      "FRA",
+      "ESP",
+      "NLD",
+      "CAN"
+    ],
+    "importance": 3,
+    "summary": "Battles at Lexington and Concord open the war between Britain and its Thirteen Colonies, ending in American independence.",
+    "details": "British troops marching to seize colonial arms clashed with militia at Lexington and Concord on 19 April 1775. The Second Continental Congress appointed George Washington to command the Continental Army. With French, Spanish and Dutch support, the United States won independence by the 1783 Treaty of Paris.",
+    "whyItMattered": "It created the United States and inspired anti-colonial and republican movements around the Atlantic world.",
+    "people": [
+      "George Washington",
+      "George III",
+      "Benjamin Franklin",
+      "Charles Cornwallis"
+    ],
+    "source": "https://en.wikipedia.org/wiki/American_Revolutionary_War"
+  },
+  {
+    "id": "us-declaration-of-independence",
+    "title": "United States Declaration of Independence adopted",
+    "category": "revolution",
+    "year": 1776,
+    "month": 7,
+    "day": 4,
+    "place": "Philadelphia, Pennsylvania",
+    "lat": 39.9526,
+    "lng": -75.1652,
+    "iso3": [
+      "USA",
+      "GBR"
+    ],
+    "importance": 3,
+    "summary": "The Continental Congress adopts the Declaration of Independence, proclaiming the Thirteen Colonies free from British rule.",
+    "details": "Drafted mainly by Thomas Jefferson, the declaration was adopted on 4 July 1776 and explained why the colonies were separating from Britain. It grounded independence in natural rights and the consent of the governed. The document became a founding text for the United States and later rights movements.",
+    "whyItMattered": "It announced a new nation and gave the world an enduring statement of universal rights and national self-determination.",
+    "people": [
+      "Thomas Jefferson",
+      "John Adams",
+      "Benjamin Franklin",
+      "George III"
+    ],
+    "source": "https://en.wikipedia.org/wiki/United_States_Declaration_of_Independence"
+  },
+  {
+    "id": "battle-of-saratoga-1777",
+    "title": "Battle of Saratoga turns the American Revolution",
+    "category": "war",
+    "year": 1777,
+    "month": 10,
+    "day": 17,
+    "place": "Saratoga, New York",
+    "lat": 43,
+    "lng": -73.65,
+    "iso3": [
+      "USA",
+      "GBR"
+    ],
+    "importance": 2,
+    "summary": "The surrender of General Burgoyne’s army convinces France that the American rebels can win and brings France into the war.",
+    "details": "After clashes at Freeman’s Farm and Bemis Heights, John Burgoyne’s British army was surrounded and capitulated at Saratoga on 17 October 1777. The victory persuaded France to recognise the United States and enter the war the following year, turning a colonial revolt into a world conflict.",
+    "whyItMattered": "It brought France, Spain and the Netherlands into the war and made American independence a realistic prospect.",
+    "people": [
+      "Horatio Gates",
+      "John Burgoyne",
+      "Benedict Arnold"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Battles_of_Saratoga"
+  },
+  {
+    "id": "death-of-james-cook",
+    "title": "Captain James Cook killed in Hawaii",
+    "category": "exploration",
+    "year": 1779,
+    "month": 2,
+    "day": 14,
+    "place": "Kealakekua Bay, Hawaii",
+    "lat": 19.47,
+    "lng": -155.93,
+    "iso3": [
+      "USA",
+      "GBR"
+    ],
+    "importance": 1,
+    "summary": "Cook is killed at Kealakekua Bay during a confrontation with Hawaiians after a dispute over a stolen boat.",
+    "details": "On 14 February 1779 Cook tried to take the ruling chief Kalaniʻōpuʻu hostage to recover a stolen cutter. A crowd confronted the British party on the shore, and Cook and four marines were killed. His death shocked Europe and became a defining episode in Pacific exploration and encounter history.",
+    "whyItMattered": "It ended Cook's third Pacific voyage and symbolized the violence and misunderstanding that accompanied European exploration.",
+    "people": [
+      "James Cook",
+      "Kalaniʻōpuʻu"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Death_of_James_Cook"
+  },
+  {
+    "id": "great-hurricane-1780",
+    "title": "Great Hurricane of 1780 devastates the Caribbean",
+    "category": "disaster",
+    "year": 1780,
+    "month": 10,
+    "day": 10,
+    "place": "Lesser Antilles",
+    "lat": 14.64,
+    "lng": -61.02,
+    "iso3": [
+      "MTQ",
+      "BRB",
+      "GLP",
+      "LCA",
+      "DMA",
+      "VCT"
+    ],
+    "importance": 2,
+    "summary": "The deadliest recorded Atlantic hurricane kills about 22,000 people across the Lesser Antilles and wrecks European fleets.",
+    "details": "The storm tore through the Lesser Antilles from 10-16 October 1780, devastating Barbados, Martinique, Saint Lucia and other islands. It destroyed towns, crops and warships and disrupted British and French operations in the American Revolutionary War. Its track is uncertain because regular hurricane records begin only in 1851.",
+    "whyItMattered": "It remains the deadliest Atlantic hurricane on record and showed how climate shocks could reshape colonial warfare.",
+    "people": [],
+    "source": "https://en.wikipedia.org/wiki/Great_Hurricane_of_1780"
+  },
+  {
+    "id": "herschel-discovers-uranus",
+    "title": "William Herschel discovers Uranus",
+    "category": "science",
+    "year": 1781,
+    "month": 3,
+    "day": 13,
+    "place": "Bath, England",
+    "lat": 51.3811,
+    "lng": -2.359,
+    "iso3": [
+      "GBR"
+    ],
+    "importance": 3,
+    "summary": "Astronomer William Herschel spots a faint moving object that proves to be Uranus, the first planet found with a telescope.",
+    "details": "Observing from his garden in Bath on 13 March 1781, Herschel first took the object for a comet. Further observations showed it was a planet orbiting beyond Saturn, extending the known solar system for the first time in recorded history. He named it the Georgian star, but Uranus eventually prevailed.",
+    "whyItMattered": "It doubled the size of the known solar system and established telescopic astronomy as a tool for discovering new worlds.",
+    "people": [
+      "William Herschel"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Uranus"
+  },
+  {
+    "id": "great-tenmei-famine",
+    "title": "Great Tenmei famine devastates northern Japan",
+    "category": "epidemic",
+    "year": 1782,
+    "endYear": 1788,
+    "place": "Tōhoku, Japan",
+    "lat": 39.5,
+    "lng": 140.5,
+    "iso3": [
+      "JPN"
+    ],
+    "importance": 2,
+    "summary": "Cold weather, crop failures and the 1783 Mount Asama eruption cause a deadly famine across northern Japan.",
+    "details": "The Great Tenmei famine is dated from 1782 to 1788 and hit the Tōhoku region especially hard. Cold, wet summers and ash from the 1783 eruption of Mount Asama ruined harvests; official records report about 20,000 deaths, likely far below the true toll. Rural unrest and population loss prompted Edo-period relief reforms.",
+    "whyItMattered": "It was Japan's worst early modern famine and exposed the fragility of Tokugawa-era agriculture and relief systems.",
+    "people": [
+      "Tanuma Okitsugu"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Great_Tenmei_famine"
+  },
+  {
+    "id": "laki-eruption",
+    "title": "Laki eruption triggers North Atlantic famine and haze",
+    "category": "disaster",
+    "year": 1783,
+    "month": 6,
+    "day": 8,
+    "endYear": 1784,
+    "place": "Lakagígar, Iceland",
+    "lat": 64.07,
+    "lng": -18.23,
+    "iso3": [
+      "ISL"
+    ],
+    "importance": 2,
+    "summary": "The Laki fissure erupts for eight months, spreading toxic haze that kills about a quarter of Iceland's people and livestock.",
+    "details": "Laki erupted from 8 June 1783 to February 1784, releasing huge volumes of sulfur dioxide and fluorine. Toxic gases poisoned pastures, killing much of Iceland's livestock and causing a famine that killed about a quarter of the population. Haze dimmed sunlight across Europe and weakened monsoons in Asia and Africa.",
+    "whyItMattered": "It showed how a regional volcanic eruption can trigger hemisphere-wide climate shocks, crop failures and famine.",
+    "people": [
+      "Jón Steingrímsson"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Laki"
+  },
+  {
+    "id": "power-loom-1785",
+    "title": "Cartwright patents the power loom",
+    "category": "science",
+    "year": 1785,
+    "place": "Doncaster, England",
+    "lat": 53.5228,
+    "lng": -1.1285,
+    "iso3": [
+      "GBR"
+    ],
+    "importance": 2,
+    "summary": "Edmund Cartwright’s machine mechanises weaving, completing the factory system begun by mechanised spinning.",
+    "details": "Cartwright patented a power loom in 1785 and opened a mill in Doncaster. Early looms were clumsy and often broke threads, but improved designs and steam power turned weaving into a factory trade and drastically cheapened cloth.",
+    "whyItMattered": "Mechanised weaving drew thousands of workers into mills and made textiles the first truly industrial economy.",
+    "people": [
+      "Edmund Cartwright"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Power_loom"
+  },
+  {
+    "id": "us-constitution",
+    "title": "U.S. Constitution signed at Philadelphia Convention",
+    "category": "revolution",
+    "year": 1787,
+    "month": 9,
+    "day": 17,
+    "place": "Philadelphia, Pennsylvania",
+    "lat": 39.9526,
+    "lng": -75.1652,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 3,
+    "summary": "Delegates sign a new federal Constitution creating a republic with separated powers, a Congress and an elected president.",
+    "details": "After months of secret debate, the Constitutional Convention signed the document on 17 September 1787. It replaced the loose Articles of Confederation with a stronger federal government balanced by checks and balances and a promised Bill of Rights. Ratification followed in 1788, and the new government began in 1789.",
+    "whyItMattered": "It created the world's first modern federal constitutional republic and became a model for written constitutions worldwide.",
+    "people": [
+      "George Washington",
+      "James Madison",
+      "Alexander Hamilton",
+      "Benjamin Franklin"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Constitution_of_the_United_States"
+  },
+  {
+    "id": "first-fleet-arrives",
+    "title": "First Fleet establishes British colony in Australia",
+    "category": "migration",
+    "year": 1788,
+    "month": 1,
+    "day": 26,
+    "place": "Sydney, Australia",
+    "lat": -33.8688,
+    "lng": 151.2093,
+    "iso3": [
+      "AUS",
+      "GBR"
+    ],
+    "importance": 3,
+    "summary": "Eleven ships carrying convicts, sailors and officials land at Sydney Cove, beginning British colonization of Australia.",
+    "details": "The First Fleet left Portsmouth in May 1787 with more than 1,400 people, including about 730 convicts. After reaching Botany Bay, Captain Arthur Phillip moved to Sydney Cove on 26 January 1788, now Australia Day. The settlement displaced the Eora and other Aboriginal nations, who suffered disease and dispossession.",
+    "whyItMattered": "It began European colonization of Australia and started a penal-settlement system that reshaped the continent's Indigenous societies.",
+    "people": [
+      "Arthur Phillip"
+    ],
+    "source": "https://en.wikipedia.org/wiki/First_Fleet"
+  },
+  {
+    "id": "french-revolution-begins",
+    "title": "French Revolution begins with storming of the Bastille",
+    "category": "revolution",
+    "year": 1789,
+    "month": 7,
+    "day": 14,
+    "endYear": 1799,
+    "place": "Paris, France",
+    "lat": 48.8566,
+    "lng": 2.3522,
+    "iso3": [
+      "FRA"
+    ],
+    "importance": 3,
+    "summary": "Parisians storm the Bastille fortress, igniting a revolution that overturns the French monarchy and old social order.",
+    "details": "On 14 July 1789 a Paris crowd seized the Bastille prison, and royal troops failed to suppress the uprising. The Revolution abolished feudal privileges, adopted the Declaration of the Rights of Man and of the Citizen, executed Louis XVI and launched the Reign of Terror. It ended with Napoleon's coup of 18 Brumaire in 1799.",
+    "whyItMattered": "It spread the ideals of liberty, equality and popular sovereignty across Europe and the world, reshaping modern politics.",
+    "people": [
+      "Louis XVI",
+      "Maximilien Robespierre",
+      "Marquis de Lafayette",
+      "Emmanuel Joseph Sieyès"
+    ],
+    "source": "https://en.wikipedia.org/wiki/French_Revolution"
+  },
+  {
+    "id": "haitian-revolution",
+    "title": "Haitian Revolution",
+    "category": "revolution",
+    "year": 1791,
+    "month": 8,
+    "day": 22,
+    "endYear": 1804,
+    "place": "Saint-Domingue (Haiti)",
+    "lat": 19.7578,
+    "lng": -72.2042,
+    "iso3": [
+      "HTI",
+      "FRA",
+      "ESP",
+      "GBR"
+    ],
+    "importance": 3,
+    "summary": "Enslaved Africans rise in Saint-Domingue, launching a 13-year revolution that ends slavery and creates independent Haiti.",
+    "details": "The uprising began on 22 August 1791 in the sugar colony of Saint-Domingue. Under Toussaint Louverture and Jean-Jacques Dessalines, formerly enslaved forces defeated French, Spanish and British armies. Haiti declared independence on 1 January 1804, becoming the first Black republic and a beacon for anti-slavery movements.",
+    "whyItMattered": "It created the first free Black republic and inspired enslaved people and anti-colonial movements throughout the Atlantic world.",
+    "people": [
+      "Toussaint Louverture",
+      "Jean-Jacques Dessalines",
+      "Henri Christophe"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Haitian_Revolution"
+  },
+  {
+    "id": "french-revolutionary-wars",
+    "title": "French Revolutionary Wars begin against Austria",
+    "category": "war",
+    "year": 1792,
+    "month": 4,
+    "day": 20,
+    "endYear": 1802,
+    "place": "France",
+    "lat": 48.8566,
+    "lng": 2.3522,
+    "iso3": [
+      "FRA",
+      "AUT",
+      "GBR",
+      "ESP",
+      "PRT",
+      "NLD",
+      "ITA",
+      "DEU",
+      "BEL"
+    ],
+    "importance": 2,
+    "summary": "Revolutionary France declares war on Austria, starting coalitions that spread French power and revolutionary ideas across Europe.",
+    "details": "France declared war on Austria on 20 April 1792, and Prussia, Britain, Spain and other states soon joined the coalitions against it. French armies won major victories at Valmy and Jemappes and in Italy, spreading reforms while Napoleon Bonaparte rose through the ranks. The wars ended with the Peace of Amiens in 1802.",
+    "whyItMattered": "They spread the French Revolution's legal and political changes across Europe and made Napoleon a dominant military and political force.",
+    "people": [
+      "Napoleon Bonaparte",
+      "William Pitt",
+      "Francis II"
+    ],
+    "source": "https://en.wikipedia.org/wiki/French_Revolutionary_Wars"
+  },
+  {
+    "id": "philadelphia-yellow-fever-1793",
+    "title": "Yellow fever epidemic devastates Philadelphia",
+    "category": "epidemic",
+    "year": 1793,
+    "place": "Philadelphia, Pennsylvania",
+    "lat": 39.9526,
+    "lng": -75.1652,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 2,
+    "summary": "Yellow fever kills about 5,000 people in the U.S. capital, prompting mass flight and fierce disputes over contagion.",
+    "details": "Between August and November 1793, yellow fever killed roughly 5,000 of Philadelphia's 50,000 residents, including refugees from Saint-Domingue. About 20,000 people fled, including President Washington and Congress. Benjamin Rush treated patients with bleeding and purging while doctors debated contagion and miasma.",
+    "whyItMattered": "It exposed the vulnerability of early U.S. cities and spurred permanent public health boards and sanitation reforms.",
+    "people": [
+      "Benjamin Rush",
+      "George Washington"
+    ],
+    "source": "https://en.wikipedia.org/wiki/1793_Philadelphia_yellow_fever_epidemic"
+  },
+  {
+    "id": "cotton-gin-patented",
+    "title": "Eli Whitney patents the cotton gin",
+    "category": "science",
+    "year": 1794,
+    "month": 3,
+    "day": 14,
+    "place": "Philadelphia, Pennsylvania",
+    "lat": 39.9526,
+    "lng": -75.1652,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 2,
+    "summary": "Eli Whitney patents a machine that separates cotton seeds quickly, transforming global cotton production and entrenching U.S. slavery.",
+    "details": "Whitney received his patent on 14 March 1794 for a gin with wire teeth and a rotating drum. It made short-staple cotton profitable across the southern United States, driving rapid expansion of cotton plantations and the domestic slave trade. Cotton became America's leading export and a pillar of the industrial revolution.",
+    "whyItMattered": "It made cotton king in the global economy while deepening slavery in the American South, with consequences lasting through the Civil War.",
+    "people": [
+      "Eli Whitney"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Cotton_gin"
+  },
+  {
+    "id": "jenner-smallpox-vaccination",
+    "title": "Edward Jenner performs first smallpox vaccination",
+    "category": "science",
+    "year": 1796,
+    "month": 5,
+    "day": 14,
+    "place": "Berkeley, England",
+    "lat": 51.6833,
+    "lng": -2.4667,
+    "iso3": [
+      "GBR"
+    ],
+    "importance": 3,
+    "summary": "Jenner inoculates James Phipps with cowpox and later exposes him to smallpox, showing that vaccination protects against the disease.",
+    "details": "On 14 May 1796 Jenner inserted cowpox material into eight-year-old James Phipps. When Phipps was later exposed to smallpox, he did not develop the disease. Jenner published his findings in 1798 and the practice spread worldwide, building on earlier folk methods of variolation and cowpox inoculation.",
+    "whyItMattered": "It founded immunology and launched vaccination, the tool that eventually eradicated smallpox in 1980.",
+    "people": [
+      "Edward Jenner",
+      "James Phipps"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Edward_Jenner"
+  },
+  {
+    "id": "irish-rebellion-1798",
+    "title": "Irish Rebellion of 1798 erupts against British rule",
+    "category": "revolution",
+    "year": 1798,
+    "month": 5,
+    "day": 24,
+    "place": "County Wexford, Ireland",
+    "lat": 52.3369,
+    "lng": -6.4633,
+    "iso3": [
+      "IRL",
+      "GBR",
+      "FRA"
+    ],
+    "importance": 1,
+    "summary": "The United Irishmen rise in hope of an independent Irish republic, but British forces crush the rebellion within months.",
+    "details": "Inspired by the French and American revolutions, the United Irishmen rose on 24 May 1798. Rebels held parts of County Wexford before defeat at Vinegar Hill, while a small French force landed too late in August. Perhaps 10,000 to 30,000 died, and the rising helped push Britain toward the Act of Union in 1800.",
+    "whyItMattered": "It failed militarily but became a founding memory of Irish republicanism and led directly to the 1801 Act of Union.",
+    "people": [
+      "Wolfe Tone",
+      "Henry Joy McCracken",
+      "Lord Edward Fitzgerald"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Irish_Rebellion_of_1798"
+  },
+  {
+    "id": "napoleon-egyptian-campaign",
+    "title": "Napoleon's Egyptian campaign begins",
+    "category": "war",
+    "year": 1798,
+    "month": 7,
+    "day": 1,
+    "endYear": 1801,
+    "place": "Alexandria, Egypt",
+    "lat": 31.2001,
+    "lng": 29.9187,
+    "iso3": [
+      "EGY",
+      "FRA",
+      "GBR",
+      "TUR"
+    ],
+    "importance": 2,
+    "summary": "Napoleon lands in Ottoman Egypt; his army conquers the country but is stranded after Nelson destroys the French fleet.",
+    "details": "Bonaparte's expedition landed near Alexandria on 1 July 1798 and defeated the Mamluks at the Pyramids. Admiral Horatio Nelson destroyed the French fleet at the Nile in August, stranding the army. The French occupied Egypt until 1801, with accompanying scholars founding modern Egyptology.",
+    "whyItMattered": "It weakened Ottoman control, opened Egypt to European imperial rivalry and launched the scientific study of ancient Egypt.",
+    "people": [
+      "Napoleon Bonaparte",
+      "Horatio Nelson",
+      "Jean-Baptiste Kléber"
+    ],
+    "source": "https://en.wikipedia.org/wiki/French_invasion_of_Egypt_and_Syria"
+  },
+  {
+    "id": "ranjit-singh-captures-lahore",
+    "title": "Ranjit Singh captures Lahore, founding the Sikh Empire",
+    "category": "war",
+    "year": 1799,
+    "month": 7,
+    "day": 7,
+    "place": "Lahore, Pakistan",
+    "lat": 31.5497,
+    "lng": 74.3436,
+    "iso3": [
+      "PAK",
+      "IND"
+    ],
+    "importance": 1,
+    "summary": "The young Sikh commander Ranjit Singh seizes Lahore, creating the base for an empire that soon dominated the Punjab.",
+    "details": "Ranjit Singh took Lahore on 7 July 1799 from its ruling Sikh triumvirs and was crowned Maharaja in 1801. He modernized his army with European advisers and conquered Kashmir, Multan and Peshawar, building the Sikh Empire. After his death in 1839, factional strife and two Anglo-Sikh wars led to British annexation in 1849.",
+    "whyItMattered": "It created the Sikh Empire, the last major independent power in the Punjab before British conquest in 1849.",
+    "people": [
+      "Ranjit Singh"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Sikh_Empire"
+  },
+  {
+    "id": "rosetta-stone-discovered",
+    "title": "Rosetta Stone discovered in Egypt",
+    "category": "science",
+    "year": 1799,
+    "month": 7,
+    "day": 15,
+    "place": "Rosetta, Egypt",
+    "lat": 31.4043,
+    "lng": 30.4165,
+    "iso3": [
+      "EGY",
+      "FRA",
+      "GBR"
+    ],
+    "importance": 2,
+    "summary": "French soldiers uncover a trilingual stone at Rashid that becomes the key to deciphering ancient Egyptian hieroglyphs.",
+    "details": "On 15 July 1799 French engineer Pierre-François Bouchard found the granodiorite stele during Napoleon's Egyptian campaign. It carried the same decree in hieroglyphs, Demotic and Greek. After Britain acquired it in 1801, scholars including Jean-François Champollion used the Greek text to crack hieroglyphs in 1822.",
+    "whyItMattered": "It unlocked thousands of years of ancient Egyptian literature and history and became a global symbol of archaeological discovery.",
+    "people": [
+      "Pierre-François Bouchard",
+      "Jean-François Champollion"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Rosetta_Stone"
+  },
+  {
+    "id": "voltaic-pile",
+    "title": "Alessandro Volta announces the first battery",
+    "category": "science",
+    "year": 1800,
+    "month": 3,
+    "day": 20,
+    "place": "Como, Italy",
+    "lat": 45.8081,
+    "lng": 9.0852,
+    "iso3": [
+      "ITA"
+    ],
+    "importance": 2,
+    "summary": "Volta reports the first battery, a stack of zinc and copper discs that produces a steady electric current.",
+    "details": "In a letter to the Royal Society dated 20 March 1800, Volta described his 'pile' of alternating metal discs separated by brine-soaked cloth. It provided the first continuous electric current, unlike static machines or brief Leyden jar discharges. The battery enabled electrolysis and the isolation of new elements.",
+    "whyItMattered": "It launched electrochemistry and electrical technology, making sustained electric current available for science and industry.",
+    "people": [
+      "Alessandro Volta"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Voltaic_pile"
+  },
+  {
+    "id": "humboldt-chimborazo",
+    "title": "Humboldt and Bonpland climb Chimborazo to record altitude",
+    "category": "exploration",
+    "year": 1802,
+    "month": 6,
+    "day": 23,
+    "place": "Chimborazo, Ecuador",
+    "lat": -1.4697,
+    "lng": -78.8175,
+    "iso3": [
+      "ECU",
+      "VEN",
+      "COL",
+      "PER",
+      "MEX",
+      "CUB"
+    ],
+    "importance": 1,
+    "summary": "Alexander von Humboldt and Aimé Bonpland climb Chimborazo to about 5,878 metres, an altitude record, during their American expedition.",
+    "details": "On 23 June 1802 the German naturalist Humboldt and French botanist Bonpland attempted Chimborazo in the Andes. They turned back near 5,878 metres, higher than any documented climber before them. Their five-year journey through the Spanish Americas linked plants, climate and geology into a unified science.",
+    "whyItMattered": "It set a mountaineering record and helped found modern geography and ecology by treating nature as an interconnected system.",
+    "people": [
+      "Alexander von Humboldt",
+      "Aimé Bonpland"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Alexander_von_Humboldt"
+  },
+  {
+    "id": "dalton-atomic-theory",
+    "title": "John Dalton formulates modern atomic theory",
+    "category": "science",
+    "year": 1803,
+    "place": "Manchester, England",
+    "lat": 53.4808,
+    "lng": -2.2426,
+    "iso3": [
+      "GBR"
+    ],
+    "importance": 3,
+    "summary": "Dalton proposes that elements are made of atoms with distinct weights, explaining chemical combinations in fixed ratios.",
+    "details": "Working in Manchester, Dalton used measurements of gases and combining weights to develop his atomic theory around 1803. He proposed that each element has atoms of unique mass and that compounds form in simple whole-number ratios. His ideas appeared in full in A New System of Chemical Philosophy in 1808.",
+    "whyItMattered": "It gave chemistry a quantitative atomic foundation that later explained molecules, the periodic table and chemical reactions.",
+    "people": [
+      "John Dalton"
+    ],
+    "source": "https://en.wikipedia.org/wiki/John_Dalton"
+  },
+  {
+    "id": "sokoto-caliphate-founded",
+    "title": "Usman dan Fodio founds the Sokoto Caliphate",
+    "category": "revolution",
+    "year": 1804,
+    "place": "Sokoto, Nigeria",
+    "lat": 13.0059,
+    "lng": 5.2476,
+    "iso3": [
+      "NGA",
+      "NER",
+      "CMR",
+      "BFA"
+    ],
+    "importance": 2,
+    "summary": "Usman dan Fodio's Fulani jihad defeats the Hausa kingdoms and creates the Sokoto Caliphate, West Africa's largest 19th-century state.",
+    "details": "The jihad began in 1804 after Usman dan Fodio, a Fulani scholar, denounced Hausa rulers' taxation and mixed practices. His followers defeated the Hausa states and established a caliphate ruled from Sokoto under Muhammad Bello. By 1837 it held 10-20 million people and was a major center of Islamic learning and trade.",
+    "whyItMattered": "It reshaped religion and politics across West Africa and left a lasting Islamic reform legacy in present-day Nigeria and Niger.",
+    "people": [
+      "Usman dan Fodio",
+      "Muhammad Bello"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Sokoto_Caliphate"
+  },
+  {
+    "id": "napoleonic-code",
+    "title": "Napoleonic Code promulgated in France",
+    "category": "revolution",
+    "year": 1804,
+    "month": 3,
+    "day": 21,
+    "place": "Paris, France",
+    "lat": 48.8566,
+    "lng": 2.3522,
+    "iso3": [
+      "FRA"
+    ],
+    "importance": 2,
+    "summary": "France promulgates a new civil code guaranteeing equality before the law, property rights and secular civil institutions.",
+    "details": "Promulgated on 21 March 1804, the Civil Code was drafted by jurists including Portalis and Cambacérès under Napoleon's chairmanship. It protected private property and legal equality for men while limiting women's rights. Napoleon exported the code across Europe, and it still underpins much of French law.",
+    "whyItMattered": "It replaced feudal privilege with a single rational legal system and became a model for civil codes across Europe, Latin America and beyond.",
+    "people": [
+      "Napoleon Bonaparte",
+      "Jean-Jacques-Régis de Cambacérès",
+      "Jean-Étienne-Marie Portalis"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Napoleonic_Code"
+  },
+  {
+    "id": "lewis-and-clark-expedition",
+    "title": "Lewis and Clark expedition maps the American West",
+    "category": "exploration",
+    "year": 1804,
+    "month": 5,
+    "day": 14,
+    "endYear": 1806,
+    "place": "Fort Clatsop, Oregon",
+    "lat": 46.134,
+    "lng": -123.88,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 1,
+    "summary": "Meriwether Lewis and William Clark lead the Corps of Discovery from the Mississippi to the Pacific and back, mapping the American West.",
+    "details": "The expedition left Camp Dubois in May 1804, ascended the Missouri River and crossed the Rockies with help from Sacagawea and Indigenous guides. It reached the Pacific in November 1805 and wintered at Fort Clatsop before returning in September 1806. Its maps and natural-history collections opened the West to U.S. expansion.",
+    "whyItMattered": "It mapped vast Indigenous lands, strengthened U.S. claims to the Pacific Northwest and helped launch westward expansion.",
+    "people": [
+      "Meriwether Lewis",
+      "William Clark",
+      "Sacagawea",
+      "Thomas Jefferson"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Lewis_and_Clark_Expedition"
+  },
+  {
+    "id": "battle-of-trafalgar",
+    "title": "Battle of Trafalgar",
+    "category": "war",
+    "year": 1805,
+    "month": 10,
+    "day": 21,
+    "place": "Cape Trafalgar, Spain",
+    "lat": 36.1833,
+    "lng": -6.0333,
+    "iso3": [
+      "GBR",
+      "FRA",
+      "ESP"
+    ],
+    "importance": 3,
+    "summary": "Horatio Nelson's Royal Navy defeats and destroys the Franco-Spanish fleet, securing British control of the seas.",
+    "details": "On 21 October 1805 Nelson attacked the combined French and Spanish fleet off Cape Trafalgar in two columns, breaking its line. Nineteen enemy ships were captured or destroyed without a British loss, though Nelson was fatally wounded. The victory ended Napoleon's invasion plans and began a century of British naval supremacy.",
+    "whyItMattered": "It secured British maritime dominance, helped preserve the balance of power in Europe and became a defining symbol of British naval identity.",
+    "people": [
+      "Horatio Nelson",
+      "Pierre-Charles Villeneuve",
+      "Cuthbert Collingwood"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Trafalgar"
+  },
+  {
+    "id": "britain-captures-cape-colony",
+    "title": "Britain captures Cape Colony from the Dutch",
+    "category": "war",
+    "year": 1806,
+    "month": 1,
+    "day": 8,
+    "place": "Cape Town, South Africa",
+    "lat": -33.9249,
+    "lng": 18.4241,
+    "iso3": [
+      "ZAF",
+      "GBR",
+      "NLD"
+    ],
+    "importance": 1,
+    "summary": "British forces defeat the Batavian garrison at Blaauwberg, making the Cape a permanent British colony and shaping modern South Africa.",
+    "details": "A British expedition under David Baird landed near Cape Town in January 1806 and defeated Governor Jan Willem Janssens's Batavian troops at Blaauwberg. Britain occupied Cape Town and secured the colony, confirmed at the Congress of Vienna in 1814. British rule intensified friction with Dutch-speaking Boers.",
+    "whyItMattered": "It ended Dutch control at the Cape and set South Africa on a path toward British dominion, Boer migration and racial segregation.",
+    "people": [
+      "David Baird",
+      "Jan Willem Janssens"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Blaauwberg"
+  },
+  {
+    "id": "slave-trade-act-1807",
+    "title": "Britain abolishes its Atlantic slave trade",
+    "category": "revolution",
+    "year": 1807,
+    "month": 3,
+    "day": 25,
+    "place": "London, England",
+    "lat": 51.4995,
+    "lng": -0.1248,
+    "iso3": [
+      "GBR",
+      "IND",
+      "ZAF",
+      "CAN",
+      "AUS",
+      "JAM",
+      "BRB",
+      "GUY",
+      "TTO",
+      "BHS"
+    ],
+    "importance": 3,
+    "summary": "Parliament passes the Slave Trade Act, outlawing British participation in the Atlantic slave trade and empowering naval enforcement.",
+    "details": "The Act received royal assent on 25 March 1807 after a long campaign led by William Wilberforce and Thomas Clarkson. It banned British ships and subjects from carrying enslaved Africans, though slavery in British colonies continued until 1834. Royal Navy squadrons later intercepted slave ships, pushing the trade to other flags.",
+    "whyItMattered": "It made Britain the leading abolitionist naval power and helped shift the Atlantic slave trade toward eventual global abolition.",
+    "people": [
+      "William Wilberforce",
+      "Thomas Clarkson",
+      "Charles James Fox",
+      "William Grenville"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Slave_Trade_Act_1807"
+  },
+  {
+    "id": "portuguese-court-moves-to-brazil",
+    "title": "Portuguese court relocates to Brazil",
+    "category": "migration",
+    "year": 1808,
+    "month": 3,
+    "day": 7,
+    "place": "Rio de Janeiro, Brazil",
+    "lat": -22.9068,
+    "lng": -43.1729,
+    "iso3": [
+      "BRA",
+      "PRT"
+    ],
+    "importance": 1,
+    "summary": "The Portuguese royal family and thousands of courtiers flee Napoleon and arrive in Rio de Janeiro, making Brazil the empire's center.",
+    "details": "Facing French invasion, Queen Maria I, Prince Regent John and about 10,000 people sailed from Lisbon in November 1807 and reached Rio de Janeiro in March 1808. The court opened Brazilian ports to foreign trade and created institutions in the colony. In 1815 Brazil was elevated to a kingdom, and the court remained until 1821.",
+    "whyItMattered": "It reversed the colonial relationship between Portugal and Brazil and paved the way for Brazilian independence in 1822.",
+    "people": [
+      "Maria I of Portugal",
+      "John VI of Portugal"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Transfer_of_the_Portuguese_court_to_Brazil"
+  },
+  {
+    "id": "mexican-war-of-independence",
+    "title": "Mexican War of Independence begins with 'Grito de Dolores'",
+    "category": "revolution",
+    "year": 1810,
+    "month": 9,
+    "day": 16,
+    "endYear": 1821,
+    "place": "Dolores Hidalgo, Mexico",
+    "lat": 21.1561,
+    "lng": -100.9306,
+    "iso3": [
+      "MEX",
+      "ESP"
+    ],
+    "importance": 2,
+    "summary": "Miguel Hidalgo calls on Mexicans to revolt against Spanish rule, launching an 11-year war that ends in independence.",
+    "details": "Before dawn on 16 September 1810, priest Miguel Hidalgo urged his congregation in Dolores to revolt against Spanish rule. His poorly armed followers swept through central Mexico but were defeated, and Hidalgo was executed in 1811. Guerrillas fought on until Agustín de Iturbide secured independence in 1821.",
+    "whyItMattered": "It led to Mexico's independence and made 16 September a founding national holiday, while inspiring other Mexican movements for reform.",
+    "people": [
+      "Miguel Hidalgo",
+      "Ignacio Allende",
+      "José María Morelos",
+      "Agustín de Iturbide"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Mexican_War_of_Independence"
+  },
+  {
+    "id": "caracas-earthquake-1812",
+    "title": "Caracas earthquake devastates Venezuela",
+    "category": "disaster",
+    "year": 1812,
+    "month": 3,
+    "day": 26,
+    "place": "Caracas, Venezuela",
+    "lat": 10.4806,
+    "lng": -66.9036,
+    "iso3": [
+      "VEN"
+    ],
+    "importance": 2,
+    "summary": "A powerful earthquake destroys much of Caracas on Maundy Thursday, killing an estimated 15,000-20,000 people.",
+    "details": "On 26 March 1812 a magnitude 7.7 earthquake wrecked Caracas, La Guaira and other Venezuelan towns, killing 15,000-20,000 people. During the independence war, royalist clergy portrayed the disaster as divine punishment of the revolution. It weakened the patriot cause and preceded Francisco de Miranda's capitulation months later.",
+    "whyItMattered": "It was one of the deadliest earthquakes in South American history and briefly reversed early Venezuelan independence.",
+    "people": [
+      "Francisco de Miranda",
+      "Simón Bolívar"
+    ],
+    "source": "https://en.wikipedia.org/wiki/1812_Caracas_earthquake"
+  },
+  {
+    "id": "war-of-1812",
+    "title": "War of 1812 begins between the United States and Britain",
+    "category": "war",
+    "year": 1812,
+    "month": 6,
+    "day": 18,
+    "endYear": 1815,
+    "place": "North America",
+    "lat": 43,
+    "lng": -79,
+    "iso3": [
+      "USA",
+      "GBR",
+      "CAN"
+    ],
+    "importance": 1,
+    "summary": "The United States declares war on Britain over impressment and trade restrictions, opening a three-year war in North America.",
+    "details": "President James Madison signed the declaration on 18 June 1812 as Britain fought Napoleon. U.S. forces invaded Canada but were repelled, while British troops burned Washington in 1814. The Treaty of Ghent restored the status quo, and Andrew Jackson's victory at New Orleans made him a national hero.",
+    "whyItMattered": "It ended without territorial change but strengthened U.S. national identity and set the stage for demilitarizing the Canada-U.S. border.",
+    "people": [
+      "James Madison",
+      "Isaac Brock",
+      "Tecumseh",
+      "Andrew Jackson"
+    ],
+    "source": "https://en.wikipedia.org/wiki/War_of_1812"
+  },
+  {
+    "id": "french-invasion-of-russia",
+    "title": "Napoleon invades Russia with the Grande Armée",
+    "category": "war",
+    "year": 1812,
+    "month": 6,
+    "day": 24,
+    "place": "Moscow, Russia",
+    "lat": 55.7558,
+    "lng": 37.6173,
+    "iso3": [
+      "RUS",
+      "FRA",
+      "POL",
+      "DEU",
+      "ITA",
+      "AUT"
+    ],
+    "importance": 3,
+    "summary": "Napoleon's huge army crosses into Russia, reaches Moscow, then suffers catastrophic losses during a winter retreat.",
+    "details": "The Grande Armée crossed the Niemen on 24 June 1812 with more than 400,000 troops. After the costly Battle of Borodino, Napoleon occupied a burning Moscow in September but failed to force Alexander I to make peace. The retreat in freezing weather destroyed most of the army, though Napoleon abandoned it to return to Paris.",
+    "whyItMattered": "It shattered Napoleon's military dominance and helped trigger the coalition that defeated him in 1814-1815.",
+    "people": [
+      "Napoleon Bonaparte",
+      "Alexander I of Russia",
+      "Mikhail Kutuzov"
+    ],
+    "source": "https://en.wikipedia.org/wiki/French_invasion_of_Russia"
+  },
+  {
+    "id": "battle-of-leipzig-1813",
+    "title": "Battle of Leipzig breaks Napoleon’s grip on Germany",
+    "category": "war",
+    "year": 1813,
+    "month": 10,
+    "day": 16,
+    "place": "Leipzig, Saxony",
+    "lat": 51.3397,
+    "lng": 12.3731,
+    "iso3": [
+      "DEU",
+      "FRA",
+      "RUS",
+      "AUT",
+      "SWE"
+    ],
+    "importance": 2,
+    "summary": "Coalition armies from Russia, Prussia, Austria and Sweden crush Napoleon in the largest European battle before World War I.",
+    "details": "Fought from 16-19 October 1813, the Battle of the Nations saw some 600,000 soldiers clash around Leipzig. Napoleon’s defeat forced his retreat across the Rhine, ended French power in Germany and led to his abdication in 1814.",
+    "whyItMattered": "It shattered Napoleon’s German empire and set the stage for the Congress of Vienna and a new European order.",
+    "people": [
+      "Napoleon Bonaparte",
+      "Karl von Schwarzenberg",
+      "Gebhard Leberecht von Blücher"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Leipzig"
+  },
+  {
+    "id": "congress-of-vienna",
+    "title": "Congress of Vienna redraws Europe after Napoleon",
+    "category": "war",
+    "year": 1814,
+    "month": 9,
+    "endYear": 1815,
+    "place": "Vienna, Austria",
+    "lat": 48.2082,
+    "lng": 16.3738,
+    "iso3": [
+      "AUT",
+      "GBR",
+      "FRA",
+      "RUS",
+      "DEU",
+      "SWE",
+      "ESP",
+      "PRT",
+      "ITA",
+      "NLD"
+    ],
+    "importance": 3,
+    "summary": "European powers meet from September 1814 to June 1815 to restore order and construct a balance of power after the Napoleonic Wars.",
+    "details": "Led by Metternich, Castlereagh, Talleyrand and Alexander I, the Congress restored monarchies and redrew borders to contain France. Its Final Act of 9 June 1815 created the German Confederation, united the Netherlands and Belgium, and recognized Swiss neutrality. It also launched the Concert of Europe.",
+    "whyItMattered": "It shaped a European order that lasted until World War I and established principles of collective diplomacy and conservative balance.",
+    "people": [
+      "Klemens von Metternich",
+      "Robert Stewart, Viscount Castlereagh",
+      "Charles Maurice de Talleyrand",
+      "Alexander I of Russia"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Congress_of_Vienna"
+  },
+  {
+    "id": "mount-tambora-eruption",
+    "title": "Mount Tambora erupts, causing the 'Year Without a Summer'",
+    "category": "disaster",
+    "year": 1815,
+    "month": 4,
+    "day": 10,
+    "place": "Sumbawa, Indonesia",
+    "lat": -8.25,
+    "lng": 118,
+    "iso3": [
+      "IDN"
+    ],
+    "importance": 3,
+    "summary": "Tambora's massive eruption kills tens of thousands in Indonesia and cools the globe, triggering crop failures in 1816.",
+    "details": "Mount Tambora on Sumbawa exploded on 10 April 1815 in the largest volcanic eruption in recorded history. Flows and fallout killed thousands directly, and famine and disease raised the regional toll to roughly 70,000. Sulfate aerosols reflected sunlight, causing the 1816 'Year Without a Summer'.",
+    "whyItMattered": "It demonstrated how a single eruption can trigger global climate and food crises and inspired the modern study of volcanic climate forcing.",
+    "people": [],
+    "source": "https://en.wikipedia.org/wiki/Mount_Tambora"
+  },
+  {
+    "id": "battle-of-waterloo",
+    "title": "Battle of Waterloo",
+    "category": "war",
+    "year": 1815,
+    "month": 6,
+    "day": 18,
+    "place": "Waterloo, Belgium",
+    "lat": 50.6806,
+    "lng": 4.4125,
+    "iso3": [
+      "BEL",
+      "FRA",
+      "GBR",
+      "NLD",
+      "DEU"
+    ],
+    "importance": 3,
+    "summary": "Wellington and Blücher defeat Napoleon at Waterloo, ending the Hundred Days and definitively closing the Napoleonic Wars.",
+    "details": "On 18 June 1815 Napoleon's Armée du Nord attacked Wellington's Anglo-allied army near Waterloo while hoping to beat it before Prussian forces arrived. Blücher's Prussians reached the battlefield and broke the French right, routing the army. Napoleon abdicated, was exiled to Saint Helena and died there in 1821.",
+    "whyItMattered": "It ended 23 years of revolutionary and Napoleonic warfare and confirmed Britain and the conservative powers as Europe's arbiters.",
+    "people": [
+      "Napoleon Bonaparte",
+      "Duke of Wellington",
+      "Gebhard Leberecht von Blücher"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Waterloo"
+  },
+  {
+    "id": "argentina-independence-1816",
+    "title": "Argentina declares independence from Spain",
+    "category": "revolution",
+    "year": 1816,
+    "month": 7,
+    "day": 9,
+    "place": "San Miguel de Tucumán, Argentina",
+    "lat": -26.8301,
+    "lng": -65.2226,
+    "iso3": [
+      "ARG",
+      "ESP"
+    ],
+    "importance": 2,
+    "summary": "The Congress of Tucumán proclaims the independence of the United Provinces of the Río de la Plata.",
+    "details": "Delegates from the provinces met in Tucumán and declared independence on 9 July 1816, four years after the May Revolution in Buenos Aires. With José de San Martín leading the fight in Chile and Peru, Argentina became a base for liberating much of Spanish South America.",
+    "whyItMattered": "It established the largest Spanish-speaking republic of South America and anchored the continent’s wars of liberation.",
+    "people": [
+      "José de San Martín",
+      "Francisco Narciso de Laprida"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Argentine_Declaration_of_Independence"
+  },
+  {
+    "id": "third-anglo-maratha-war",
+    "title": "Third Anglo-Maratha War ends Maratha power in India",
+    "category": "war",
+    "year": 1817,
+    "endYear": 1818,
+    "place": "Maharashtra, India",
+    "lat": 18.5204,
+    "lng": 73.8567,
+    "iso3": [
+      "IND",
+      "GBR"
+    ],
+    "importance": 2,
+    "summary": "The East India Company defeats the Peshwa and other Maratha rulers, annexing most of central and western India.",
+    "details": "Fighting began in 1817 as Governor-General Francis Rawdon-Hastings moved against the Pindaris and the Maratha states. Peshwa Baji Rao II, the Bhonsle of Nagpur and Holkar of Indore were defeated in quick campaigns, and Baji Rao was exiled. The war left the Company dominant across nearly all of India except Punjab and Sindh.",
+    "whyItMattered": "It destroyed the last major Indian confederacy capable of challenging British power and completed Company paramountcy in India.",
+    "people": [
+      "Baji Rao II",
+      "Francis Rawdon-Hastings",
+      "Mountstuart Elphinstone"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Third_Anglo-Maratha_War"
+  },
+  {
+    "id": "chile-independence-1818",
+    "title": "Chile proclaims independence from Spain",
+    "category": "revolution",
+    "year": 1818,
+    "month": 2,
+    "day": 12,
+    "place": "Talca, Chile",
+    "lat": -35.4264,
+    "lng": -71.6554,
+    "iso3": [
+      "CHL",
+      "ESP"
+    ],
+    "importance": 1,
+    "summary": "Bernardo O’Higgins proclaims Chile’s independence, and San Martín’s victory at Maipú secures it within weeks.",
+    "details": "O’Higgins signed the declaration of independence at Talca on 12 February 1818, the first anniversary of the patriot victory at Chacabuco. Spanish forces were finally beaten at Maipú on 5 April, ending royalist power in central Chile.",
+    "whyItMattered": "It secured a Pacific base for the liberation of Peru and gave Chile its founding national date.",
+    "people": [
+      "Bernardo O’Higgins",
+      "José de San Martín"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Chilean_War_of_Independence"
+  },
+  {
+    "id": "gran-colombia-founded",
+    "title": "Gran Colombia proclaimed at Congress of Angostura",
+    "category": "revolution",
+    "year": 1819,
+    "month": 12,
+    "day": 17,
+    "place": "Angostura, Venezuela",
+    "lat": 8.1222,
+    "lng": -63.5366,
+    "iso3": [
+      "COL",
+      "VEN",
+      "ECU",
+      "PAN"
+    ],
+    "importance": 1,
+    "summary": "Patriots proclaim the Republic of Colombia, uniting present-day Colombia, Venezuela, Ecuador and Panama under Simón Bolívar.",
+    "details": "The Congress of Angostura declared Gran Colombia on 17 December 1819, after Bolívar's victory at Boyacá. It was the most ambitious attempt to unite Spanish America, with Bolívar as president and Francisco de Paula Santander as vice president. Regional rivalries led Venezuela and Ecuador to secede in 1830.",
+    "whyItMattered": "It briefly united northern South America and became a symbol of pan-American solidarity still invoked by Bolivarian projects.",
+    "people": [
+      "Simón Bolívar",
+      "Francisco de Paula Santander"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Gran_Colombia"
+  },
+  {
+    "id": "antarctica-sighted",
+    "title": "Bellingshausen expedition sights Antarctica",
+    "category": "exploration",
+    "year": 1820,
+    "month": 1,
+    "day": 28,
+    "place": "Antarctica",
+    "lat": -69.35,
+    "lng": -2.23,
+    "iso3": [
+      "ATA",
+      "RUS"
+    ],
+    "importance": 3,
+    "summary": "Russian explorers Fabian von Bellingshausen and Mikhail Lazarev sight Antarctic ice, among the first confirmed sightings of the continent.",
+    "details": "Sailing on the sloops Vostok and Mirny, the Russian expedition reached the Antarctic coast on 28 January 1820. Bellingshausen described an 'ice-covered continent' near 69°S and later circumnavigated Antarctica. British and American sealers also sighted parts of it around the same time.",
+    "whyItMattered": "It provided the first confirmed sighting of Antarctica and opened the continent to scientific exploration and later territorial claims.",
+    "people": [
+      "Fabian Gottlieb von Bellingshausen",
+      "Mikhail Lazarev"
+    ],
+    "source": "https://en.wikipedia.org/wiki/First_Russian_Antarctic_Expedition"
+  },
+  {
+    "id": "greek-war-of-independence",
+    "title": "Greek War of Independence begins against Ottoman rule",
+    "category": "revolution",
+    "year": 1821,
+    "month": 3,
+    "day": 25,
+    "endYear": 1829,
+    "place": "Peloponnese, Greece",
+    "lat": 37.5,
+    "lng": 22.4,
+    "iso3": [
+      "GRC",
+      "TUR",
+      "EGY",
+      "GBR",
+      "FRA",
+      "RUS"
+    ],
+    "importance": 3,
+    "summary": "Greek revolutionaries rise against the Ottoman Empire, winning independence after eight years with Great Power intervention.",
+    "details": "The uprising began in March 1821 and spread across the Peloponnese, mainland Greece and the islands. Reprisals such as the Chios massacre drew European philhellenes, and Britain, France and Russia destroyed the Ottoman-Egyptian fleet at Navarino in 1827. The Treaty of Adrianople and London Protocol secured a Greek state.",
+    "whyItMattered": "It created the first independent nation-state to emerge from the Ottoman Empire and inspired nationalist and philhellenic movements across Europe.",
+    "people": [
+      "Theodoros Kolokotronis",
+      "Alexander Ypsilantis",
+      "Mahmud II",
+      "Ioannis Kapodistrias"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Greek_War_of_Independence"
+  },
+  {
+    "id": "brazilian-independence",
+    "title": "Brazil declares independence from Portugal",
+    "category": "revolution",
+    "year": 1822,
+    "month": 9,
+    "day": 7,
+    "place": "São Paulo, Brazil",
+    "lat": -23.5505,
+    "lng": -46.6333,
+    "iso3": [
+      "BRA",
+      "PRT"
+    ],
+    "importance": 3,
+    "summary": "Prince Pedro declares Brazil independent beside the Ipiranga brook and becomes its emperor, ending Portuguese colonial rule.",
+    "details": "On 7 September 1822 Prince Pedro, son of Portugal's king, proclaimed 'Independence or Death' at Ipiranga near São Paulo. He was crowned Emperor Pedro I months later, and Portugal recognized Brazil's independence in 1825 after brief fighting. The transition preserved monarchy and slavery, which lasted until 1888.",
+    "whyItMattered": "It created the largest independent state in South America and a distinct Brazilian nation, though monarchy and slavery persisted.",
+    "people": [
+      "Pedro I of Brazil",
+      "José Bonifácio de Andrada e Silva",
+      "Maria Leopoldina of Austria"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Independence_of_Brazil"
+  },
+  {
+    "id": "battle-of-ayacucho",
+    "title": "Battle of Ayacucho ends Spanish rule in South America",
+    "category": "war",
+    "year": 1824,
+    "month": 12,
+    "day": 9,
+    "place": "Ayacucho, Peru",
+    "lat": -13.1588,
+    "lng": -74.2232,
+    "iso3": [
+      "PER",
+      "ESP",
+      "COL",
+      "VEN",
+      "ECU",
+      "BOL",
+      "CHL",
+      "ARG"
+    ],
+    "importance": 3,
+    "summary": "Antonio José de Sucre defeats the last Spanish viceroy in South America, effectively ending Spain's continental empire.",
+    "details": "On 9 December 1824 Sucre's independence army defeated Viceroy José de la Serna at Ayacucho in the Peruvian Andes. The royalist capitulation ended Spanish power in mainland South America after more than a decade of wars. Upper Peru soon became independent Bolivia, and Spain recognized Peru only in 1879.",
+    "whyItMattered": "It sealed Latin American independence, leaving only Cuba and Puerto Rico under Spanish rule in the Americas.",
+    "people": [
+      "Antonio José de Sucre",
+      "José de la Serna",
+      "Simón Bolívar"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Ayacucho"
+  },
+  {
+    "id": "java-war",
+    "title": "Java War begins against Dutch colonial rule",
+    "category": "war",
+    "year": 1825,
+    "endYear": 1830,
+    "place": "Yogyakarta, Java",
+    "lat": -7.7956,
+    "lng": 110.3695,
+    "iso3": [
+      "IDN",
+      "NLD"
+    ],
+    "importance": 2,
+    "summary": "Prince Diponegoro leads a five-year Javanese rebellion against Dutch rule, tying down the colonial army and killing tens of thousands.",
+    "details": "The Java War began in 1825 after Prince Diponegoro rebelled against Dutch interference and the Yogyakarta court. His forces waged guerrilla war across central Java for five years. The Dutch captured Diponegoro in 1830 through a negotiated meeting; war and famine killed an estimated 200,000 Javanese.",
+    "whyItMattered": "It was the bloodiest colonial war in Java and led the Dutch to tighten control, extend forced cultivation and reshape the island's society.",
+    "people": [
+      "Diponegoro",
+      "Hendrik Merkus de Kock",
+      "Johannes van den Bosch"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Java_War"
+  },
+  {
+    "id": "stockton-darlington-railway",
+    "title": "Stockton and Darlington Railway opens",
+    "category": "science",
+    "year": 1825,
+    "month": 9,
+    "day": 27,
+    "place": "Stockton-on-Tees, England",
+    "lat": 54.5705,
+    "lng": -1.3289,
+    "iso3": [
+      "GBR"
+    ],
+    "importance": 3,
+    "summary": "The world's first public railway to use steam locomotives opens, carrying coal and passengers between Shildon, Darlington and Stockton.",
+    "details": "On 27 September 1825 the Stockton and Darlington Railway opened in northeast England, with George Stephenson's Locomotion No. 1 hauling the first train. It was the first public railway to carry both goods and passengers on a scheduled route. The line slashed coal transport costs and became a model for the railway age.",
+    "whyItMattered": "It launched the modern railway era, transforming industry, urban growth, travel and global communication in the 19th century.",
+    "people": [
+      "George Stephenson",
+      "Edward Pease"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Stockton_and_Darlington_Railway"
+  },
+  {
+    "id": "niepce-first-photograph-1826",
+    "title": "Niépce captures the first surviving photograph",
+    "category": "science",
+    "year": 1826,
+    "place": "Saint-Loup-de-Varennes, France",
+    "lat": 46.7219,
+    "lng": 4.8597,
+    "iso3": [
+      "FRA"
+    ],
+    "importance": 2,
+    "summary": "Nicéphore Niépce fixes a blurred view from his workshop window on a bitumen-coated pewter plate after a very long exposure.",
+    "details": "Niépce called his process heliography. The surviving plate, View from the Window at Le Gras, shows the courtyard and roofs of his estate and dates from around 1826 or 1827. It is the earliest known camera photograph still in existence.",
+    "whyItMattered": "It proved that light could permanently record the visible world and opened the path to photography.",
+    "people": [
+      "Nicéphore Niépce"
+    ],
+    "source": "https://en.wikipedia.org/wiki/View_from_the_Window_at_Le_Gras"
+  },
+  {
+    "id": "battle-of-navarino-1827",
+    "title": "Allied fleets crush Ottoman navy at Navarino",
+    "category": "war",
+    "year": 1827,
+    "month": 10,
+    "day": 20,
+    "place": "Navarino Bay, Greece",
+    "lat": 36.913,
+    "lng": 21.687,
+    "iso3": [
+      "GRC",
+      "TUR",
+      "GBR",
+      "FRA",
+      "RUS",
+      "EGY"
+    ],
+    "importance": 2,
+    "summary": "British, French and Russian squadrons destroy the Ottoman-Egyptian fleet, clearing the way for Greek independence.",
+    "details": "A combined allied fleet entered Navarino Bay on 20 October 1827 to enforce an armistice in the Greek War of Independence. A close-range battle wiped out most of the Ottoman and Egyptian ships; the victory helped Greece win international recognition in 1830.",
+    "whyItMattered": "It forced the great powers to back Greek statehood and weakened the Ottoman navy for a generation.",
+    "people": [
+      "Edward Codrington",
+      "Ibrahim Pasha"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Navarino"
+  },
+  {
+    "id": "rene-caillie-timbuktu",
+    "title": "René Caillié reaches Timbuktu and returns alive",
+    "category": "exploration",
+    "year": 1828,
+    "month": 4,
+    "day": 20,
+    "place": "Timbuktu, Mali",
+    "lat": 16.7666,
+    "lng": -3.0026,
+    "iso3": [
+      "MLI",
+      "FRA"
+    ],
+    "importance": 1,
+    "summary": "Disguised as an Islamic traveler, French explorer René Caillié becomes the first European to reach Timbuktu and return alive.",
+    "details": "Caillié traveled from West Africa's coast to Timbuktu, arriving on 20 April 1828 after months of hardship and illness. He stayed briefly and crossed the Sahara to Morocco, becoming the first European known to return from the city. His account debunked myths of Timbuktu as a golden metropolis and won a French geographical prize.",
+    "whyItMattered": "It filled a major blank on European maps of Africa and inspired later explorers of the Sahara and Niger River.",
+    "people": [
+      "René Caillié"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Ren%C3%A9_Cailli%C3%A9"
+  },
+  {
+    "id": "shaka-zulu-assassinated",
+    "title": "Shaka Zulu assassinated by his half-brothers",
+    "category": "revolution",
+    "year": 1828,
+    "month": 9,
+    "day": 24,
+    "place": "KwaDukuza, South Africa",
+    "lat": -29.3333,
+    "lng": 31.2833,
+    "iso3": [
+      "ZAF"
+    ],
+    "importance": 1,
+    "summary": "Shaka, the warrior king who built the Zulu Kingdom, is killed at KwaDukuza by his half-brothers Dingane and Mhlangana.",
+    "details": "On 24 September 1828 Shaka was assassinated near his royal residence at KwaDukuza. His half-brothers Dingane and Mhlangana led the plot, and Dingane then seized the throne. Shaka's military reforms and conquests had created a powerful Zulu state, while his reign also contributed to widespread regional upheaval and migration.",
+    "whyItMattered": "It ended Shaka's brief but transformative reign and shaped the Zulu Kingdom's later conflicts with Boer and British powers.",
+    "people": [
+      "Shaka",
+      "Dingane",
+      "Mhlangana"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Shaka"
+  },
+  {
+    "id": "rainhill-trials-1829",
+    "title": "Stephenson’s Rocket wins the Rainhill Trials",
+    "category": "science",
+    "year": 1829,
+    "month": 10,
+    "place": "Rainhill, England",
+    "lat": 53.4133,
+    "lng": -2.7625,
+    "iso3": [
+      "GBR"
+    ],
+    "importance": 2,
+    "summary": "George and Robert Stephenson’s Rocket reaches 30 mph and wins the trials to power the Liverpool and Manchester Railway.",
+    "details": "The Liverpool and Manchester Railway staged the Rainhill Trials in October 1829 to choose a locomotive design. Rocket’s multi-tubular boiler and blastpipe set the pattern for steam locomotives for a century, and the line opened the following year as the first inter-city passenger railway.",
+    "whyItMattered": "It made the steam locomotive the engine of the railway age and set a template for industrial transport.",
+    "people": [
+      "George Stephenson",
+      "Robert Stephenson"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Rainhill_Trials"
+  },
+  {
+    "id": "french-capture-algiers",
+    "title": "France captures Algiers, beginning conquest of Algeria",
+    "category": "war",
+    "year": 1830,
+    "month": 7,
+    "day": 5,
+    "place": "Algiers, Algeria",
+    "lat": 36.7538,
+    "lng": 3.0588,
+    "iso3": [
+      "DZA",
+      "FRA"
+    ],
+    "importance": 3,
+    "summary": "A French expedition takes Algiers after a three-week campaign, ending Ottoman rule and launching 132 years of French Algeria.",
+    "details": "France invaded the Regency of Algiers in June 1830 and defeated the Dey's forces; Algiers surrendered on 5 July. The conquest was driven by domestic politics under Charles X, Mediterranean rivalry and the 1827 'Fan Affair'. French settlement and land seizure provoked decades of resistance under leaders such as Abd al-Qadir.",
+    "whyItMattered": "It opened France's North African empire and began a colonial system whose war of independence would end only in 1962.",
+    "people": [
+      "Hussein Dey",
+      "Louis Auguste Victor de Ghaisne de Bourmont"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Invasion_of_Algiers_(1830)"
+  },
+  {
+    "id": "july-revolution-1830",
+    "title": "July Revolution overthrows Charles X in France",
+    "category": "revolution",
+    "year": 1830,
+    "month": 7,
+    "day": 27,
+    "place": "Paris, France",
+    "lat": 48.8566,
+    "lng": 2.3522,
+    "iso3": [
+      "FRA"
+    ],
+    "importance": 2,
+    "summary": "Three days of Paris barricades, the 'Three Glorious Days', topple Charles X and bring Louis-Philippe to power.",
+    "details": "On 27-29 July 1830 Parisians rose against Charles X's restrictive ordinances, and soldiers joined the crowds. The king abdicated and fled, while liberal deputies installed his cousin Louis-Philippe as 'Citizen King'. The July Monarchy restored a constitutional monarchy and inspired revolutions in Belgium, Poland and Italy.",
+    "whyItMattered": "It ended the Bourbon Restoration, spread the 1830 revolutionary wave across Europe and shifted France toward liberal constitutionalism.",
+    "people": [
+      "Charles X of France",
+      "Louis-Philippe I",
+      "Marquis de Lafayette"
+    ],
+    "source": "https://en.wikipedia.org/wiki/July_Revolution"
+  },
+  {
+    "id": "second-cholera-pandemic-europe",
+    "title": "Second cholera pandemic reaches Europe",
+    "category": "epidemic",
+    "year": 1831,
+    "place": "Europe",
+    "lat": 50,
+    "lng": 10,
+    "iso3": [
+      "RUS",
+      "POL",
+      "GBR",
+      "FRA",
+      "DEU",
+      "AUT",
+      "HUN",
+      "ITA",
+      "ESP",
+      "PRT"
+    ],
+    "importance": 2,
+    "summary": "Cholera spreads from India into Europe, killing hundreds of thousands and prompting quarantine, sanitation and public health reforms.",
+    "details": "The second cholera pandemic began in India in 1826 and reached Russia and Poland by 1830-1831. It swept through Britain, France and other European countries in 1831-1832, causing panic and riots. The outbreak spurred sanitary reforms and the first international sanitary conferences later in the century.",
+    "whyItMattered": "It exposed the link between dirty water and epidemic disease and helped launch modern public health and urban sanitation.",
+    "people": [],
+    "source": "https://en.wikipedia.org/wiki/1826%E2%80%931837_cholera_pandemic"
+  },
+  {
+    "id": "reform-act-1832",
+    "title": "Reform Act 1832 reshapes British politics",
+    "category": "revolution",
+    "year": 1832,
+    "month": 6,
+    "day": 7,
+    "place": "London, United Kingdom",
+    "lat": 51.4995,
+    "lng": -0.1248,
+    "iso3": [
+      "GBR"
+    ],
+    "importance": 2,
+    "summary": "The first Reform Act redraws constituencies and adds some 300,000 voters, breaking the grip of rotten boroughs on Parliament.",
+    "details": "After two years of agitation and a threat to create new peers, Parliament passed the Great Reform Act in June 1832. It took seats from pocket boroughs, gave them to growing industrial towns and extended the vote to more middle-class men; most workers and all women remained excluded.",
+    "whyItMattered": "It began a century of gradual British electoral reform and showed that mass pressure could force constitutional change.",
+    "people": [
+      "Charles Grey",
+      "William IV"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Representation_of_the_People_Act_1832"
+  },
+  {
+    "id": "slavery-abolition-act-1833",
+    "title": "Britain abolishes slavery across most of its empire",
+    "category": "revolution",
+    "year": 1833,
+    "month": 8,
+    "day": 28,
+    "place": "London, England",
+    "lat": 51.4995,
+    "lng": -0.1248,
+    "iso3": [
+      "GBR",
+      "IND",
+      "ZAF",
+      "CAN",
+      "AUS",
+      "JAM",
+      "BRB",
+      "GUY",
+      "TTO",
+      "BHS"
+    ],
+    "importance": 3,
+    "summary": "Parliament passes the Slavery Abolition Act, abolishing slavery across most of the British Empire from 1834.",
+    "details": "The Act received royal assent on 28 August 1833 and took effect on 1 August 1834. It abolished slavery in most British colonies, imposed a transitional apprenticeship system, and paid £20 million to slave owners, not to freed people. Company-ruled India and Ceylon were excluded.",
+    "whyItMattered": "It marked the largest emancipation in the British Empire and strengthened global abolitionism, though freed people received no compensation.",
+    "people": [
+      "William Wilberforce",
+      "Thomas Fowell Buxton",
+      "Charles Grey, 2nd Earl Grey"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Slavery_Abolition_Act_1833"
+  },
+  {
+    "id": "indian-indenture-system",
+    "title": "Indian indentured labour system begins with Mauritius voyage",
+    "category": "migration",
+    "year": 1834,
+    "place": "Port Louis, Mauritius",
+    "lat": -20.1619,
+    "lng": 57.5012,
+    "iso3": [
+      "MUS",
+      "IND",
+      "GBR"
+    ],
+    "importance": 2,
+    "summary": "After slavery's abolition, the first shipload of Indian indentured workers arrives in Mauritius, launching a global labour migration.",
+    "details": "The system began in 1834 with the Atlas voyage carrying Indian labourers to sugar plantations in Mauritius. Recruiters promised wages and return passage, but many workers faced coercion, harsh contracts and high mortality. Indenture spread to the Caribbean, Fiji, Africa and elsewhere, moving over 1.6 million Indians.",
+    "whyItMattered": "It created the modern Indian diaspora across sugar colonies and became a template for coerced labour migration after slavery.",
+    "people": [],
+    "source": "https://en.wikipedia.org/wiki/Indian_indenture_system"
+  },
+  {
+    "id": "darwin-galapagos",
+    "title": "Darwin studies wildlife of the Galápagos Islands",
+    "category": "science",
+    "year": 1835,
+    "month": 9,
+    "place": "Galápagos Islands, Ecuador",
+    "lat": -0.9022,
+    "lng": -89.61,
+    "iso3": [
+      "ECU",
+      "GBR"
+    ],
+    "importance": 3,
+    "summary": "During the Beagle voyage, Charles Darwin observes Galápagos finches, mockingbirds and tortoises that later inform his theory of evolution.",
+    "details": "HMS Beagle reached the Galápagos in September 1835 and spent five weeks surveying the islands. Darwin noticed that tortoise shells and mockingbirds differed between islands, and collected finch specimens later analyzed by John Gould. He developed natural selection back in England and published On the Origin of Species in 1859.",
+    "whyItMattered": "The Galápagos observations helped Darwin rethink species as fixed and became central to evolutionary biology and the Beagle's legacy.",
+    "people": [
+      "Charles Darwin"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Second_voyage_of_HMS_Beagle"
+  },
+  {
+    "id": "great-trek-begins",
+    "title": "Great Trek begins from the Cape Colony",
+    "category": "migration",
+    "year": 1836,
+    "place": "Cape Colony, South Africa",
+    "lat": -33.9249,
+    "lng": 18.4241,
+    "iso3": [
+      "ZAF",
+      "GBR"
+    ],
+    "importance": 1,
+    "summary": "Dutch-speaking Boers begin migrating north from the British-ruled Cape Colony by wagon train, seeking land and autonomy.",
+    "details": "From 1836 parties of Voortrekkers crossed the Orange River into the interior in search of land and autonomy. They founded Natalia, the Orange Free State and the Transvaal, displacing African communities and clashing with the Zulu and others. The migrations became a founding narrative of Afrikaner identity.",
+    "whyItMattered": "It created the Boer republics, reshaped South Africa's demography and entrenched racial conflict over land that lasted into the 20th century.",
+    "people": [
+      "Piet Retief",
+      "Andries Pretorius"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Great_Trek"
+  },
+  {
+    "id": "trail-of-tears",
+    "title": "Trail of Tears forces Cherokee removal to Indian Territory",
+    "category": "migration",
+    "year": 1838,
+    "endYear": 1839,
+    "place": "Tahlequah, Oklahoma",
+    "lat": 35.9154,
+    "lng": -94.9697,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 3,
+    "summary": "U.S. troops force the Cherokee from their southeastern homeland; thousands die on the Trail of Tears to present-day Oklahoma.",
+    "details": "Despite a Supreme Court ruling against removal, President Martin Van Buren ordered the U.S. Army to expel the Cherokee in 1838. About 16,000 Cherokee were marched west; perhaps 4,000 died from disease, exposure and hunger. It was part of a broader ethnic cleansing of some 60,000 Native Americans from the Southeast by 1850.",
+    "whyItMattered": "It became the most infamous episode of U.S. Indian removal and a lasting symbol of Indigenous dispossession and survival.",
+    "people": [
+      "Martin Van Buren",
+      "John Ross",
+      "Winfield Scott"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Trail_of_Tears"
+  },
+  {
+    "id": "daguerreotype-1839",
+    "title": "Daguerreotype gives photography to the world",
+    "category": "science",
+    "year": 1839,
+    "month": 8,
+    "day": 19,
+    "place": "Paris, France",
+    "lat": 48.8566,
+    "lng": 2.3522,
+    "iso3": [
+      "FRA"
+    ],
+    "importance": 3,
+    "summary": "France unveils Louis Daguerre’s silver-plate process, making sharp, lasting photographs practical for the first time.",
+    "details": "On 19 August 1839, the French Academy of Sciences presented Louis Daguerre’s method: a silvered copper plate that captured detailed images. The French state had bought the patent and gave the process to the world, and portrait studios spread across Europe and America within a year.",
+    "whyItMattered": "Photography became a public technology, transforming art, science, journalism and how people remembered their lives.",
+    "people": [
+      "Louis Daguerre"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Daguerreotype"
+  },
+  {
+    "id": "tanzimat-reforms",
+    "title": "Tanzimat reforms launched in the Ottoman Empire",
+    "category": "revolution",
+    "year": 1839,
+    "month": 11,
+    "day": 3,
+    "place": "Istanbul, Turkey",
+    "lat": 41.011,
+    "lng": 28.982,
+    "iso3": [
+      "TUR"
+    ],
+    "importance": 2,
+    "summary": "Sultan Abdülmecid issues the Edict of Gülhane, launching reforms that promise legal equality, property rights and modern administration.",
+    "details": "Read aloud on 3 November 1839, the Edict of Gülhane was drafted by Mustafa Reşid Pasha and endorsed by Sultan Abdülmecid I. It promised security of life and property, fair taxation, conscription and legal equality for Ottoman subjects. The Tanzimat era brought schools, courts and legal codes, though implementation was uneven.",
+    "whyItMattered": "It launched the Ottoman Empire's most ambitious modernization program and reshaped citizenship, law and government before 1876.",
+    "people": [
+      "Abdülmecid I",
+      "Mustafa Reşid Pasha"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Tanzimat"
+  },
+  {
+    "id": "treaty-of-waitangi",
+    "title": "Treaty of Waitangi establishes British rule in New Zealand",
+    "category": "revolution",
+    "year": 1840,
+    "month": 2,
+    "day": 6,
+    "place": "Waitangi, New Zealand",
+    "lat": -35.28,
+    "lng": 174.08,
+    "iso3": [
+      "NZL",
+      "GBR"
+    ],
+    "importance": 2,
+    "summary": "British officials and Māori chiefs sign the Treaty of Waitangi, the contested founding document of modern New Zealand.",
+    "details": "On 6 February 1840 William Hobson and Māori rangatira signed the treaty at Waitangi, then copies circulated for more signatures. The Māori text ceded kāwanatanga (governorship) while guaranteeing tino rangatiratanga (chieftainship); the English text ceded sovereignty. That gap still shapes New Zealand law and politics.",
+    "whyItMattered": "It founded New Zealand as a British colony and remains the basis of Māori-Crown relations and Treaty of Waitangi claims.",
+    "people": [
+      "William Hobson",
+      "Hōne Heke",
+      "James Busby"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Treaty_of_Waitangi"
+  },
+  {
+    "id": "great-fire-hamburg",
+    "title": "Great Fire of Hamburg destroys a third of the city",
+    "category": "disaster",
+    "year": 1842,
+    "month": 5,
+    "day": 5,
+    "place": "Hamburg, Germany",
+    "lat": 53.5511,
+    "lng": 9.9937,
+    "iso3": [
+      "DEU"
+    ],
+    "importance": 1,
+    "summary": "A fire starting in Hamburg's Deichstraße burns for three days, killing 51 people and destroying about one-third of the old city.",
+    "details": "The blaze began early on 5 May 1842 and burned until 8 May, destroying about 1,700 homes and several public buildings. Firefighters blew up buildings to create firebreaks, and the city's water supply proved inadequate. The disaster prompted major rebuilding and improvements in firefighting, water systems and reinsurance.",
+    "whyItMattered": "It reshaped Hamburg's urban plan and helped modernize firefighting, water systems and the global reinsurance industry.",
+    "people": [],
+    "source": "https://en.wikipedia.org/wiki/Great_fire_of_Hamburg"
+  },
+  {
+    "id": "treaty-of-nanking",
+    "title": "Treaty of Nanking ends First Opium War",
+    "category": "war",
+    "year": 1842,
+    "month": 8,
+    "day": 29,
+    "place": "Nanjing, China",
+    "lat": 32.0603,
+    "lng": 118.7969,
+    "iso3": [
+      "CHN",
+      "GBR"
+    ],
+    "importance": 3,
+    "summary": "China and Britain sign the Treaty of Nanking, ending the First Opium War and ceding Hong Kong Island to Britain.",
+    "details": "Signed on 29 August 1842 aboard HMS Cornwallis at Nanjing, the treaty ended the First Opium War. Qing China ceded Hong Kong Island, opened five treaty ports including Canton and Shanghai, and paid 21 million dollars in indemnities. It became the first of the unequal treaties that eroded Chinese sovereignty for a century.",
+    "whyItMattered": "It opened China to foreign trade and settlement on foreign terms and initiated the treaty-port system that shaped modern East Asia.",
+    "people": [
+      "Henry Pottinger",
+      "Qiying"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Treaty_of_Nanking"
+  },
+  {
+    "id": "lovelace-computer-program-1843",
+    "title": "Ada Lovelace publishes the first computer program",
+    "category": "science",
+    "year": 1843,
+    "month": 9,
+    "place": "London, England",
+    "lat": 51.5074,
+    "lng": -0.1278,
+    "iso3": [
+      "GBR"
+    ],
+    "importance": 3,
+    "summary": "Her notes on Babbage’s Analytical Engine include a step-by-step method for computing Bernoulli numbers and foresee machines composing music.",
+    "details": "Lovelace translated Menabrea’s Italian account of Charles Babbage’s Analytical Engine and added seven notes of her own, signed A.A.L. Note G set out an algorithm for Bernoulli numbers, widely called the first computer program, and she saw that such machines could manipulate symbols, not just numbers.",
+    "whyItMattered": "It sketched the idea of general-purpose computing a century before electronic computers existed.",
+    "people": [
+      "Ada Lovelace",
+      "Charles Babbage"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Ada_Lovelace"
+  },
+  {
+    "id": "morse-telegraph",
+    "title": "Morse sends first long-distance telegraph message",
+    "category": "science",
+    "year": 1844,
+    "month": 5,
+    "day": 24,
+    "place": "Washington, D.C.",
+    "lat": 38.9072,
+    "lng": -77.0369,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 3,
+    "summary": "Samuel Morse taps 'What hath God wrought' from Washington to Baltimore, opening the era of electric telecommunications.",
+    "details": "On 24 May 1844 Morse transmitted the message along a 61-kilometre experimental line built with Alfred Vail to Baltimore. The phrase, suggested by Annie Ellsworth, traveled instantly and stunned onlookers. Telegraph lines spread rapidly across the United States and Europe, linking markets, news and armies in real time.",
+    "whyItMattered": "It launched practical long-distance telecommunications and transformed news, commerce, diplomacy and warfare in the 19th century.",
+    "people": [
+      "Samuel Morse",
+      "Alfred Vail"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Baltimore%E2%80%93Washington_telegraph_line"
+  },
+  {
+    "id": "franklin-lost-expedition",
+    "title": "Franklin's lost expedition disappears in the Arctic",
+    "category": "exploration",
+    "year": 1845,
+    "month": 5,
+    "day": 19,
+    "endYear": 1848,
+    "place": "Canadian Arctic",
+    "lat": 69,
+    "lng": -98,
+    "iso3": [
+      "CAN",
+      "GBR"
+    ],
+    "importance": 1,
+    "summary": "Sir John Franklin's 129-man expedition sails to chart the Northwest Passage and disappears in the Arctic ice; all perish.",
+    "details": "HMS Erebus and HMS Terror departed England on 19 May 1845 to complete the Northwest Passage. Both ships became icebound near King William Island and were abandoned in April 1848; the last survivors died trying to walk south. Search expeditions mapped vast Arctic areas and located the wrecks in 2014 and 2016.",
+    "whyItMattered": "It became the most famous Arctic disaster and its rescue searches charted much of the Canadian Arctic and galvanized polar exploration.",
+    "people": [
+      "John Franklin",
+      "Francis Crozier"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Franklin%27s_lost_expedition"
+  },
+  {
+    "id": "great-famine-ireland",
+    "title": "Great Famine begins as potato blight strikes Ireland",
+    "category": "epidemic",
+    "year": 1845,
+    "month": 9,
+    "place": "Ireland",
+    "lat": 53.3498,
+    "lng": -6.2603,
+    "iso3": [
+      "IRL",
+      "GBR"
+    ],
+    "importance": 3,
+    "summary": "Potato blight destroys Ireland's staple crop, causing mass starvation, disease and emigration that kill about one million people.",
+    "details": "Potato blight was confirmed in Ireland in September 1845 and returned in later years. Famine and epidemics such as typhus killed roughly one million people by 1852, while another million emigrated, mostly to Britain and North America. British relief proved inadequate and Irish landownership was transformed.",
+    "whyItMattered": "It caused Ireland's population to fall by about a quarter, created a global Irish diaspora and fueled Irish nationalism for generations.",
+    "people": [
+      "Robert Peel",
+      "John Russell",
+      "Charles Trevelyan"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Great_Famine_(Ireland)"
+  },
+  {
+    "id": "mexican-american-war",
+    "title": "Mexican-American War begins over Texas border dispute",
+    "category": "war",
+    "year": 1846,
+    "month": 4,
+    "day": 25,
+    "endYear": 1848,
+    "place": "Rio Grande, Texas/Mexico",
+    "lat": 25.869,
+    "lng": -97.5027,
+    "iso3": [
+      "USA",
+      "MEX"
+    ],
+    "importance": 2,
+    "summary": "U.S. and Mexican troops clash on the Rio Grande, starting a war that ends with Mexico ceding 55% of its territory.",
+    "details": "After the U.S. annexed Texas in 1845, President James K. Polk sent troops under Zachary Taylor to the disputed Rio Grande. A cavalry clash on 25 April 1846 gave Polk his war; U.S. forces occupied Mexico City in 1847. The 1848 Treaty of Guadalupe Hidalgo gave the United States California and much of the Southwest.",
+    "whyItMattered": "It expanded the United States to the Pacific, reignited the slavery expansion debate and left Mexico deeply weakened.",
+    "people": [
+      "James K. Polk",
+      "Antonio López de Santa Anna",
+      "Zachary Taylor",
+      "Winfield Scott"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Mexican%E2%80%93American_War"
+  },
+  {
+    "id": "ether-anaesthesia",
+    "title": "First public ether anaesthesia performed in Boston",
+    "category": "science",
+    "year": 1846,
+    "month": 10,
+    "day": 16,
+    "place": "Boston, Massachusetts",
+    "lat": 42.363,
+    "lng": -71.069,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 3,
+    "summary": "Dentist William Morton uses ether to render a surgical patient painless in Boston, launching modern anaesthesia.",
+    "details": "On 16 October 1846 William T. G. Morton administered ether to Edward Gilbert Abbott before surgeon John Collins Warren removed a tumor at Massachusetts General Hospital. The astonished audience recognized that surgery could be performed without pain. Ether and chloroform soon spread worldwide, transforming surgery and medicine.",
+    "whyItMattered": "It made painless surgery possible, revolutionized medicine and is commemorated in the hospital's Ether Dome.",
+    "people": [
+      "William T. G. Morton",
+      "John Collins Warren",
+      "Edward Gilbert Abbott"
+    ],
+    "source": "https://en.wikipedia.org/wiki/William_T._G._Morton"
+  },
+  {
+    "id": "semmelweis-handwashing",
+    "title": "Semmelweis shows handwashing prevents childbed fever",
+    "category": "science",
+    "year": 1847,
+    "place": "Vienna, Austria",
+    "lat": 48.2082,
+    "lng": 16.3738,
+    "iso3": [
+      "AUT",
+      "HUN"
+    ],
+    "importance": 2,
+    "summary": "Ignaz Semmelweis demonstrates that hand disinfection dramatically reduces maternal deaths from childbed fever.",
+    "details": "In 1847 Semmelweis, a Hungarian physician in Vienna, noticed doctors returning from autopsies had higher maternal mortality than midwives. He ordered chlorinated-lime handwashing before deliveries and mortality plunged. Contemporaries rejected his findings, and he died in an asylum in 1865 before germ theory vindicated him.",
+    "whyItMattered": "It provided the first rigorous evidence for hand hygiene and antisepsis, saving countless mothers once germ theory spread.",
+    "people": [
+      "Ignaz Semmelweis"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Ignaz_Semmelweis"
+  },
+  {
+    "id": "liberia-independence",
+    "title": "Liberia declares independence as a free Black republic",
+    "category": "revolution",
+    "year": 1847,
+    "month": 7,
+    "day": 26,
+    "place": "Monrovia, Liberia",
+    "lat": 6.3005,
+    "lng": -10.7969,
+    "iso3": [
+      "LBR",
+      "USA"
+    ],
+    "importance": 1,
+    "summary": "The American Colonization Society's colony of Liberia declares independence, becoming Africa's first Black republic.",
+    "details": "Liberia was founded in the 1820s by the American Colonization Society as a settlement for free African Americans. On 26 July 1847 it declared independence, and Joseph Jenkins Roberts became its first president. The settler elite dominated Indigenous peoples, creating tensions that shaped Liberian politics for over a century.",
+    "whyItMattered": "It created an independent Black-led republic in West Africa and became a symbol of diasporic nationalism, despite deep internal inequalities.",
+    "people": [
+      "Joseph Jenkins Roberts",
+      "Hilary Teage"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Liberia"
+  },
+  {
+    "id": "revolutions-of-1848",
+    "title": "Revolutions of 1848 sweep across Europe",
+    "category": "revolution",
+    "year": 1848,
+    "month": 2,
+    "day": 22,
+    "endYear": 1849,
+    "place": "Paris, France",
+    "lat": 48.8566,
+    "lng": 2.3522,
+    "iso3": [
+      "FRA",
+      "DEU",
+      "AUT",
+      "HUN",
+      "ITA",
+      "CZE",
+      "ROU",
+      "POL",
+      "DNK"
+    ],
+    "importance": 3,
+    "summary": "The February Revolution in Paris sparks a wave of liberal and nationalist uprisings across Europe, the 'Springtime of the Peoples'.",
+    "details": "On 22 February 1848 Parisians rose against King Louis-Philippe, who abdicated two days later. News spread rapidly, sparking revolutions in Vienna, Berlin, Milan, Budapest and Prague and forcing constitutions. By 1849 most revolts were crushed, but feudal obligations ended in much of Europe and nationalism deepened.",
+    "whyItMattered": "Although largely defeated, it ended serfdom in central Europe and set the agenda for liberal nationalism and social democracy.",
+    "people": [
+      "Alphonse de Lamartine",
+      "Klemens von Metternich",
+      "Lajos Kossuth",
+      "Giuseppe Mazzini"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Revolutions_of_1848"
+  },
+  {
+    "id": "california-gold-rush",
+    "title": "California Gold Rush draws global migration",
+    "category": "migration",
+    "year": 1849,
+    "place": "Sutter's Mill, California",
+    "lat": 38.8006,
+    "lng": -120.8905,
+    "iso3": [
+      "USA",
+      "MEX",
+      "CHN",
+      "AUS",
+      "DEU",
+      "IRL",
+      "CHL",
+      "PER"
+    ],
+    "importance": 3,
+    "summary": "After gold is found at Sutter's Mill in 1848, some 300,000 migrants rush to California during the 1849 Gold Rush.",
+    "details": "The Forty-Niners came by trail and sea from the eastern United States, Mexico, Chile, Peru, China, Australia and Europe. Gold mining sped California's admission as a state in 1850 and made San Francisco a major port. The rush also brought catastrophic violence and land loss for Native Californians.",
+    "whyItMattered": "It drove one of the largest mass migrations of the 19th century, reshaped the U.S. economy and caused genocide and dispossession of Native Californians.",
+    "people": [
+      "James W. Marshall",
+      "John Sutter",
+      "Sam Brannan"
+    ],
+    "source": "https://en.wikipedia.org/wiki/California_Gold_Rush"
+  },
+  {
+    "id": "britain-annexes-punjab",
+    "title": "Britain annexes Punjab after Second Anglo-Sikh War",
+    "category": "war",
+    "year": 1849,
+    "month": 3,
+    "day": 29,
+    "place": "Lahore, Pakistan",
+    "lat": 31.5497,
+    "lng": 74.3436,
+    "iso3": [
+      "PAK",
+      "IND",
+      "GBR"
+    ],
+    "importance": 2,
+    "summary": "The East India Company defeats the Sikh Empire and annexes the Punjab, completing British conquest of the subcontinent's northwest.",
+    "details": "The Second Anglo-Sikh War began in 1848 and ended with the Battle of Gujrat in February 1849. Lord Dalhousie proclaimed Punjab's annexation on 29 March 1849, ending the Sikh Empire founded by Ranjit Singh. Ten-year-old Maharaja Duleep Singh was deposed, the Koh-i-Noor was ceded and Punjab became a British province.",
+    "whyItMattered": "It extinguished the last major independent power in India and made Britain master of the entire subcontinent from the Khyber Pass to Burma.",
+    "people": [
+      "Lord Dalhousie",
+      "Hugh Gough",
+      "Sher Singh Attariwala",
+      "Duleep Singh"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Second_Anglo-Sikh_War"
+  },
+  {
+    "id": "clausius-second-law",
+    "title": "Clausius formulates the second law of thermodynamics",
+    "category": "science",
+    "year": 1850,
+    "place": "Berlin, Germany",
+    "lat": 52.52,
+    "lng": 13.405,
+    "iso3": [
+      "DEU"
+    ],
+    "importance": 2,
+    "summary": "Rudolf Clausius publishes a paper establishing that heat cannot flow spontaneously from a colder to a hotter body.",
+    "details": "In an 1850 paper, Clausius reformulated Sadi Carnot's work and stated what became the second law of thermodynamics. He showed that heat transfer has a direction and introduced the idea later developed into entropy. The law underpins steam engines, refrigerators and our understanding of energy and time.",
+    "whyItMattered": "It founded modern thermodynamics, explaining why engines have limits and why order and energy disperse in physical processes.",
+    "people": [
+      "Rudolf Clausius"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Rudolf_Clausius"
+  }
+]

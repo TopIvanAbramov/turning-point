@@ -1,0 +1,28 @@
+[
+ {
+  "scope": "app",
+  "shape": "app screen: floating globe, scrubbable timeline and event ledger",
+  "theme": "Console",
+  "axes": "dark/grotesk-sans/chromatic-amber",
+  "nav": "top bar with brand, search combobox and About dialog",
+  "signature": "floating Earth with highlighted countries, landmark rings and a scrubbable stacked-event timeline",
+  "imagery": "NASA Blue Marble texture, Natural Earth 110m outlines, 629 sourced historical events",
+  "photos": [],
+  "entry": "turning-point",
+  "fingerprint": "app/globe-timeline-ledger/dark/grotesk/restrained",
+  "sections": [
+   "top bar",
+   "globe stage",
+   "timeline",
+   "event panel",
+   "about dialog"
+  ],
+  "waived": [
+   "39b"
+  ],
+  "prompt": "Floating interactive Earth with a draggable progress bar that changes time from 1600 to now, with active events listed on the right and countries highlighted on the globe.",
+  "date": "2026-12-28",
+  "mode": "build",
+  "sweep": "Floor 0 FAIL · Reflex 0 (1 waived: 39b) · 0 WARN · finish-review: subagent, 5 findings, 5 resolved"
+ }
+]

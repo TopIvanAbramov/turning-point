@@ -1,0 +1,1827 @@
+[
+  {
+    "id": "huaynaputina-eruption-1600",
+    "title": "Huaynaputina volcano erupts in Peru",
+    "category": "disaster",
+    "year": 1600,
+    "month": 2,
+    "day": 19,
+    "place": "Moquegua, Peru",
+    "lat": -16.61,
+    "lng": -70.85,
+    "iso3": [
+      "PER"
+    ],
+    "importance": 2,
+    "summary": "The Huaynaputina volcano in southern Peru erupts catastrophically, burying villages and spreading ash across the globe.",
+    "details": "On 19 February 1600, Huaynaputina began one of the largest eruptions in recorded history (VEI 6). Pyroclastic flows and ash destroyed nearby settlements, and stratospheric aerosols cooled the climate, helping trigger famine as far away as Russia.",
+    "whyItMattered": "It remains the largest volcanic eruption in South American history and a key case for linking volcanism to global climate shocks.",
+    "people": [],
+    "source": "https://en.wikipedia.org/wiki/Huaynaputina"
+  },
+  {
+    "id": "battle-of-sekigahara-1600",
+    "title": "Battle of Sekigahara",
+    "category": "war",
+    "year": 1600,
+    "month": 10,
+    "day": 21,
+    "place": "Sekigahara, Japan",
+    "lat": 35.37,
+    "lng": 136.47,
+    "iso3": [
+      "JPN"
+    ],
+    "importance": 3,
+    "summary": "Tokugawa Ieyasu's eastern army defeats the western coalition, ending the struggle for control of Japan.",
+    "details": "Fought on 21 October 1600, Sekigahara was decided when several western commanders defected mid-battle. The victory gave Tokugawa Ieyasu effective control of Japan and paved the way for the Tokugawa shogunate three years later.",
+    "whyItMattered": "It is often called Japan's decisive battle, settling the civil wars of the Sengoku period and enabling two and a half centuries of Tokugawa rule.",
+    "people": [
+      "Tokugawa Ieyasu",
+      "Ishida Mitsunari"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Sekigahara"
+  },
+  {
+    "id": "russian-famine-1601",
+    "title": "Russian famine of 1601 to 1603",
+    "category": "epidemic",
+    "year": 1601,
+    "endYear": 1603,
+    "place": "Russia",
+    "lat": 55.75,
+    "lng": 37.62,
+    "iso3": [
+      "RUS"
+    ],
+    "importance": 2,
+    "summary": "Catastrophic crop failures and famine strike Russia, killing roughly a third of the population and destabilizing the state.",
+    "details": "A volcanic-winter cooling episode, crop failures, and plague combined to produce mass starvation from 1601 to 1603. An estimated two million people died, and the crisis undermined Tsar Boris Godunov, opening the way for the Time of Troubles.",
+    "whyItMattered": "The famine deepened the Time of Troubles and showed how climate shocks could topple early modern states.",
+    "people": [
+      "Boris Godunov"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Russian_famine_of_1601%E2%80%931603"
+  },
+  {
+    "id": "tokugawa-shogunate-1603",
+    "title": "Tokugawa shogunate established",
+    "category": "revolution",
+    "year": 1603,
+    "month": 3,
+    "day": 24,
+    "place": "Edo, Japan",
+    "lat": 35.68,
+    "lng": 139.76,
+    "iso3": [
+      "JPN"
+    ],
+    "importance": 3,
+    "summary": "Tokugawa Ieyasu receives the title of shogun, founding the Edo-based military government that ruled Japan until 1868.",
+    "details": "Having won at Sekigahara, Ieyasu was appointed shogun by Emperor Go-Yōzei on 24 March 1603. The shogunate moved the political center to Edo, imposed strict control over daimyo, and maintained peace through the sankin-kōtai system and closed-country policies.",
+    "whyItMattered": "The Tokugawa order brought more than 250 years of relative peace and shaped modern Japanese institutions and urban culture.",
+    "people": [
+      "Tokugawa Ieyasu"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Tokugawa_shogunate"
+  },
+  {
+    "id": "dutch-land-australia-1606",
+    "title": "Dutch ship Duyfken reaches Australia",
+    "category": "exploration",
+    "year": 1606,
+    "month": 2,
+    "place": "Cape York Peninsula, Australia",
+    "lat": -12.5,
+    "lng": 142.5,
+    "iso3": [
+      "AUS",
+      "NLD"
+    ],
+    "importance": 2,
+    "summary": "Willem Janszoon's Duyfken makes the first documented European landing on Australia at Cape York Peninsula.",
+    "details": "Sailing from the East Indies for the Dutch East India Company in early 1606, Janszoon charted about 300 km of the western coast of Cape York Peninsula. He believed the land was part of New Guinea, and his crew clashed with Aboriginal Australians.",
+    "whyItMattered": "It marked Europe's first recorded encounter with Australia, beginning more than a century of Dutch charting of the continent's coasts.",
+    "people": [
+      "Willem Janszoon"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Willem_Janszoon"
+  },
+  {
+    "id": "jamestown-founded-1607",
+    "title": "Jamestown founded in Virginia",
+    "category": "migration",
+    "year": 1607,
+    "month": 5,
+    "day": 14,
+    "place": "Jamestown, Virginia",
+    "lat": 37.21,
+    "lng": -76.78,
+    "iso3": [
+      "USA",
+      "GBR"
+    ],
+    "importance": 2,
+    "summary": "English colonists establish Jamestown, the first permanent English settlement in North America.",
+    "details": "About 100 settlers arrived under the Virginia Company and founded Jamestown on 14 May 1607. The colony nearly collapsed during the starving time of 1609 to 1610 but survived through tobacco cultivation and the labor of enslaved Africans after 1619.",
+    "whyItMattered": "Jamestown anchored English colonization of North America and began the plantation and slavery systems that shaped the continent.",
+    "people": [
+      "John Smith"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Jamestown,_Virginia"
+  },
+  {
+    "id": "galileo-telescope-1609",
+    "title": "Galileo demonstrates his telescope",
+    "category": "science",
+    "year": 1609,
+    "month": 8,
+    "place": "Venice, Italy",
+    "lat": 45.43,
+    "lng": 12.33,
+    "iso3": [
+      "ITA"
+    ],
+    "importance": 3,
+    "summary": "Galileo Galilei presents an improved spyglass to Venetian leaders and turns it toward the night sky.",
+    "details": "In August 1609 Galileo demonstrated a three-power telescope to the Venetian Senate, securing his Padua professorship, then built instruments magnifying up to 20 times. His celestial observations soon overturned Aristotelian cosmology and became the emblem of the new experimental science.",
+    "whyItMattered": "The telescope transformed astronomy and became the defining instrument of the scientific revolution.",
+    "people": [
+      "Galileo Galilei"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Galileo_Galilei"
+  },
+  {
+    "id": "expulsion-moriscos-1609",
+    "title": "Expulsion of the Moriscos from Spain",
+    "category": "migration",
+    "year": 1609,
+    "endYear": 1614,
+    "place": "Spain",
+    "lat": 39.47,
+    "lng": -0.38,
+    "iso3": [
+      "ESP"
+    ],
+    "importance": 2,
+    "summary": "Spain expels hundreds of thousands of Moriscos, descendants of Muslim converts to Christianity, between 1609 and 1614.",
+    "details": "Decrees beginning in Valencia in 1609 and spreading across Castile, Aragon, and Murcia forced an estimated 275,000 to 300,000 Moriscos into exile, mostly to North Africa. The expulsion removed a largely assimilated population and damaged regional agriculture.",
+    "whyItMattered": "It completed the confessional homogenization of Spain and created one of early modern Europe's largest forced migrations.",
+    "people": [
+      "Philip III of Spain",
+      "Duke of Lerma"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Expulsion_of_the_Moriscos"
+  },
+  {
+    "id": "galileo-jupiter-moons-1610",
+    "title": "Galileo discovers Io, Europa, Ganymede, Callisto",
+    "category": "science",
+    "year": 1610,
+    "month": 1,
+    "day": 7,
+    "place": "Padua, Italy",
+    "lat": 45.41,
+    "lng": 11.88,
+    "iso3": [
+      "ITA"
+    ],
+    "importance": 3,
+    "summary": "Galileo observes four moons orbiting Jupiter, the first known satellites of another planet.",
+    "details": "On 7 January 1610, using a 20-power telescope, Galileo spotted what he called the Medicean stars around Jupiter and by mid-January recognized them as satellites. Immune to the Earth-centered objection that moons would be left behind, the discovery strongly supported Copernican heliocentrism.",
+    "whyItMattered": "It shattered the idea that Earth was the unique center of motion in the universe and helped make heliocentrism credible.",
+    "people": [
+      "Galileo Galilei"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Galilean_moons"
+  },
+  {
+    "id": "romanov-dynasty-1613",
+    "title": "Romanov dynasty comes to power in Russia",
+    "category": "revolution",
+    "year": 1613,
+    "place": "Moscow, Russia",
+    "lat": 55.75,
+    "lng": 37.62,
+    "iso3": [
+      "RUS"
+    ],
+    "importance": 2,
+    "summary": "A national assembly elects Michael Romanov as tsar, ending the Time of Troubles and founding a dynasty that ruled until 1917.",
+    "details": "In February 1613 the Zemsky Sobor chose sixteen-year-old Michael Romanov, whose family connections to the old dynasty made him an acceptable compromise. His election ended years of civil war and foreign intervention, and the Romanovs ruled Russia for just over three centuries.",
+    "whyItMattered": "The Romanov accession restored Russian statehood and created the imperial dynasty that shaped Russia until the 1917 revolution.",
+    "people": [
+      "Michael of Russia"
+    ],
+    "source": "https://en.wikipedia.org/wiki/House_of_Romanov"
+  },
+  {
+    "id": "napier-logarithms-1614",
+    "title": "John Napier publishes logarithms",
+    "category": "science",
+    "year": 1614,
+    "place": "Edinburgh, Scotland",
+    "lat": 55.95,
+    "lng": -3.19,
+    "iso3": [
+      "GBR"
+    ],
+    "importance": 2,
+    "summary": "Scottish mathematician John Napier publishes his table of logarithms, transforming calculation in science and navigation.",
+    "details": "In Mirifici Logarithmorum Canonis Descriptio (1614), Napier introduced logarithms to simplify multiplication and division through addition and subtraction. His tables, refined by Henry Briggs into base-10 logs, became essential tools for astronomers, surveyors, and engineers.",
+    "whyItMattered": "Logarithms slashed the labor of calculation and remained a cornerstone of technical work until the computer age.",
+    "people": [
+      "John Napier"
+    ],
+    "source": "https://en.wikipedia.org/wiki/John_Napier"
+  },
+  {
+    "id": "siege-of-osaka-1614",
+    "title": "Siege of Osaka ends Toyotomi resistance",
+    "category": "war",
+    "year": 1614,
+    "endYear": 1615,
+    "place": "Osaka, Japan",
+    "lat": 34.69,
+    "lng": 135.5,
+    "iso3": [
+      "JPN"
+    ],
+    "importance": 2,
+    "summary": "Tokugawa forces destroy the Toyotomi clan in two campaigns at Osaka, removing the last rival to Tokugawa rule.",
+    "details": "The winter campaign of 1614 ended with a truce and the partial filling of Osaka Castle's defenses; the summer campaign of 1615 ended in a decisive Tokugawa victory in which Toyotomi Hideyori died. The fall of Osaka eliminated the final major armed opposition to the Tokugawa shogunate.",
+    "whyItMattered": "Osaka's fall secured the Tokugawa settlement and began the long Edo peace.",
+    "people": [
+      "Tokugawa Ieyasu",
+      "Toyotomi Hideyori"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Siege_of_Osaka"
+  },
+  {
+    "id": "later-jin-founded-1616",
+    "title": "Nurhaci proclaims the Later Jin dynasty",
+    "category": "revolution",
+    "year": 1616,
+    "place": "Hetu Ala, China",
+    "lat": 41.73,
+    "lng": 124.83,
+    "iso3": [
+      "CHN"
+    ],
+    "importance": 2,
+    "summary": "Manchu leader Nurhaci declares the Later Jin dynasty, laying the institutional foundation for the Qing Empire.",
+    "details": "In 1616 Nurhaci proclaimed himself khan of the Later Jin, formalizing the Eight Banners military-social system that united Jurchen and allied groups. His son Hong Taiji renamed the state Qing in 1636 and conquered China in 1644.",
+    "whyItMattered": "The Later Jin began the Manchu state-building project that produced the Qing dynasty and its vast early modern empire.",
+    "people": [
+      "Nurhaci"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Later_Jin_(1616%E2%80%931636)"
+  },
+  {
+    "id": "thirty-years-war-1618",
+    "title": "Thirty Years' War begins in Bohemia",
+    "category": "war",
+    "year": 1618,
+    "month": 5,
+    "day": 23,
+    "endYear": 1648,
+    "place": "Central Europe",
+    "lat": 50,
+    "lng": 10,
+    "iso3": [
+      "DEU",
+      "CZE",
+      "AUT",
+      "SWE",
+      "FRA",
+      "ESP",
+      "NLD",
+      "DNK"
+    ],
+    "importance": 3,
+    "summary": "The Bohemian revolt and Defenestration of Prague ignite a thirty-year religious and dynastic war across Central Europe.",
+    "details": "Protestant Bohemian nobles threw imperial governors from Prague Castle on 23 May 1618, sparking a conflict that drew in Denmark, Sweden, France, and Spain. By the Peace of Westphalia in 1648 the war had killed millions, mostly through famine and disease.",
+    "whyItMattered": "It devastated Germany and produced the Westphalian settlement, a foundation of modern state sovereignty and religious pluralism.",
+    "people": [
+      "Ferdinand II, Holy Roman Emperor",
+      "Albrecht von Wallenstein",
+      "Gustavus Adolphus"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Thirty_Years%27_War"
+  },
+  {
+    "id": "first-africans-virginia-1619",
+    "title": "First enslaved Africans arrive in Virginia",
+    "category": "migration",
+    "year": 1619,
+    "month": 8,
+    "place": "Point Comfort, Virginia",
+    "lat": 37,
+    "lng": -76.31,
+    "iso3": [
+      "USA",
+      "GBR"
+    ],
+    "importance": 3,
+    "summary": "An English privateer brings about twenty Africans, seized from a Portuguese slave ship, to Point Comfort, Virginia.",
+    "details": "In late August 1619 the White Lion landed roughly twenty Africans abducted from the Portuguese ship São João Bautista and sold them in Virginia. Though initially treated as indentured servants, their arrival is conventionally seen as the beginning of African slavery in the English colonies of North America.",
+    "whyItMattered": "It marks the start of African slavery in British North America, a system that would shape the continent for centuries.",
+    "people": [],
+    "source": "https://en.wikipedia.org/wiki/First_Africans_in_Virginia"
+  },
+  {
+    "id": "mayflower-plymouth-1620",
+    "title": "Mayflower Pilgrims found Plymouth Colony",
+    "category": "migration",
+    "year": 1620,
+    "month": 11,
+    "place": "Plymouth, Massachusetts",
+    "lat": 41.96,
+    "lng": -70.66,
+    "iso3": [
+      "USA",
+      "GBR",
+      "NLD"
+    ],
+    "importance": 3,
+    "summary": "English Separatists and other colonists aboard the Mayflower establish Plymouth, the first permanent English settlement in New England.",
+    "details": "After a difficult crossing, about 100 passengers anchored off Cape Cod in November 1620 and signed the Mayflower Compact before landing at Plymouth in December. Roughly half died during the first winter, but the colony survived with help from the Wampanoag and became a symbol of self-government.",
+    "whyItMattered": "The Mayflower Compact and Plymouth's survival made it an enduring emblem of English colonial settlement and consensual governance.",
+    "people": [
+      "William Bradford"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Mayflower"
+  },
+  {
+    "id": "osman-ii-deposed-1622",
+    "title": "Sultan Osman II deposed and killed",
+    "category": "revolution",
+    "year": 1622,
+    "month": 5,
+    "day": 20,
+    "place": "Istanbul, Turkey",
+    "lat": 41.01,
+    "lng": 28.98,
+    "iso3": [
+      "TUR"
+    ],
+    "importance": 1,
+    "summary": "Janissaries depose and murder the young Ottoman sultan Osman II, the first regicide in Ottoman history.",
+    "details": "Osman II's plans to reform the Janissary corps and campaign against Poland provoked a military revolt in May 1622. He was imprisoned and strangled on 20 May 1622, and his mentally unstable uncle Mustafa I was restored to the throne.",
+    "whyItMattered": "The regicide exposed the fragility of Ottoman authority and began a period of recurrent coups and Janissary dominance.",
+    "people": [
+      "Osman II",
+      "Mustafa I"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Osman_II"
+  },
+  {
+    "id": "hormuz-captured-1622",
+    "title": "Anglo-Persian forces capture Hormuz",
+    "category": "war",
+    "year": 1622,
+    "month": 4,
+    "day": 22,
+    "place": "Hormuz Island, Iran",
+    "lat": 27.1,
+    "lng": 56.46,
+    "iso3": [
+      "IRN",
+      "PRT",
+      "GBR"
+    ],
+    "importance": 1,
+    "summary": "Shah Abbas I and the English East India Company take Hormuz, ending over a century of Portuguese dominance in the Persian Gulf.",
+    "details": "A combined Safavid and English force besieged the Portuguese fortress on Hormuz Island; the garrison mutinied and surrendered on 22 April 1622. The victory shifted the Gulf trade toward Bandar Abbas and gave England a foothold in Persian commerce.",
+    "whyItMattered": "It broke Portuguese control of the Gulf and reoriented Asian maritime trade toward new partners.",
+    "people": [
+      "Abbas I of Persia",
+      "Imam Quli Khan"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Anglo-Persian_capture_of_Hormuz"
+  },
+  {
+    "id": "dutch-fort-zeelandia-1624",
+    "title": "Dutch East India Company founds Fort Zeelandia",
+    "category": "exploration",
+    "year": 1624,
+    "place": "Tainan, Taiwan",
+    "lat": 22.99,
+    "lng": 120.21,
+    "iso3": [
+      "TWN",
+      "NLD"
+    ],
+    "importance": 1,
+    "summary": "The Dutch East India Company builds Fort Zeelandia on Taiwan, establishing the first European colonial regime on the island.",
+    "details": "After Chinese pressure forced the Dutch from the Pescadores, they settled on Tayouan (modern Tainan) in 1624 and built Fort Zeelandia. The colony traded silk, porcelain, and sugar and encouraged Chinese migration until Koxinga captured the fort in 1662.",
+    "whyItMattered": "It began Dutch colonial rule in Taiwan and accelerated Han Chinese settlement of the island.",
+    "people": [
+      "Marten Sonck"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Dutch_Formosa"
+  },
+  {
+    "id": "harvey-blood-circulation-1628",
+    "title": "William Harvey explains blood circulation",
+    "category": "science",
+    "year": 1628,
+    "place": "London, England",
+    "lat": 51.51,
+    "lng": -0.13,
+    "iso3": [
+      "GBR"
+    ],
+    "importance": 3,
+    "summary": "William Harvey publishes De Motu Cordis, demonstrating that blood circulates continuously through the body, pumped by the heart.",
+    "details": "Drawing on dissection and quantitative reasoning, Harvey argued that the heart propels blood in a closed loop through arteries and veins. Published in Frankfurt in 1628, his work overturned Galenic medicine and became a foundation of modern physiology.",
+    "whyItMattered": "It replaced ancient medical dogma with experimental physiology and established the heart as a mechanical pump.",
+    "people": [
+      "William Harvey"
+    ],
+    "source": "https://en.wikipedia.org/wiki/William_Harvey"
+  },
+  {
+    "id": "puritan-great-migration-1630",
+    "title": "Puritan Great Migration to New England",
+    "category": "migration",
+    "year": 1630,
+    "endYear": 1640,
+    "place": "New England",
+    "lat": 42.36,
+    "lng": -71.06,
+    "iso3": [
+      "USA",
+      "GBR"
+    ],
+    "importance": 2,
+    "summary": "Some 20,000 English Puritans migrate to New England during the 1630s, founding towns and a distinct colonial society.",
+    "details": "Beginning with John Winthrop's fleet in 1630, the migration brought roughly 20,000 settlers to Massachusetts Bay and Connecticut before the English Civil War slowed it. Congregational churches, town meetings, and Harvard College (1636) gave the region its distinctive character.",
+    "whyItMattered": "It established English New England and exported institutions of self-government and education that long shaped American culture.",
+    "people": [
+      "John Winthrop"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Puritan_migration_to_New_England_(1620%E2%80%931640)"
+  },
+  {
+    "id": "deccan-famine-1630",
+    "title": "Deccan famine of 1630 to 1632",
+    "category": "epidemic",
+    "year": 1630,
+    "endYear": 1632,
+    "place": "Gujarat and Deccan, India",
+    "lat": 21.17,
+    "lng": 72.83,
+    "iso3": [
+      "IND"
+    ],
+    "importance": 2,
+    "summary": "Drought and war produce a devastating famine across Gujarat and the Deccan, killing an estimated two million people.",
+    "details": "Failed monsoons, Mughal campaigns, and the disruption of agriculture caused mass starvation and cannibalism in western and central India from 1630 to 1632. Contemporary accounts and Dutch and English merchants recorded millions of deaths and depopulated villages.",
+    "whyItMattered": "It was one of the deadliest famines of the seventeenth century and underscored how war and climate compounded in Mughal India.",
+    "people": [],
+    "source": "https://en.wikipedia.org/wiki/Deccan_famine_of_1630%E2%80%931632"
+  },
+  {
+    "id": "sack-of-magdeburg-1631",
+    "title": "Sack of Magdeburg",
+    "category": "war",
+    "year": 1631,
+    "month": 5,
+    "day": 20,
+    "place": "Magdeburg, Germany",
+    "lat": 52.13,
+    "lng": 11.63,
+    "iso3": [
+      "DEU"
+    ],
+    "importance": 1,
+    "summary": "Imperial Catholic troops storm Magdeburg and massacre its inhabitants, leaving perhaps 20,000 dead and the city in ruins.",
+    "details": "After a months-long siege, Tilly's army took the Protestant city on 20 May 1631; fire, pillage, and massacre destroyed most of Magdeburg. The atrocity became a byword for the horrors of the Thirty Years' War and helped rally Protestant resistance.",
+    "whyItMattered": "The sack became the war's most notorious atrocity and a lasting symbol of the brutality of religious war.",
+    "people": [
+      "Johann Tserclaes, Count of Tilly"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Sack_of_Magdeburg"
+  },
+  {
+    "id": "galileo-dialogue-1632",
+    "title": "Galileo publishes Dialogue on the two world systems",
+    "category": "science",
+    "year": 1632,
+    "month": 2,
+    "day": 22,
+    "place": "Florence, Italy",
+    "lat": 43.77,
+    "lng": 11.25,
+    "iso3": [
+      "ITA"
+    ],
+    "importance": 2,
+    "summary": "Galileo publishes his Dialogue, a witty defense of Copernican heliocentrism that prompts a papal prosecution.",
+    "details": "Published in Florence in February 1632, the Dialogue pitted a Copernican spokesman against a defender of Aristotle in a debate that was read as an attack on the Church. Galileo's arguments from tides and planetary motion made heliocentrism accessible to a wide audience.",
+    "whyItMattered": "It was the great popular statement of heliocentrism before the Scientific Revolution became orthodoxy.",
+    "people": [
+      "Galileo Galilei"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Dialogue_Concerning_the_Two_Chief_World_Systems"
+  },
+  {
+    "id": "ethiopia-orthodoxy-restored-1632",
+    "title": "Fasilides restores Ethiopian Orthodoxy",
+    "category": "revolution",
+    "year": 1632,
+    "place": "Ethiopia",
+    "lat": 12.6,
+    "lng": 37.47,
+    "iso3": [
+      "ETH"
+    ],
+    "importance": 1,
+    "summary": "Emperor Fasilides ends his father's Catholic experiment, restores Ethiopian Orthodox Christianity, and expels the Jesuits.",
+    "details": "Susenyos I had converted to Roman Catholicism in 1622, provoking civil strife. When Fasilides succeeded him in 1632, he restored the Ethiopian Orthodox Tewahedo Church, expelled Portuguese Jesuits, and later made Gondar the imperial capital.",
+    "whyItMattered": "It kept Ethiopia within the Orthodox Christian world and limited European missionary influence for two centuries.",
+    "people": [
+      "Fasilides",
+      "Susenyos I"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Fasilides"
+  },
+  {
+    "id": "galileo-trial-1633",
+    "title": "Galileo convicted of heresy by the Inquisition",
+    "category": "science",
+    "year": 1633,
+    "month": 6,
+    "day": 22,
+    "place": "Rome, Italy",
+    "lat": 41.9,
+    "lng": 12.5,
+    "iso3": [
+      "ITA"
+    ],
+    "importance": 3,
+    "summary": "The Roman Inquisition sentences Galileo to house arrest for defending heliocentrism, forcing him to abjure.",
+    "details": "On 22 June 1633 Galileo was convicted of 'vehement suspicion of heresy' for holding that the Earth moves around the Sun. He spent the rest of his life under house arrest near Florence, where he continued his work in mechanics.",
+    "whyItMattered": "The trial became the emblematic clash between free inquiry and authority, symbolizing the conflict of science and dogma.",
+    "people": [
+      "Galileo Galilei",
+      "Pope Urban VIII"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Galileo_affair"
+  },
+  {
+    "id": "qing-dynasty-proclaimed-1636",
+    "title": "Hong Taiji proclaims the Qing dynasty",
+    "category": "revolution",
+    "year": 1636,
+    "place": "Shenyang, China",
+    "lat": 41.8,
+    "lng": 123.43,
+    "iso3": [
+      "CHN"
+    ],
+    "importance": 3,
+    "summary": "Hong Taiji renames his Manchu state the Great Qing, creating the dynasty that will rule China from 1644 to 1912.",
+    "details": "In 1636 Hong Taiji adopted the dynastic name Qing (Pure) and assumed the title of emperor, absorbing Mongol and Chinese institutions. The Qing conquered China in 1644 and went on to build one of the largest and longest-lived empires of the early modern world.",
+    "whyItMattered": "The Qing dynasty shaped the territorial and ethnic map of modern China for nearly three centuries.",
+    "people": [
+      "Hong Taiji"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Qing_dynasty"
+  },
+  {
+    "id": "shimabara-rebellion-1637",
+    "title": "Shimabara Rebellion",
+    "category": "revolution",
+    "year": 1637,
+    "month": 12,
+    "day": 17,
+    "endYear": 1638,
+    "place": "Shimabara, Japan",
+    "lat": 32.79,
+    "lng": 130.37,
+    "iso3": [
+      "JPN"
+    ],
+    "importance": 1,
+    "summary": "Japanese peasants and Christians rise against heavy taxation and religious persecution, storming Hara Castle before being crushed.",
+    "details": "The rebellion began on 17 December 1637 in Shimabara and spread to Amakusa; roughly 30,000 rebels, many of them Christians, held Hara Castle until April 1638. Tokugawa forces massacred the defenders, and the shogunate blamed Portuguese missionaries.",
+    "whyItMattered": "The revolt hastened Japan's expulsion of the Portuguese and the final sealing of the country's closed-door policy.",
+    "people": [
+      "Amakusa Shirō"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Shimabara_Rebellion"
+  },
+  {
+    "id": "sakoku-edict-1639",
+    "title": "Sakoku edicts seal Japan from the world",
+    "category": "revolution",
+    "year": 1639,
+    "place": "Nagasaki, Japan",
+    "lat": 32.75,
+    "lng": 129.88,
+    "iso3": [
+      "JPN"
+    ],
+    "importance": 2,
+    "summary": "The Tokugawa shogunate expels the Portuguese and enforces sakoku, severely restricting trade and foreign contact for over two centuries.",
+    "details": "Building on edicts from 1633 and 1635, the 1639 order expelled Portuguese traders and missionaries after the Shimabara Rebellion. Japan continued limited trade with the Dutch and Chinese at Nagasaki through Dejima, while Japanese travel abroad was banned.",
+    "whyItMattered": "Sakoku preserved domestic peace but left Japan technologically and diplomatically isolated until the 1850s.",
+    "people": [
+      "Tokugawa Iemitsu"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Sakoku"
+  },
+  {
+    "id": "portuguese-restoration-1640",
+    "title": "Portuguese Restoration establishes independence",
+    "category": "revolution",
+    "year": 1640,
+    "month": 12,
+    "day": 1,
+    "place": "Lisbon, Portugal",
+    "lat": 38.72,
+    "lng": -9.14,
+    "iso3": [
+      "PRT",
+      "ESP"
+    ],
+    "importance": 3,
+    "summary": "Portuguese nobles seize power in Lisbon and proclaim John IV king, ending sixty years of Spanish rule.",
+    "details": "On 1 December 1640 conspirators stormed the palace and ousted the Spanish viceroy, acclaiming the Duke of Braganza as King John IV. The Portuguese Restoration War against Spain continued intermittently until 1668, when Spain finally recognized Portuguese independence.",
+    "whyItMattered": "It restored an independent Portugal and reshaped the Atlantic empires of both Iberian states.",
+    "people": [
+      "John IV of Portugal",
+      "Philip IV of Spain"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Portuguese_Restoration_War"
+  },
+  {
+    "id": "malacca-captured-1641",
+    "title": "Dutch capture Malacca from Portugal",
+    "category": "war",
+    "year": 1641,
+    "month": 1,
+    "day": 14,
+    "place": "Malacca, Malaysia",
+    "lat": 2.19,
+    "lng": 102.25,
+    "iso3": [
+      "MYS",
+      "NLD",
+      "PRT"
+    ],
+    "importance": 1,
+    "summary": "After a long siege, Dutch forces take Malacca, breaking Portugal's 130-year hold on the strategic Malay port.",
+    "details": "The VOC and its Johor allies besieged Portuguese Malacca from August 1640 until the garrison surrendered on 14 January 1641. The victory gave the Dutch control of the Strait of Malacca and capped their long war against Portugal in Asia.",
+    "whyItMattered": "It marked the Dutch eclipse of Portugal as the dominant European power in Asian maritime trade.",
+    "people": [
+      "Antonio van Diemen"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Siege_of_Malacca_(1640%E2%80%931641)"
+  },
+  {
+    "id": "english-civil-war-1642",
+    "title": "English Civil War begins",
+    "category": "war",
+    "year": 1642,
+    "month": 8,
+    "day": 22,
+    "endYear": 1651,
+    "place": "England",
+    "lat": 52.95,
+    "lng": -1.15,
+    "iso3": [
+      "GBR"
+    ],
+    "importance": 3,
+    "summary": "Conflict between Charles I and Parliament erupts into civil war, culminating in the king's defeat and execution.",
+    "details": "Charles I raised his standard at Nottingham on 22 August 1642 after years of conflict over taxation, religion, and royal power. The wars ended with Parliament's victory at Worcester in 1651, but not before the king was executed in 1649 and a republic established.",
+    "whyItMattered": "It established parliamentary supremacy over the monarchy and gave the world a model of revolutionary regicide.",
+    "people": [
+      "Charles I of England",
+      "Oliver Cromwell",
+      "Prince Rupert"
+    ],
+    "source": "https://en.wikipedia.org/wiki/English_Civil_War"
+  },
+  {
+    "id": "tasman-tasmania-new-zealand-1642",
+    "title": "Abel Tasman reaches Tasmania and New Zealand",
+    "category": "exploration",
+    "year": 1642,
+    "month": 11,
+    "day": 24,
+    "place": "Tasmania, Australia",
+    "lat": -42,
+    "lng": 146.5,
+    "iso3": [
+      "AUS",
+      "NZL",
+      "NLD"
+    ],
+    "importance": 2,
+    "summary": "Dutch explorer Abel Tasman becomes the first European to sight Tasmania and New Zealand, and later chart Tonga and Fiji.",
+    "details": "Sailing for the VOC in 1642, Tasman sighted Van Diemen's Land (Tasmania) on 24 November and New Zealand on 13 December, where a violent encounter with Māori at Golden Bay killed four of his crew. He also mapped Tonga and Fiji on the return voyage.",
+    "whyItMattered": "Tasman's voyage defined the outline of Australia and revealed the Pacific islands to European maps.",
+    "people": [
+      "Abel Tasman"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Abel_Tasman"
+  },
+  {
+    "id": "fall-of-ming-1644",
+    "title": "Fall of the Ming dynasty",
+    "category": "war",
+    "year": 1644,
+    "month": 4,
+    "day": 25,
+    "place": "Beijing, China",
+    "lat": 39.9,
+    "lng": 116.4,
+    "iso3": [
+      "CHN"
+    ],
+    "importance": 3,
+    "summary": "Rebel forces take Beijing as the Chongzhen Emperor dies, opening the way for the Qing to conquer China.",
+    "details": "On 25 April 1644 Li Zicheng's rebels captured Beijing and the Chongzhen Emperor hanged himself. Qing armies under Dorgon then defeated Li and entered the capital in June, launching the decades-long conquest that founded Qing rule over China.",
+    "whyItMattered": "The Ming collapse and Qing conquest remade China's ruling elite and set the course of the last imperial dynasty.",
+    "people": [
+      "Chongzhen Emperor",
+      "Li Zicheng",
+      "Dorgon"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Transition_from_Ming_to_Qing"
+  },
+  {
+    "id": "peace-of-westphalia-1648",
+    "title": "Peace of Westphalia ends the Thirty Years' War",
+    "category": "war",
+    "year": 1648,
+    "month": 10,
+    "day": 24,
+    "place": "Münster, Germany",
+    "lat": 51.96,
+    "lng": 7.63,
+    "iso3": [
+      "DEU",
+      "FRA",
+      "SWE",
+      "ESP",
+      "AUT",
+      "NLD",
+      "CHE"
+    ],
+    "importance": 3,
+    "summary": "The treaties of Münster and Osnabrück end the Thirty Years' War and recognize Dutch and Swiss independence.",
+    "details": "Signed on 24 October 1648, the Peace of Westphalia gave Calvinists legal standing in the Empire, recognized the Dutch Republic and the Swiss Confederacy, and shifted the imperial balance toward France and Sweden. It ended Europe's bloodiest religious war.",
+    "whyItMattered": "It became the charter of the modern state system built on territorial sovereignty and a balance of power.",
+    "people": [
+      "Ferdinand III, Holy Roman Emperor",
+      "Cardinal Mazarin"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Peace_of_Westphalia"
+  },
+  {
+    "id": "dezhnev-bering-strait-1648",
+    "title": "Dezhnyov sails through Bering Strait",
+    "category": "exploration",
+    "year": 1648,
+    "place": "Bering Strait, Russia",
+    "lat": 65.5,
+    "lng": -169.5,
+    "iso3": [
+      "RUS",
+      "USA"
+    ],
+    "importance": 2,
+    "summary": "Russian Cossack Semyon Dezhnyov sails from the Arctic to the Pacific, showing that Asia and North America are separated.",
+    "details": "In 1648 Dezhnyov and Fedot Alekseyev led a small fleet from the Kolyma River around the Chukchi Peninsula. Most vessels were lost, but Dezhnyov reached the Anadyr River, providing the first documented passage through the strait later named for Bering.",
+    "whyItMattered": "It proved that Asia was not joined to North America, a geographic fact European cartographers only accepted much later.",
+    "people": [
+      "Semyon Dezhnev",
+      "Fedot Alekseyev"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Semyon_Dezhnev"
+  },
+  {
+    "id": "charles-i-executed-1649",
+    "title": "Execution of King Charles I",
+    "category": "revolution",
+    "year": 1649,
+    "month": 1,
+    "day": 30,
+    "place": "London, England",
+    "lat": 51.5,
+    "lng": -0.13,
+    "iso3": [
+      "GBR"
+    ],
+    "importance": 3,
+    "summary": "Charles I is beheaded outside Whitehall after a trial by Parliament's army, the first execution of an English monarch.",
+    "details": "Charged with treason against the people, Charles I was condemned by a specially convened High Court and beheaded on 30 January 1649. Parliament then abolished the monarchy and House of Lords, declaring England a Commonwealth.",
+    "whyItMattered": "It demonstrated that sovereign power could be limited and even abolished, electrifying European political thought.",
+    "people": [
+      "Charles I of England",
+      "Oliver Cromwell"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Charles_I_of_England"
+  },
+  {
+    "id": "cape-town-founded-1652",
+    "title": "Dutch settle Cape Town",
+    "category": "migration",
+    "year": 1652,
+    "month": 4,
+    "day": 6,
+    "place": "Cape Town, South Africa",
+    "lat": -33.92,
+    "lng": 18.42,
+    "iso3": [
+      "ZAF",
+      "NLD"
+    ],
+    "importance": 2,
+    "summary": "Jan van Riebeeck founds a Dutch East India Company supply station at Table Bay, the seed of Dutch South Africa.",
+    "details": "The VOC station, established on 6 April 1652, was meant to provision ships bound for Asia. It grew into a colony that imported enslaved laborers and European settlers, displacing and dispossessing the Khoikhoi and San communities of the region.",
+    "whyItMattered": "Cape Town became the gateway for Dutch and later British colonization in southern Africa and its racial order.",
+    "people": [
+      "Jan van Riebeeck"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Jan_van_Riebeeck"
+  },
+  {
+    "id": "pereiaslav-agreement-1654",
+    "title": "Treaty of Pereiaslav",
+    "category": "revolution",
+    "year": 1654,
+    "place": "Pereiaslav, Ukraine",
+    "lat": 50.07,
+    "lng": 31.45,
+    "iso3": [
+      "UKR",
+      "RUS"
+    ],
+    "importance": 2,
+    "summary": "Cossack hetman Bohdan Khmelnytsky accepts the protection of the Russian tsar, reorienting Cossack Ukraine toward Moscow.",
+    "details": "In January 1654 the Cossack council at Pereiaslav approved a military alliance with Tsar Alexis, formalized in the March Articles. The agreement split Cossack Ukraine between Russian and Polish influence and triggered a long war between Russia and Poland.",
+    "whyItMattered": "It began Moscow's incorporation of Ukraine and shaped Ukrainian-Russian relations for centuries.",
+    "people": [
+      "Bohdan Khmelnytsky",
+      "Alexis of Russia"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Pereiaslav_Agreement"
+  },
+  {
+    "id": "great-fire-meireki-1657",
+    "title": "Great Fire of Meireki",
+    "category": "disaster",
+    "year": 1657,
+    "month": 3,
+    "day": 2,
+    "place": "Edo, Japan",
+    "lat": 35.68,
+    "lng": 139.76,
+    "iso3": [
+      "JPN"
+    ],
+    "importance": 1,
+    "summary": "A three-day fire destroys 60 to 70% of Edo, killing over 100,000 people in one of history's deadliest urban fires.",
+    "details": "The fire began on 2 March 1657 in the Furisode district of Edo and drove residents toward the river, where many drowned or were trapped. The shogunate rebuilt the city with wider streets, firebreaks, and firefighting brigades.",
+    "whyItMattered": "It reshaped Edo's urban layout and made fire prevention a central priority of Tokugawa governance.",
+    "people": [],
+    "source": "https://en.wikipedia.org/wiki/Great_Fire_of_Meireki"
+  },
+  {
+    "id": "aurangzeb-emperor-1658",
+    "title": "Aurangzeb becomes Mughal emperor",
+    "category": "revolution",
+    "year": 1658,
+    "place": "Delhi, India",
+    "lat": 28.66,
+    "lng": 77.23,
+    "iso3": [
+      "IND"
+    ],
+    "importance": 2,
+    "summary": "Aurangzeb defeats his brothers and deposes Shah Jahan, ruling the Mughal Empire for nearly fifty years.",
+    "details": "After winning the Battle of Samugarh in 1658, Aurangzeb imprisoned his father Shah Jahan and crowned himself emperor. His long reign expanded Mughal power to its greatest extent but also provoked costly wars, religious conflict, and revolts.",
+    "whyItMattered": "Aurangzeb's reign marked the peak and overextension of Mughal power, leaving a contested legacy for modern India.",
+    "people": [
+      "Aurangzeb",
+      "Shah Jahan"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Aurangzeb"
+  },
+  {
+    "id": "royal-society-founded-1660",
+    "title": "Royal Society of London founded",
+    "category": "science",
+    "year": 1660,
+    "month": 11,
+    "day": 28,
+    "place": "London, England",
+    "lat": 51.51,
+    "lng": -0.13,
+    "iso3": [
+      "GBR"
+    ],
+    "importance": 3,
+    "summary": "The Royal Society is founded to promote experimental natural philosophy, becoming the model for scientific academies.",
+    "details": "Following a lecture by Christopher Wren at Gresham College on 28 November 1660, the group received a royal charter in 1662. Its journal, Philosophical Transactions, and its fellows, including Newton, Boyle and Hooke, helped institutionalize experimentation and peer communication.",
+    "whyItMattered": "It created the institutional template of the modern scientific society and helped organize the Scientific Revolution.",
+    "people": [
+      "Christopher Wren",
+      "Robert Boyle",
+      "John Wilkins"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Royal_Society"
+  },
+  {
+    "id": "koxinga-taiwan-1662",
+    "title": "Koxinga captures Dutch Taiwan",
+    "category": "war",
+    "year": 1662,
+    "month": 2,
+    "day": 1,
+    "place": "Tainan, Taiwan",
+    "lat": 22.99,
+    "lng": 120.21,
+    "iso3": [
+      "TWN",
+      "CHN",
+      "NLD"
+    ],
+    "importance": 2,
+    "summary": "Ming loyalist Koxinga defeats the Dutch at Fort Zeelandia and establishes Chinese rule over Taiwan.",
+    "details": "Koxinga's forces besieged Fort Zeelandia from 1661 until Governor Frederick Coyett surrendered on 1 February 1662. He founded the Kingdom of Tungning, the first Han Chinese regime on the island, and died months later.",
+    "whyItMattered": "It ended Dutch colonial rule in Taiwan and began centuries of Han Chinese settlement and political claims over the island.",
+    "people": [
+      "Koxinga"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Siege_of_Fort_Zeelandia"
+  },
+  {
+    "id": "great-plague-london-1665",
+    "title": "Great Plague of London",
+    "category": "epidemic",
+    "year": 1665,
+    "endYear": 1666,
+    "place": "London, England",
+    "lat": 51.51,
+    "lng": -0.13,
+    "iso3": [
+      "GBR"
+    ],
+    "importance": 2,
+    "summary": "The last major outbreak of bubonic plague in England kills around 100,000 Londoners.",
+    "details": "Plague deaths climbed sharply in London during 1665, peaking in the autumn, while the king and many wealthy residents fled. The epidemic subsided in 1666, and the Great Fire helped clear the crowded districts, though plague never returned to England on that scale.",
+    "whyItMattered": "It was England's final great plague and prompted lasting changes in public health and urban regulation.",
+    "people": [],
+    "source": "https://en.wikipedia.org/wiki/Great_Plague_of_London"
+  },
+  {
+    "id": "great-fire-london-1666",
+    "title": "Great Fire of London",
+    "category": "disaster",
+    "year": 1666,
+    "month": 9,
+    "day": 2,
+    "place": "London, England",
+    "lat": 51.512,
+    "lng": -0.091,
+    "iso3": [
+      "GBR"
+    ],
+    "importance": 3,
+    "summary": "A fire starting in Pudding Lane destroys most of medieval London, including St Paul's Cathedral and 13,000 houses.",
+    "details": "The blaze began on 2 September 1666 in Thomas Farriner's bakery and burned for four days, driven by strong winds through the City of London. Remarkably few deaths were recorded, but the destruction displaced tens of thousands and enabled a major rebuilding.",
+    "whyItMattered": "It erased medieval London, produced modern fire insurance and building codes, and gave Christopher Wren's city its churches.",
+    "people": [
+      "Thomas Farriner",
+      "Samuel Pepys",
+      "Christopher Wren"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Great_Fire_of_London"
+  },
+  {
+    "id": "newtons-annus-mirabilis-1666",
+    "title": "Newton's annus mirabilis",
+    "category": "science",
+    "year": 1666,
+    "place": "Woolsthorpe, England",
+    "lat": 52.81,
+    "lng": -0.73,
+    "iso3": [
+      "GBR"
+    ],
+    "importance": 3,
+    "summary": "Isaac Newton spends his plague year at Woolsthorpe developing calculus, the theory of light, and ideas on gravity.",
+    "details": "Fleeing Cambridge because of the plague, Newton made revolutionary advances in 1666 on fluxions (calculus), the nature of colors, and the inverse-square idea of gravitation. He later called this period his annus mirabilis, though he published most results in the 1680s and 1690s.",
+    "whyItMattered": "Newton's plague-year breakthroughs supplied the mathematical and physical foundations of classical science.",
+    "people": [
+      "Isaac Newton"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Isaac_Newton"
+  },
+  {
+    "id": "hudsons-bay-company-1670",
+    "title": "Hudson's Bay Company chartered",
+    "category": "exploration",
+    "year": 1670,
+    "month": 5,
+    "day": 2,
+    "place": "London, England",
+    "lat": 51.51,
+    "lng": -0.13,
+    "iso3": [
+      "GBR",
+      "CAN"
+    ],
+    "importance": 1,
+    "summary": "A royal charter creates the Hudson's Bay Company, granting it a monopoly over the vast drainage basin of Hudson Bay.",
+    "details": "Chartered on 2 May 1670, the company received Rupert's Land, a territory covering much of present-day Canada. Its fur-trading posts, notably York Factory and Moose Factory, helped map the north and reshaped Indigenous fur-trade economies.",
+    "whyItMattered": "It was one of the longest-lived colonial corporations and laid the foundations of modern Canada.",
+    "people": [
+      "Prince Rupert of the Rhine"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Hudson%27s_Bay_Company"
+  },
+  {
+    "id": "franco-dutch-war-1672",
+    "title": "Franco-Dutch War",
+    "category": "war",
+    "year": 1672,
+    "endYear": 1678,
+    "place": "Netherlands",
+    "lat": 52.37,
+    "lng": 4.9,
+    "iso3": [
+      "NLD",
+      "FRA",
+      "DEU",
+      "ESP"
+    ],
+    "importance": 2,
+    "summary": "Louis XIV invades the Dutch Republic, triggering the 'Rampjaar' and a war that redraws European alliances.",
+    "details": "In 1672 French armies overran much of the Dutch Republic, and William III was appointed stadtholder; only flooding the polders and foreign alliances saved the state. The war ended with the Treaty of Nijmegen in 1678-79, with France gaining Franche-Comté and border fortresses.",
+    "whyItMattered": "It marked the opening of Louis XIV's aggressive expansion and galvanized the coalitions that resisted French hegemony.",
+    "people": [
+      "Louis XIV",
+      "William III of Orange",
+      "Johan de Witt"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Franco-Dutch_War"
+  },
+  {
+    "id": "shivaji-crowned-1674",
+    "title": "Shivaji crowned Maratha king",
+    "category": "revolution",
+    "year": 1674,
+    "month": 6,
+    "day": 6,
+    "place": "Raigad, India",
+    "lat": 18.23,
+    "lng": 73.44,
+    "iso3": [
+      "IND"
+    ],
+    "importance": 3,
+    "summary": "Shivaji is crowned Chhatrapati at Raigad, founding the Maratha Empire and challenging Mughal dominance.",
+    "details": "Crowned on 6 June 1674, Shivaji built on decades of guerrilla war against the Bijapur Sultanate and the Mughals. His administration, revenue system, and navy created a durable state that expanded across India after his death in 1680.",
+    "whyItMattered": "Shivaji founded the Maratha polity, which became the main power in eighteenth-century India and a lasting symbol of Hindu sovereignty.",
+    "people": [
+      "Shivaji"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Shivaji"
+  },
+  {
+    "id": "leeuwenhoek-bacteria-1676",
+    "title": "Leeuwenhoek observes bacteria",
+    "category": "science",
+    "year": 1676,
+    "place": "Delft, Netherlands",
+    "lat": 52.01,
+    "lng": 4.36,
+    "iso3": [
+      "NLD"
+    ],
+    "importance": 2,
+    "summary": "Antonie van Leeuwenhoek uses handcrafted microscopes to observe single-celled microscopic life, including bacteria.",
+    "details": "In 1676 Leeuwenhoek reported 'animalcules' in pepper-water and later described bacteria, protozoa, and sperm cells to the Royal Society. His lenses, ground to extraordinary precision, revealed a microbial world previously invisible to Europeans.",
+    "whyItMattered": "He opened microbiology and established that a vast living world exists beyond the reach of the naked eye.",
+    "people": [
+      "Antonie van Leeuwenhoek"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Antonie_van_Leeuwenhoek"
+  },
+  {
+    "id": "pueblo-revolt-1680",
+    "title": "Pueblo Revolt expels the Spanish",
+    "category": "revolution",
+    "year": 1680,
+    "month": 8,
+    "day": 10,
+    "place": "New Mexico",
+    "lat": 35.69,
+    "lng": -105.94,
+    "iso3": [
+      "USA",
+      "ESP"
+    ],
+    "importance": 2,
+    "summary": "Pueblo peoples rise under Popé, kill some 400 Spanish colonists, and drive Spanish rule from New Mexico for twelve years.",
+    "details": "Coordinated by Popé and other Pueblo leaders, the revolt began on 10 August 1680 and besieged Santa Fe. The Spanish withdrew to El Paso, and the Pueblos destroyed Christian churches and symbols before the Spanish reconquered the region in 1692.",
+    "whyItMattered": "It was the most successful indigenous uprising against European colonization in North America and preserved Pueblo cultural autonomy.",
+    "people": [
+      "Popé"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Pueblo_Revolt"
+  },
+  {
+    "id": "battle-of-vienna-1683",
+    "title": "Battle of Vienna",
+    "category": "war",
+    "year": 1683,
+    "month": 9,
+    "day": 12,
+    "place": "Vienna, Austria",
+    "lat": 48.21,
+    "lng": 16.37,
+    "iso3": [
+      "AUT",
+      "POL",
+      "TUR",
+      "DEU"
+    ],
+    "importance": 3,
+    "summary": "A Habsburg-Polish relief army under John III Sobieski routs the Ottoman besiegers of Vienna.",
+    "details": "The Ottoman army under Kara Mustafa Pasha had besieged Vienna since July 1683. On 12 September a combined imperial and Polish-Lithuanian force charged from the Kahlenberg heights and broke the Ottoman lines, ending the siege and beginning the Great Turkish War.",
+    "whyItMattered": "The victory halted Ottoman expansion into Central Europe and opened the Habsburg reconquest of Hungary.",
+    "people": [
+      "John III Sobieski",
+      "Kara Mustafa Pasha",
+      "Leopold I, Holy Roman Emperor"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Vienna"
+  },
+  {
+    "id": "revocation-edict-nantes-1685",
+    "title": "Revocation of the Edict of Nantes",
+    "category": "migration",
+    "year": 1685,
+    "month": 10,
+    "place": "Fontainebleau, France",
+    "lat": 48.4,
+    "lng": 2.7,
+    "iso3": [
+      "FRA"
+    ],
+    "importance": 2,
+    "summary": "Louis XIV revokes religious toleration for France's Protestants, prompting some 200,000 Huguenots to flee.",
+    "details": "The Edict of Fontainebleau (October 1685) revoked the 1598 Edict of Nantes and outlawed Protestant worship, destroying Huguenot churches and schools. Huguenots fled to England, the Dutch Republic, Prussia, and Switzerland, taking skills and capital with them.",
+    "whyItMattered": "It created a major early modern refugee diaspora and strengthened France's Protestant rivals.",
+    "people": [
+      "Louis XIV"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Edict_of_Fontainebleau"
+  },
+  {
+    "id": "principia-mathematica-1687",
+    "title": "Newton publishes Principia Mathematica",
+    "category": "science",
+    "year": 1687,
+    "month": 7,
+    "day": 5,
+    "place": "London, England",
+    "lat": 51.51,
+    "lng": -0.13,
+    "iso3": [
+      "GBR"
+    ],
+    "importance": 3,
+    "summary": "Isaac Newton publishes the Principia, laying out the laws of motion and universal gravitation.",
+    "details": "Published on 5 July 1687 and financed by Edmond Halley, the Principia derived Kepler's laws from a universal inverse-square law of gravitation. Its three books united terrestrial and celestial mechanics in one mathematical system.",
+    "whyItMattered": "It provided the framework for classical physics and astronomy for more than two centuries.",
+    "people": [
+      "Isaac Newton",
+      "Edmond Halley"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Philosophi%C3%A6_Naturalis_Principia_Mathematica"
+  },
+  {
+    "id": "glorious-revolution-1688",
+    "title": "Glorious Revolution",
+    "category": "revolution",
+    "year": 1688,
+    "month": 11,
+    "place": "London, England",
+    "lat": 51.51,
+    "lng": -0.13,
+    "iso3": [
+      "GBR",
+      "NLD"
+    ],
+    "importance": 3,
+    "summary": "William of Orange lands in England with Dutch forces, and James II flees, enabling a Protestant constitutional settlement.",
+    "details": "William III landed at Brixham on 5 November 1688 and advanced on London as James II's support collapsed; James fled in December. The Convention Parliament offered the crown to William and Mary on condition of the 1689 Bill of Rights, making the monarchy subject to Parliament.",
+    "whyItMattered": "It established constitutional monarchy in Britain and is a landmark in the global history of parliamentary government.",
+    "people": [
+      "William III of England",
+      "Mary II of England",
+      "James II of England"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Glorious_Revolution"
+  },
+  {
+    "id": "siamese-revolution-1688",
+    "title": "Siamese revolution of 1688",
+    "category": "revolution",
+    "year": 1688,
+    "place": "Ayutthaya, Thailand",
+    "lat": 14.35,
+    "lng": 100.57,
+    "iso3": [
+      "THA",
+      "FRA"
+    ],
+    "importance": 1,
+    "summary": "Phetracha overthrows the pro-French King Narai, expels French forces, and restricts European influence in Siam.",
+    "details": "Amid tensions over Narai's reliance on Greek adventurer Constantine Phaulkon and French troops, Phetracha led a coup in 1688, executed Phaulkon, and took the throne. The episode ended Ayutthaya's experiment with a closer French alliance and opened an era of cautious diplomacy with Europe.",
+    "whyItMattered": "It preserved Siamese independence amid European expansion and defined Siam's careful foreign policy for the next century.",
+    "people": [
+      "Phetracha",
+      "Narai",
+      "Constantine Phaulkon"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Siamese_revolution_of_1688"
+  },
+  {
+    "id": "port-royal-earthquake-1692",
+    "title": "Port Royal earthquake sinks Jamaica's pirate capital",
+    "category": "disaster",
+    "year": 1692,
+    "month": 6,
+    "day": 7,
+    "place": "Port Royal, Jamaica",
+    "lat": 17.94,
+    "lng": -76.84,
+    "iso3": [
+      "JAM"
+    ],
+    "importance": 2,
+    "summary": "A massive earthquake and tsunami submerge much of Port Royal, killing thousands and ending its reign as a buccaneer hub.",
+    "details": "On 7 June 1692 a magnitude 7.5 earthquake liquefied sandy ground under Port Royal, causing two-thirds of the town to sink into the sea. Around 2,000 to 5,000 people died, and the disaster helped Kingston replace Port Royal as Jamaica's commercial center.",
+    "whyItMattered": "It destroyed the Caribbean's most notorious buccaneer port and prompted British colonial rebuilding at Kingston.",
+    "people": [],
+    "source": "https://en.wikipedia.org/wiki/1692_Jamaica_earthquake"
+  },
+  {
+    "id": "great-famine-estonia-1695",
+    "title": "Great Famine of Estonia and Finland",
+    "category": "epidemic",
+    "year": 1695,
+    "endYear": 1697,
+    "place": "Estonia and Finland",
+    "lat": 59,
+    "lng": 24.75,
+    "iso3": [
+      "EST",
+      "FIN"
+    ],
+    "importance": 1,
+    "summary": "Cold summers and failed harvests cause mass starvation in Swedish-ruled Estonia, Livonia, and Finland from 1695 to 1697.",
+    "details": "The famine began in Estonia and Livonia in 1695 and spread to Finland in 1696-97, killing about a fifth of the population in each region. Authorities struggled to distribute grain, and contemporaries described widespread mortality and abandonment of farms.",
+    "whyItMattered": "It was one of early modern Europe's worst climate-driven famines and exposed the vulnerability of Baltic rural society.",
+    "people": [],
+    "source": "https://en.wikipedia.org/wiki/Great_Famine_of_Estonia"
+  },
+  {
+    "id": "treaty-of-karlowitz-1699",
+    "title": "Treaty of Karlowitz",
+    "category": "war",
+    "year": 1699,
+    "month": 1,
+    "day": 26,
+    "place": "Sremski Karlovci, Serbia",
+    "lat": 45.2,
+    "lng": 19.93,
+    "iso3": [
+      "SRB",
+      "AUT",
+      "TUR",
+      "POL"
+    ],
+    "importance": 3,
+    "summary": "The Ottoman Empire cedes Hungary, Transylvania, and Slavonia to the Habsburgs after the Great Turkish War.",
+    "details": "Signed on 26 January 1699, the treaty ended sixteen years of war and marked the first time the Ottomans recognized a major territorial loss by negotiation. Poland kept Podolia and the Venetian gains were confirmed, while the Habsburgs became the dominant power in southeastern Europe.",
+    "whyItMattered": "Karlowitz is commonly seen as the turn in the Ottoman-Habsburg balance and the start of Ottoman retreat in Europe.",
+    "people": [
+      "Leopold I, Holy Roman Emperor",
+      "Mustafa II"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Treaty_of_Karlowitz"
+  },
+  {
+    "id": "great-northern-war-1700",
+    "title": "Great Northern War",
+    "category": "war",
+    "year": 1700,
+    "endYear": 1721,
+    "place": "Northern Europe",
+    "lat": 59.33,
+    "lng": 18.07,
+    "iso3": [
+      "SWE",
+      "RUS",
+      "DNK",
+      "NOR",
+      "FIN",
+      "POL",
+      "EST",
+      "LVA",
+      "UKR"
+    ],
+    "importance": 2,
+    "summary": "Russia, Denmark-Norway, and Saxony-Poland challenge Sweden's Baltic empire in a twenty-year war that transforms the region.",
+    "details": "The war began in 1700 when an anti-Swedish coalition attacked the Swedish Baltic provinces. Charles XII won early victories but was crushed at Poltava in 1709; the Treaty of Nystad in 1721 gave Russia Estonia, Livonia, and Ingria, and made it a European great power.",
+    "whyItMattered": "It ended Sweden's great-power era and established the Russian Empire as the dominant power in northern Europe.",
+    "people": [
+      "Charles XII of Sweden",
+      "Peter the Great"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Great_Northern_War"
+  },
+  {
+    "id": "war-spanish-succession-1701",
+    "title": "War of the Spanish Succession",
+    "category": "war",
+    "year": 1701,
+    "endYear": 1714,
+    "place": "Western Europe",
+    "lat": 50.85,
+    "lng": 4.35,
+    "iso3": [
+      "ESP",
+      "FRA",
+      "GBR",
+      "NLD",
+      "AUT",
+      "PRT",
+      "DEU"
+    ],
+    "importance": 3,
+    "summary": "Europe's great powers fight over the Spanish inheritance, with the Grand Alliance checking Louis XIV's bid for hegemony.",
+    "details": "The war began in 1701 when Philip of Anjou, Louis XIV's grandson, inherited Spain and its empire. Britain, the Dutch Republic, Austria, and Portugal fought to prevent a Franco-Spanish union; Marlborough's victories at Blenheim and Ramillies and the 1713 Treaty of Utrecht resolved the conflict.",
+    "whyItMattered": "It produced the balance-of-power settlement of Utrecht and confirmed Britain as a rising maritime and colonial power.",
+    "people": [
+      "Philip V of Spain",
+      "Charles VI, Holy Roman Emperor",
+      "Louis XIV",
+      "John Churchill, 1st Duke of Marlborough"
+    ],
+    "source": "https://en.wikipedia.org/wiki/War_of_the_Spanish_Succession"
+  },
+  {
+    "id": "acts-of-union-1707",
+    "title": "Acts of Union create Great Britain",
+    "category": "revolution",
+    "year": 1707,
+    "month": 5,
+    "day": 1,
+    "place": "London, England",
+    "lat": 51.51,
+    "lng": -0.13,
+    "iso3": [
+      "GBR"
+    ],
+    "importance": 2,
+    "summary": "The kingdoms of England and Scotland unite into the Kingdom of Great Britain with a single Parliament.",
+    "details": "The Acts of Union, passed by both parliaments, took effect on 1 May 1707, abolishing the Scottish Parliament and creating a unified British state. Scotland gained access to English colonial trade, while the union prompted recurring Jacobite challenges.",
+    "whyItMattered": "It created the political framework of modern Britain and enabled its rise as a global imperial power.",
+    "people": [
+      "Anne, Queen of Great Britain"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Acts_of_Union_1707"
+  },
+  {
+    "id": "hoei-fuji-eruption-1707",
+    "title": "Last eruption of Mount Fuji",
+    "category": "disaster",
+    "year": 1707,
+    "month": 12,
+    "day": 16,
+    "place": "Mount Fuji, Japan",
+    "lat": 35.36,
+    "lng": 138.73,
+    "iso3": [
+      "JPN"
+    ],
+    "importance": 1,
+    "summary": "Mount Fuji erupts for the last time, blanketing Edo and surrounding provinces in ash for weeks.",
+    "details": "Beginning on 16 December 1707, the Hōei eruption ejected ash and pumice from Fuji's flank, falling heavily on Edo about 100 km away. There were no lava flows, but ash ruined crops and caused flooding by clogging rivers; the volcano has remained quiet since.",
+    "whyItMattered": "It is the most recent eruption of Japan's iconic volcano and a benchmark for volcanic hazard planning around Tokyo.",
+    "people": [],
+    "source": "https://en.wikipedia.org/wiki/H%C5%8Dei_eruption"
+  },
+  {
+    "id": "battle-of-poltava-1709",
+    "title": "Battle of Poltava",
+    "category": "war",
+    "year": 1709,
+    "month": 6,
+    "day": 27,
+    "place": "Poltava, Ukraine",
+    "lat": 49.59,
+    "lng": 34.55,
+    "iso3": [
+      "UKR",
+      "RUS",
+      "SWE"
+    ],
+    "importance": 3,
+    "summary": "Peter the Great's Russian army destroys Charles XII's Swedish army, turning the tide of the Great Northern War.",
+    "details": "On 27 June 1709 Russian forces routed the Swedes besieging Poltava; Charles XII fled to the Ottoman Empire and much of his army surrendered at Perevolochna. The victory allowed Russia to occupy the Baltic provinces and reshape northern Europe.",
+    "whyItMattered": "Poltava marked Sweden's decline as a great power and Russia's emergence as a dominant European force.",
+    "people": [
+      "Peter the Great",
+      "Charles XII of Sweden"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Poltava"
+  },
+  {
+    "id": "newcomen-steam-engine-1712",
+    "title": "Newcomen steam engine installed",
+    "category": "science",
+    "year": 1712,
+    "place": "Dudley, England",
+    "lat": 52.51,
+    "lng": -2.08,
+    "iso3": [
+      "GBR"
+    ],
+    "importance": 3,
+    "summary": "Thomas Newcomen builds the first commercially successful steam engine, pumping water from a Staffordshire coal mine.",
+    "details": "Newcomen's atmospheric engine, installed near Dudley Castle in 1712, used steam condensed inside a cylinder to create a vacuum and drive a pump. Over the next decades it drained mines across Britain and Europe, and its design was improved by James Watt in the 1760s.",
+    "whyItMattered": "It was the first practical device to convert coal into mechanical power, opening the path to industrial steam.",
+    "people": [
+      "Thomas Newcomen"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Newcomen_atmospheric_engine"
+  },
+  {
+    "id": "peace-of-utrecht-1713",
+    "title": "Peace of Utrecht",
+    "category": "war",
+    "year": 1713,
+    "month": 4,
+    "day": 11,
+    "place": "Utrecht, Netherlands",
+    "lat": 52.09,
+    "lng": 5.12,
+    "iso3": [
+      "NLD",
+      "FRA",
+      "GBR",
+      "ESP",
+      "PRT",
+      "AUT"
+    ],
+    "importance": 3,
+    "summary": "The treaties of Utrecht end the War of the Spanish Succession and reshape Europe's balance of power and colonial empires.",
+    "details": "Signed on 11 April 1713, the settlement recognized Philip V as king of Spain while barring a Franco-Spanish union. Britain gained Gibraltar, Minorca, Newfoundland, Acadia, and the asiento slave-trade monopoly, while Austria and Savoy made territorial gains.",
+    "whyItMattered": "Utrecht codified the balance of power and began Britain's rise as the leading maritime and commercial empire.",
+    "people": [
+      "Philip V of Spain",
+      "Louis XIV",
+      "Anne, Queen of Great Britain"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Peace_of_Utrecht"
+  },
+  {
+    "id": "plague-of-marseille-1720",
+    "title": "Great Plague of Marseille",
+    "category": "epidemic",
+    "year": 1720,
+    "endYear": 1723,
+    "place": "Marseille, France",
+    "lat": 43.3,
+    "lng": 5.37,
+    "iso3": [
+      "FRA"
+    ],
+    "importance": 2,
+    "summary": "The last major plague epidemic in Western Europe kills tens of thousands in Marseille and Provence.",
+    "details": "Plague arrived by ship in May 1720 and spread through Marseille, killing perhaps 100,000 people in the city and surrounding towns by 1722-23. The French crown responded with quarantine measures and a wall across Provence, and the epidemic helped validate stricter public-health controls.",
+    "whyItMattered": "It was Western Europe's final great plague outbreak and a turning point in quarantine policy.",
+    "people": [],
+    "source": "https://en.wikipedia.org/wiki/Great_Plague_of_Marseille"
+  },
+  {
+    "id": "siege-of-isfahan-1722",
+    "title": "Fall of Isfahan ends Safavid rule",
+    "category": "war",
+    "year": 1722,
+    "month": 10,
+    "day": 23,
+    "place": "Isfahan, Iran",
+    "lat": 32.65,
+    "lng": 51.67,
+    "iso3": [
+      "IRN",
+      "AFG"
+    ],
+    "importance": 3,
+    "summary": "Afghan Hotaki forces under Mahmud Hotak capture Isfahan, ending two centuries of Safavid dynastic rule.",
+    "details": "The Hotaki army besieged Isfahan from March to October 1722, and famine forced Sultan Husayn to abdicate on 23 October. The collapse of the Safavids plunged Iran into years of chaos that ended with Nader Shah's rise.",
+    "whyItMattered": "It ended the Safavid dynasty, reshaped Iran's borders, and opened the way for the Afsharid and Zand eras.",
+    "people": [
+      "Mahmud Hotak",
+      "Sultan Husayn"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Siege_of_Isfahan"
+  },
+  {
+    "id": "bering-strait-1728",
+    "title": "Vitus Bering sails through Bering Strait",
+    "category": "exploration",
+    "year": 1728,
+    "month": 8,
+    "place": "Bering Strait",
+    "lat": 65.8,
+    "lng": -169,
+    "iso3": [
+      "RUS",
+      "USA"
+    ],
+    "importance": 1,
+    "summary": "Danish-Russian explorer Vitus Bering sails through the strait between Asia and Alaska, confirming they are separate landmasses.",
+    "details": "Sailing for Peter the Great from Kamchatka in 1728, Bering reached the Chukchi Peninsula and passed through the narrow strait later named for him. Fog and poor charts prevented him from sighting Alaska, but his voyage mapped northeast Siberia's coast.",
+    "whyItMattered": "It established the geography of the North Pacific and prepared the way for Russian colonization of Alaska.",
+    "people": [
+      "Vitus Bering"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Vitus_Bering"
+  },
+  {
+    "id": "patrona-halil-revolt-1730",
+    "title": "Patrona Halil revolt topples Ahmed III",
+    "category": "revolution",
+    "year": 1730,
+    "month": 9,
+    "day": 28,
+    "place": "Istanbul, Turkey",
+    "lat": 41.01,
+    "lng": 28.98,
+    "iso3": [
+      "TUR"
+    ],
+    "importance": 1,
+    "summary": "A Janissary-led popular uprising in Istanbul deposes Sultan Ahmed III and ends the Ottoman Tulip Period.",
+    "details": "Led by the Albanian former sailor Patrona Halil, the revolt began on 28 September 1730 against taxes and court extravagance. Ahmed III abdicated in favor of Mahmud I, who later had Patrona Halil executed, and the Tulip Era's Western-oriented cultural openness ended.",
+    "whyItMattered": "It checked Ottoman court reform and showed the power of Istanbul's Janissary and artisan crowds.",
+    "people": [
+      "Patrona Halil",
+      "Ahmed III",
+      "Mahmud I"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Patrona_Halil"
+  },
+  {
+    "id": "war-polish-succession-1733",
+    "title": "War of the Polish Succession",
+    "category": "war",
+    "year": 1733,
+    "endYear": 1735,
+    "place": "Poland",
+    "lat": 52.23,
+    "lng": 21.01,
+    "iso3": [
+      "POL",
+      "RUS",
+      "AUT",
+      "FRA",
+      "ESP"
+    ],
+    "importance": 2,
+    "summary": "Russia, Austria, and Saxony install Augustus III on the Polish throne, while France and Spain back Stanisław Leszczyński.",
+    "details": "After Stanisław Leszczyński was elected king in 1733, Russia and Austria invaded Poland and installed Augustus III of Saxony. Fighting spread to Italy and the Rhine, and the 1738 Treaty of Vienna confirmed Augustus III while Austria lost Naples and Sicily to Spain.",
+    "whyItMattered": "It redrew the map of Italy and confirmed Russian influence over Poland, weakening the Polish-Lithuanian Commonwealth.",
+    "people": [
+      "Augustus III of Poland",
+      "Stanisław Leszczyński"
+    ],
+    "source": "https://en.wikipedia.org/wiki/War_of_the_Polish_Succession"
+  },
+  {
+    "id": "linnaeus-systema-naturae-1735",
+    "title": "Linnaeus publishes Systema Naturae",
+    "category": "science",
+    "year": 1735,
+    "place": "Leiden, Netherlands",
+    "lat": 52.16,
+    "lng": 4.49,
+    "iso3": [
+      "NLD",
+      "SWE"
+    ],
+    "importance": 3,
+    "summary": "Carl Linnaeus publishes Systema Naturae, introducing the classification and binomial naming of living things.",
+    "details": "First published in Leiden in 1735, Systema Naturae organized nature into kingdoms, classes, orders, genera, and species. Linnaeus later championed binomial nomenclature and sent students across the globe, creating a universal language for biology.",
+    "whyItMattered": "Linnaeus's system became the foundation of modern biological taxonomy and global natural-history research.",
+    "people": [
+      "Carl Linnaeus"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Carl_Linnaeus"
+  },
+  {
+    "id": "nader-shah-crowned-1736",
+    "title": "Nader Shah crowned ruler of Iran",
+    "category": "revolution",
+    "year": 1736,
+    "month": 3,
+    "day": 8,
+    "place": "Mugan Plain, Azerbaijan",
+    "lat": 39,
+    "lng": 48.5,
+    "iso3": [
+      "AZE",
+      "IRN"
+    ],
+    "importance": 2,
+    "summary": "Nader Shah is crowned in the Mugan Plain, founding the Afsharid dynasty and reunifying Iran after years of chaos.",
+    "details": "On 8 March 1736 Nader, the brilliant general who had expelled Afghan and Ottoman invaders, was crowned at a grand assembly on the Mugan Plain. He deposed the last Safavid pretender and went on to conquer Delhi in 1739.",
+    "whyItMattered": "Nader Shah's Afsharid state restored Iranian power and briefly made it the dominant military force in western Asia.",
+    "people": [
+      "Nader Shah"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Nader_Shah"
+  },
+  {
+    "id": "nader-shah-delhi-1739",
+    "title": "Nader Shah sacks Delhi",
+    "category": "war",
+    "year": 1739,
+    "month": 3,
+    "place": "Delhi, India",
+    "lat": 28.66,
+    "lng": 77.23,
+    "iso3": [
+      "IND",
+      "IRN"
+    ],
+    "importance": 3,
+    "summary": "Nader Shah defeats the Mughals at Karnal and sacks Delhi, carrying off the Peacock Throne and Koh-i-Noor.",
+    "details": "After winning the Battle of Karnal in February 1739, Nader Shah occupied Delhi, where a riot provoked a massacre in March. The invasion stripped the Mughal treasury and exposed the empire's weakness to European and Afghan rivals.",
+    "whyItMattered": "The sack shattered Mughal prestige and accelerated the fragmentation that British power later exploited.",
+    "people": [
+      "Nader Shah",
+      "Muhammad Shah"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Nader_Shah%27s_invasion_of_India"
+  },
+  {
+    "id": "war-austrian-succession-1740",
+    "title": "War of the Austrian Succession",
+    "category": "war",
+    "year": 1740,
+    "endYear": 1748,
+    "place": "Central Europe",
+    "lat": 50,
+    "lng": 10,
+    "iso3": [
+      "AUT",
+      "DEU",
+      "FRA",
+      "GBR",
+      "NLD",
+      "ESP"
+    ],
+    "importance": 2,
+    "summary": "Frederick the Great's invasion of Silesia triggers a European war over Maria Theresa's Habsburg inheritance.",
+    "details": "Prussia seized Silesia in December 1740, and France, Bavaria, Spain, and Britain joined the struggle over the Pragmatic Sanction. Maria Theresa preserved the Habsburg core and, after eight years, the Treaty of Aix-la-Chapelle recognized Prussian possession of Silesia.",
+    "whyItMattered": "The war made Prussia a great power and set the stage for the Seven Years' War and modern German rivalry.",
+    "people": [
+      "Maria Theresa",
+      "Frederick the Great"
+    ],
+    "source": "https://en.wikipedia.org/wiki/War_of_the_Austrian_Succession"
+  },
+  {
+    "id": "irish-famine-1740",
+    "title": "Irish Famine of 1740 to 1741",
+    "category": "epidemic",
+    "year": 1740,
+    "endYear": 1741,
+    "place": "Ireland",
+    "lat": 53.35,
+    "lng": -7,
+    "iso3": [
+      "IRL",
+      "GBR"
+    ],
+    "importance": 1,
+    "summary": "An unprecedented frost followed by failed harvests kills a fifth of Ireland's population in 1740 to 1741.",
+    "details": "The Great Frost of 1739-40 and subsequent cold, wet seasons destroyed potato and grain crops. Known as Bliain an Áir, the Year of Slaughter, the famine killed an estimated 300,000 to 480,000 people, a higher proportion of the population than the 1840s famine.",
+    "whyItMattered": "It was one of the deadliest recorded famines in Irish history and revealed the fragility of rural subsistence.",
+    "people": [],
+    "source": "https://en.wikipedia.org/wiki/Irish_Famine_(1740%E2%80%931741)"
+  },
+  {
+    "id": "bering-alaska-1741",
+    "title": "Bering's expedition reaches Alaska",
+    "category": "exploration",
+    "year": 1741,
+    "month": 7,
+    "place": "Alaska, USA",
+    "lat": 58,
+    "lng": -155,
+    "iso3": [
+      "USA",
+      "RUS"
+    ],
+    "importance": 2,
+    "summary": "Vitus Bering and Alexei Chirikov reach Alaska, bringing the first Europeans to the northwest coast of North America.",
+    "details": "Separated in fog, Bering's ship St Peter sighted Alaska in July 1741, while Chirikov's St Paul reached the Alexander Archipelago. Bering was shipwrecked on an island and died in December; survivors brought back sea-otter pelts that launched Russian colonization.",
+    "whyItMattered": "It opened Russian settlement of Alaska and the North Pacific fur trade, ending millennia of isolation for the region's peoples.",
+    "people": [
+      "Vitus Bering",
+      "Alexei Chirikov"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Vitus_Bering"
+  },
+  {
+    "id": "leyden-jar-1745",
+    "title": "Invention of the Leyden jar",
+    "category": "science",
+    "year": 1745,
+    "endYear": 1746,
+    "place": "Leiden, Netherlands",
+    "lat": 52.16,
+    "lng": 4.49,
+    "iso3": [
+      "NLD",
+      "DEU"
+    ],
+    "importance": 2,
+    "summary": "Scientists in Germany and the Netherlands develop the Leyden jar, the first practical device for storing electric charge.",
+    "details": "Ewald Georg von Kleist and Pieter van Musschenbroek independently found that a glass jar coated inside and out with metal could store electricity. The jar enabled controlled electrical experiments and became the basis for capacitors and electrical demonstrations across Europe.",
+    "whyItMattered": "It made electricity controllable and storable, launching the experimental study of electrical phenomena.",
+    "people": [
+      "Pieter van Musschenbroek",
+      "Ewald Georg von Kleist"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Leyden_jar"
+  },
+  {
+    "id": "lima-callao-earthquake-1746",
+    "title": "Lima-Callao earthquake and tsunami",
+    "category": "disaster",
+    "year": 1746,
+    "month": 10,
+    "day": 28,
+    "place": "Lima, Peru",
+    "lat": -12.05,
+    "lng": -77.04,
+    "iso3": [
+      "PER"
+    ],
+    "importance": 2,
+    "summary": "A massive earthquake and tsunami destroy Lima and Callao, killing thousands and leading to major rebuilding.",
+    "details": "On 28 October 1746 a magnitude 8.6 earthquake struck off Peru, collapsing Lima's churches and government buildings; a tsunami swept away Callao. The viceroy Manso de Velasco rebuilt the city and constructed the Real Felipe Fortress to protect Callao.",
+    "whyItMattered": "It is one of the most destructive earthquakes in South American history and led to lasting changes in Peruvian urban design.",
+    "people": [
+      "José Antonio Manso de Velasco"
+    ],
+    "source": "https://en.wikipedia.org/wiki/1746_Lima%E2%80%93Callao_earthquake"
+  },
+  {
+    "id": "treaty-aix-la-chapelle-1748",
+    "title": "Treaty of Aix-la-Chapelle",
+    "category": "war",
+    "year": 1748,
+    "month": 10,
+    "day": 18,
+    "place": "Aachen, Germany",
+    "lat": 50.78,
+    "lng": 6.08,
+    "iso3": [
+      "DEU",
+      "AUT",
+      "FRA",
+      "GBR",
+      "NLD",
+      "ESP"
+    ],
+    "importance": 1,
+    "summary": "The Treaty of Aix-la-Chapelle ends the War of the Austrian Succession, recognizing Prussia's hold on Silesia.",
+    "details": "Signed on 18 October 1748, the treaty restored most conquests but confirmed Frederick the Great's annexation of Silesia and Maria Theresa's Pragmatic Sanction. It also renewed Britain's asiento slave-trade rights, leaving colonial tensions unresolved.",
+    "whyItMattered": "It recognized Prussia as a great power and set the stage for the Seven Years' War.",
+    "people": [
+      "Maria Theresa",
+      "Frederick the Great"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Treaty_of_Aix-la-Chapelle_(1748)"
+  }
+]

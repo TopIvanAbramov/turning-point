@@ -1,0 +1,2253 @@
+[
+  {
+    "id": "taiping-rebellion",
+    "title": "Taiping Rebellion begins in China",
+    "category": "war",
+    "year": 1851,
+    "month": 1,
+    "endYear": 1864,
+    "place": "Guangxi, China",
+    "lat": 23.4,
+    "lng": 110.1,
+    "iso3": [
+      "CHN"
+    ],
+    "importance": 3,
+    "summary": "Hong Xiuquan's Taiping movement rises in Guangxi, launching a civil war that devastates Qing China.",
+    "details": "The Jintian Uprising of January 1851 launched a rebellion against the Qing dynasty that lasted until 1864. At its peak the Taiping Heavenly Kingdom held Nanjing and much of central China; estimates of the dead range from 20 to 30 million.",
+    "whyItMattered": "The war weakened the Qing state and reshaped the social and military landscape of modern China.",
+    "people": [
+      "Hong Xiuquan",
+      "Zeng Guofan"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Taiping_Rebellion"
+  },
+  {
+    "id": "great-exhibition",
+    "title": "Great Exhibition opens in London",
+    "category": "science",
+    "year": 1851,
+    "month": 5,
+    "day": 1,
+    "place": "London, United Kingdom",
+    "lat": 51.5074,
+    "lng": -0.1278,
+    "iso3": [
+      "GBR"
+    ],
+    "importance": 2,
+    "summary": "The first world's fair showcases industrial machinery, art and goods from dozens of countries in the Crystal Palace.",
+    "details": "Opened by Prince Albert and Queen Victoria in Joseph Paxton's glass Crystal Palace in Hyde Park, the exhibition ran from May to October 1851. More than 13,000 exhibitors displayed products of industry and empire, attracting over six million visitors.",
+    "whyItMattered": "It popularised the international exposition and celebrated the Industrial Revolution's global reach.",
+    "people": [
+      "Prince Albert",
+      "Queen Victoria"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Great_Exhibition"
+  },
+  {
+    "id": "second-french-empire",
+    "title": "Second French Empire proclaimed",
+    "category": "revolution",
+    "year": 1852,
+    "month": 12,
+    "day": 2,
+    "place": "Paris, France",
+    "lat": 48.8566,
+    "lng": 2.3522,
+    "iso3": [
+      "FRA"
+    ],
+    "importance": 1,
+    "summary": "Louis-Napoléon Bonaparte declares himself Emperor Napoleon III, ending the Second Republic and founding the Second Empire.",
+    "details": "After his December 1851 coup and a plebiscite, Louis-Napoléon assumed the imperial title on 2 December 1852. His regime promoted railway construction, banking and the rebuilding of Paris under Georges-Eugène Haussmann. The Second Empire collapsed after defeat in the Franco-Prussian War in 1870.",
+    "whyItMattered": "It set the template for plebiscitary autocracy in Europe and drove France's industrial and urban transformation.",
+    "people": [
+      "Napoleon III"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Second_French_Empire"
+  },
+  {
+    "id": "crimean-war",
+    "title": "Crimean War begins",
+    "category": "war",
+    "year": 1853,
+    "month": 10,
+    "day": 16,
+    "endYear": 1856,
+    "place": "Crimea & Black Sea",
+    "lat": 44.616,
+    "lng": 33.525,
+    "iso3": [
+      "RUS",
+      "GBR",
+      "FRA",
+      "TUR",
+      "ITA"
+    ],
+    "importance": 3,
+    "summary": "Britain, France, Sardinia and the Ottoman Empire fight Russia in a war that breaks the post-Napoleonic balance of power.",
+    "details": "Fought mainly on the Crimean peninsula, the war saw the siege of Sevastopol and the battles of Balaclava and Inkerman. It exposed medical failures, prompting Florence Nightingale's nursing reforms. The 1856 Treaty of Paris humiliated Russia and neutralised the Black Sea.",
+    "whyItMattered": "It ended Russian dominance in the Black Sea and triggered reforms from the Red Cross to modern battlefield medicine.",
+    "people": [
+      "Nicholas I",
+      "Napoleon III",
+      "Florence Nightingale"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Crimean_War"
+  },
+  {
+    "id": "perry-expedition",
+    "title": "Perry Expedition reaches Japan",
+    "category": "exploration",
+    "year": 1853,
+    "month": 7,
+    "day": 8,
+    "place": "Uraga, Japan",
+    "lat": 35.24,
+    "lng": 139.72,
+    "iso3": [
+      "JPN",
+      "USA"
+    ],
+    "importance": 2,
+    "summary": "US Commodore Matthew Perry's steam-powered squadron arrives in Edo Bay to demand Japan open its ports to trade.",
+    "details": "Perry's four ships anchored off Uraga on 8 July 1853 and delivered President Fillmore's letter to Tokugawa officials. He returned in February 1854 to sign the Treaty of Kanagawa, ending two centuries of sakoku seclusion. The shock accelerated the fall of the shogunate and the Meiji Restoration.",
+    "whyItMattered": "It forced Japan out of isolation and set off the political upheaval that produced modern Japan.",
+    "people": [
+      "Matthew C. Perry"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Perry_Expedition"
+  },
+  {
+    "id": "broad-street-cholera",
+    "title": "John Snow maps the Broad Street cholera outbreak",
+    "category": "science",
+    "year": 1854,
+    "month": 8,
+    "place": "Soho, London",
+    "lat": 51.5136,
+    "lng": -0.1365,
+    "iso3": [
+      "GBR"
+    ],
+    "importance": 2,
+    "summary": "Physician John Snow traces a London cholera outbreak to a single water pump, advancing germ theory and epidemiology.",
+    "details": "During the August 1854 outbreak in Soho, Snow interviewed residents and mapped deaths around the Broad Street pump. His findings persuaded officials to remove the pump handle on 8 September, and the outbreak subsided. His work helped establish modern public health.",
+    "whyItMattered": "It provided landmark evidence that cholera spreads through contaminated water, shaping epidemiology and sanitation.",
+    "people": [
+      "John Snow"
+    ],
+    "source": "https://en.wikipedia.org/wiki/1854_Broad_Street_cholera_outbreak"
+  },
+  {
+    "id": "third-plague-pandemic",
+    "title": "Third Plague Pandemic begins",
+    "category": "epidemic",
+    "year": 1855,
+    "endYear": 1959,
+    "place": "Yunnan, China",
+    "lat": 25,
+    "lng": 102.7,
+    "iso3": [
+      "CHN",
+      "IND",
+      "HKG",
+      "USA",
+      "AUS"
+    ],
+    "importance": 3,
+    "summary": "Bubonic plague erupts in Yunnan and spreads along trade routes, killing at least 15 million people over a century.",
+    "details": "The pandemic reached Canton and Hong Kong in 1894, where Alexandre Yersin identified the plague bacterium, and Bombay in 1896. It spread to every inhabited continent through shipping, prompting quarantine and sanitation reforms across Asia and the Pacific. Major outbreaks persisted into the mid-20th century.",
+    "whyItMattered": "It globalised plague surveillance and led to the discovery of the pathogen and modern quarantine systems.",
+    "people": [
+      "Alexandre Yersin",
+      "Waldemar Haffkine"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Third_plague_pandemic"
+  },
+  {
+    "id": "livingstone-victoria-falls",
+    "title": "Livingstone reaches Victoria Falls",
+    "category": "exploration",
+    "year": 1855,
+    "month": 11,
+    "day": 16,
+    "place": "Zambezi River, Zambia/Zimbabwe",
+    "lat": -17.9243,
+    "lng": 25.8572,
+    "iso3": [
+      "ZMB",
+      "ZWE",
+      "GBR"
+    ],
+    "importance": 1,
+    "summary": "Scottish missionary David Livingstone becomes the first European known to see the Zambezi's Victoria Falls.",
+    "details": "Livingstone reached the falls on 16 November 1855 during his transcontinental journey across southern Africa. He named them after Queen Victoria and described them as the most wonderful sight he had seen in Africa. His published accounts heightened European interest in the region.",
+    "whyItMattered": "It opened the Zambezi basin to European exploration and imperial competition while showcasing African geography.",
+    "people": [
+      "David Livingstone"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Victoria_Falls"
+  },
+  {
+    "id": "second-opium-war",
+    "title": "Second Opium War begins",
+    "category": "war",
+    "year": 1856,
+    "month": 10,
+    "day": 8,
+    "endYear": 1860,
+    "place": "Canton, China",
+    "lat": 23.129,
+    "lng": 113.264,
+    "iso3": [
+      "CHN",
+      "GBR",
+      "FRA"
+    ],
+    "importance": 2,
+    "summary": "Britain and France wage war on Qing China to expand the opium trade and force open more treaty ports.",
+    "details": "The conflict was triggered by the seizure of the Arrow, a Chinese-owned vessel flying a British flag, in October 1856. Anglo-French forces captured Canton and Tianjin and in 1860 sacked the Old Summer Palace in Beijing. The resulting treaties legalised opium imports, opened more ports and ceded Kowloon to Britain.",
+    "whyItMattered": "It forced China into deeper semi-colonial dependence and ceded Hong Kong territory to Britain.",
+    "people": [
+      "Lord Elgin",
+      "Ye Mingchen"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Second_Opium_War"
+  },
+  {
+    "id": "neanderthal-discovery",
+    "title": "Neanderthal fossil discovered in Germany",
+    "category": "science",
+    "year": 1856,
+    "month": 8,
+    "place": "Neander Valley, Germany",
+    "lat": 51.227,
+    "lng": 6.95,
+    "iso3": [
+      "DEU"
+    ],
+    "importance": 1,
+    "summary": "Workers quarrying limestone uncover bones that scholars recognise as an extinct human relative, Neanderthal 1.",
+    "details": "The bones were found in the Kleine Feldhofer Grotte in August 1856 and brought to local schoolteacher Johann Carl Fuhlrott. He and anatomist Hermann Schaaffhausen argued they belonged to an ancient, distinct human population. The find transformed debates over human antiquity and evolution.",
+    "whyItMattered": "It provided the first recognised fossil evidence of an extinct human species and opened the study of human origins.",
+    "people": [
+      "Johann Carl Fuhlrott",
+      "Hermann Schaaffhausen"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Neanderthal"
+  },
+  {
+    "id": "indian-rebellion-1857",
+    "title": "Indian Rebellion of 1857 erupts",
+    "category": "revolution",
+    "year": 1857,
+    "month": 5,
+    "day": 10,
+    "endYear": 1858,
+    "place": "Meerut & Delhi, India",
+    "lat": 28.98,
+    "lng": 77.71,
+    "iso3": [
+      "IND",
+      "GBR"
+    ],
+    "importance": 3,
+    "summary": "Sepoy mutineers rise against British Company rule, sparking a widespread uprising across northern and central India.",
+    "details": "The rebellion began at Meerut on 10 May 1857 and soon spread to Delhi, where rebels proclaimed Bahadur Shah Zafar emperor. Figures such as Rani Lakshmibai of Jhansi became enduring symbols of resistance. British forces reconquered the region by 1858, and the East India Company was abolished.",
+    "whyItMattered": "It ended Company rule, made India a direct British colony and inspired later anti-colonial nationalism.",
+    "people": [
+      "Bahadur Shah Zafar",
+      "Rani of Jhansi",
+      "Lord Canning"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Indian_Rebellion_of_1857"
+  },
+  {
+    "id": "transatlantic-telegraph-cable",
+    "title": "First transatlantic telegraph cable completed",
+    "category": "science",
+    "year": 1858,
+    "month": 8,
+    "place": "North Atlantic Ocean",
+    "lat": 51.5,
+    "lng": -35,
+    "iso3": [
+      "GBR",
+      "USA"
+    ],
+    "importance": 2,
+    "summary": "A telegraph cable links Ireland and Newfoundland, allowing messages to cross the Atlantic in minutes instead of weeks.",
+    "details": "After several failed attempts, HMS Agamemnon and USS Niagara completed the cable in August 1858. Queen Victoria sent a message to President James Buchanan on 16 August. The cable failed within weeks, but a durable line was completed in 1866, transforming global communications.",
+    "whyItMattered": "It inaugurated the era of near-instant global communication and foreshadowed today's undersea cable network.",
+    "people": [
+      "Cyrus West Field",
+      "Queen Victoria"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Transatlantic_telegraph_cable"
+  },
+  {
+    "id": "origin-of-species",
+    "title": "Darwin publishes On the Origin of Species",
+    "category": "science",
+    "year": 1859,
+    "month": 11,
+    "day": 24,
+    "place": "London, United Kingdom",
+    "lat": 51.5074,
+    "lng": -0.1278,
+    "iso3": [
+      "GBR"
+    ],
+    "importance": 3,
+    "summary": "Charles Darwin's book introduces evolution by natural selection, fundamentally challenging prevailing views of life's origins.",
+    "details": "Published on 24 November 1859, the book drew on Darwin's voyage on HMS Beagle and decades of observation. It argued that species evolve through natural selection acting on inherited variation. The first print run sold out quickly, and the work provoked intense scientific and religious debate.",
+    "whyItMattered": "It became the foundation of modern evolutionary biology and reshaped humanity's understanding of the natural world.",
+    "people": [
+      "Charles Darwin"
+    ],
+    "source": "https://en.wikipedia.org/wiki/On_the_Origin_of_Species"
+  },
+  {
+    "id": "expedition-of-the-thousand",
+    "title": "Garibaldi's Expedition of the Thousand",
+    "category": "revolution",
+    "year": 1860,
+    "month": 5,
+    "day": 5,
+    "place": "Sicily & southern Italy",
+    "lat": 37.8,
+    "lng": 12.43,
+    "iso3": [
+      "ITA"
+    ],
+    "importance": 2,
+    "summary": "Giuseppe Garibaldi's volunteer force lands in Sicily and conquers southern Italy, a decisive step toward Italian unification.",
+    "details": "About a thousand Redshirts sailed from Quarto on 5 May 1860 and landed at Marsala five days later. They defeated Bourbon forces in Sicily and crossed to the mainland, entering Naples in September. Garibaldi handed his conquests to King Victor Emmanuel II, and Italy was proclaimed a unified kingdom in March 1861.",
+    "whyItMattered": "It completed the unification of Italy and demonstrated the power of popular nationalism in Europe.",
+    "people": [
+      "Giuseppe Garibaldi",
+      "Victor Emmanuel II",
+      "Camillo Benso di Cavour"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Expedition_of_the_Thousand"
+  },
+  {
+    "id": "american-civil-war",
+    "title": "American Civil War begins",
+    "category": "war",
+    "year": 1861,
+    "month": 4,
+    "day": 12,
+    "endYear": 1865,
+    "place": "Fort Sumter, South Carolina, USA",
+    "lat": 32.752,
+    "lng": -79.875,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 3,
+    "summary": "Confederate troops fire on Fort Sumter, igniting a four-year war that preserves the Union and ends slavery.",
+    "details": "After eleven southern states seceded, Confederate batteries bombarded Fort Sumter on 12 April 1861. Major battles at Antietam, Gettysburg and Vicksburg ended with Confederate surrender in April 1865. Roughly 620,000 to 750,000 soldiers died, and the war transformed US politics, industry and race relations.",
+    "whyItMattered": "It preserved the United States and led to the abolition of slavery, remaking the nation's constitutional order.",
+    "people": [
+      "Abraham Lincoln",
+      "Jefferson Davis",
+      "Ulysses S. Grant",
+      "Robert E. Lee"
+    ],
+    "source": "https://en.wikipedia.org/wiki/American_Civil_War"
+  },
+  {
+    "id": "homestead-act",
+    "title": "Homestead Act opens the American West",
+    "category": "migration",
+    "year": 1862,
+    "month": 5,
+    "day": 20,
+    "place": "Great Plains, USA",
+    "lat": 41.5,
+    "lng": -99,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 2,
+    "summary": "Abraham Lincoln signs a law granting 160 acres of public land to settlers who farm it for five years.",
+    "details": "The Homestead Act, signed on 20 May 1862, offered adult heads of household up to 160 acres of federal land after five years of residence and cultivation. Approximately 1.6 million homestead claims were filed, covering 270 million acres. The law encouraged westward expansion, often at the expense of Native Americans.",
+    "whyItMattered": "It accelerated the settling of the Great Plains and shaped the mythology and economy of the American frontier.",
+    "people": [
+      "Abraham Lincoln"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Homestead_Acts"
+  },
+  {
+    "id": "emancipation-proclamation",
+    "title": "Emancipation Proclamation issued",
+    "category": "revolution",
+    "year": 1863,
+    "month": 1,
+    "day": 1,
+    "place": "Washington, D.C., USA",
+    "lat": 38.9072,
+    "lng": -77.0369,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 3,
+    "summary": "Lincoln declares enslaved people in Confederate-held territory free, turning the Civil War into a war against slavery.",
+    "details": "Issued as a war measure on 1 January 1863, the proclamation freed enslaved people in states still in rebellion. It did not immediately end slavery everywhere, but it authorised Black enlistment in the Union Army and Navy. Nearly 200,000 Black soldiers served, and the proclamation paved the way for the Thirteenth Amendment.",
+    "whyItMattered": "It redefined the Civil War around emancipation and set the legal path to abolishing slavery nationwide.",
+    "people": [
+      "Abraham Lincoln"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Emancipation_Proclamation"
+  },
+  {
+    "id": "london-underground-opens",
+    "title": "London Underground opens",
+    "category": "science",
+    "year": 1863,
+    "month": 1,
+    "day": 10,
+    "place": "London, United Kingdom",
+    "lat": 51.5074,
+    "lng": -0.1278,
+    "iso3": [
+      "GBR"
+    ],
+    "importance": 2,
+    "summary": "The Metropolitan Railway opens the world's first underground passenger railway, carrying steam trains beneath London.",
+    "details": "The Metropolitan Railway opened on 10 January 1863 between Paddington and Farringdon Street. Built largely by cut-and-cover methods, it carried about 38,000 passengers on its first day. Despite smoke and steam in the tunnels, it proved the viability of urban rapid transit and was soon copied by other cities.",
+    "whyItMattered": "It launched underground urban rail and became the model for metro systems worldwide.",
+    "people": [
+      "Charles Pearson"
+    ],
+    "source": "https://en.wikipedia.org/wiki/London_Underground"
+  },
+  {
+    "id": "paraguayan-war",
+    "title": "Paraguayan War (War of the Triple Alliance)",
+    "category": "war",
+    "year": 1864,
+    "month": 11,
+    "day": 12,
+    "endYear": 1870,
+    "place": "Paraguay & Río de la Plata",
+    "lat": -25.3,
+    "lng": -57.6,
+    "iso3": [
+      "PRY",
+      "BRA",
+      "ARG",
+      "URY"
+    ],
+    "importance": 2,
+    "summary": "Paraguay fights Argentina, Brazil and Uruguay in Latin America's deadliest interstate war, leaving Paraguay devastated.",
+    "details": "The war began in November 1864 after Paraguay seized a Brazilian vessel and invaded Mato Grosso. The Triple Alliance forced Paraguay into a war of attrition that culminated in the fall of Asunción in 1869 and the death of Francisco Solano López in 1870. Paraguay lost a large share of its population and territory.",
+    "whyItMattered": "It redrew South American borders and left Paraguay with a demographic and territorial catastrophe.",
+    "people": [
+      "Francisco Solano López",
+      "Luís Alves de Lima e Silva",
+      "Bartolomé Mitre"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Paraguayan_War"
+  },
+  {
+    "id": "thirteenth-amendment",
+    "title": "Thirteenth Amendment abolishes US slavery",
+    "category": "revolution",
+    "year": 1865,
+    "month": 12,
+    "day": 6,
+    "place": "Washington, D.C., USA",
+    "lat": 38.9072,
+    "lng": -77.0369,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 3,
+    "summary": "The United States ratifies a constitutional amendment abolishing slavery and involuntary servitude nationwide.",
+    "details": "The amendment was ratified on 6 December 1865 and certified on 18 December. It went beyond the Emancipation Proclamation by banning slavery across the entire country, including border states. Its enforcement clause gave Congress power to legislate against the Black Codes and later underpinned civil rights law.",
+    "whyItMattered": "It wrote abolition into the US Constitution and established a legal foundation for later civil rights struggles.",
+    "people": [
+      "Abraham Lincoln",
+      "William H. Seward"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Thirteenth_Amendment_to_the_United_States_Constitution"
+  },
+  {
+    "id": "mendel-inheritance",
+    "title": "Mendel publishes the laws of inheritance",
+    "category": "science",
+    "year": 1866,
+    "place": "Brno, Moravia (Czechia)",
+    "lat": 49.1951,
+    "lng": 16.6068,
+    "iso3": [
+      "CZE"
+    ],
+    "importance": 3,
+    "summary": "Gregor Mendel's experiments with pea plants establish the basic rules of genetic inheritance, founding modern genetics.",
+    "details": "Mendel presented his results in 1865 and published them in 1866 in the proceedings of the Natural History Society of Brünn. His crosses showed that traits are inherited as discrete units in predictable ratios. The work was largely ignored until its rediscovery around 1900, when it became central to genetics.",
+    "whyItMattered": "It provided the mathematical basis for heredity and became the foundation of modern genetics.",
+    "people": [
+      "Gregor Mendel"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Gregor_Mendel"
+  },
+  {
+    "id": "canadian-confederation",
+    "title": "Canadian Confederation established",
+    "category": "revolution",
+    "year": 1867,
+    "month": 7,
+    "day": 1,
+    "place": "Ottawa, Canada",
+    "lat": 45.4215,
+    "lng": -75.6972,
+    "iso3": [
+      "CAN",
+      "GBR"
+    ],
+    "importance": 2,
+    "summary": "Britain's North American colonies unite into the Dominion of Canada, a self-governing federation within the Empire.",
+    "details": "The British North America Act took effect on 1 July 1867, joining Ontario, Quebec, Nova Scotia and New Brunswick. John A. Macdonald became the first prime minister, and Ottawa was chosen as the capital. The new dominion expanded westward over subsequent decades, and the date became Canada's national holiday.",
+    "whyItMattered": "It created modern Canada's federal system and a template for dominion self-government within the British Empire.",
+    "people": [
+      "John A. Macdonald"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Canadian_Confederation"
+  },
+  {
+    "id": "meiji-restoration",
+    "title": "Meiji Restoration restores imperial rule in Japan",
+    "category": "revolution",
+    "year": 1868,
+    "month": 1,
+    "day": 3,
+    "place": "Kyoto, Japan",
+    "lat": 35.0116,
+    "lng": 135.7681,
+    "iso3": [
+      "JPN"
+    ],
+    "importance": 3,
+    "summary": "A coup by reformist samurai ends Tokugawa shogunate rule and returns political power to the young Emperor Meiji.",
+    "details": "On 3 January 1868, troops seized the imperial palace and the emperor proclaimed the restoration of imperial rule. The ensuing Boshin War defeated the shogunate, and the capital moved to Tokyo. The new government launched rapid industrial, military and educational reforms that transformed Japan into a modern power.",
+    "whyItMattered": "It launched Japan's rapid modernisation and made it the first non-Western state to industrialise on a great-power scale.",
+    "people": [
+      "Emperor Meiji",
+      "Tokugawa Yoshinobu",
+      "Saigō Takamori"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Meiji_Restoration"
+  },
+  {
+    "id": "suez-canal-opens",
+    "title": "Suez Canal opens",
+    "category": "science",
+    "year": 1869,
+    "month": 11,
+    "day": 17,
+    "place": "Suez Canal, Egypt",
+    "lat": 30.5852,
+    "lng": 32.2654,
+    "iso3": [
+      "EGY",
+      "FRA",
+      "GBR"
+    ],
+    "importance": 2,
+    "summary": "The Suez Canal opens, linking the Mediterranean and Red Seas and transforming global shipping and trade routes.",
+    "details": "Built by the French-led Suez Canal Company under Ferdinand de Lesseps, the canal opened on 17 November 1869. It cut the sea journey between Europe and Asia by thousands of miles, eliminating the need to sail around Africa. Britain's 1875 purchase of Egypt's canal shares deepened its involvement in Egypt.",
+    "whyItMattered": "It became one of the world's most strategic waterways and a flashpoint for European imperial rivalry.",
+    "people": [
+      "Ferdinand de Lesseps",
+      "Isma'il Pasha"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Suez_Canal"
+  },
+  {
+    "id": "mendeleev-periodic-table",
+    "title": "Mendeleev presents the periodic table",
+    "category": "science",
+    "year": 1869,
+    "month": 3,
+    "place": "St. Petersburg, Russia",
+    "lat": 59.9343,
+    "lng": 30.3351,
+    "iso3": [
+      "RUS"
+    ],
+    "importance": 3,
+    "summary": "Dmitri Mendeleev arranges the elements by atomic weight and properties, predicting several undiscovered elements.",
+    "details": "Mendeleev presented his periodic system to the Russian Chemical Society in March 1869. He left gaps in the table and predicted the properties of elements such as gallium and germanium, which were later confirmed. The table unified chemistry by revealing recurring patterns in elemental behaviour.",
+    "whyItMattered": "It became the organising framework of chemistry and underpins the modern periodic table.",
+    "people": [
+      "Dmitri Mendeleev"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Periodic_table"
+  },
+  {
+    "id": "franco-prussian-war",
+    "title": "Franco-Prussian War begins",
+    "category": "war",
+    "year": 1870,
+    "month": 7,
+    "day": 19,
+    "endYear": 1871,
+    "place": "France & Rhineland",
+    "lat": 49.12,
+    "lng": 6.18,
+    "iso3": [
+      "FRA",
+      "DEU"
+    ],
+    "importance": 3,
+    "summary": "Prussia and its German allies defeat France, leading to German unification and the fall of Napoleon III.",
+    "details": "France declared war on Prussia on 19 July 1870 following a dispute over the Spanish succession. Prussian forces won decisive victories at Sedan and Metz and besieged Paris. The armistice and Treaty of Frankfurt ceded Alsace-Lorraine to Germany and imposed heavy reparations.",
+    "whyItMattered": "It created the German Empire, weakened France and sowed the rivalries that helped lead to World War I.",
+    "people": [
+      "Otto von Bismarck",
+      "Napoleon III",
+      "Helmuth von Moltke"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Franco-Prussian_War"
+  },
+  {
+    "id": "paris-commune",
+    "title": "Paris Commune established",
+    "category": "revolution",
+    "year": 1871,
+    "month": 3,
+    "day": 18,
+    "place": "Paris, France",
+    "lat": 48.8566,
+    "lng": 2.3522,
+    "iso3": [
+      "FRA"
+    ],
+    "importance": 3,
+    "summary": "Radical Parisians seize the capital and form a revolutionary government that is crushed after ten weeks.",
+    "details": "After the Franco-Prussian siege, Parisian workers and National Guards revolted on 18 March 1871 and elected a commune. The Commune introduced radical measures such as separation of church and state and worker protections. Government forces entered the city in May during the Bloody Week, killing thousands in street fighting.",
+    "whyItMattered": "It became a powerful symbol of revolutionary socialism and working-class self-government for later movements.",
+    "people": [
+      "Adolphe Thiers",
+      "Eugène Varlin"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Paris_Commune"
+  },
+  {
+    "id": "challenger-expedition",
+    "title": "Challenger expedition circumnavigates the globe",
+    "category": "exploration",
+    "year": 1872,
+    "month": 12,
+    "day": 21,
+    "endYear": 1876,
+    "place": "Portsmouth & global oceans",
+    "lat": 50.805,
+    "lng": -1.087,
+    "iso3": [
+      "GBR"
+    ],
+    "importance": 1,
+    "summary": "HMS Challenger sails on a four-year scientific voyage that lays the foundations of modern oceanography.",
+    "details": "The Challenger expedition left Portsmouth in December 1872 and returned in May 1876 after covering nearly 70,000 nautical miles. Its scientists measured ocean depths and currents and sampled marine life worldwide. The voyage produced the first soundings of the deep Mariana Trench and thousands of new species descriptions.",
+    "whyItMattered": "It founded modern oceanography and produced the first global survey of the deep sea.",
+    "people": [
+      "Charles Wyville Thomson",
+      "John Murray"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Challenger_expedition"
+  },
+  {
+    "id": "maxwell-treatise",
+    "title": "Maxwell publishes Treatise on Electricity and Magnetism",
+    "category": "science",
+    "year": 1873,
+    "place": "Cambridge, United Kingdom",
+    "lat": 52.2053,
+    "lng": 0.1218,
+    "iso3": [
+      "GBR"
+    ],
+    "importance": 2,
+    "summary": "James Clerk Maxwell publishes a treatise that unifies electricity, magnetism and light in a set of equations.",
+    "details": "Published in 1873, the Treatise presented Maxwell's field equations describing how electric and magnetic fields interact and propagate as electromagnetic waves. It built on earlier work by Faraday and others and predicted radio waves decades before their discovery. The book became a cornerstone of classical physics.",
+    "whyItMattered": "It unified electromagnetism, predicted radio waves and shaped twentieth-century physics.",
+    "people": [
+      "James Clerk Maxwell"
+    ],
+    "source": "https://en.wikipedia.org/wiki/A_Treatise_on_Electricity_and_Magnetism"
+  },
+  {
+    "id": "herzegovina-uprising",
+    "title": "Herzegovina uprising against Ottoman rule",
+    "category": "revolution",
+    "year": 1875,
+    "month": 6,
+    "day": 19,
+    "endYear": 1877,
+    "place": "Herzegovina, Balkans",
+    "lat": 43.34,
+    "lng": 17.81,
+    "iso3": [
+      "BIH",
+      "TUR"
+    ],
+    "importance": 1,
+    "summary": "Christian peasants in Herzegovina revolt against Ottoman taxation and misrule, triggering a wider Balkan crisis.",
+    "details": "The uprising began in June 1875 in the Nevesinje area and spread to Bosnia and neighbouring regions. It drew in Montenegro and Serbia and contributed to the Russo-Turkish War of 1877 to 1878. The resulting Treaty of Berlin redrew Balkan borders and intensified great-power rivalry in the region.",
+    "whyItMattered": "It exposed the fragility of Ottoman rule in the Balkans and helped set the stage for later Balkan wars.",
+    "people": [],
+    "source": "https://en.wikipedia.org/wiki/Herzegovina_uprising_(1875%E2%80%931877)"
+  },
+  {
+    "id": "bell-telephone",
+    "title": "Bell patents the telephone",
+    "category": "science",
+    "year": 1876,
+    "month": 3,
+    "day": 7,
+    "place": "Boston, USA",
+    "lat": 42.3601,
+    "lng": -71.0589,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 2,
+    "summary": "Alexander Graham Bell receives a US patent for his telephone, edging out a competing claim by Elisha Gray.",
+    "details": "Bell's patent was granted on 7 March 1876, and on 10 March he transmitted the first intelligible words over a wire. The telephone spread quickly after the 1876 Centennial Exhibition, and Bell founded the company that became AT&T. Along with the telegraph, it launched instant voice communication.",
+    "whyItMattered": "It inaugurated global telephony and a new era of instant, long-distance human communication.",
+    "people": [
+      "Alexander Graham Bell",
+      "Elisha Gray"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Alexander_Graham_Bell"
+  },
+  {
+    "id": "great-famine-1876",
+    "title": "Great Indian Famine of 1876 to 1878",
+    "category": "epidemic",
+    "year": 1876,
+    "endYear": 1878,
+    "place": "Madras & Bombay, India",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "iso3": [
+      "IND",
+      "GBR"
+    ],
+    "importance": 2,
+    "summary": "Drought and colonial relief policies cause a massive famine across western and southern India, killing millions.",
+    "details": "The famine began in 1876 after monsoon failure on the Deccan Plateau and spread across Madras, Bombay, Mysore and Hyderabad. British authorities enforced free-trade and anti-charity policies that worsened distress, while mortality reached an estimated 5.5 million or more. It fuelled Indian critiques of colonial economic policy.",
+    "whyItMattered": "It exposed the human cost of colonial laissez-faire and became a touchstone of Indian nationalist grievance.",
+    "people": [
+      "Robert Bulwer-Lytton"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Great_Famine_of_1876%E2%80%931878"
+  },
+  {
+    "id": "little-bighorn",
+    "title": "Battle of the Little Bighorn",
+    "category": "war",
+    "year": 1876,
+    "month": 6,
+    "day": 25,
+    "place": "Montana, USA",
+    "lat": 45.57,
+    "lng": -107.43,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 2,
+    "summary": "Lakota, Cheyenne and Arapaho warriors defeat George Armstrong Custer's cavalry in the Great Sioux War.",
+    "details": "On 25 June 1876, Custer's 7th Cavalry attacked a large encampment on the Little Bighorn River led by Sitting Bull and Crazy Horse. Custer and more than 260 of his men were killed in a decisive Native American victory. The US Army retaliated, and the Great Sioux War ended with the seizure of the Black Hills.",
+    "whyItMattered": "It was the most famous Native American victory over the US Army and a turning point in the Plains Wars.",
+    "people": [
+      "Sitting Bull",
+      "Crazy Horse",
+      "George Armstrong Custer"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Battle_of_the_Little_Bighorn"
+  },
+  {
+    "id": "russo-turkish-war-1877",
+    "title": "Russo-Turkish War of 1877 to 1878",
+    "category": "war",
+    "year": 1877,
+    "month": 4,
+    "day": 24,
+    "endYear": 1878,
+    "place": "Balkans & Caucasus",
+    "lat": 43.42,
+    "lng": 24.62,
+    "iso3": [
+      "RUS",
+      "TUR",
+      "BGR",
+      "ROU",
+      "SRB"
+    ],
+    "importance": 2,
+    "summary": "Russia defeats the Ottoman Empire, leading to the independence of Balkan states and a reshaped European order.",
+    "details": "Russia declared war on the Ottoman Empire in April 1877 after failed reform talks. Russian and Romanian forces besieged Plevna and advanced to the outskirts of Constantinople. The Treaty of San Stefano and the Congress of Berlin created Bulgaria, recognised Serbia, Montenegro and Romania, and handed Bosnia to Austria-Hungary.",
+    "whyItMattered": "It redrew the Balkans, created new independent states and sharpened rivalry among the great powers.",
+    "people": [
+      "Alexander II",
+      "Osman Pasha"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Russo-Turkish_War_(1877%E2%80%931878)"
+  },
+  {
+    "id": "second-anglo-afghan-war",
+    "title": "Second Anglo-Afghan War begins",
+    "category": "war",
+    "year": 1878,
+    "month": 11,
+    "day": 21,
+    "endYear": 1881,
+    "place": "Afghanistan",
+    "lat": 34.5553,
+    "lng": 69.2075,
+    "iso3": [
+      "AFG",
+      "GBR"
+    ],
+    "importance": 1,
+    "summary": "Britain invades Afghanistan after the emir refuses a British mission, seeking to counter Russian influence.",
+    "details": "British forces crossed the frontier in November 1878 and occupied Kabul and Kandahar. The Treaty of Gandamak in 1879 gave Britain control of Afghan foreign affairs, but an uprising in Kabul killed the British envoy. British troops withdrew in 1880-81 after installing Abdur Rahman Khan as emir.",
+    "whyItMattered": "It made Afghanistan a buffer between British India and Russia and shaped its borders for decades.",
+    "people": [
+      "Sher Ali Khan",
+      "Frederick Roberts",
+      "Abdur Rahman Khan"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Second_Anglo-Afghan_War"
+  },
+  {
+    "id": "yellow-fever-1878",
+    "title": "Yellow fever epidemic devastates the Mississippi Valley",
+    "category": "epidemic",
+    "year": 1878,
+    "month": 5,
+    "place": "Mississippi Valley, USA",
+    "lat": 29.95,
+    "lng": -90.07,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 1,
+    "summary": "A severe yellow fever outbreak sweeps the lower Mississippi Valley, killing about 20,000 people and paralysing cities.",
+    "details": "The epidemic began in New Orleans in May 1878 and spread by river and rail to Memphis, Vicksburg and other towns. More than 100,000 people fell ill and an estimated 20,000 died, with Memphis especially devastated. The disaster spurred the creation of the US National Board of Health and modern quarantine measures.",
+    "whyItMattered": "It prompted federal public-health reform and advanced understanding of mosquito-borne disease transmission.",
+    "people": [],
+    "source": "https://en.wikipedia.org/wiki/Lower_Mississippi_Valley_yellow_fever_epidemic_of_1878"
+  },
+  {
+    "id": "war-of-the-pacific",
+    "title": "War of the Pacific begins",
+    "category": "war",
+    "year": 1879,
+    "month": 2,
+    "day": 14,
+    "endYear": 1884,
+    "place": "Atacama Desert, South America",
+    "lat": -23.65,
+    "lng": -70.4,
+    "iso3": [
+      "CHL",
+      "PER",
+      "BOL"
+    ],
+    "importance": 3,
+    "summary": "Chile fights Peru and Bolivia over the nitrate-rich Atacama Desert, emerging victorious and gaining vast territory.",
+    "details": "The conflict began with Chile's landing at Antofagasta in February 1879 after a dispute over nitrate taxation in Bolivia. Chile's navy won control of the sea and its army occupied Lima in 1881. The Treaty of Ancón (1883) and a 1904 treaty gave Chile mineral-rich lands, leaving Bolivia landlocked.",
+    "whyItMattered": "It made Chile a regional power, left Bolivia landlocked and left a lasting legacy of hostility in South America.",
+    "people": [
+      "Miguel Grau",
+      "Patricio Lynch",
+      "Andrés Avelino Cáceres"
+    ],
+    "source": "https://en.wikipedia.org/wiki/War_of_the_Pacific"
+  },
+  {
+    "id": "anglo-zulu-war",
+    "title": "Anglo-Zulu War begins",
+    "category": "war",
+    "year": 1879,
+    "month": 1,
+    "day": 11,
+    "place": "Zululand, South Africa",
+    "lat": -28.35,
+    "lng": 30.65,
+    "iso3": [
+      "ZAF",
+      "GBR"
+    ],
+    "importance": 2,
+    "summary": "Britain invades Zululand; despite a shocking defeat at Isandlwana, British forces defeat the Zulu kingdom.",
+    "details": "British forces under Lord Chelmsford invaded Zululand on 11 January 1879. The Zulu army annihilated a British column at Isandlwana on 22 January, but the defenders held at Rorke's Drift. Britain later captured King Cetshwayo and annexed Zululand, breaking the power of the Zulu state.",
+    "whyItMattered": "It destroyed the independence of the Zulu kingdom and became an enduring symbol of African resistance.",
+    "people": [
+      "Cetshwayo",
+      "Lord Chelmsford"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Anglo-Zulu_War"
+  },
+  {
+    "id": "edison-light-bulb",
+    "title": "Edison demonstrates practical incandescent light",
+    "category": "science",
+    "year": 1879,
+    "month": 10,
+    "place": "Menlo Park, New Jersey, USA",
+    "lat": 40.57,
+    "lng": -74.34,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 2,
+    "summary": "Thomas Edison's team develops a long-lasting carbon-filament lamp, making electric lighting practical for homes and streets.",
+    "details": "After testing thousands of filament materials, Edison's laboratory achieved a bulb lasting over 13 hours in October 1879. Public demonstrations in December 1879 and the Pearl Street Station in 1882 turned electric light into a commercial system. Electric lighting transformed urban life, industry and work schedules.",
+    "whyItMattered": "It electrified daily life and launched the modern power-grid industry.",
+    "people": [
+      "Thomas Edison"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Incandescent_light_bulb"
+  },
+  {
+    "id": "first-boer-war",
+    "title": "First Boer War begins",
+    "category": "war",
+    "year": 1880,
+    "month": 12,
+    "day": 20,
+    "endYear": 1881,
+    "place": "Transvaal, South Africa",
+    "lat": -25.7479,
+    "lng": 28.2293,
+    "iso3": [
+      "ZAF",
+      "GBR"
+    ],
+    "importance": 1,
+    "summary": "Transvaal Boers revolt against British annexation, winning a shocking victory at Majuba Hill and restoring their republic.",
+    "details": "After Britain annexed the Transvaal in 1877, Boers proclaimed independence in December 1880 and besieged British garrisons. A small Boer force defeated British troops at Majuba Hill in February 1881. The Pretoria Convention restored Transvaal self-government under nominal British suzerainty and emboldened Afrikaner nationalism.",
+    "whyItMattered": "It revived the South African Republic and set the stage for the far larger Second Boer War.",
+    "people": [
+      "Paul Kruger",
+      "George Pomeroy Colley"
+    ],
+    "source": "https://en.wikipedia.org/wiki/First_Boer_War"
+  },
+  {
+    "id": "anti-jewish-pogroms",
+    "title": "Anti-Jewish pogroms sweep the Russian Empire",
+    "category": "migration",
+    "year": 1881,
+    "month": 4,
+    "endYear": 1884,
+    "place": "Russian Empire",
+    "lat": 50.4501,
+    "lng": 30.5234,
+    "iso3": [
+      "UKR",
+      "RUS"
+    ],
+    "importance": 2,
+    "summary": "Waves of anti-Jewish riots in the Russian Empire prompt mass Jewish emigration to the United States and elsewhere.",
+    "details": "Pogroms erupted after the assassination of Tsar Alexander II in March 1881, spreading from Elizavetgrad to Kyiv, Odessa and other cities. The violence and the May Laws of 1882 restricted Jewish residence and livelihoods. An estimated two million Jews left the Russian Empire by 1914, most going to the United States.",
+    "whyItMattered": "It triggered one of the largest mass migrations of the era and reshaped Jewish communities in America and Europe.",
+    "people": [],
+    "source": "https://en.wikipedia.org/wiki/Pogroms_in_the_Russian_Empire"
+  },
+  {
+    "id": "chinese-exclusion-act",
+    "title": "Chinese Exclusion Act signed in the US",
+    "category": "migration",
+    "year": 1882,
+    "month": 5,
+    "day": 6,
+    "place": "Washington, D.C., USA",
+    "lat": 38.9072,
+    "lng": -77.0369,
+    "iso3": [
+      "USA",
+      "CHN"
+    ],
+    "importance": 2,
+    "summary": "The United States bans Chinese labourers from immigrating, the first major federal law restricting a specific nationality.",
+    "details": "Signed on 6 May 1882, the act suspended Chinese labour immigration for ten years and barred Chinese immigrants from naturalisation. It responded to anti-Chinese sentiment on the West Coast and was renewed and tightened by later laws. The exclusion shaped Asian American communities and remained in force until 1943.",
+    "whyItMattered": "It set a precedent for racially exclusionary immigration policy and shaped US immigration law for decades.",
+    "people": [
+      "Chester A. Arthur"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Chinese_Exclusion_Act"
+  },
+  {
+    "id": "anglo-egyptian-war",
+    "title": "Britain occupies Egypt after Anglo-Egyptian War",
+    "category": "war",
+    "year": 1882,
+    "month": 9,
+    "day": 13,
+    "place": "Egypt",
+    "lat": 30.42,
+    "lng": 31.82,
+    "iso3": [
+      "EGY",
+      "GBR"
+    ],
+    "importance": 2,
+    "summary": "Britain defeats Ahmed Urabi's nationalist forces and occupies Egypt, beginning decades of de facto British rule.",
+    "details": "Rising Egyptian nationalism under Ahmed Urabi threatened European financial interests and the Khedive. Britain and France intervened, and British forces defeated Urabi's army at Tel el-Kebir in September 1882. Britain then occupied Egypt, ostensibly temporarily, but retained control until the 1920s.",
+    "whyItMattered": "It secured British control of the Suez Canal and became a cornerstone of Britain's imperial strategy in Africa and Asia.",
+    "people": [
+      "Ahmed Urabi",
+      "Garnet Wolseley"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Anglo-Egyptian_War"
+  },
+  {
+    "id": "krakatoa",
+    "title": "Krakatoa erupts catastrophically",
+    "category": "disaster",
+    "year": 1883,
+    "month": 8,
+    "day": 26,
+    "place": "Sunda Strait, Indonesia",
+    "lat": -6.102,
+    "lng": 105.423,
+    "iso3": [
+      "IDN"
+    ],
+    "importance": 3,
+    "summary": "Krakatoa's massive eruption destroys most of the island, triggers deadly tsunamis and cools global temperatures.",
+    "details": "After months of activity, Krakatoa exploded on 26-27 August 1883 with a blast heard thousands of miles away. Tsunamis killed more than 36,000 people in Java and Sumatra, and ash darkened skies worldwide. The eruption produced vivid sunsets and measurable global cooling, and its shockwaves circled the planet.",
+    "whyItMattered": "It was among the most violent eruptions in recorded history and gave science its first globally observed volcanic catastrophe.",
+    "people": [],
+    "source": "https://en.wikipedia.org/wiki/1883_eruption_of_Krakatoa"
+  },
+  {
+    "id": "berlin-conference",
+    "title": "Berlin Conference sets rules for Africa's partition",
+    "category": "exploration",
+    "year": 1884,
+    "month": 11,
+    "day": 15,
+    "endYear": 1885,
+    "place": "Berlin, Germany",
+    "lat": 52.52,
+    "lng": 13.405,
+    "iso3": [
+      "DEU",
+      "GBR",
+      "FRA",
+      "PRT",
+      "BEL",
+      "ITA",
+      "ESP",
+      "NLD",
+      "USA",
+      "RUS"
+    ],
+    "importance": 3,
+    "summary": "European powers meet in Berlin to regulate the Scramble for Africa, laying down rules for conquest and colonial trade.",
+    "details": "Convened by Otto von Bismarck, the conference opened in November 1884 and closed in February 1885. The General Act recognised King Leopold II's Congo Free State, declared free trade in the Congo basin and set the principle of effective occupation. No African representatives were present as Europe divided the continent.",
+    "whyItMattered": "It legitimised the Scramble for Africa and shaped colonial borders that still influence African politics.",
+    "people": [
+      "Otto von Bismarck"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Berlin_Conference"
+  },
+  {
+    "id": "congo-free-state",
+    "title": "Congo Free State founded under Leopold II",
+    "category": "war",
+    "year": 1885,
+    "month": 7,
+    "day": 1,
+    "endYear": 1908,
+    "place": "Congo Basin",
+    "lat": -0.5,
+    "lng": 23.5,
+    "iso3": [
+      "COD",
+      "BEL"
+    ],
+    "importance": 3,
+    "summary": "King Leopold II of Belgium gains personal control of the Congo, running a rubber and ivory regime of extreme violence.",
+    "details": "Established in 1885, the Congo Free State was ruled as Leopold's private possession, not a Belgian colony. Forced labour quotas for rubber and ivory were enforced by hostage-taking, floggings and mutilation, and millions are estimated to have died. Outrage and the Casement Report led Belgium to annex it in 1908.",
+    "whyItMattered": "It became the archetype of colonial atrocity and helped launch the modern international human-rights movement.",
+    "people": [
+      "Leopold II",
+      "Henry Morton Stanley",
+      "Roger Casement"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Congo_Free_State"
+  },
+  {
+    "id": "indian-national-congress",
+    "title": "Indian National Congress founded",
+    "category": "revolution",
+    "year": 1885,
+    "month": 12,
+    "day": 28,
+    "place": "Bombay, India",
+    "lat": 19.076,
+    "lng": 72.8777,
+    "iso3": [
+      "IND",
+      "GBR"
+    ],
+    "importance": 2,
+    "summary": "Seventy-two delegates meet in Bombay to found the Indian National Congress, which becomes the main vehicle for independence.",
+    "details": "The first session opened on 28 December 1885 with 72 delegates, organised with the help of retired British official A. O. Hume. W. C. Bonnerjee presided, and the early Congress petitioned for greater Indian representation. It later became a mass movement led by Gandhi and Nehru that won independence in 1947.",
+    "whyItMattered": "It created the organisational foundation of India's freedom struggle and of the world's largest democracy.",
+    "people": [
+      "A. O. Hume",
+      "W. C. Bonnerjee",
+      "Dadabhai Naoroji"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Indian_National_Congress"
+  },
+  {
+    "id": "witwatersrand-gold-rush",
+    "title": "Witwatersrand Gold Rush begins",
+    "category": "migration",
+    "year": 1886,
+    "place": "Witwatersrand, South Africa",
+    "lat": -26.2041,
+    "lng": 28.0473,
+    "iso3": [
+      "ZAF"
+    ],
+    "importance": 1,
+    "summary": "The discovery of gold on the Witwatersrand sparks a rush of prospectors and migrants and creates Johannesburg.",
+    "details": "Gold was identified on the Witwatersrand in 1886, prompting an influx of miners, financiers and labourers from Europe, America, Asia and Africa. The boom created Johannesburg and transformed the South African Republic's economy. The region's mineral wealth intensified British-Boer rivalry and demand for African migrant labour.",
+    "whyItMattered": "It made South Africa a gold powerhouse and deepened the conflict that led to the Second Boer War.",
+    "people": [
+      "Cecil Rhodes",
+      "George Harrison"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Witwatersrand_Gold_Rush"
+  },
+  {
+    "id": "yellow-river-flood-1887",
+    "title": "Yellow River flood kills nearly a million",
+    "category": "disaster",
+    "year": 1887,
+    "month": 9,
+    "place": "Henan, China",
+    "lat": 34.75,
+    "lng": 113.65,
+    "iso3": [
+      "CHN"
+    ],
+    "importance": 2,
+    "summary": "The Yellow River bursts its dikes in Henan, inundating thousands of villages and killing at least 900,000 people.",
+    "details": "Heavy rains in late September 1887 overwhelmed dikes near Zhengzhou, sending the river across the North China Plain. The flood covered an enormous area, destroying crops and homes and displacing millions. It is counted among the deadliest natural disasters in recorded history.",
+    "whyItMattered": "It remains one of history's deadliest floods and highlighted the fragility of China's river-control systems.",
+    "people": [],
+    "source": "https://en.wikipedia.org/wiki/1887_Yellow_River_flood"
+  },
+  {
+    "id": "lei-aurea",
+    "title": "Brazil abolishes slavery with the Lei Áurea",
+    "category": "revolution",
+    "year": 1888,
+    "month": 5,
+    "day": 13,
+    "place": "Rio de Janeiro, Brazil",
+    "lat": -22.9068,
+    "lng": -43.1729,
+    "iso3": [
+      "BRA"
+    ],
+    "importance": 3,
+    "summary": "Princess Isabel signs the Golden Law, ending slavery in Brazil, the last country in the Americas to do so.",
+    "details": "The Lei Áurea was passed by parliament and signed on 13 May 1888 amid a mass abolitionist campaign and widespread slave escapes. Brazil had imported more enslaved Africans than any other country in the Americas. Abolition destabilised the monarchy, and the following year a military coup established the republic.",
+    "whyItMattered": "It brought legal slavery in the Americas to an end after three centuries of the Atlantic slave trade.",
+    "people": [
+      "Princess Isabel",
+      "Joaquim Nabuco"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Lei_%C3%81urea"
+  },
+  {
+    "id": "flu-pandemic-1889",
+    "title": "1889 flu pandemic circles the globe",
+    "category": "epidemic",
+    "year": 1889,
+    "endYear": 1890,
+    "place": "St. Petersburg, Russia / Global",
+    "lat": 59.9343,
+    "lng": 30.3351,
+    "iso3": [
+      "RUS",
+      "GBR",
+      "FRA",
+      "USA",
+      "IND"
+    ],
+    "importance": 2,
+    "summary": "The 'Russian flu' spreads rapidly along rail and shipping routes, killing about one million people worldwide.",
+    "details": "The pandemic emerged in late 1889, with early outbreaks reported in St. Petersburg and other cities. It spread through Europe and reached North America within weeks, aided by faster transport. Although usually called influenza, some researchers have argued it was caused by a coronavirus; it killed roughly one million people.",
+    "whyItMattered": "It demonstrated how steam travel could globalise disease and became a benchmark for modern pandemic response.",
+    "people": [],
+    "source": "https://en.wikipedia.org/wiki/1889%E2%80%931890_pandemic"
+  },
+  {
+    "id": "brazil-republic",
+    "title": "Brazil becomes a republic",
+    "category": "revolution",
+    "year": 1889,
+    "month": 11,
+    "day": 15,
+    "place": "Rio de Janeiro, Brazil",
+    "lat": -22.9068,
+    "lng": -43.1729,
+    "iso3": [
+      "BRA"
+    ],
+    "importance": 1,
+    "summary": "A military coup deposes Emperor Pedro II and proclaims the United States of Brazil, ending the empire.",
+    "details": "On 15 November 1889, Marshal Deodoro da Fonseca led troops to depose Emperor Pedro II, who went into exile in Europe. A provisional government under Deodoro established a federal republic, and a new constitution was adopted in 1891. The republic faced regional revolts and was dominated by coffee and military elites.",
+    "whyItMattered": "It ended Brazil's monarchy and established a federal republican system that still shapes the country.",
+    "people": [
+      "Deodoro da Fonseca",
+      "Pedro II of Brazil"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Proclamation_of_the_Republic_(Brazil)"
+  },
+  {
+    "id": "wounded-knee",
+    "title": "Wounded Knee Massacre",
+    "category": "war",
+    "year": 1890,
+    "month": 12,
+    "day": 29,
+    "place": "Wounded Knee, South Dakota, USA",
+    "lat": 43.14,
+    "lng": -102.36,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 2,
+    "summary": "US cavalry kill hundreds of Lakota men, women and children at Wounded Knee, ending the Ghost Dance movement.",
+    "details": "On 29 December 1890, the 7th Cavalry attempted to disarm a band of Lakota near Wounded Knee Creek. A shot led to indiscriminate firing, killing an estimated 150 to 300 Lakota, including many women and children. The massacre marked the final major armed confrontation of the Plains Indian Wars.",
+    "whyItMattered": "It became a symbol of the dispossession and violence suffered by Native Americans and marked the end of the Plains Wars.",
+    "people": [
+      "Sitting Bull",
+      "Big Foot",
+      "James W. Forsyth"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Wounded_Knee_Massacre"
+  },
+  {
+    "id": "russian-famine",
+    "title": "Russian famine of 1891 to 1892",
+    "category": "epidemic",
+    "year": 1891,
+    "endYear": 1892,
+    "place": "Volga region, Russia",
+    "lat": 51.53,
+    "lng": 46.03,
+    "iso3": [
+      "RUS"
+    ],
+    "importance": 2,
+    "summary": "Crop failure and grain exports cause a catastrophic famine along the Volga, killing hundreds of thousands.",
+    "details": "Drought and poor harvests in 1891 hit the Volga and Black Earth provinces, while the government continued grain exports. Count Leo Tolstoy and relief volunteers organised soup kitchens as the state's response faltered. Estimates of deaths range from roughly 375,000 to 500,000, and the crisis fuelled revolutionary discontent.",
+    "whyItMattered": "It discredited tsarist governance, inspired relief movements and deepened the discontent that led to 1905 and 1917.",
+    "people": [
+      "Leo Tolstoy"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Russian_famine_of_1891%E2%80%931892"
+  },
+  {
+    "id": "ellis-island",
+    "title": "Ellis Island immigration station opens",
+    "category": "migration",
+    "year": 1892,
+    "month": 1,
+    "day": 1,
+    "place": "New York Harbor, USA",
+    "lat": 40.6995,
+    "lng": -74.0396,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 2,
+    "summary": "The federal immigration station on Ellis Island opens, becoming the gateway for millions of immigrants to the United States.",
+    "details": "Ellis Island opened on 1 January 1892, replacing Castle Garden as New York's immigration depot. Annie Moore, a 15-year-old from Ireland, was the first immigrant processed. Over 12 million people passed through the station before it closed in 1954, and it remains a powerful symbol of American immigration.",
+    "whyItMattered": "It became the emblem of mass European immigration to America and reshaped US demographics and identity.",
+    "people": [
+      "Annie Moore"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Ellis_Island"
+  },
+  {
+    "id": "nz-women-suffrage",
+    "title": "New Zealand grants women the right to vote",
+    "category": "revolution",
+    "year": 1893,
+    "month": 9,
+    "day": 19,
+    "place": "Wellington, New Zealand",
+    "lat": -41.2866,
+    "lng": 174.7756,
+    "iso3": [
+      "NZL"
+    ],
+    "importance": 2,
+    "summary": "New Zealand becomes the first self-governing country in the world to give women the parliamentary vote.",
+    "details": "The Electoral Act 1893 received royal assent on 19 September 1893 after a long campaign led by Kate Sheppard and the Women's Christian Temperance Union. More than 25,000 women signed a suffrage petition. In the 1893 election, more than 90,000 women cast ballots.",
+    "whyItMattered": "It was the first national female suffrage in a self-governing state and inspired suffrage campaigns worldwide.",
+    "people": [
+      "Kate Sheppard"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Women%27s_suffrage_in_New_Zealand"
+  },
+  {
+    "id": "overthrow-hawaii",
+    "title": "Overthrow of the Hawaiian Kingdom",
+    "category": "revolution",
+    "year": 1893,
+    "month": 1,
+    "day": 17,
+    "place": "Honolulu, Hawaii",
+    "lat": 21.3069,
+    "lng": -157.8583,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 1,
+    "summary": "American-backed businessmen depose Queen Liliʻuokalani and establish a provisional government, leading to US annexation.",
+    "details": "On 17 January 1893, the Committee of Safety, supported by US marines, seized government buildings and deposed Queen Liliʻuokalani. A provisional government under Sanford B. Dole was recognised by US Minister John Stevens. President Cleveland opposed annexation, but the Republic of Hawaii was annexed by the United States in 1898.",
+    "whyItMattered": "It ended the Hawaiian monarchy and began Hawaii's incorporation into the United States, a legacy still debated today.",
+    "people": [
+      "Liliʻuokalani",
+      "Sanford B. Dole"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Overthrow_of_the_Hawaiian_Kingdom"
+  },
+  {
+    "id": "first-sino-japanese-war",
+    "title": "First Sino-Japanese War begins",
+    "category": "war",
+    "year": 1894,
+    "month": 7,
+    "day": 25,
+    "endYear": 1895,
+    "place": "Korea & Yellow Sea",
+    "lat": 37.5665,
+    "lng": 126.978,
+    "iso3": [
+      "CHN",
+      "JPN",
+      "KOR"
+    ],
+    "importance": 3,
+    "summary": "Japan defeats Qing China in a war over influence in Korea, exposing China's weakness and accelerating Japanese imperialism.",
+    "details": "Fighting began in July 1894 after Japan intervened in a Korean court dispute. Japan's modern navy and army won victories at Pyongyang, the Yalu River and Weihaiwei. The Treaty of Shimonoseki ceded Taiwan to Japan, recognised Korean independence and imposed a large indemnity, triggering the Triple Intervention.",
+    "whyItMattered": "It established Japan as a great power and set off a scramble for concessions in China.",
+    "people": [
+      "Li Hongzhang",
+      "Itō Hirobumi",
+      "Emperor Meiji"
+    ],
+    "source": "https://en.wikipedia.org/wiki/First_Sino-Japanese_War"
+  },
+  {
+    "id": "x-rays",
+    "title": "Röntgen discovers X-rays",
+    "category": "science",
+    "year": 1895,
+    "month": 11,
+    "day": 8,
+    "place": "Würzburg, Germany",
+    "lat": 49.7913,
+    "lng": 9.9534,
+    "iso3": [
+      "DEU"
+    ],
+    "importance": 3,
+    "summary": "Wilhelm Röntgen discovers X-rays, enabling the first images of the interior of the human body.",
+    "details": "Röntgen observed the new rays on 8 November 1895 while experimenting with a Crookes tube and produced the first X-ray image of his wife's hand. He published his findings in December, and within months hospitals and physicists worldwide were using the technology. Röntgen won the first Nobel Prize in Physics in 1901.",
+    "whyItMattered": "It revolutionised medical diagnosis and inaugurated modern medical imaging and radiation physics.",
+    "people": [
+      "Wilhelm Röntgen"
+    ],
+    "source": "https://en.wikipedia.org/wiki/X-ray"
+  },
+  {
+    "id": "battle-adwa",
+    "title": "Battle of Adwa",
+    "category": "war",
+    "year": 1896,
+    "month": 3,
+    "day": 1,
+    "place": "Adwa, Ethiopia",
+    "lat": 14.167,
+    "lng": 38.9,
+    "iso3": [
+      "ETH",
+      "ITA"
+    ],
+    "importance": 3,
+    "summary": "Ethiopia decisively defeats an invading Italian army, preserving its independence and stunning European colonial powers.",
+    "details": "On 1 March 1896, Emperor Menelik II and Empress Taytu led a large Ethiopian army against General Oreste Baratieri at Adwa. The Italians suffered a catastrophic defeat, and Italy signed the Treaty of Addis Ababa recognising Ethiopian sovereignty. Ethiopia became a symbol of African resistance and independence.",
+    "whyItMattered": "It preserved Ethiopian independence and became a founding symbol of Pan-Africanism and anti-colonial resistance.",
+    "people": [
+      "Menelik II",
+      "Taytu Betul",
+      "Oreste Baratieri"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Adwa"
+  },
+  {
+    "id": "klondike-gold-rush",
+    "title": "Klondike Gold Rush begins",
+    "category": "migration",
+    "year": 1896,
+    "month": 8,
+    "day": 16,
+    "endYear": 1899,
+    "place": "Klondike, Yukon, Canada",
+    "lat": 64.06,
+    "lng": -139.43,
+    "iso3": [
+      "CAN",
+      "USA"
+    ],
+    "importance": 2,
+    "summary": "Gold discovered in the Yukon triggers a stampede of about 100,000 prospectors into Canada's remote northwest.",
+    "details": "George Carmack and his Tagish companions found gold at Bonanza Creek on 16 August 1896. News reached Seattle and San Francisco in 1897, prompting a mass migration over treacherous mountain passes and river routes. Dawson City boomed, and the rush accelerated the development of Canada's Yukon territory.",
+    "whyItMattered": "It was the last great North American gold rush and transformed the Yukon's economy, demography and Indigenous communities.",
+    "people": [
+      "George Carmack",
+      "Keish (Skookum Jim)"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Klondike_Gold_Rush"
+  },
+  {
+    "id": "philippine-revolution",
+    "title": "Philippine Revolution begins",
+    "category": "revolution",
+    "year": 1896,
+    "month": 8,
+    "endYear": 1898,
+    "place": "Philippines",
+    "lat": 14.5995,
+    "lng": 120.9842,
+    "iso3": [
+      "PHL",
+      "ESP",
+      "USA"
+    ],
+    "importance": 3,
+    "summary": "Filipinos rise against Spanish colonial rule under the Katipunan, launching a revolution that ends Spanish sovereignty.",
+    "details": "The Katipunan secret society, led by Andrés Bonifacio, launched an armed uprising in August 1896. Fighting spread across Luzon and elsewhere, and Emilio Aguinaldo emerged as a key leader before a truce in 1897. The revolution resumed during the 1898 Spanish-American War, and the Philippines declared independence on 12 June 1898.",
+    "whyItMattered": "It ended centuries of Spanish colonial rule and gave birth to the first Philippine republic.",
+    "people": [
+      "Andrés Bonifacio",
+      "Emilio Aguinaldo",
+      "José Rizal"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Philippine_Revolution"
+  },
+  {
+    "id": "benin-expedition",
+    "title": "British Benin Expedition of 1897",
+    "category": "war",
+    "year": 1897,
+    "month": 2,
+    "place": "Benin City, Nigeria",
+    "lat": 6.335,
+    "lng": 5.627,
+    "iso3": [
+      "NGA",
+      "GBR"
+    ],
+    "importance": 1,
+    "summary": "A British punitive expedition captures and loots Benin City, exiling its king and seizing the Benin Bronzes.",
+    "details": "In February 1897, a British force under Harry Rawson attacked Benin City after an earlier British party was ambushed. The city was burned, King Ovonramwen was exiled, and thousands of bronze, ivory and coral artworks were removed. Many of the Benin Bronzes were sold to museums and remain at the centre of restitution debates.",
+    "whyItMattered": "It destroyed one of West Africa's great kingdoms and dispersed its art, fuelling today's repatriation campaigns.",
+    "people": [
+      "Harry Rawson",
+      "Ovonramwen"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Benin_Expedition_of_1897"
+  },
+  {
+    "id": "spanish-american-war",
+    "title": "Spanish-American War begins",
+    "category": "war",
+    "year": 1898,
+    "month": 4,
+    "day": 21,
+    "place": "Cuba & Philippines",
+    "lat": 23.1136,
+    "lng": -82.3666,
+    "iso3": [
+      "USA",
+      "ESP",
+      "CUB",
+      "PHL",
+      "PRI"
+    ],
+    "importance": 3,
+    "summary": "The United States defeats Spain, ending Spanish colonial rule in the Americas and acquiring overseas territories.",
+    "details": "The war began in April 1898 after the USS Maine exploded in Havana harbor and the US demanded Cuban independence. US forces won victories in Cuba and the Philippines, and Spain signed the Treaty of Paris in December. Spain ceded Puerto Rico, Guam and the Philippines; Cuba became nominally independent in 1902.",
+    "whyItMattered": "It made the United States an imperial power and ended most of Spain's overseas empire.",
+    "people": [
+      "William McKinley",
+      "Theodore Roosevelt",
+      "George Dewey"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Spanish%E2%80%93American_War"
+  },
+  {
+    "id": "curies-radium",
+    "title": "Curies discover radium",
+    "category": "science",
+    "year": 1898,
+    "month": 12,
+    "day": 21,
+    "place": "Paris, France",
+    "lat": 48.8566,
+    "lng": 2.3522,
+    "iso3": [
+      "FRA",
+      "POL"
+    ],
+    "importance": 2,
+    "summary": "Marie and Pierre Curie identify radium, opening the study of radioactivity and its medical and scientific uses.",
+    "details": "The Curies announced the discovery of radium on 21 December 1898, after isolating it from pitchblende ore. Its intense radioactivity challenged existing physics and soon found uses in cancer therapy and luminous paint. Marie Curie became the first woman to win a Nobel Prize and the first person to win Nobels in two sciences.",
+    "whyItMattered": "It founded the study of radioactivity and led directly to nuclear physics and radiotherapy.",
+    "people": [
+      "Marie Curie",
+      "Pierre Curie"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Radium"
+  },
+  {
+    "id": "philippine-american-war",
+    "title": "Philippine-American War begins",
+    "category": "war",
+    "year": 1899,
+    "month": 2,
+    "day": 4,
+    "endYear": 1902,
+    "place": "Philippines",
+    "lat": 14.5995,
+    "lng": 120.9842,
+    "iso3": [
+      "PHL",
+      "USA"
+    ],
+    "importance": 3,
+    "summary": "Fighting erupts between US forces and Filipino nationalists, beginning a brutal war over Philippine independence.",
+    "details": "The war began on 4 February 1899 after US forces fired on Filipino troops near Manila. The US fought a guerrilla campaign that included reconcentration camps and harsh pacification. Estimates of Filipino civilian deaths vary widely, with hundreds of thousands dying from violence and disease; the US declared the war over in 1902.",
+    "whyItMattered": "It revealed the violent cost of US empire and shaped Filipino and American memory for generations.",
+    "people": [
+      "Emilio Aguinaldo",
+      "William McKinley",
+      "Arthur MacArthur Jr."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Philippine%E2%80%93American_War"
+  },
+  {
+    "id": "second-boer-war",
+    "title": "Second Boer War begins",
+    "category": "war",
+    "year": 1899,
+    "month": 10,
+    "day": 11,
+    "endYear": 1902,
+    "place": "South Africa",
+    "lat": -25.7479,
+    "lng": 28.2293,
+    "iso3": [
+      "ZAF",
+      "GBR"
+    ],
+    "importance": 3,
+    "summary": "Britain fights the Boer republics in a costly war marked by guerrilla resistance and concentration camps.",
+    "details": "The war began on 11 October 1899 after tensions over gold, Uitlanders and British suzerainty. After initial Boer successes, Britain sent hundreds of thousands of troops and used scorched-earth tactics and internment camps. Over 20,000 Boer women and children died in British concentration camps, and the republics were annexed.",
+    "whyItMattered": "It consolidated British rule in South Africa and created a humanitarian scandal that reshaped the laws of war.",
+    "people": [
+      "Paul Kruger",
+      "Lord Kitchener",
+      "Emily Hobhouse"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Second_Boer_War"
+  },
+  {
+    "id": "boxer-rebellion",
+    "title": "Boxer Rebellion erupts in China",
+    "category": "revolution",
+    "year": 1899,
+    "endYear": 1901,
+    "place": "Northern China",
+    "lat": 39.9042,
+    "lng": 116.4074,
+    "iso3": [
+      "CHN",
+      "JPN",
+      "RUS",
+      "GBR",
+      "FRA",
+      "USA",
+      "DEU",
+      "ITA",
+      "AUT",
+      "ESP"
+    ],
+    "importance": 3,
+    "summary": "The anti-foreign Boxer movement attacks Chinese Christians and foreigners, culminating in the siege of Beijing's legations.",
+    "details": "The Boxers, a populist martial movement, rose in Shandong in 1899 and gained Empress Dowager Cixi's backing. In 1900 they besieged the foreign legations in Beijing, and an Eight-Nation Alliance invaded and looted the capital. The Boxer Protocol of 1901 imposed a huge indemnity and foreign troops on Chinese soil.",
+    "whyItMattered": "It deepened China's humiliation and helped fuel the revolutionary nationalism that toppled the Qing in 1911.",
+    "people": [
+      "Empress Dowager Cixi",
+      "Edward Seymour",
+      "Alfred von Waldersee"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Boxer_Rebellion"
+  },
+  {
+    "id": "galveston-hurricane",
+    "title": "Galveston Hurricane devastates Texas",
+    "category": "disaster",
+    "year": 1900,
+    "month": 9,
+    "day": 8,
+    "place": "Galveston, Texas, USA",
+    "lat": 29.3013,
+    "lng": -94.7977,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 2,
+    "summary": "A Category 4 hurricane destroys Galveston, killing at least 6,000 people in the deadliest natural disaster in US history.",
+    "details": "The storm made landfall on 8 September 1900 with winds near 145 mph and a storm surge that swept over Galveston Island. Between 6,000 and 12,000 people died and much of the city was destroyed. The disaster led to the construction of a seawall and the adoption of a commission form of city government.",
+    "whyItMattered": "It prompted modern hurricane forecasting and coastal engineering, and remains America's deadliest natural disaster.",
+    "people": [
+      "Isaac Cline"
+    ],
+    "source": "https://en.wikipedia.org/wiki/1900_Galveston_hurricane"
+  },
+  {
+    "id": "marconi-transatlantic",
+    "title": "Marconi sends radio signal across the Atlantic",
+    "category": "science",
+    "year": 1901,
+    "month": 12,
+    "day": 12,
+    "place": "St. John's, Newfoundland",
+    "lat": 47.5615,
+    "lng": -52.7126,
+    "iso3": [
+      "CAN",
+      "GBR",
+      "ITA"
+    ],
+    "importance": 2,
+    "summary": "Guglielmo Marconi receives a wireless signal from Cornwall, proving radio can cross the Atlantic Ocean.",
+    "details": "On 12 December 1901, Marconi's team in St. John's, Newfoundland, detected a weak Morse-code signal from Poldhu, Cornwall. The letter 'S' was transmitted repeatedly by the Poldhu station. The feat silenced sceptics and launched long-range radio communication, leading to Marconi's 1909 Nobel Prize in Physics.",
+    "whyItMattered": "It proved radio's global reach and paved the way for broadcasting and the wireless communications age.",
+    "people": [
+      "Guglielmo Marconi"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Guglielmo_Marconi"
+  },
+  {
+    "id": "mount-pelee",
+    "title": "Mount Pelée destroys Saint-Pierre",
+    "category": "disaster",
+    "year": 1902,
+    "month": 5,
+    "day": 8,
+    "place": "Martinique, Caribbean",
+    "lat": 14.81,
+    "lng": -61.17,
+    "iso3": [
+      "FRA"
+    ],
+    "importance": 1,
+    "summary": "A pyroclastic flow from Mount Pelée wipes out the city of Saint-Pierre, killing nearly all of its 28,000 residents.",
+    "details": "After weeks of eruptions, Mount Pelée exploded on 8 May 1902, sending a fast-moving cloud of hot gas and ash through Saint-Pierre. Almost all residents died; a few survived, including a prisoner held in an underground cell. The disaster became a landmark in volcanology and the study of pyroclastic flows.",
+    "whyItMattered": "It created modern volcano hazard monitoring and became a byword for sudden catastrophe.",
+    "people": [],
+    "source": "https://en.wikipedia.org/wiki/1902_eruption_of_Mount_Pel%C3%A9e"
+  },
+  {
+    "id": "wright-first-flight",
+    "title": "Wright brothers make the first powered flight",
+    "category": "science",
+    "year": 1903,
+    "month": 12,
+    "day": 17,
+    "place": "Kitty Hawk, North Carolina, USA",
+    "lat": 36.02,
+    "lng": -75.67,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 3,
+    "summary": "Orville and Wilbur Wright fly a powered, controlled aircraft for 12 seconds, launching the aviation age.",
+    "details": "On 17 December 1903, Orville Wright piloted the Wright Flyer on its first flight near Kill Devil Hills, covering 120 feet in 12 seconds. Four flights were made that day, the longest lasting 59 seconds. The brothers' glider tests, three-axis controls and lightweight engine solved the problem of controlled powered flight.",
+    "whyItMattered": "It inaugurated human aviation and transformed transport, warfare and global connectivity in the twentieth century.",
+    "people": [
+      "Orville Wright",
+      "Wilbur Wright"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Wright_brothers"
+  },
+  {
+    "id": "panama-independence",
+    "title": "Panama declares independence from Colombia",
+    "category": "revolution",
+    "year": 1903,
+    "month": 11,
+    "day": 3,
+    "place": "Panama City, Panama",
+    "lat": 8.9824,
+    "lng": -79.5199,
+    "iso3": [
+      "PAN",
+      "COL",
+      "USA"
+    ],
+    "importance": 2,
+    "summary": "With US backing, Panama secedes from Colombia and quickly signs a treaty granting the US a canal zone.",
+    "details": "On 3 November 1903, Panamanian separatists backed by the US gunboat Nashville declared independence from Colombia. The US immediately recognised the new republic, and the Hay-Bunau-Varilla Treaty granted it control of the Canal Zone. The Panama Canal opened in 1914, and Panama regained full control of the waterway in 1999.",
+    "whyItMattered": "It created the Republic of Panama and enabled the Panama Canal, reshaping global shipping and US power.",
+    "people": [
+      "Manuel Amador Guerrero",
+      "Theodore Roosevelt"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Secession_of_Panama_from_Colombia"
+  },
+  {
+    "id": "russo-japanese-war",
+    "title": "Russo-Japanese War begins",
+    "category": "war",
+    "year": 1904,
+    "month": 2,
+    "day": 8,
+    "endYear": 1905,
+    "place": "Manchuria & Korea",
+    "lat": 38.8,
+    "lng": 121.25,
+    "iso3": [
+      "RUS",
+      "JPN",
+      "CHN",
+      "KOR"
+    ],
+    "importance": 3,
+    "summary": "Japan attacks Russian forces in Manchuria and defeats Russia, becoming the first Asian power to beat a European great power.",
+    "details": "Japan launched a surprise attack on Port Arthur in February 1904 and won battles on land and sea, including Tsushima in May 1905. The Treaty of Portsmouth, mediated by Theodore Roosevelt, gave Japan the Liaodong leasehold, southern Sakhalin and recognition of its interests in Korea. Russia's defeat triggered the 1905 Revolution.",
+    "whyItMattered": "It shattered the myth of European invincibility, encouraged anti-colonial movements and led to Japan's annexation of Korea.",
+    "people": [
+      "Nicholas II",
+      "Tōgō Heihachirō",
+      "Emperor Meiji"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Russo-Japanese_War"
+  },
+  {
+    "id": "herero-nama-genocide",
+    "title": "Herero and Nama genocide begins",
+    "category": "war",
+    "year": 1904,
+    "month": 1,
+    "day": 12,
+    "endYear": 1908,
+    "place": "German South West Africa (Namibia)",
+    "lat": -22.57,
+    "lng": 17.08,
+    "iso3": [
+      "NAM",
+      "DEU"
+    ],
+    "importance": 3,
+    "summary": "Germany wages a campaign of extermination against the Herero and Nama peoples in German South West Africa.",
+    "details": "After the Herero uprising began on 12 January 1904, German commander Lothar von Trotha issued an extermination order and drove survivors into the Omaheke desert. Thousands died in battle or of thirst, and many more were imprisoned in camps such as Shark Island. An estimated 40,000 to 80,000 Herero and 10,000 Nama died.",
+    "whyItMattered": "It is widely considered the first genocide of the twentieth century and foreshadowed Nazi racial policies.",
+    "people": [
+      "Lothar von Trotha",
+      "Samuel Maharero"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Herero_and_Nama_genocide"
+  },
+  {
+    "id": "russian-revolution-1905",
+    "title": "Russian Revolution of 1905 begins",
+    "category": "revolution",
+    "year": 1905,
+    "month": 1,
+    "day": 22,
+    "endYear": 1907,
+    "place": "St. Petersburg, Russia",
+    "lat": 59.9343,
+    "lng": 30.3351,
+    "iso3": [
+      "RUS"
+    ],
+    "importance": 3,
+    "summary": "Troops fire on peaceful protesters on Bloody Sunday, triggering mass strikes, mutinies and Russia's first constitution.",
+    "details": "On 22 January 1905, troops shot demonstrators marching on the Winter Palace, an event known as Bloody Sunday. Strikes, peasant revolts and the mutiny on the battleship Potemkin spread across the empire. Nicholas II granted the October Manifesto and a Duma, but the regime reasserted control by 1907.",
+    "whyItMattered": "It forced Russia's first constitutional experiment and paved the way for the 1917 revolutions.",
+    "people": [
+      "Nicholas II",
+      "Georgy Gapon"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Russian_Revolution_of_1905"
+  },
+  {
+    "id": "norway-independence",
+    "title": "Norway dissolves its union with Sweden",
+    "category": "revolution",
+    "year": 1905,
+    "month": 6,
+    "day": 7,
+    "place": "Oslo, Norway",
+    "lat": 59.9139,
+    "lng": 10.7522,
+    "iso3": [
+      "NOR",
+      "SWE"
+    ],
+    "importance": 1,
+    "summary": "Norway's parliament declares the union with Sweden dissolved, and Norway becomes an independent kingdom.",
+    "details": "On 7 June 1905, the Storting unanimously dissolved the union with Sweden after a dispute over consular representation. A referendum in August overwhelmingly endorsed dissolution, and Sweden agreed to the peaceful separation at Karlstad. Prince Carl of Denmark was elected king and took the name Haakon VII.",
+    "whyItMattered": "It ended nearly a century of Swedish-Norwegian union and established modern independent Norway.",
+    "people": [
+      "Christian Michelsen",
+      "Haakon VII"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Dissolution_of_the_union_between_Norway_and_Sweden"
+  },
+  {
+    "id": "einstein-1905",
+    "title": "Einstein's annus mirabilis",
+    "category": "science",
+    "year": 1905,
+    "place": "Bern, Switzerland",
+    "lat": 46.948,
+    "lng": 7.4474,
+    "iso3": [
+      "CHE"
+    ],
+    "importance": 3,
+    "summary": "Albert Einstein publishes four papers that reshape physics, including special relativity and the equation E=mc².",
+    "details": "While working as a patent clerk in Bern, Einstein published papers in 1905 on the photoelectric effect, Brownian motion, special relativity and mass-energy equivalence. Special relativity overthrew absolute space and time, while E=mc² linked mass and energy. The photoelectric paper won him the 1921 Nobel Prize in Physics.",
+    "whyItMattered": "It transformed modern physics and laid the foundations for quantum theory and nuclear energy.",
+    "people": [
+      "Albert Einstein"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Annus_mirabilis_papers"
+  },
+  {
+    "id": "sf-earthquake",
+    "title": "San Francisco earthquake and fire",
+    "category": "disaster",
+    "year": 1906,
+    "month": 4,
+    "day": 18,
+    "place": "San Francisco, USA",
+    "lat": 37.7749,
+    "lng": -122.4194,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 3,
+    "summary": "A magnitude 7.9 earthquake and raging fires destroy most of San Francisco, killing more than 3,000 people.",
+    "details": "The earthquake struck at 5:12 a.m. on 18 April 1906 and ruptured the San Andreas Fault for hundreds of miles. Broken gas lines ignited fires that burned for days, destroying over 80 percent of the city. The disaster spurred earthquake science and rebuilding, and the city hosted the 1915 Panama-Pacific Exposition.",
+    "whyItMattered": "It advanced seismology and urban fire safety, and became a defining event in San Francisco's history.",
+    "people": [],
+    "source": "https://en.wikipedia.org/wiki/1906_San_Francisco_earthquake"
+  },
+  {
+    "id": "persian-constitutional-revolution",
+    "title": "Persian constitution proclaimed",
+    "category": "revolution",
+    "year": 1906,
+    "month": 8,
+    "day": 5,
+    "endYear": 1911,
+    "place": "Tehran, Iran",
+    "lat": 35.6892,
+    "lng": 51.389,
+    "iso3": [
+      "IRN"
+    ],
+    "importance": 1,
+    "summary": "Mozaffar ad-Din Shah grants a constitution after mass protests, establishing Iran's first parliament.",
+    "details": "The constitutional movement forced Mozaffar ad-Din Shah Qajar to issue a decree on 5 August 1906 establishing a constitutional monarchy. The first Majlis convened in October 1906 and drafted a constitution. Mohammad Ali Shah bombarded parliament in 1908, but the movement recovered until Russian intervention in 1911.",
+    "whyItMattered": "It founded Iran's constitutional tradition and parliamentary politics, shaping the country's modern history.",
+    "people": [
+      "Mozaffar ad-Din Shah Qajar",
+      "Mohammad Ali Shah Qajar"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Persian_Constitutional_Revolution"
+  },
+  {
+    "id": "young-turk-revolution",
+    "title": "Young Turk Revolution restores Ottoman constitution",
+    "category": "revolution",
+    "year": 1908,
+    "month": 7,
+    "day": 3,
+    "place": "Ottoman Empire",
+    "lat": 41.0082,
+    "lng": 28.9784,
+    "iso3": [
+      "TUR",
+      "MKD",
+      "BGR"
+    ],
+    "importance": 3,
+    "summary": "Army officers revolt in Macedonia, forcing Sultan Abdul Hamid II to restore the constitution and parliament.",
+    "details": "On 3 July 1908, Major Ahmed Niyazi raised rebellion in Ottoman Macedonia, backed by the Committee of Union and Progress. Sultan Abdul Hamid II capitulated on 24 July and restored the 1876 constitution, ending thirty years of absolutism. The revolution prompted Bulgaria's independence and Austria's annexation of Bosnia.",
+    "whyItMattered": "It ended absolute monarchy in the Ottoman Empire and set off crises that reshaped the Balkans and Middle East.",
+    "people": [
+      "Ahmed Niyazi",
+      "Abdul Hamid II",
+      "Enver Pasha"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Young_Turk_Revolution"
+  },
+  {
+    "id": "messina-earthquake",
+    "title": "Messina earthquake devastates Sicily and Calabria",
+    "category": "disaster",
+    "year": 1908,
+    "month": 12,
+    "day": 28,
+    "place": "Messina, Sicily, Italy",
+    "lat": 38.1938,
+    "lng": 15.554,
+    "iso3": [
+      "ITA"
+    ],
+    "importance": 2,
+    "summary": "A magnitude 7.1 earthquake and tsunami destroy Messina and Reggio Calabria, killing about 80,000 people.",
+    "details": "The earthquake struck the Strait of Messina early on 28 December 1908, levelling most buildings in Messina and Reggio Calabria. A tsunami followed, and fires and looting compounded the disaster. Relief arrived from around the world, and the catastrophe led to new seismic building codes in Italy.",
+    "whyItMattered": "It remains Europe's deadliest earthquake and prompted modern earthquake engineering and disaster relief.",
+    "people": [],
+    "source": "https://en.wikipedia.org/wiki/1908_Messina_earthquake"
+  },
+  {
+    "id": "peary-north-pole",
+    "title": "Peary claims to reach the North Pole",
+    "category": "exploration",
+    "year": 1909,
+    "month": 4,
+    "day": 6,
+    "place": "North Pole",
+    "lat": 90,
+    "lng": 0,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 1,
+    "summary": "Robert Peary, Matthew Henson and four Inuit companions reach the North Pole, though the claim remains disputed.",
+    "details": "On 6 April 1909, Peary's expedition reported reaching the North Pole with Henson and Inuit men Ootah, Egigingwah, Seegloo and Ooqueah. Peary was widely celebrated, but doubts about his navigation and the lack of independent verification persist. The feat capped a century of Arctic exploration.",
+    "whyItMattered": "It marked the high point of the heroic age of Arctic exploration and remains one of its most debated feats.",
+    "people": [
+      "Robert Peary",
+      "Matthew Henson"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Robert_Peary"
+  },
+  {
+    "id": "haber-bosch",
+    "title": "Haber-Bosch process synthesizes ammonia",
+    "category": "science",
+    "year": 1909,
+    "place": "Karlsruhe, Germany",
+    "lat": 49.0069,
+    "lng": 8.4037,
+    "iso3": [
+      "DEU"
+    ],
+    "importance": 2,
+    "summary": "Fritz Haber and Carl Bosch develop a process to make ammonia from air, enabling synthetic fertilisers and explosives.",
+    "details": "Haber demonstrated high-pressure ammonia synthesis in his laboratory in 1909, and Bosch industrialised the process at BASF. The first large plant opened at Oppau in 1913. By fixing atmospheric nitrogen, Haber-Bosch vastly expanded food production but also supplied Germany with nitrates for explosives in both world wars.",
+    "whyItMattered": "It enabled modern agriculture for billions of people while also making industrial-scale explosives possible.",
+    "people": [
+      "Fritz Haber",
+      "Carl Bosch"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Haber%E2%80%93Bosch_process"
+  },
+  {
+    "id": "japan-annexes-korea",
+    "title": "Japan annexes Korea",
+    "category": "war",
+    "year": 1910,
+    "month": 8,
+    "day": 22,
+    "place": "Korea",
+    "lat": 37.5665,
+    "lng": 126.978,
+    "iso3": [
+      "KOR",
+      "JPN"
+    ],
+    "importance": 2,
+    "summary": "Japan formally annexes the Korean Empire, beginning thirty-five years of colonial rule.",
+    "details": "The Japan-Korea Annexation Treaty was signed on 22 August 1910 and proclaimed on 29 August, ending the Korean Empire. Japan had made Korea a protectorate in 1905, and Korean nationalists opposed the treaty. Colonial rule brought modern infrastructure but also forced assimilation, land seizures and repression.",
+    "whyItMattered": "It extinguished Korean sovereignty until 1945 and left deep legacies in Korean identity and regional relations.",
+    "people": [
+      "Sunjong",
+      "Terauchi Masatake"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Japan%E2%80%93Korea_Treaty_of_1910"
+  },
+  {
+    "id": "mexican-revolution",
+    "title": "Mexican Revolution begins",
+    "category": "revolution",
+    "year": 1910,
+    "month": 11,
+    "day": 20,
+    "endYear": 1920,
+    "place": "Mexico",
+    "lat": 19.4326,
+    "lng": -99.1332,
+    "iso3": [
+      "MEX"
+    ],
+    "importance": 3,
+    "summary": "Francisco Madero calls for revolt against Porfirio Díaz, launching a decade of revolution and civil war.",
+    "details": "Madero issued the Plan of San Luis Potosí in November 1910, calling for an uprising on 20 November. Rebels under Pancho Villa and Emiliano Zapata helped topple Díaz in 1911, but factional war continued. The 1917 Constitution brought land reform, labour rights and secular education, and the conflict cost over a million lives.",
+    "whyItMattered": "It ended the Porfiriato and produced Mexico's revolutionary constitution, reshaping the country's politics and culture.",
+    "people": [
+      "Francisco I. Madero",
+      "Porfirio Díaz",
+      "Pancho Villa",
+      "Emiliano Zapata"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Mexican_Revolution"
+  },
+  {
+    "id": "xinhai-revolution",
+    "title": "Xinhai Revolution topples the Qing dynasty",
+    "category": "revolution",
+    "year": 1911,
+    "month": 10,
+    "day": 10,
+    "endYear": 1912,
+    "place": "Wuchang, Wuhan, China",
+    "lat": 30.5928,
+    "lng": 114.3055,
+    "iso3": [
+      "CHN"
+    ],
+    "importance": 3,
+    "summary": "The Wuchang Uprising sparks a nationwide revolt that ends two millennia of imperial rule and creates the Republic of China.",
+    "details": "On 10 October 1911, soldiers in Wuchang mutinied, setting off secessions across southern China. Sun Yat-sen's allies and Qing general Yuan Shikai negotiated the abdication of the child emperor Puyi on 12 February 1912. Sun became provisional president on 1 January 1912, though Yuan soon took power.",
+    "whyItMattered": "It ended the Qing dynasty and over 2,000 years of imperial rule, founding Asia's first republic.",
+    "people": [
+      "Sun Yat-sen",
+      "Yuan Shikai",
+      "Huang Xing",
+      "Puyi"
+    ],
+    "source": "https://en.wikipedia.org/wiki/1911_Revolution"
+  },
+  {
+    "id": "amundsen-south-pole",
+    "title": "Amundsen reaches the South Pole",
+    "category": "exploration",
+    "year": 1911,
+    "month": 12,
+    "day": 14,
+    "place": "South Pole",
+    "lat": -90,
+    "lng": 0,
+    "iso3": [
+      "NOR"
+    ],
+    "importance": 3,
+    "summary": "Roald Amundsen's Norwegian party becomes the first expedition to reach the Geographic South Pole.",
+    "details": "Amundsen's team set out from the Bay of Whales in October 1911 using skis and sled dogs. They reached the South Pole on 14 December 1911, five weeks before Robert Falcon Scott's British party. Amundsen's careful planning made the journey a triumph, and he later led the first flight over the North Pole in 1926.",
+    "whyItMattered": "It won the race to the South Pole and became a model of polar exploration planning and endurance.",
+    "people": [
+      "Roald Amundsen"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Amundsen%27s_South_Pole_expedition"
+  },
+  {
+    "id": "triangle-fire",
+    "title": "Triangle Shirtwaist Factory fire",
+    "category": "disaster",
+    "year": 1911,
+    "month": 3,
+    "day": 25,
+    "place": "New York City, USA",
+    "lat": 40.7128,
+    "lng": -74.006,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 2,
+    "summary": "A fire at a New York garment factory kills 146 workers, mostly immigrant women, exposing deadly sweatshop conditions.",
+    "details": "The fire broke out on 25 March 1911 on the upper floors of the Asch Building, where exits were locked and the fire escape collapsed. Many workers jumped to their deaths. The tragedy galvanised the labour movement and led to sweeping workplace safety and fire-code reforms in New York and beyond.",
+    "whyItMattered": "It drove major labour and safety reforms and became a defining moment in the fight for workers' rights.",
+    "people": [
+      "Frances Perkins"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Triangle_Shirtwaist_Factory_fire"
+  },
+  {
+    "id": "titanic",
+    "title": "Titanic sinks on its maiden voyage",
+    "category": "disaster",
+    "year": 1912,
+    "month": 4,
+    "day": 15,
+    "place": "North Atlantic Ocean",
+    "lat": 41.726,
+    "lng": -49.948,
+    "iso3": [
+      "GBR",
+      "USA"
+    ],
+    "importance": 3,
+    "summary": "The RMS Titanic strikes an iceberg and sinks, killing more than 1,500 people aboard the world's largest ocean liner.",
+    "details": "The Titanic struck an iceberg late on 14 April 1912 and sank early on 15 April, about 400 nautical miles south of Newfoundland. Too few lifeboats and outdated safety rules contributed to the death toll of over 1,500. The disaster led to the first International Convention for the Safety of Life at Sea.",
+    "whyItMattered": "It shattered faith in technological infallibility and led to sweeping reforms in maritime safety.",
+    "people": [
+      "Edward Smith",
+      "John Jacob Astor IV"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Sinking_of_the_Titanic"
+  },
+  {
+    "id": "balkan-wars",
+    "title": "Balkan Wars begin",
+    "category": "war",
+    "year": 1912,
+    "month": 10,
+    "day": 8,
+    "endYear": 1913,
+    "place": "Balkan Peninsula",
+    "lat": 41,
+    "lng": 21.5,
+    "iso3": [
+      "TUR",
+      "BGR",
+      "SRB",
+      "GRC",
+      "MNE",
+      "ROU",
+      "ALB",
+      "MKD"
+    ],
+    "importance": 3,
+    "summary": "The Balkan League defeats the Ottoman Empire and then fights over the spoils, redrawing the map of southeastern Europe.",
+    "details": "The First Balkan War began in October 1912 as Bulgaria, Serbia, Greece and Montenegro attacked the Ottomans, overrunning Macedonia and Thrace. The Second Balkan War broke out in 1913 when Bulgaria attacked its former allies and lost. The wars created an independent Albania and left Serbia enlarged and Austria-Hungary alarmed.",
+    "whyItMattered": "They stripped the Ottomans of almost all European territory and helped trigger the First World War.",
+    "people": [
+      "Mehmed V",
+      "Ferdinand I of Bulgaria"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Balkan_Wars"
+  },
+  {
+    "id": "ford-assembly-line",
+    "title": "Ford introduces the moving assembly line",
+    "category": "science",
+    "year": 1913,
+    "month": 10,
+    "day": 7,
+    "place": "Highland Park, Michigan, USA",
+    "lat": 42.4056,
+    "lng": -83.0969,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 2,
+    "summary": "Ford Motor Company begins the moving assembly line for the Model T, revolutionising mass production.",
+    "details": "On 7 October 1913, Ford's Highland Park plant began using a moving conveyor assembly line for Model T chassis. The innovation cut assembly time dramatically and helped lower the Model T's price from $850 in 1908 to under $300 by the 1920s. Mass production transformed industry, labour and consumer culture worldwide.",
+    "whyItMattered": "It made the automobile affordable and established mass production as the defining industrial model of the century.",
+    "people": [
+      "Henry Ford"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Assembly_line"
+  },
+  {
+    "id": "bohr-model",
+    "title": "Bohr proposes his quantum model of the atom",
+    "category": "science",
+    "year": 1913,
+    "place": "Copenhagen, Denmark",
+    "lat": 55.6761,
+    "lng": 12.5683,
+    "iso3": [
+      "DNK",
+      "GBR"
+    ],
+    "importance": 1,
+    "summary": "Niels Bohr introduces a quantum model of the atom, explaining atomic spectra and earning a Nobel Prize.",
+    "details": "Bohr published his model in a trilogy of papers in 1913, building on Rutherford's nuclear atom and Planck's quantum theory. He proposed that electrons occupy discrete energy levels and jump between them by emitting or absorbing photons. The model explained the hydrogen spectrum and became a stepping stone to quantum mechanics.",
+    "whyItMattered": "It connected quantum theory to atomic structure and guided the development of modern physics.",
+    "people": [
+      "Niels Bohr"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Bohr_model"
+  },
+  {
+    "id": "typewriter-1874",
+    "title": "Sholes and Glidden typewriter reaches market",
+    "category": "science",
+    "year": 1874,
+    "place": "Ilion, New York, USA",
+    "lat": 43.015,
+    "lng": -75.038,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 1,
+    "summary": "The Remington-made Sholes and Glidden becomes the first commercially successful typewriter, with the QWERTY keyboard.",
+    "details": "Developed by Christopher Latham Sholes and Carlos Glidden and manufactured by Remington & Sons, the machine went on sale in 1874. Its QWERTY keyboard layout was designed to reduce typebar jams and remains standard today. The typewriter transformed office work and opened clerical jobs to women.",
+    "whyItMattered": "It mechanised writing and office work and gave the world the QWERTY keyboard still used on computers.",
+    "people": [
+      "Christopher Latham Sholes",
+      "Carlos Glidden"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Sholes_and_Glidden_typewriter"
+  },
+  {
+    "id": "finnish-parliament-1907",
+    "title": "Finnish election seats the world's first women MPs",
+    "category": "revolution",
+    "year": 1907,
+    "month": 3,
+    "day": 15,
+    "place": "Helsinki, Finland",
+    "lat": 60.1699,
+    "lng": 24.9384,
+    "iso3": [
+      "FIN",
+      "RUS"
+    ],
+    "importance": 1,
+    "summary": "Finland elects 19 women to its new parliament, the first female legislators in the world.",
+    "details": "The 1907 election followed the 1906 reform that created a unicameral parliament and gave women full suffrage in the Grand Duchy of Finland. Nineteen women were elected, becoming the first female members of a national parliament. The Social Democrats won the largest share of seats.",
+    "whyItMattered": "It was the first national parliament to include women and a milestone in the global struggle for women's political rights.",
+    "people": [
+      "Miina Sillanpää"
+    ],
+    "source": "https://en.wikipedia.org/wiki/1907_Finnish_parliamentary_election"
+  }
+]

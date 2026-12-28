@@ -1,0 +1,2198 @@
+[
+  {
+    "id": "bosnian-war",
+    "title": "Bosnian War begins",
+    "category": "war",
+    "year": 1992,
+    "month": 4,
+    "day": 6,
+    "endYear": 1995,
+    "place": "Sarajevo",
+    "lat": 43.86,
+    "lng": 18.41,
+    "iso3": [
+      "BIH",
+      "SRB",
+      "HRV"
+    ],
+    "importance": 3,
+    "summary": "Inter-ethnic war in Bosnia and Herzegovina killed more than 100,000 people and displaced over two million before NATO intervention.",
+    "details": "It began after Bosnia's independence referendum and pitted Bosniak-led government forces against Bosnian Serb and Croat separatists backed by Serbia and Croatia. NATO air strikes and the Dayton Accords ended fighting in late 1995.",
+    "whyItMattered": "Europe's deadliest conflict since World War II produced the Srebrenica genocide and reshaped post-Cold War humanitarian intervention.",
+    "people": [
+      "Radovan Karadžić",
+      "Slobodan Milošević",
+      "Alija Izetbegović",
+      "Franjo Tuđman"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Bosnian_War"
+  },
+  {
+    "id": "bosnian-refugee-crisis",
+    "title": "Bosnian War triggers mass refugee exodus",
+    "category": "migration",
+    "year": 1992,
+    "month": 4,
+    "endYear": 1995,
+    "place": "Bosnia and Herzegovina",
+    "lat": 44,
+    "lng": 18,
+    "iso3": [
+      "BIH",
+      "HRV",
+      "SRB",
+      "DEU",
+      "AUT"
+    ],
+    "importance": 2,
+    "summary": "More than two million Bosniaks, Croats and Serbs were uprooted by ethnic cleansing and fighting, creating Europe's largest refugee crisis since WWII.",
+    "details": "By June 1992, about 2.6 million people had become refugees or internally displaced, and Croatia alone sheltered over 300,000 by September. Many resettled in Germany, Austria and other European states during and after the war.",
+    "whyItMattered": "Reshaped European asylum policy and made 'ethnic cleansing' a defining humanitarian issue of the 1990s.",
+    "people": [],
+    "source": "https://en.wikipedia.org/wiki/Ethnic_cleansing_in_the_Bosnian_War"
+  },
+  {
+    "id": "mozambique-peace-accords",
+    "title": "Rome peace accords end Mozambican Civil War",
+    "category": "war",
+    "year": 1992,
+    "month": 10,
+    "day": 4,
+    "place": "Rome",
+    "lat": 41.9,
+    "lng": 12.5,
+    "iso3": [
+      "MOZ",
+      "ITA"
+    ],
+    "importance": 1,
+    "summary": "The Rome General Peace Accords ended 16 years of civil war between FRELIMO and RENAMO, paving the way for multiparty elections.",
+    "details": "Signed in Rome on 4 October 1992 after mediation by the Sant'Egidio community and the UN, the deal demobilized fighters and led to elections in 1994. The war had killed over one million people and displaced about five million.",
+    "whyItMattered": "Ended one of Africa's longest Cold War proxy wars and became a model for internationally mediated peace deals.",
+    "people": [
+      "Joaquim Chissano",
+      "Afonso Dhlakama"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Mozambican_Civil_War"
+  },
+  {
+    "id": "world-wide-web-royalty-free",
+    "title": "CERN makes the World Wide Web royalty-free",
+    "category": "science",
+    "year": 1993,
+    "month": 4,
+    "day": 30,
+    "place": "Geneva",
+    "lat": 46.23,
+    "lng": 6.05,
+    "iso3": [
+      "CHE",
+      "FRA"
+    ],
+    "importance": 3,
+    "summary": "CERN made the World Wide Web's protocols and code available royalty-free, enabling the web to spread rapidly beyond research labs.",
+    "details": "Tim Berners-Lee invented the web at CERN in 1989; on 30 April 1993 the lab released its code royalty-free. Mosaic and later browsers opened the web to the public, and websites grew from dozens to millions.",
+    "whyItMattered": "Turned the internet into a global publishing and commerce platform and laid the foundation of the digital economy.",
+    "people": [
+      "Tim Berners-Lee"
+    ],
+    "source": "https://en.wikipedia.org/wiki/World_Wide_Web"
+  },
+  {
+    "id": "oslo-accords",
+    "title": "Oslo Accords signed",
+    "category": "revolution",
+    "year": 1993,
+    "month": 9,
+    "day": 13,
+    "place": "Washington, D.C.",
+    "lat": 38.9,
+    "lng": -77.04,
+    "iso3": [
+      "ISR",
+      "PSE",
+      "USA",
+      "NOR"
+    ],
+    "importance": 3,
+    "summary": "Israel and the PLO exchanged mutual recognition and signed a framework for Palestinian interim self-rule.",
+    "details": "Oslo I was signed on the White House lawn on 13 September 1993, establishing mutual recognition and interim Palestinian self-rule. Oslo II followed in 1995, but final-status issues remained unresolved.",
+    "whyItMattered": "Produced the first mutual recognition between Israel and the PLO, but its failure to deliver a final peace helped fuel the Second Intifada.",
+    "people": [
+      "Yitzhak Rabin",
+      "Yasser Arafat",
+      "Bill Clinton"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Oslo_Accords"
+  },
+  {
+    "id": "burundian-civil-war",
+    "title": "Burundian Civil War begins",
+    "category": "war",
+    "year": 1993,
+    "month": 10,
+    "day": 21,
+    "endYear": 2005,
+    "place": "Bujumbura",
+    "lat": -3.38,
+    "lng": 29.36,
+    "iso3": [
+      "BDI"
+    ],
+    "importance": 1,
+    "summary": "The assassination of Burundi's first elected Hutu president triggered a 12-year civil war that killed about 300,000 people.",
+    "details": "After Tutsi paratroopers killed President Melchior Ndadaye in October 1993, Hutu rebels and the Tutsi-dominated army fought a brutal war marked by massacres and child soldiers. Peace deals and the 2005 swearing-in of Pierre Nkurunziza formally ended it.",
+    "whyItMattered": "Became a symbol of the Great Lakes region's ethnic wars and left deep Hutu-Tutsi grievances that erupted again in 2015.",
+    "people": [
+      "Melchior Ndadaye",
+      "Pierre Buyoya",
+      "Pierre Nkurunziza"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Burundian_Civil_War"
+  },
+  {
+    "id": "rwandan-genocide",
+    "title": "Rwandan genocide begins",
+    "category": "war",
+    "year": 1994,
+    "month": 4,
+    "day": 7,
+    "place": "Kigali",
+    "lat": -1.94,
+    "lng": 30.06,
+    "iso3": [
+      "RWA"
+    ],
+    "importance": 3,
+    "summary": "Extremist Hutu militias and army units began mass killings of Tutsis and moderate Hutus after President Habyarimana's plane was shot down.",
+    "details": "Over about 100 days, most scholarly estimates suggest 500,000 to 662,000 Tutsi were killed, along with moderate Hutus; the RPF captured Kigali in July 1994. The genocide ended as the Hutu-led government collapsed.",
+    "whyItMattered": "Led to the International Criminal Tribunal for Rwanda and became a byword for the world's failure to prevent genocide.",
+    "people": [
+      "Théoneste Bagosora",
+      "Juvénal Habyarimana",
+      "Paul Kagame",
+      "Roméo Dallaire"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Rwandan_genocide"
+  },
+  {
+    "id": "mandela-elected",
+    "title": "Mandela elected in South Africa's first free vote",
+    "category": "revolution",
+    "year": 1994,
+    "month": 4,
+    "day": 27,
+    "place": "South Africa",
+    "lat": -30.56,
+    "lng": 22.94,
+    "iso3": [
+      "ZAF"
+    ],
+    "importance": 3,
+    "summary": "South Africa's first all-race election ended white-minority rule and made Nelson Mandela the country's first Black president.",
+    "details": "The ANC won 62.65% in the April 26-29 vote, and Mandela was inaugurated on May 10, 1994. The election ended apartheid and led to a government of national unity that included the National Party and Inkatha.",
+    "whyItMattered": "Marked the end of apartheid and became a global symbol of peaceful transition from racial dictatorship.",
+    "people": [
+      "Nelson Mandela",
+      "F. W. de Klerk"
+    ],
+    "source": "https://en.wikipedia.org/wiki/1994_South_African_general_election"
+  },
+  {
+    "id": "rwandan-refugee-crisis",
+    "title": "Rwandan refugee crisis and Goma cholera outbreak",
+    "category": "migration",
+    "year": 1994,
+    "month": 7,
+    "place": "Goma",
+    "lat": -1.68,
+    "lng": 29.22,
+    "iso3": [
+      "COD",
+      "RWA",
+      "TZA",
+      "BDI"
+    ],
+    "importance": 2,
+    "summary": "Over two million Rwandans, mostly Hutus, fled abroad; overcrowded camps became bases for militants and a deadly cholera outbreak.",
+    "details": "After the RPF took Kigali, more than 800,000 people crossed into Goma in just a few days, and over 50,000 died, mainly from cholera. Militias controlled the camps and used them to launch attacks, helping trigger the First Congo War.",
+    "whyItMattered": "Turned a genocide's aftermath into a regional refugee and security crisis and drew the Great Lakes into Congo's wars.",
+    "people": [
+      "Juvénal Habyarimana",
+      "Paul Kagame",
+      "Mobutu Sese Seko"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Great_Lakes_refugee_crisis"
+  },
+  {
+    "id": "first-chechen-war",
+    "title": "First Chechen War begins",
+    "category": "war",
+    "year": 1994,
+    "month": 12,
+    "day": 11,
+    "endYear": 1996,
+    "place": "Grozny",
+    "lat": 43.32,
+    "lng": 45.7,
+    "iso3": [
+      "RUS"
+    ],
+    "importance": 2,
+    "summary": "Russia invaded secessionist Chechnya, triggering a brutal 21-month war that ended in a humiliating Russian withdrawal.",
+    "details": "The assault devastated Grozny and killed tens of thousands, including many civilians. The Khasavyurt Accord of August 1996 deferred Chechnya's status and left it de facto independent.",
+    "whyItMattered": "Exposed the weakness of post-Soviet Russia's military and set the stage for the second war.",
+    "people": [
+      "Boris Yeltsin",
+      "Dzhokhar Dudayev",
+      "Aslan Maskhadov"
+    ],
+    "source": "https://en.wikipedia.org/wiki/First_Chechen_War"
+  },
+  {
+    "id": "srebrenica-massacre",
+    "title": "Srebrenica massacre",
+    "category": "war",
+    "year": 1995,
+    "month": 7,
+    "day": 11,
+    "place": "Srebrenica",
+    "lat": 44.1,
+    "lng": 19.3,
+    "iso3": [
+      "BIH",
+      "SRB"
+    ],
+    "importance": 3,
+    "summary": "Bosnian Serb forces overran a UN-designated safe zone and killed more than 8,000 Bosniak men and boys, Europe's worst massacre since WWII.",
+    "details": "After the town fell on 11 July, Bosnian Serb forces under Ratko Mladić separated and shot more than 8,000 Bosniak men and boys; Dutch UN peacekeepers did not stop the killings. Women, children and elderly people were bused out.",
+    "whyItMattered": "Was ruled genocide by international courts, became a symbol of UN peacekeeping failure and helped trigger decisive NATO intervention.",
+    "people": [
+      "Ratko Mladić",
+      "Radovan Karadžić"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Srebrenica_massacre"
+  },
+  {
+    "id": "nepalese-civil-war",
+    "title": "Nepalese Civil War begins",
+    "category": "war",
+    "year": 1996,
+    "month": 2,
+    "day": 13,
+    "endYear": 2006,
+    "place": "Rolpa, Nepal",
+    "lat": 28.38,
+    "lng": 82.62,
+    "iso3": [
+      "NPL"
+    ],
+    "importance": 1,
+    "summary": "Maoist rebels launched a 'People's War' that grew into a decade-long insurgency and ended Nepal's Hindu monarchy.",
+    "details": "The conflict killed more than 17,000 people and was marked by abductions, disappearances and extrajudicial killings by both sides. The 2006 Comprehensive Peace Accord brought the Maoists into mainstream politics and led to the abolition of the monarchy in 2008.",
+    "whyItMattered": "Transformed Nepal from a Hindu kingdom into a federal secular republic and reshaped its political order.",
+    "people": [
+      "Pushpa Kamal Dahal",
+      "Girija Prasad Koirala",
+      "King Gyanendra"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Nepalese_Civil_War"
+  },
+  {
+    "id": "first-congo-war",
+    "title": "First Congo War begins",
+    "category": "war",
+    "year": 1996,
+    "month": 10,
+    "day": 24,
+    "endYear": 1997,
+    "place": "Eastern Zaire",
+    "lat": -2.5,
+    "lng": 28,
+    "iso3": [
+      "COD",
+      "RWA",
+      "UGA",
+      "BDI",
+      "AGO"
+    ],
+    "importance": 2,
+    "summary": "Rwanda-backed rebels led by Laurent-Désiré Kabila swept across Zaire and toppled Mobutu Sese Seko.",
+    "details": "The AFDL coalition, backed by Rwanda, Uganda, Burundi and Angola, captured Kinshasa in May 1997 and renamed Zaire the Democratic Republic of the Congo. Mobutu fled, and Kabila became president.",
+    "whyItMattered": "Destroyed one of Africa's oldest dictatorships and set the stage for the far deadlier Second Congo War.",
+    "people": [
+      "Mobutu Sese Seko",
+      "Laurent-Désiré Kabila",
+      "Paul Kagame",
+      "Yoweri Museveni"
+    ],
+    "source": "https://en.wikipedia.org/wiki/First_Congo_War"
+  },
+  {
+    "id": "oil-for-food-programme",
+    "title": "UN Oil-for-Food Programme begins in Iraq",
+    "category": "war",
+    "year": 1996,
+    "month": 12,
+    "place": "Baghdad",
+    "lat": 33.31,
+    "lng": 44.36,
+    "iso3": [
+      "IRQ",
+      "USA"
+    ],
+    "importance": 1,
+    "summary": "The UN's Oil-for-Food Programme began delivering relief to sanctions-hit Iraq after Baghdad agreed to limited oil sales.",
+    "details": "Created by Security Council Resolution 986 in 1995, it let Iraq sell oil to buy food and medicine under UN escrow. It ran until 2003 and was later tarnished by corruption allegations.",
+    "whyItMattered": "Illustrated the humanitarian cost of comprehensive sanctions and became a symbol of their contested legitimacy.",
+    "people": [
+      "Saddam Hussein",
+      "Kofi Annan"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Oil-for-Food_Programme"
+  },
+  {
+    "id": "dolly-sheep-announced",
+    "title": "Dolly the sheep announced",
+    "category": "science",
+    "year": 1997,
+    "month": 2,
+    "day": 22,
+    "place": "Edinburgh",
+    "lat": 55.95,
+    "lng": -3.19,
+    "iso3": [
+      "GBR"
+    ],
+    "importance": 2,
+    "summary": "Scientists revealed Dolly, the first mammal cloned from an adult somatic cell, upending assumptions about biological development.",
+    "details": "Born on 5 July 1996 at the Roslin Institute near Edinburgh, Dolly was cloned from a mammary gland cell using nuclear transfer and announced on 22 February 1997. She lived to age six.",
+    "whyItMattered": "Opened the era of mammalian cloning and sparked global debates over human cloning and bioethics.",
+    "people": [
+      "Ian Wilmut",
+      "Keith Campbell"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Dolly_(sheep)"
+  },
+  {
+    "id": "hong-kong-handover",
+    "title": "Hong Kong handed back to China",
+    "category": "revolution",
+    "year": 1997,
+    "month": 7,
+    "day": 1,
+    "place": "Hong Kong",
+    "lat": 22.32,
+    "lng": 114.17,
+    "iso3": [
+      "HKG",
+      "GBR",
+      "CHN"
+    ],
+    "importance": 2,
+    "summary": "At midnight on 1 July 1997, Britain returned Hong Kong to China after 156 years of colonial rule under a 'one country, two systems' promise.",
+    "details": "The handover created the Hong Kong Special Administrative Region with its own legal and economic system for 50 years. Beijing promised civil liberties and autonomy, but the 1989 Tiananmen crackdown had deepened many residents' fears.",
+    "whyItMattered": "Became a test of Beijing's promise of autonomy, whose erosion later sparked mass protests in 2014 and 2019.",
+    "people": [
+      "Jiang Zemin",
+      "Prince Charles",
+      "Chris Patten",
+      "Tung Chee-hwa"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Handover_of_Hong_Kong"
+  },
+  {
+    "id": "kyoto-protocol-adopted",
+    "title": "Kyoto Protocol adopted",
+    "category": "science",
+    "year": 1997,
+    "month": 12,
+    "day": 11,
+    "place": "Kyoto",
+    "lat": 35.01,
+    "lng": 135.77,
+    "iso3": [
+      "JPN",
+      "USA",
+      "CHN",
+      "IND"
+    ],
+    "importance": 2,
+    "summary": "Industrialized countries adopted the first binding greenhouse-gas emissions targets under the UN Framework Convention on Climate Change.",
+    "details": "The Kyoto Protocol set targets for 37 industrialized economies and the EU to cut emissions about 5% below 1990 levels by 2012. It entered into force in 2005 after Russia ratified; the US signed but never ratified.",
+    "whyItMattered": "Laid the legal foundation for global climate diplomacy despite limited participation and modest results.",
+    "people": [
+      "Al Gore"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Kyoto_Protocol"
+  },
+  {
+    "id": "kosovo-war",
+    "title": "Kosovo War begins",
+    "category": "war",
+    "year": 1998,
+    "month": 2,
+    "day": 28,
+    "endYear": 1999,
+    "place": "Kosovo",
+    "lat": 42.66,
+    "lng": 20.17,
+    "iso3": [
+      "SRB",
+      "ALB",
+      "USA",
+      "GBR",
+      "FRA",
+      "DEU"
+    ],
+    "importance": 3,
+    "summary": "A Kosovo Albanian uprising and Serbian crackdown led NATO to bomb Yugoslavia for 78 days, forcing Serbian forces out.",
+    "details": "About 800,000 Kosovo Albanians fled and roughly 10,000 people were killed. NATO's air campaign ended in June 1999, and UN Resolution 1244 placed Kosovo under UN administration pending a final status settlement.",
+    "whyItMattered": "Demonstrated NATO's post-Cold War role as a war-fighting alliance and set Kosovo on the path to independence in 2008.",
+    "people": [
+      "Slobodan Milošević",
+      "Ibrahim Rugova",
+      "Hashim Thaçi",
+      "Wesley Clark"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Kosovo_War"
+  },
+  {
+    "id": "good-friday-agreement",
+    "title": "Good Friday Agreement signed",
+    "category": "revolution",
+    "year": 1998,
+    "month": 4,
+    "day": 10,
+    "place": "Belfast",
+    "lat": 54.6,
+    "lng": -5.93,
+    "iso3": [
+      "GBR",
+      "IRL"
+    ],
+    "importance": 3,
+    "summary": "Northern Ireland's main parties and the British and Irish governments reached a power-sharing peace deal after decades of sectarian conflict.",
+    "details": "The agreement created a devolved assembly with mandatory cross-community power-sharing, reformed policing and paramilitary decommissioning. It was approved by referendums in May 1998 and won Hume and Trimble the Nobel Peace Prize.",
+    "whyItMattered": "Ended most large-scale violence of the Troubles, though power-sharing has repeatedly been suspended.",
+    "people": [
+      "Tony Blair",
+      "Bertie Ahern",
+      "John Hume",
+      "David Trimble"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Good_Friday_Agreement"
+  },
+  {
+    "id": "eritrean-ethiopian-war",
+    "title": "Eritrean-Ethiopian War begins",
+    "category": "war",
+    "year": 1998,
+    "month": 5,
+    "day": 6,
+    "endYear": 2000,
+    "place": "Badme",
+    "lat": 14.53,
+    "lng": 37.97,
+    "iso3": [
+      "ETH",
+      "ERI"
+    ],
+    "importance": 1,
+    "summary": "A border dispute over the town of Badme escalated into a full-scale war between Ethiopia and newly independent Eritrea.",
+    "details": "Trench warfare and mass infantry assaults killed tens of thousands; some estimates put combined deaths at 70,000 to 300,000. The December 2000 Algiers Agreement ended the war and created a boundary commission, whose ruling Ethiopia long refused to implement.",
+    "whyItMattered": "Left a frozen border conflict and deepened the rivalry that shaped the Horn of Africa for two decades.",
+    "people": [
+      "Meles Zenawi",
+      "Isaias Afwerki"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Eritrean%E2%80%93Ethiopian_War"
+  },
+  {
+    "id": "second-congo-war",
+    "title": "Second Congo War erupts",
+    "category": "war",
+    "year": 1998,
+    "month": 8,
+    "day": 2,
+    "endYear": 2003,
+    "place": "Democratic Republic of the Congo",
+    "lat": -2.88,
+    "lng": 23.66,
+    "iso3": [
+      "COD",
+      "RWA",
+      "UGA",
+      "BDI",
+      "ZWE",
+      "AGO",
+      "NAM",
+      "TCD",
+      "SDN"
+    ],
+    "importance": 3,
+    "summary": "A Rwandan-backed rebellion in eastern Congo reignited a wider war that drew in nine African states and killed millions.",
+    "details": "Fighting, disease and hunger caused an estimated 5.4 million excess deaths from 1998 to 2007, mostly civilians, making it the deadliest conflict since WWII. A 2002 power-sharing deal and 2003 transitional government formally ended the war, but violence persisted in the east.",
+    "whyItMattered": "Its toll and use of child soldiers made Congo a symbol of Africa's 'world war' and entrenched regional instability.",
+    "people": [
+      "Laurent-Désiré Kabila",
+      "Joseph Kabila",
+      "Paul Kagame",
+      "Yoweri Museveni"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Second_Congo_War"
+  },
+  {
+    "id": "google-founded",
+    "title": "Google is founded",
+    "category": "science",
+    "year": 1998,
+    "month": 9,
+    "day": 4,
+    "place": "Menlo Park",
+    "lat": 37.45,
+    "lng": -122.18,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 2,
+    "summary": "Larry Page and Sergey Brin incorporated Google, turning their Stanford search-engine project into a company.",
+    "details": "Page and Brin developed PageRank at Stanford and incorporated Google in September 1998, initially running it from a Menlo Park garage. It became the world's dominant search engine and advertising firm.",
+    "whyItMattered": "Made web search the gateway to the internet and reshaped how people access and monetize information.",
+    "people": [
+      "Larry Page",
+      "Sergey Brin"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Google"
+  },
+  {
+    "id": "euro-introduced",
+    "title": "Euro launches as EU single currency",
+    "category": "revolution",
+    "year": 1999,
+    "month": 1,
+    "day": 1,
+    "place": "Frankfurt",
+    "lat": 50.11,
+    "lng": 8.68,
+    "iso3": [
+      "AUT",
+      "BEL",
+      "FIN",
+      "FRA",
+      "DEU",
+      "IRL",
+      "ITA",
+      "LUX",
+      "NLD",
+      "PRT",
+      "ESP"
+    ],
+    "importance": 2,
+    "summary": "Eleven EU countries adopted the euro as their common currency for accounting and electronic payments, with notes and coins arriving in 2002.",
+    "details": "The European Central Bank in Frankfurt set monetary policy for the eurozone. Euro notes and coins entered circulation on 1 January 2002, and the currency became the world's second-most-used reserve currency.",
+    "whyItMattered": "Deepened European integration and became a pillar of EU economic power, later tested by the sovereign debt crisis.",
+    "people": [
+      "Wim Duisenberg"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Euro"
+  },
+  {
+    "id": "izmit-earthquake",
+    "title": "Izmit earthquake kills over 18,000 in Turkey",
+    "category": "disaster",
+    "year": 1999,
+    "month": 8,
+    "day": 17,
+    "place": "Izmit",
+    "lat": 40.77,
+    "lng": 29.94,
+    "iso3": [
+      "TUR"
+    ],
+    "importance": 1,
+    "summary": "A magnitude 7.6 earthquake struck the densely populated Marmara region before dawn, killing more than 18,000 people.",
+    "details": "Buildings collapsed in İzmit, Gölcük and Yalova; official figures recorded at least 18,373 dead and 48,901 injured. Public anger at the slow, poorly equipped response exposed failures in Turkey's construction and disaster systems.",
+    "whyItMattered": "Exposed the fragility of Turkey's rapid urbanization and prompted stricter building standards.",
+    "people": [],
+    "source": "https://en.wikipedia.org/wiki/1999_%C4%B0zmit_earthquake"
+  },
+  {
+    "id": "second-chechen-war",
+    "title": "Second Chechen War begins",
+    "category": "war",
+    "year": 1999,
+    "month": 8,
+    "day": 26,
+    "endYear": 2009,
+    "place": "Grozny",
+    "lat": 43.32,
+    "lng": 45.7,
+    "iso3": [
+      "RUS"
+    ],
+    "importance": 2,
+    "summary": "Russia launched a second war in Chechnya after an Islamist incursion into Dagestan and deadly apartment bombings.",
+    "details": "The 1999 to 2000 assault destroyed Grozny and killed tens of thousands; Putin's hard line boosted his rise to the presidency. A long insurgency persisted until Russia ended its counter-terrorism operation in April 2009.",
+    "whyItMattered": "Consolidated Putin's power and turned Chechnya into a base for Islamist militancy in the North Caucasus.",
+    "people": [
+      "Vladimir Putin",
+      "Aslan Maskhadov",
+      "Shamil Basayev"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Second_Chechen_War"
+  },
+  {
+    "id": "wto-protests-seattle",
+    "title": "Battle of Seattle protests rock WTO talks",
+    "category": "revolution",
+    "year": 1999,
+    "month": 11,
+    "day": 30,
+    "place": "Seattle",
+    "lat": 47.61,
+    "lng": -122.33,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 1,
+    "summary": "Tens of thousands of protesters blockaded the WTO ministerial, forcing the Seattle talks to collapse and launching the global justice movement.",
+    "details": "The 'Battle of Seattle' united labor, environmental and anti-globalization groups; police used tear gas and declared a curfew. Delegates failed to agree a new negotiating agenda, and the Doha Round launched in 2001 instead.",
+    "whyItMattered": "Put the anti-globalization movement on the world stage and showed how mass protest could disrupt summits.",
+    "people": [
+      "Mike Moore"
+    ],
+    "source": "https://en.wikipedia.org/wiki/1999_Seattle_WTO_protests"
+  },
+  {
+    "id": "second-intifada",
+    "title": "Second Intifada erupts in Israel and Palestine",
+    "category": "war",
+    "year": 2000,
+    "month": 9,
+    "day": 28,
+    "endYear": 2005,
+    "place": "Jerusalem",
+    "lat": 31.78,
+    "lng": 35.22,
+    "iso3": [
+      "ISR",
+      "PSE"
+    ],
+    "importance": 2,
+    "summary": "A Palestinian uprising erupted after Ariel Sharon's Temple Mount visit, escalating into years of suicide bombings and Israeli raids.",
+    "details": "About 3,000 Palestinians and 1,000 Israelis were killed, along with 64 foreign nationals. Israel reoccupied West Bank cities and began building a separation barrier; the 2005 Sharm el-Sheikh summit largely ended hostilities.",
+    "whyItMattered": "Shattered the Oslo peace process and entrenched the separation, settlement and security politics that still define the conflict.",
+    "people": [
+      "Ariel Sharon",
+      "Yasser Arafat",
+      "Ehud Barak"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Second_Intifada"
+  },
+  {
+    "id": "iss-expedition-1",
+    "title": "Expedition 1 launches to the ISS",
+    "category": "exploration",
+    "year": 2000,
+    "month": 10,
+    "day": 31,
+    "place": "Baikonur",
+    "lat": 45.96,
+    "lng": 63.31,
+    "iso3": [
+      "KAZ",
+      "RUS",
+      "USA"
+    ],
+    "importance": 2,
+    "summary": "Soyuz TM-31 carried the first long-duration crew to the International Space Station, beginning continuous human occupation.",
+    "details": "The crew launched from Baikonur on 31 October 2000 and docked two days later, staying 136 days aboard the ISS. The station has been continuously inhabited ever since, making it a landmark of international space cooperation.",
+    "whyItMattered": "Turned the ISS into humanity's permanent outpost in low Earth orbit.",
+    "people": [
+      "William Shepherd",
+      "Sergei Krikalev",
+      "Yuri Gidzenko"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Expedition_1"
+  },
+  {
+    "id": "wikipedia-launched",
+    "title": "Wikipedia launches",
+    "category": "science",
+    "year": 2001,
+    "month": 1,
+    "day": 15,
+    "place": "San Diego",
+    "lat": 32.72,
+    "lng": -117.16,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 2,
+    "summary": "Jimmy Wales and Larry Sanger launched Wikipedia, a free, editable encyclopedia that grew into one of the world's most-visited sites.",
+    "details": "Initially a complement to Nupedia, Wikipedia adopted a wiki model and expanded rapidly across languages. It is maintained by the Wikimedia Foundation and volunteer editors and is among the world's most-visited websites.",
+    "whyItMattered": "Demonstrated the power of mass online collaboration and changed how knowledge is produced and shared.",
+    "people": [
+      "Jimmy Wales",
+      "Larry Sanger"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Wikipedia"
+  },
+  {
+    "id": "gujarat-earthquake",
+    "title": "Gujarat earthquake devastates Bhuj",
+    "category": "disaster",
+    "year": 2001,
+    "month": 1,
+    "day": 26,
+    "place": "Bhuj",
+    "lat": 23.24,
+    "lng": 69.67,
+    "iso3": [
+      "IND"
+    ],
+    "importance": 1,
+    "summary": "A magnitude 7.6 earthquake struck Gujarat on India's Republic Day, killing more than 20,000 people and flattening Bhuj.",
+    "details": "The quake destroyed about 400,000 buildings and injured 166,000 people; the official death toll was at least 20,023. Rescuers lacked heavy equipment, and rebuilding reshaped Kutch's economy.",
+    "whyItMattered": "Exposed India's seismic vulnerability and reshaped Gujarat's disaster management and politics.",
+    "people": [],
+    "source": "https://en.wikipedia.org/wiki/2001_Gujarat_earthquake"
+  },
+  {
+    "id": "september-11-attacks",
+    "title": "September 11 attacks",
+    "category": "war",
+    "year": 2001,
+    "month": 9,
+    "day": 11,
+    "place": "New York City",
+    "lat": 40.71,
+    "lng": -74.01,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 3,
+    "summary": "Al-Qaeda hijackers flew two planes into the World Trade Center and one into the Pentagon, killing 2,977 people.",
+    "details": "Passengers downed a fourth plane in Pennsylvania; the attacks destroyed the Twin Towers and damaged the Pentagon. The US launched the global War on Terror and invaded Afghanistan within weeks.",
+    "whyItMattered": "Reshaped global security, civil liberties and the Middle East for the next two decades.",
+    "people": [
+      "Osama bin Laden",
+      "George W. Bush",
+      "Mohamed Atta"
+    ],
+    "source": "https://en.wikipedia.org/wiki/September_11_attacks"
+  },
+  {
+    "id": "war-on-terror",
+    "title": "Bush declares global War on Terror",
+    "category": "war",
+    "year": 2001,
+    "month": 9,
+    "day": 20,
+    "place": "Washington, D.C.",
+    "lat": 38.9,
+    "lng": -77.04,
+    "iso3": [
+      "USA",
+      "AFG",
+      "IRQ"
+    ],
+    "importance": 2,
+    "summary": "In an address to Congress, President George W. Bush announced a global war on terror beginning with al-Qaeda and the Taliban.",
+    "details": "The open-ended campaign expanded from Afghanistan to detention at Guantanamo Bay, domestic surveillance and the 2003 invasion of Iraq. It shaped US foreign and security policy for two decades.",
+    "whyItMattered": "Framed two decades of US-led counterterrorism, wars and debates over security versus civil liberties.",
+    "people": [
+      "George W. Bush"
+    ],
+    "source": "https://en.wikipedia.org/wiki/War_on_terror"
+  },
+  {
+    "id": "war-in-afghanistan",
+    "title": "US-led war in Afghanistan begins",
+    "category": "war",
+    "year": 2001,
+    "month": 10,
+    "day": 7,
+    "endYear": 2021,
+    "place": "Kabul",
+    "lat": 34.53,
+    "lng": 69.17,
+    "iso3": [
+      "AFG",
+      "USA",
+      "GBR",
+      "PAK"
+    ],
+    "importance": 3,
+    "summary": "A US-led coalition invaded Afghanistan after the Taliban refused to hand over Osama bin Laden, toppling the regime within weeks.",
+    "details": "The war became America's longest, lasting until August 2021. An estimated 176,000 to 212,000 people were killed, including 46,319 civilians; the Taliban retook power as US forces withdrew.",
+    "whyItMattered": "The 20-year war ended in a Taliban victory, marking the limits of Western nation-building.",
+    "people": [
+      "George W. Bush",
+      "Osama bin Laden",
+      "Hamid Karzai",
+      "Mullah Omar"
+    ],
+    "source": "https://en.wikipedia.org/wiki/War_in_Afghanistan_(2001%E2%80%932021)"
+  },
+  {
+    "id": "sierra-leone-civil-war-ends",
+    "title": "Sierra Leone Civil War ends",
+    "category": "war",
+    "year": 2002,
+    "month": 1,
+    "day": 18,
+    "place": "Freetown",
+    "lat": 8.48,
+    "lng": -13.23,
+    "iso3": [
+      "SLE",
+      "GBR"
+    ],
+    "importance": 1,
+    "summary": "President Kabbah declared Sierra Leone's 11-year civil war over after UN and British forces defeated the RUF and disarmament ended.",
+    "details": "The war killed 50,000 to 70,000 people, displaced 2.5 million and was notorious for amputations and child soldiers. British troops and UN peacekeepers helped stabilize Freetown and the diamond-producing east.",
+    "whyItMattered": "Marked a rare success for UN and British intervention in West Africa's regional wars.",
+    "people": [
+      "Ahmad Tejan Kabbah",
+      "Foday Sankoh"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Sierra_Leone_Civil_War"
+  },
+  {
+    "id": "angolan-civil-war-ends",
+    "title": "Angolan Civil War ends",
+    "category": "war",
+    "year": 2002,
+    "month": 4,
+    "day": 4,
+    "place": "Luanda",
+    "lat": -8.84,
+    "lng": 13.23,
+    "iso3": [
+      "AGO"
+    ],
+    "importance": 1,
+    "summary": "The Luanda Memorandum ended 27 years of civil war after UNITA leader Jonas Savimbi was killed and rebels agreed to disarm.",
+    "details": "The conflict killed between 500,000 and 800,000 people and displaced over one million. Savimbi's death in February 2002 opened the way for the April 4 ceasefire and UNITA's integration into politics.",
+    "whyItMattered": "Ended one of Africa's longest Cold War conflicts and allowed Angola's oil-fueled reconstruction.",
+    "people": [
+      "José Eduardo dos Santos",
+      "Jonas Savimbi"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Angolan_Civil_War"
+  },
+  {
+    "id": "bali-bombings",
+    "title": "Bali bombings kill 202 in Kuta",
+    "category": "war",
+    "year": 2002,
+    "month": 10,
+    "day": 12,
+    "place": "Kuta, Bali",
+    "lat": -8.72,
+    "lng": 115.17,
+    "iso3": [
+      "IDN"
+    ],
+    "importance": 2,
+    "summary": "Jemaah Islamiyah suicide bombers killed 202 people, mostly foreign tourists, in nightclub blasts in Bali's Kuta district.",
+    "details": "The attacks included a car bomb that destroyed the Sari Club; 88 Australians and 38 Indonesians were among the dead. They exposed al-Qaeda-linked militancy in Indonesia and triggered a regional counterterrorism crackdown.",
+    "whyItMattered": "Made Southeast Asia a frontline in the War on Terror and devastated Bali's tourism economy.",
+    "people": [
+      "Amrozi bin Nurhasyim"
+    ],
+    "source": "https://en.wikipedia.org/wiki/2002_Bali_bombings"
+  },
+  {
+    "id": "war-in-darfur",
+    "title": "War in Darfur begins",
+    "category": "war",
+    "year": 2003,
+    "month": 2,
+    "day": 26,
+    "place": "Darfur",
+    "lat": 13.5,
+    "lng": 24.9,
+    "iso3": [
+      "SDN"
+    ],
+    "importance": 3,
+    "summary": "Rebels in Sudan's Darfur region rose against Khartoum, prompting a brutal counterinsurgency by government forces and Janjaweed militias.",
+    "details": "The UN estimated 300,000 people were killed and 2.7 million displaced; the ICC charged Omar al-Bashir with genocide, war crimes and crimes against humanity. A 2020 peace deal failed to end all violence, and full-scale war returned in 2023.",
+    "whyItMattered": "Became the defining genocide debate of the 2000s and a test of the global 'responsibility to protect'.",
+    "people": [
+      "Omar al-Bashir",
+      "Khalil Ibrahim",
+      "Abdul Wahid al-Nur"
+    ],
+    "source": "https://en.wikipedia.org/wiki/War_in_Darfur"
+  },
+  {
+    "id": "sars-global-alert",
+    "title": "WHO issues global alert over SARS",
+    "category": "epidemic",
+    "year": 2003,
+    "month": 3,
+    "day": 12,
+    "place": "Hong Kong",
+    "lat": 22.32,
+    "lng": 114.17,
+    "iso3": [
+      "CHN",
+      "HKG",
+      "CAN",
+      "SGP",
+      "VNM"
+    ],
+    "importance": 3,
+    "summary": "The WHO issued a global alert over a mysterious pneumonia later named SARS, which spread from southern China to 30 countries.",
+    "details": "The coronavirus infected more than 8,000 people and killed 774, mostly in mainland China and Hong Kong; Toronto had the largest outbreak outside Asia. Strict quarantine and isolation contained it by July 2003.",
+    "whyItMattered": "Showed how quickly new pathogens can globalize and strengthened WHO's outbreak response.",
+    "people": [
+      "Carlo Urbani",
+      "Gro Harlem Brundtland"
+    ],
+    "source": "https://en.wikipedia.org/wiki/2002%E2%80%932004_SARS_outbreak"
+  },
+  {
+    "id": "iraq-war",
+    "title": "Iraq War begins with US-led invasion",
+    "category": "war",
+    "year": 2003,
+    "month": 3,
+    "day": 20,
+    "endYear": 2011,
+    "place": "Baghdad",
+    "lat": 33.31,
+    "lng": 44.36,
+    "iso3": [
+      "IRQ",
+      "USA",
+      "GBR"
+    ],
+    "importance": 3,
+    "summary": "A US-led coalition invaded Iraq claiming Saddam Hussein held banned weapons, quickly toppling his regime but unleashing a long insurgency.",
+    "details": "No WMD stockpiles were found; the occupation and sectarian civil war killed hundreds of thousands and displaced millions. US troops withdrew in December 2011, leaving a fragile and deeply divided Iraq.",
+    "whyItMattered": "Undermined US credibility, fueled jihadist recruitment and helped create conditions for ISIS's rise.",
+    "people": [
+      "George W. Bush",
+      "Tony Blair",
+      "Saddam Hussein"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Iraq_War"
+  },
+  {
+    "id": "human-genome-project",
+    "title": "Human Genome Project declared complete",
+    "category": "science",
+    "year": 2003,
+    "month": 4,
+    "day": 14,
+    "place": "Bethesda",
+    "lat": 38.98,
+    "lng": -77.1,
+    "iso3": [
+      "USA",
+      "GBR",
+      "JPN",
+      "FRA",
+      "DEU",
+      "CHN"
+    ],
+    "importance": 3,
+    "summary": "The international Human Genome Project declared its reference sequence essentially complete, marking a revolution in genomics.",
+    "details": "The public consortium and Celera had published draft sequences in 2001; the finished version covered most of the gene-containing DNA. A truly gapless sequence was not published until 2022.",
+    "whyItMattered": "Gave science a map of human heredity and launched the genomic medicine era.",
+    "people": [
+      "Francis Collins",
+      "Craig Venter",
+      "Bill Clinton",
+      "Tony Blair"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Human_Genome_Project"
+  },
+  {
+    "id": "pepfar-launched",
+    "title": "US launches PEPFAR global AIDS program",
+    "category": "epidemic",
+    "year": 2003,
+    "month": 5,
+    "day": 27,
+    "place": "Washington, D.C.",
+    "lat": 38.9,
+    "lng": -77.04,
+    "iso3": [
+      "USA",
+      "ZAF",
+      "NGA",
+      "KEN",
+      "ETH",
+      "MOZ",
+      "RWA",
+      "TZA",
+      "UGA",
+      "ZMB",
+      "ZWE",
+      "HTI"
+    ],
+    "importance": 2,
+    "summary": "President Bush signed PEPFAR, a $15 billion emergency plan to fight HIV/AIDS in Africa and the Caribbean, into law.",
+    "details": "PEPFAR became the largest global health program devoted to a single disease, funding antiretroviral treatment, prevention and orphan care. The US credits it with saving more than 25 million lives by 2023.",
+    "whyItMattered": "Turned HIV/AIDS from a death sentence into a manageable chronic disease for millions.",
+    "people": [
+      "George W. Bush"
+    ],
+    "source": "https://en.wikipedia.org/wiki/President%27s_Emergency_Plan_for_AIDS_Relief"
+  },
+  {
+    "id": "second-liberian-civil-war-ends",
+    "title": "Second Liberian Civil War ends",
+    "category": "war",
+    "year": 2003,
+    "month": 8,
+    "day": 18,
+    "place": "Monrovia",
+    "lat": 6.3,
+    "lng": -10.8,
+    "iso3": [
+      "LBR",
+      "NGA",
+      "USA"
+    ],
+    "importance": 1,
+    "summary": "The Accra Comprehensive Peace Agreement ended Liberia's second civil war and sent President Charles Taylor into exile in Nigeria.",
+    "details": "Taylor resigned on August 11, 2003, and the Accra deal was signed a week later. The war killed tens of thousands and displaced over a million; UN peacekeepers helped pave the way for Ellen Johnson Sirleaf's 2005 election.",
+    "whyItMattered": "Ended a cycle of warlord violence that had made Liberia a hub of West African conflict.",
+    "people": [
+      "Charles Taylor",
+      "Gyude Bryant",
+      "Ellen Johnson Sirleaf"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Second_Liberian_Civil_War"
+  },
+  {
+    "id": "bam-earthquake",
+    "title": "Bam earthquake flattens historic Iranian city",
+    "category": "disaster",
+    "year": 2003,
+    "month": 12,
+    "day": 26,
+    "place": "Bam",
+    "lat": 29.11,
+    "lng": 58.36,
+    "iso3": [
+      "IRN"
+    ],
+    "importance": 2,
+    "summary": "A magnitude 6.6 earthquake flattened the historic mud-brick city of Bam, killing tens of thousands of people before dawn.",
+    "details": "The quake destroyed the ancient Arg-e Bam citadel; Iranian officials reported 34,000 dead and 200,000 injured, while other tallies were lower. More than 100 countries sent rescue teams.",
+    "whyItMattered": "Highlighted the vulnerability of traditional adobe cities and prompted a global surge in urban search-and-rescue capacity.",
+    "people": [],
+    "source": "https://en.wikipedia.org/wiki/2003_Bam_earthquake"
+  },
+  {
+    "id": "darfur-refugee-crisis",
+    "title": "Darfur refugee crisis",
+    "category": "migration",
+    "year": 2003,
+    "place": "Chad-Sudan border",
+    "lat": 13.8,
+    "lng": 21,
+    "iso3": [
+      "SDN",
+      "TCD"
+    ],
+    "importance": 2,
+    "summary": "Hundreds of thousands of Darfuris fled to Chad as Janjaweed raids burned villages, while millions more were displaced inside Sudan.",
+    "details": "By 2005, about 2.7 million people had been displaced within Darfur and some 200,000 had crossed into Chad. Refugee camps along the border grew into a protracted humanitarian crisis.",
+    "whyItMattered": "Created a long-lasting refugee crisis that destabilized neighboring Chad and kept Darfur on the global agenda.",
+    "people": [],
+    "source": "https://en.wikipedia.org/wiki/Darfur_genocide_(2003%E2%80%932005)"
+  },
+  {
+    "id": "facebook-launched",
+    "title": "Facebook launches at Harvard",
+    "category": "science",
+    "year": 2004,
+    "month": 2,
+    "day": 4,
+    "place": "Cambridge, Massachusetts",
+    "lat": 42.37,
+    "lng": -71.11,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 2,
+    "summary": "Mark Zuckerberg and Harvard roommates launched 'TheFacebook', a campus social network that became the world's largest social-media platform.",
+    "details": "It began for Harvard students and expanded to other universities, then everyone, adding the News Feed in 2006. Its parent company is now Meta, and its platforms reach billions of users.",
+    "whyItMattered": "Made social networking mainstream and transformed how people communicate, organize and consume news.",
+    "people": [
+      "Mark Zuckerberg",
+      "Eduardo Saverin",
+      "Dustin Moskovitz",
+      "Chris Hughes"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Facebook"
+  },
+  {
+    "id": "madrid-train-bombings",
+    "title": "Madrid train bombings kill 193",
+    "category": "war",
+    "year": 2004,
+    "month": 3,
+    "day": 11,
+    "place": "Madrid",
+    "lat": 40.42,
+    "lng": -3.7,
+    "iso3": [
+      "ESP"
+    ],
+    "importance": 2,
+    "summary": "Ten bombs exploded on four commuter trains in Madrid, killing 193 people and injuring about 2,500 in Europe's deadliest modern terrorist attack.",
+    "details": "The attacks were carried out by an al-Qaeda-inspired cell three days before Spain's general election. Voters turned out José María Aznar's governing People's Party, and Spanish troops soon left Iraq.",
+    "whyItMattered": "Shifted Spanish politics, demonstrated Europe's vulnerability and fueled debate over the Iraq war's blowback.",
+    "people": [
+      "José María Aznar"
+    ],
+    "source": "https://en.wikipedia.org/wiki/2004_Madrid_train_bombings"
+  },
+  {
+    "id": "eu-enlargement-2004",
+    "title": "EU enlarges to include 10 new members",
+    "category": "revolution",
+    "year": 2004,
+    "month": 5,
+    "day": 1,
+    "place": "Dublin",
+    "lat": 53.35,
+    "lng": -6.26,
+    "iso3": [
+      "POL",
+      "CZE",
+      "HUN",
+      "SVK",
+      "SVN",
+      "LTU",
+      "LVA",
+      "EST",
+      "MLT",
+      "CYP",
+      "IRL"
+    ],
+    "importance": 2,
+    "summary": "Ten countries, seven from the former Eastern Bloc, joined the European Union in the bloc's largest-ever enlargement.",
+    "details": "Cyprus, Czechia, Estonia, Hungary, Latvia, Lithuania, Malta, Poland, Slovakia and Slovenia joined on 1 May 2004 at a ceremony in Dublin. It ended Europe's Cold War division and triggered large east-to-west labor migration.",
+    "whyItMattered": "Reunified Europe and transformed the EU's economy, demographics and politics, while fueling populist backlash.",
+    "people": [
+      "Bertie Ahern",
+      "Romano Prodi"
+    ],
+    "source": "https://en.wikipedia.org/wiki/2004_enlargement_of_the_European_Union"
+  },
+  {
+    "id": "indian-ocean-tsunami",
+    "title": "Indian Ocean earthquake and tsunami",
+    "category": "disaster",
+    "year": 2004,
+    "month": 12,
+    "day": 26,
+    "place": "Aceh, Sumatra",
+    "lat": 3.32,
+    "lng": 95.85,
+    "iso3": [
+      "IDN",
+      "LKA",
+      "IND",
+      "THA",
+      "MYS",
+      "MMR",
+      "SOM",
+      "MDV",
+      "TZA"
+    ],
+    "importance": 3,
+    "summary": "A magnitude 9.1 to 9.3 undersea earthquake off Sumatra triggered a tsunami that killed about 228,000 people in 14 countries.",
+    "details": "Waves up to 30 metres struck Aceh within minutes and reached Sri Lanka, India, Thailand and Somalia hours later. The disaster prompted an unprecedented international aid effort and helped speed a 2005 Aceh peace deal.",
+    "whyItMattered": "Drove creation of the Indian Ocean tsunami warning system and reshaped global disaster response.",
+    "people": [],
+    "source": "https://en.wikipedia.org/wiki/2004_Indian_Ocean_earthquake_and_tsunami"
+  },
+  {
+    "id": "london-bombings",
+    "title": "London 7/7 bombings kill 52",
+    "category": "war",
+    "year": 2005,
+    "month": 7,
+    "day": 7,
+    "place": "London",
+    "lat": 51.51,
+    "lng": -0.13,
+    "iso3": [
+      "GBR"
+    ],
+    "importance": 2,
+    "summary": "Four al-Qaeda-inspired suicide bombers struck three London Underground trains and a double-decker bus, killing 52 commuters.",
+    "details": "The coordinated morning attacks were carried out by British Muslims; a second attempted bombing failed on July 21. The 7/7 attacks were Britain's deadliest terrorism since the Lockerbie bombing.",
+    "whyItMattered": "Brought the Iraq-era jihadist threat home to Britain and reshaped UK counterterrorism policy.",
+    "people": [
+      "Mohammad Sidique Khan"
+    ],
+    "source": "https://en.wikipedia.org/wiki/7_July_2005_London_bombings"
+  },
+  {
+    "id": "kashmir-earthquake",
+    "title": "Kashmir earthquake kills more than 80,000",
+    "category": "disaster",
+    "year": 2005,
+    "month": 10,
+    "day": 8,
+    "place": "Muzaffarabad",
+    "lat": 34.37,
+    "lng": 73.47,
+    "iso3": [
+      "PAK",
+      "IND"
+    ],
+    "importance": 1,
+    "summary": "A magnitude 7.6 earthquake struck Pakistan-administered Kashmir, killing more than 87,000 people and leaving millions affected.",
+    "details": "The quake killed at least 87,350 people in Pakistan and 1,360 in India; landslides and collapsing schools caused many deaths. It struck ahead of winter, and international aid and military helicopters helped reach remote mountain villages.",
+    "whyItMattered": "Deepened Kashmir's humanitarian crisis and exposed weak disaster preparedness in South Asia.",
+    "people": [],
+    "source": "https://en.wikipedia.org/wiki/2005_Kashmir_earthquake"
+  },
+  {
+    "id": "north-korea-first-nuclear-test",
+    "title": "North Korea conducts first nuclear test",
+    "category": "science",
+    "year": 2006,
+    "month": 10,
+    "day": 9,
+    "place": "Punggye-ri",
+    "lat": 41.28,
+    "lng": 129.09,
+    "iso3": [
+      "PRK",
+      "USA",
+      "CHN",
+      "KOR"
+    ],
+    "importance": 2,
+    "summary": "North Korea detonated its first nuclear device at Punggye-ri, becoming the eighth country to openly test a nuclear weapon.",
+    "details": "The plutonium device was widely condemned, and the UN Security Council imposed sanctions under Resolution 1718. Six-party talks resumed and produced a 2007 disarmament deal, but North Korea later conducted five more tests.",
+    "whyItMattered": "Started North Korea's nuclear breakout and made denuclearization a central global security challenge.",
+    "people": [
+      "Kim Jong-il"
+    ],
+    "source": "https://en.wikipedia.org/wiki/2006_North_Korean_nuclear_test"
+  },
+  {
+    "id": "ethiopian-invasion-somalia",
+    "title": "Ethiopia invades Somalia to oust Islamists",
+    "category": "war",
+    "year": 2006,
+    "month": 12,
+    "day": 20,
+    "endYear": 2009,
+    "place": "Mogadishu",
+    "lat": 2.05,
+    "lng": 45.32,
+    "iso3": [
+      "SOM",
+      "ETH",
+      "USA"
+    ],
+    "importance": 1,
+    "summary": "Ethiopian troops backed Somalia's transitional government and routed the Islamic Courts Union, capturing Mogadishu and much of the south.",
+    "details": "The intervention reversed the ICU's brief rise but triggered a protracted insurgency, including al-Shabaab. Ethiopian forces withdrew in January 2009 under a UN-brokered deal, leaving behind one of Somalia's largest displacement crises.",
+    "whyItMattered": "Fragmented Somali politics and allowed al-Shabaab to emerge as the dominant jihadist force in the Horn of Africa.",
+    "people": [
+      "Meles Zenawi",
+      "Abdullahi Yusuf Ahmed",
+      "Sharif Sheikh Ahmed"
+    ],
+    "source": "https://en.wikipedia.org/wiki/War_in_Somalia_(2006%E2%80%932009)"
+  },
+  {
+    "id": "iraqi-refugee-crisis",
+    "title": "Iraqi refugee crisis peaks during sectarian war",
+    "category": "migration",
+    "year": 2006,
+    "place": "Damascus",
+    "lat": 33.51,
+    "lng": 36.29,
+    "iso3": [
+      "IRQ",
+      "SYR",
+      "JOR",
+      "LBN"
+    ],
+    "importance": 2,
+    "summary": "Sectarian violence after the 2003 invasion drove millions of Iraqis from their homes, with many fleeing to Syria and Jordan.",
+    "details": "By 2007, about 2 million Iraqis had fled abroad, mostly to Syria and Jordan, and nearly 2 million more were internally displaced. The exodus peaked during the 2006 to 2007 civil war and strained host cities.",
+    "whyItMattered": "Created one of the world's largest displacement crises and foreshadowed the region's later refugee emergencies.",
+    "people": [],
+    "source": "https://en.wikipedia.org/wiki/Refugees_of_Iraq"
+  },
+  {
+    "id": "iphone-announced",
+    "title": "Apple unveils the iPhone",
+    "category": "science",
+    "year": 2007,
+    "month": 1,
+    "day": 9,
+    "place": "San Francisco",
+    "lat": 37.77,
+    "lng": -122.42,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 3,
+    "summary": "Steve Jobs unveiled the iPhone at Macworld, combining a touchscreen, iPod, phone and internet browser in one device.",
+    "details": "The iPhone launched in the US on June 29, 2007, and its multi-touch interface and 2008 App Store redefined mobile computing. Competitors rushed to build smartphones, making pocket internet access universal.",
+    "whyItMattered": "Kicked off the smartphone era and transformed communication, commerce and everyday life.",
+    "people": [
+      "Steve Jobs"
+    ],
+    "source": "https://en.wikipedia.org/wiki/IPhone_(1st_generation)"
+  },
+  {
+    "id": "saffron-revolution",
+    "title": "Saffron Revolution challenges Myanmar's junta",
+    "category": "revolution",
+    "year": 2007,
+    "month": 8,
+    "place": "Yangon",
+    "lat": 16.87,
+    "lng": 96.2,
+    "iso3": [
+      "MMR"
+    ],
+    "importance": 1,
+    "summary": "Thousands of Buddhist monks led peaceful 'Saffron Revolution' protests against fuel-price hikes, ending in a bloody junta crackdown.",
+    "details": "Protests began in August 2007 over fuel prices and grew to tens of thousands in Yangon, led by monks. Security forces raided monasteries and shot demonstrators in late September, killing dozens and jailing thousands.",
+    "whyItMattered": "Exposed the brutality of Myanmar's military rule and prompted international sanctions, though the junta stayed in power until 2011.",
+    "people": [],
+    "source": "https://en.wikipedia.org/wiki/Saffron_Revolution"
+  },
+  {
+    "id": "sichuan-earthquake",
+    "title": "Wenchuan earthquake devastates Sichuan",
+    "category": "disaster",
+    "year": 2008,
+    "month": 5,
+    "day": 12,
+    "place": "Wenchuan, Sichuan",
+    "lat": 31,
+    "lng": 103.4,
+    "iso3": [
+      "CHN"
+    ],
+    "importance": 3,
+    "summary": "A magnitude 8.0 earthquake struck Sichuan's mountainous Wenchuan county, killing nearly 70,000 people and leaving millions homeless.",
+    "details": "The quake destroyed schools and towns; the official toll was 69,227 dead and 17,923 missing. Tens of thousands of troops and paramilitary rescuers were deployed, while public anger over shoddy school construction became a rare outlet for dissent.",
+    "whyItMattered": "Became China's worst natural disaster in decades and exposed the human cost of rapid construction.",
+    "people": [],
+    "source": "https://en.wikipedia.org/wiki/2008_Sichuan_earthquake"
+  },
+  {
+    "id": "russia-georgia-war",
+    "title": "Russia and Georgia wage five-day war",
+    "category": "war",
+    "year": 2008,
+    "month": 8,
+    "day": 7,
+    "place": "South Ossetia",
+    "lat": 42.23,
+    "lng": 43.97,
+    "iso3": [
+      "GEO",
+      "RUS"
+    ],
+    "importance": 2,
+    "summary": "Georgia's attempt to retake breakaway South Ossetia triggered a Russian invasion that drove Georgian forces out and beyond.",
+    "details": "Russian troops briefly occupied parts of Georgia proper and recognized Abkhazia and South Ossetia as independent states. The EU-brokered ceasefire left both regions under Russian military control.",
+    "whyItMattered": "Signaled Russia's return as a revanchist power and froze Europe's post-Soviet borders.",
+    "people": [
+      "Mikheil Saakashvili",
+      "Dmitry Medvedev",
+      "Vladimir Putin"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Russo-Georgian_War"
+  },
+  {
+    "id": "lhc-first-beam",
+    "title": "Large Hadron Collider fires first proton beam",
+    "category": "science",
+    "year": 2008,
+    "month": 9,
+    "day": 10,
+    "place": "Geneva",
+    "lat": 46.23,
+    "lng": 6.05,
+    "iso3": [
+      "CHE",
+      "FRA"
+    ],
+    "importance": 2,
+    "summary": "The Large Hadron Collider circulated its first proton beam around the 27-kilometre ring beneath the France-Switzerland border.",
+    "details": "The machine at CERN is the world's largest and highest-energy particle accelerator, built with over 10,000 scientists. A magnet quench shut it down days later; it restarted in November 2009 and later discovered the Higgs boson.",
+    "whyItMattered": "Opened a new frontier in particle physics and showed the value of giant international science projects.",
+    "people": [
+      "Lyn Evans"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Large_Hadron_Collider"
+  },
+  {
+    "id": "lehman-collapse",
+    "title": "Lehman Brothers collapse triggers global crisis",
+    "category": "disaster",
+    "year": 2008,
+    "month": 9,
+    "day": 15,
+    "place": "New York City",
+    "lat": 40.71,
+    "lng": -74.01,
+    "iso3": [
+      "USA",
+      "GBR",
+      "ISL",
+      "IRL",
+      "DEU",
+      "FRA"
+    ],
+    "importance": 3,
+    "summary": "Lehman Brothers filed for bankruptcy, triggering a global credit freeze and the worst financial crisis since the Great Depression.",
+    "details": "The 158-year-old investment bank collapsed after the US housing bust and toxic mortgage securities. Governments bailed out banks and cut interest rates; the ensuing Great Recession cost millions of jobs worldwide.",
+    "whyItMattered": "Exposed global finance's fragility, fueled populism and reshaped regulation and central banking for a decade.",
+    "people": [
+      "Richard Fuld",
+      "Hank Paulson",
+      "Ben Bernanke",
+      "George W. Bush"
+    ],
+    "source": "https://en.wikipedia.org/wiki/2008_financial_crisis"
+  },
+  {
+    "id": "obama-elected",
+    "title": "Barack Obama elected US president",
+    "category": "revolution",
+    "year": 2008,
+    "month": 11,
+    "day": 4,
+    "place": "Chicago",
+    "lat": 41.88,
+    "lng": -87.63,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 3,
+    "summary": "Barack Obama defeated John McCain to become the first African American elected president of the United States.",
+    "details": "Obama won 365 electoral votes and 52.9% of the popular vote amid the financial crisis, and Democrats expanded their congressional majorities. He was inaugurated on January 20, 2009.",
+    "whyItMattered": "A symbolic milestone in US racial history whose presidency reshaped health care, climate diplomacy and foreign policy.",
+    "people": [
+      "Barack Obama",
+      "John McCain"
+    ],
+    "source": "https://en.wikipedia.org/wiki/2008_United_States_presidential_election"
+  },
+  {
+    "id": "sri-lankan-civil-war-ends",
+    "title": "Sri Lankan Civil War ends",
+    "category": "war",
+    "year": 2009,
+    "month": 5,
+    "day": 18,
+    "place": "Mullaitivu",
+    "lat": 9.27,
+    "lng": 80.81,
+    "iso3": [
+      "LKA"
+    ],
+    "importance": 3,
+    "summary": "Sri Lankan forces killed Tamil Tiger leader Velupillai Prabhakaran and declared victory, ending a 26-year civil war.",
+    "details": "The final offensive trapped tens of thousands of civilians in a narrow coastal strip; a UN expert panel estimated up to 40,000 died in the last months. The LTTE was crushed, but accountability for wartime abuses remained unresolved.",
+    "whyItMattered": "Ended Asia's longest modern civil war but left Tamil grievances and authoritarian consolidation unresolved.",
+    "people": [
+      "Mahinda Rajapaksa",
+      "Velupillai Prabhakaran"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Sri_Lankan_civil_war"
+  },
+  {
+    "id": "h1n1-pandemic",
+    "title": "WHO declares H1N1 swine flu pandemic",
+    "category": "epidemic",
+    "year": 2009,
+    "month": 6,
+    "day": 11,
+    "endYear": 2010,
+    "place": "Geneva",
+    "lat": 46.23,
+    "lng": 6.05,
+    "iso3": [
+      "CHE",
+      "MEX",
+      "USA",
+      "CAN",
+      "GBR"
+    ],
+    "importance": 2,
+    "summary": "The WHO declared the first influenza pandemic of the 21st century, caused by a novel H1N1 strain that spread from North America worldwide.",
+    "details": "The pandemic killed an estimated 284,000 people, with only 18,449 lab-confirmed deaths, and was milder than feared. Vaccines arrived after the first wave; the WHO later faced criticism for its response and severity warnings.",
+    "whyItMattered": "Tested global pandemic preparedness and shaped playbooks later used for COVID-19.",
+    "people": [
+      "Margaret Chan"
+    ],
+    "source": "https://en.wikipedia.org/wiki/2009_swine_flu_pandemic"
+  },
+  {
+    "id": "iran-green-movement",
+    "title": "Iran's Green Movement protests disputed election",
+    "category": "revolution",
+    "year": 2009,
+    "month": 6,
+    "day": 12,
+    "endYear": 2010,
+    "place": "Tehran",
+    "lat": 35.69,
+    "lng": 51.39,
+    "iso3": [
+      "IRN"
+    ],
+    "importance": 2,
+    "summary": "Mass protests erupted over Iran's disputed presidential election, with green-clad demonstrators demanding to know where their votes were.",
+    "details": "The state declared Ahmadinejad the winner; security forces and Basij militia crushed weeks of demonstrations, killing dozens and jailing thousands. The Green Movement persisted into 2010 but failed to change the system.",
+    "whyItMattered": "Exposed the legitimacy crisis of the Islamic Republic and inspired later reform and protest waves.",
+    "people": [
+      "Mir-Hossein Mousavi",
+      "Mahmoud Ahmadinejad",
+      "Ali Khamenei",
+      "Neda Agha-Soltan"
+    ],
+    "source": "https://en.wikipedia.org/wiki/2009_Iranian_presidential_election_protests"
+  },
+  {
+    "id": "haiti-earthquake",
+    "title": "Haiti earthquake devastates Port-au-Prince",
+    "category": "disaster",
+    "year": 2010,
+    "month": 1,
+    "day": 12,
+    "place": "Port-au-Prince",
+    "lat": 18.59,
+    "lng": -72.31,
+    "iso3": [
+      "HTI",
+      "USA"
+    ],
+    "importance": 3,
+    "summary": "A magnitude 7.0 earthquake struck Haiti's capital, killing more than 100,000 people and collapsing many government and UN buildings.",
+    "details": "Death toll estimates range from 100,000 to 316,000; about 1.5 million people were displaced and much of Port-au-Prince was destroyed. A cholera epidemic broke out in October 2010, probably introduced by UN peacekeepers.",
+    "whyItMattered": "Became a symbol of Haiti's vulnerability and of the limits and failures of international disaster response.",
+    "people": [
+      "René Préval",
+      "Ban Ki-moon"
+    ],
+    "source": "https://en.wikipedia.org/wiki/2010_Haiti_earthquake"
+  },
+  {
+    "id": "deepwater-horizon-spill",
+    "title": "Deepwater Horizon explosion causes Gulf oil spill",
+    "category": "disaster",
+    "year": 2010,
+    "month": 4,
+    "day": 20,
+    "place": "Gulf of Mexico",
+    "lat": 28.74,
+    "lng": -88.37,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 2,
+    "summary": "The Deepwater Horizon rig exploded, killing 11 workers and starting the largest marine oil spill in history.",
+    "details": "BP's Macondo well leaked for 87 days, releasing about 4.9 million barrels of oil off Louisiana. The well was sealed in September 2010; BP paid more than $65 billion in cleanup, damages and penalties.",
+    "whyItMattered": "Exposed the risks of deepwater drilling and intensified debate over fossil fuels and climate policy.",
+    "people": [
+      "Tony Hayward",
+      "Barack Obama"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Deepwater_Horizon_oil_spill"
+  },
+  {
+    "id": "tunisia-arab-spring-trigger",
+    "title": "Bouazizi self-immolation sparks Arab Spring",
+    "category": "revolution",
+    "year": 2010,
+    "month": 12,
+    "day": 17,
+    "place": "Sidi Bouzid",
+    "lat": 35.04,
+    "lng": 9.48,
+    "iso3": [
+      "TUN"
+    ],
+    "importance": 3,
+    "summary": "Street vendor Mohamed Bouazizi set himself on fire in protest at police harassment, sparking the uprising that ignited the Arab Spring.",
+    "details": "Bouazizi died on January 4, 2011; anger over unemployment and corruption spread from Sidi Bouzid across Tunisia within weeks. President Ben Ali fled on January 14, 2011, becoming the first Arab Spring leader to fall.",
+    "whyItMattered": "Ignited a wave of uprisings across the Arab world that toppled four presidents and reshaped the Middle East.",
+    "people": [
+      "Mohamed Bouazizi",
+      "Zine El Abidine Ben Ali"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Mohamed_Bouazizi"
+  },
+  {
+    "id": "tunisian-revolution",
+    "title": "Tunisian Revolution ousts Ben Ali",
+    "category": "revolution",
+    "year": 2011,
+    "month": 1,
+    "day": 14,
+    "place": "Tunis",
+    "lat": 36.81,
+    "lng": 10.18,
+    "iso3": [
+      "TUN"
+    ],
+    "importance": 3,
+    "summary": "President Zine El Abidine Ben Ali fled Tunisia after 23 years in power, ending the first Arab Spring uprising in victory.",
+    "details": "Weeks of protests over unemployment, corruption and repression forced Ben Ali to flee to Saudi Arabia on January 14, 2011. Tunisia held free elections in October 2011 and adopted a democratic constitution in 2014.",
+    "whyItMattered": "Proved that mass protests could topple an entrenched Arab autocrat and set the template for the Arab Spring.",
+    "people": [
+      "Zine El Abidine Ben Ali",
+      "Mohamed Ghannouchi"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Tunisian_revolution"
+  },
+  {
+    "id": "yemeni-revolution",
+    "title": "Yemeni revolution forces Saleh to step down",
+    "category": "revolution",
+    "year": 2011,
+    "month": 1,
+    "endYear": 2012,
+    "place": "Sanaa",
+    "lat": 15.37,
+    "lng": 44.19,
+    "iso3": [
+      "YEM",
+      "SAU"
+    ],
+    "importance": 2,
+    "summary": "Mass protests and defections forced President Ali Abdullah Saleh to hand power to his deputy after 33 years in office.",
+    "details": "Saleh signed a Gulf-brokered power-transfer deal on November 23, 2011, and formally stepped down on February 27, 2012. A national dialogue followed, but Houthi rebels seized Sanaa in 2014 and war erupted in 2015.",
+    "whyItMattered": "Ended Saleh's long rule but left a weak state that collapsed into a regional proxy war.",
+    "people": [
+      "Ali Abdullah Saleh",
+      "Tawakkol Karman",
+      "Abdrabbuh Mansur Hadi"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Yemeni_revolution"
+  },
+  {
+    "id": "egyptian-revolution",
+    "title": "Egyptian Revolution topples Hosni Mubarak",
+    "category": "revolution",
+    "year": 2011,
+    "month": 2,
+    "day": 11,
+    "place": "Cairo",
+    "lat": 30.04,
+    "lng": 31.24,
+    "iso3": [
+      "EGY"
+    ],
+    "importance": 3,
+    "summary": "Eighteen days of mass protests in Tahrir Square forced President Hosni Mubarak to resign after nearly 30 years in power.",
+    "details": "The army refused to fire on protesters and took power through the Supreme Council of the Armed Forces. Mubarak was later tried and jailed; Egypt's democratic opening proved short-lived after the 2013 military coup.",
+    "whyItMattered": "The largest Arab Spring uprising inspired the region but also revealed the fragility of democratic transitions.",
+    "people": [
+      "Hosni Mubarak",
+      "Mohamed ElBaradei",
+      "Wael Ghonim",
+      "Omar Suleiman"
+    ],
+    "source": "https://en.wikipedia.org/wiki/2011_Egyptian_revolution"
+  },
+  {
+    "id": "bahraini-uprising",
+    "title": "Bahraini uprising and Pearl Roundabout crackdown",
+    "category": "revolution",
+    "year": 2011,
+    "month": 2,
+    "day": 14,
+    "place": "Manama",
+    "lat": 26.23,
+    "lng": 50.59,
+    "iso3": [
+      "BHR",
+      "SAU",
+      "ARE"
+    ],
+    "importance": 1,
+    "summary": "Protesters occupied Manama's Pearl Roundabout demanding democratic reform, but Saudi and Emirati troops helped the monarchy crush the uprising.",
+    "details": "A February 17 raid and a March crackdown cleared the square; the Bahrain Independent Commission found 35 deaths linked to the unrest. Hundreds were arrested, and the main opposition party was later banned.",
+    "whyItMattered": "Showed the limits of Arab Spring contagion in the Gulf and drew Saudi Arabia into direct intervention.",
+    "people": [
+      "Hamad bin Isa Al Khalifa",
+      "Nabeel Rajab"
+    ],
+    "source": "https://en.wikipedia.org/wiki/2011_Bahraini_uprising"
+  },
+  {
+    "id": "libyan-civil-war",
+    "title": "Libyan Civil War ousts Muammar Gaddafi",
+    "category": "war",
+    "year": 2011,
+    "month": 2,
+    "day": 15,
+    "place": "Libya",
+    "lat": 26.34,
+    "lng": 17.23,
+    "iso3": [
+      "LBY",
+      "FRA",
+      "GBR",
+      "USA",
+      "ITA"
+    ],
+    "importance": 2,
+    "summary": "An uprising against Muammar Gaddafi became a civil war, drawing a NATO air campaign that helped rebels seize Tripoli and kill him.",
+    "details": "The UN authorized a no-fly zone in March 2011, and NATO struck Gaddafi's forces for months. Gaddafi was killed on October 20, 2011, but Libya fractured into rival militias and governments.",
+    "whyItMattered": "Toppled Africa's longest-serving ruler but left Libya a failed state and exposed the limits of Western intervention.",
+    "people": [
+      "Muammar Gaddafi",
+      "Mustafa Abdul Jalil",
+      "Mahmoud Jibril"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Libyan_civil_war_(2011)"
+  },
+  {
+    "id": "tohoku-earthquake-fukushima",
+    "title": "Tohoku earthquake, tsunami and Fukushima disaster",
+    "category": "disaster",
+    "year": 2011,
+    "month": 3,
+    "day": 11,
+    "place": "Tohoku, Japan",
+    "lat": 38.3,
+    "lng": 142.37,
+    "iso3": [
+      "JPN"
+    ],
+    "importance": 3,
+    "summary": "A magnitude 9.0 earthquake off Tohoku unleashed a tsunami that killed nearly 20,000 people and caused the Fukushima nuclear meltdowns.",
+    "details": "The tsunami overtopped Fukushima Daiichi's seawall, knocking out cooling and causing triple meltdowns; at least 164,000 residents were displaced. Official figures record 19,759 dead and 2,553 missing.",
+    "whyItMattered": "Made Fukushima a global synonym for nuclear risk and forced a rethink of disaster preparedness and energy security.",
+    "people": [
+      "Naoto Kan"
+    ],
+    "source": "https://en.wikipedia.org/wiki/2011_T%C5%8Dhoku_earthquake_and_tsunami"
+  },
+  {
+    "id": "syrian-civil-war",
+    "title": "Syrian Civil War begins",
+    "category": "war",
+    "year": 2011,
+    "month": 3,
+    "day": 15,
+    "place": "Daraa",
+    "lat": 32.62,
+    "lng": 36.1,
+    "iso3": [
+      "SYR",
+      "RUS",
+      "IRN",
+      "TUR",
+      "USA"
+    ],
+    "importance": 3,
+    "summary": "Protests in Daraa over the arrest of teenagers sparked a crackdown that escalated into a multi-sided civil war.",
+    "details": "The conflict drew in Russia, Iran, Turkey, the US, Gulf states and jihadist groups; hundreds of thousands died and millions fled. Assad's fall in December 2024 ended his rule, and a transitional government took over.",
+    "whyItMattered": "Became the defining humanitarian and geopolitical crisis of the 2010s, reshaping migration and Middle East alliances.",
+    "people": [
+      "Bashar al-Assad",
+      "Abu Mohammad al-Julani",
+      "Vladimir Putin"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Syrian_civil_war"
+  },
+  {
+    "id": "south-sudan-independence",
+    "title": "South Sudan becomes world's newest nation",
+    "category": "revolution",
+    "year": 2011,
+    "month": 7,
+    "day": 9,
+    "place": "Juba",
+    "lat": 4.86,
+    "lng": 31.57,
+    "iso3": [
+      "SSD",
+      "SDN"
+    ],
+    "importance": 3,
+    "summary": "South Sudan declared independence after a January referendum, becoming the world's newest nation and Africa's 54th state.",
+    "details": "Nearly 99% of voters chose secession in a referendum agreed under the 2005 Comprehensive Peace Agreement. South Sudan joined the UN on July 14, 2011, but civil war erupted in 2013.",
+    "whyItMattered": "Fulfilled decades of southern Sudanese struggle but quickly exposed the fragility of the new state.",
+    "people": [
+      "Salva Kiir Mayardit",
+      "Omar al-Bashir"
+    ],
+    "source": "https://en.wikipedia.org/wiki/South_Sudan"
+  },
+  {
+    "id": "somali-famine-2011",
+    "title": "UN declares famine in southern Somalia",
+    "category": "epidemic",
+    "year": 2011,
+    "month": 7,
+    "day": 20,
+    "place": "Southern Somalia",
+    "lat": 1.8,
+    "lng": 43.5,
+    "iso3": [
+      "SOM"
+    ],
+    "importance": 1,
+    "summary": "The UN declared famine in southern Somalia, where drought and al-Shabaab restrictions left millions needing aid and killed about 260,000.",
+    "details": "Famine was declared in Lower Shabelle and Bakool on July 20, 2011 and later spread to other regions; about half of the dead were children under five. Al-Shabaab barred many Western aid groups, worsening the crisis.",
+    "whyItMattered": "Exposed the deadly overlap of drought, conflict and aid denial and shaped later famine early-warning systems.",
+    "people": [],
+    "source": "https://en.wikipedia.org/wiki/2011_East_Africa_drought"
+  },
+  {
+    "id": "syrian-refugee-crisis",
+    "title": "Syrian refugee exodus begins",
+    "category": "migration",
+    "year": 2011,
+    "place": "Syria-Turkey border",
+    "lat": 36.8,
+    "lng": 38,
+    "iso3": [
+      "SYR",
+      "TUR",
+      "LBN",
+      "JOR",
+      "IRQ",
+      "EGY"
+    ],
+    "importance": 2,
+    "summary": "As Assad's forces cracked down, Syrian families began fleeing by the thousands to Turkey, Jordan and Lebanon, starting a protracted refugee crisis.",
+    "details": "Camps such as Zaatari in Jordan opened in 2012 as the flow became an exodus, and Turkey, Lebanon and Jordan absorbed most refugees. By 2015 more than 4 million Syrians had fled abroad, and the crisis reshaped European politics.",
+    "whyItMattered": "Became the largest forced-displacement crisis of the decade and a driver of the 2015 European migrant crisis.",
+    "people": [],
+    "source": "https://en.wikipedia.org/wiki/Refugees_of_the_Syrian_civil_war"
+  },
+  {
+    "id": "higgs-boson-discovery",
+    "title": "CERN discovers Higgs boson",
+    "category": "science",
+    "year": 2012,
+    "month": 7,
+    "day": 4,
+    "place": "Geneva",
+    "lat": 46.23,
+    "lng": 6.05,
+    "iso3": [
+      "CHE",
+      "FRA"
+    ],
+    "importance": 3,
+    "summary": "CERN's ATLAS and CMS experiments announced a new particle consistent with the Higgs boson, explaining how fundamental particles gain mass.",
+    "details": "The discovery capped a 48-year search predicted by Peter Higgs, François Englert and others; they won the 2013 Nobel Prize in Physics. It validated the Standard Model and the LHC's giant international effort.",
+    "whyItMattered": "Completed the Standard Model's particle roster and showed what big science can achieve.",
+    "people": [
+      "Peter Higgs",
+      "François Englert",
+      "Fabiola Gianotti",
+      "Joe Incandela"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Higgs_boson"
+  },
+  {
+    "id": "curiosity-mars-landing",
+    "title": "Curiosity rover lands on Mars",
+    "category": "exploration",
+    "year": 2012,
+    "month": 8,
+    "day": 6,
+    "place": "Cape Canaveral, USA",
+    "lat": 28.5729,
+    "lng": -80.649,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 2,
+    "summary": "NASA's Curiosity rover landed on Mars using a rocket-powered 'sky crane', beginning a mission to assess the planet's habitability.",
+    "details": "Launched from Florida in November 2011, the one-ton nuclear-powered rover survived 'seven minutes of terror' to land in Gale Crater, where it found ancient lakebeds and organic molecules. It has far outlived its planned two-year mission.",
+    "whyItMattered": "Showed Mars once had conditions suitable for microbial life and set a new standard for robotic planetary exploration.",
+    "people": [
+      "Adam Steltzner",
+      "John Grotzinger"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Curiosity_(rover)"
+  },
+  {
+    "id": "alexnet-imagenet",
+    "title": "AlexNet wins ImageNet and ignites deep-learning boom",
+    "category": "science",
+    "year": 2012,
+    "month": 9,
+    "day": 30,
+    "place": "Toronto",
+    "lat": 43.65,
+    "lng": -79.38,
+    "iso3": [
+      "CAN"
+    ],
+    "importance": 2,
+    "summary": "Krizhevsky, Sutskever and Hinton's deep neural network won ImageNet by a wide margin, igniting the deep-learning boom.",
+    "details": "AlexNet used an eight-layer convolutional network trained on GPUs and cut top-5 error to 15.3%, more than 10 percentage points better than the runner-up. It convinced computer-vision researchers to embrace deep learning.",
+    "whyItMattered": "Marked the breakthrough that made deep learning the engine of modern AI.",
+    "people": [
+      "Alex Krizhevsky",
+      "Ilya Sutskever",
+      "Geoffrey Hinton"
+    ],
+    "source": "https://en.wikipedia.org/wiki/AlexNet"
+  },
+  {
+    "id": "ghouta-chemical-attack",
+    "title": "Ghouta chemical attack kills hundreds in Syria",
+    "category": "war",
+    "year": 2013,
+    "month": 8,
+    "day": 21,
+    "place": "Ghouta",
+    "lat": 33.5,
+    "lng": 36.4,
+    "iso3": [
+      "SYR",
+      "USA",
+      "RUS"
+    ],
+    "importance": 2,
+    "summary": "Rockets carrying sarin struck rebel-held Damascus suburbs, killing hundreds in the deadliest chemical weapons attack in decades.",
+    "details": "Estimates range from 281 to 1,729 dead, with US intelligence citing 1,429. The attack led to a US-Russian deal for Syria to join the Chemical Weapons Convention and surrender its declared arsenal.",
+    "whyItMattered": "Crossed a US 'red line' without military retaliation, testing global chemical-weapons norms and emboldening Assad.",
+    "people": [
+      "Bashar al-Assad",
+      "Barack Obama"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Ghouta_chemical_attack"
+  },
+  {
+    "id": "lampedusa-shipwreck",
+    "title": "Lampedusa shipwreck kills more than 360 migrants",
+    "category": "migration",
+    "year": 2013,
+    "month": 10,
+    "day": 3,
+    "place": "Lampedusa",
+    "lat": 35.5,
+    "lng": 12.61,
+    "iso3": [
+      "ITA",
+      "LBY",
+      "ERI",
+      "SOM",
+      "GHA"
+    ],
+    "importance": 1,
+    "summary": "A migrant boat caught fire and capsized off Lampedusa, killing more than 360 people and spotlighting Mediterranean migration deaths.",
+    "details": "The boat had sailed from Libya carrying Eritreans, Somalis and Ghanaians; 155 people were rescued. Italy launched Operation Mare Nostrum in response, and the deaths pushed migration onto the EU agenda.",
+    "whyItMattered": "Became a symbol of the Mediterranean refugee crisis and drove Europe to expand maritime rescue and migration control.",
+    "people": [],
+    "source": "https://en.wikipedia.org/wiki/2013_Lampedusa_migrant_shipwreck"
+  },
+  {
+    "id": "typhoon-haiyan",
+    "title": "Typhoon Haiyan devastates the Philippines",
+    "category": "disaster",
+    "year": 2013,
+    "month": 11,
+    "day": 8,
+    "place": "Tacloban",
+    "lat": 11.24,
+    "lng": 125,
+    "iso3": [
+      "PHL"
+    ],
+    "importance": 3,
+    "summary": "Super Typhoon Haiyan, one of the strongest cyclones ever to make landfall, devastated the central Philippines and killed at least 6,300 people.",
+    "details": "Haiyan made landfall with one-minute sustained winds estimated at 315 km/h and a storm surge that flattened Tacloban. About 11 million people were affected, and the slow relief effort became a political scandal.",
+    "whyItMattered": "Became a global symbol of climate-driven extreme weather and prompted major Philippine disaster-reform efforts.",
+    "people": [
+      "Benigno Aquino III"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Typhoon_Haiyan"
+  },
+  {
+    "id": "euromaidan",
+    "title": "Euromaidan uprising begins in Kyiv",
+    "category": "revolution",
+    "year": 2013,
+    "month": 11,
+    "day": 21,
+    "endYear": 2014,
+    "place": "Kyiv",
+    "lat": 50.45,
+    "lng": 30.52,
+    "iso3": [
+      "UKR",
+      "RUS"
+    ],
+    "importance": 3,
+    "summary": "Pro-EU protests erupted after President Yanukovych spurned an association agreement, escalating into the Revolution of Dignity.",
+    "details": "Hundreds of thousands camped on Kyiv's Maidan; a crackdown killed 108 protesters and 13 police in February 2014. Yanukovych fled on February 22, 2014, and a pro-Western government took power.",
+    "whyItMattered": "Toppled Yanukovych, triggered Russia's annexation of Crimea and set off the war in eastern Ukraine.",
+    "people": [
+      "Viktor Yanukovych",
+      "Vitali Klitschko",
+      "Arseniy Yatsenyuk"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Euromaidan"
+  },
+  {
+    "id": "iran-interim-nuclear-deal",
+    "title": "Iran and P5+1 sign interim nuclear deal",
+    "category": "revolution",
+    "year": 2013,
+    "month": 11,
+    "day": 24,
+    "place": "Geneva",
+    "lat": 46.23,
+    "lng": 6.05,
+    "iso3": [
+      "IRN",
+      "USA",
+      "GBR",
+      "FRA",
+      "DEU",
+      "RUS",
+      "CHN",
+      "CHE"
+    ],
+    "importance": 2,
+    "summary": "Iran and the P5+1 agreed an interim deal freezing parts of Iran's nuclear program in exchange for limited sanctions relief.",
+    "details": "The Joint Plan of Action set a six-month framework for negotiations and eased some sanctions; it paved the way for the 2015 JCPOA. It was the first formal US-Iran agreement in 34 years.",
+    "whyItMattered": "Opened the most serious diplomatic opening in the Iran nuclear standoff and showed sanctions-plus-diplomacy could work.",
+    "people": [
+      "Hassan Rouhani",
+      "Barack Obama",
+      "John Kerry",
+      "Mohammad Javad Zarif"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Joint_Plan_of_Action"
+  },
+  {
+    "id": "annexation-crimea",
+    "title": "Russia annexes Crimea from Ukraine",
+    "category": "war",
+    "year": 2014,
+    "month": 3,
+    "day": 18,
+    "place": "Simferopol",
+    "lat": 44.95,
+    "lng": 34.1,
+    "iso3": [
+      "UKR",
+      "RUS"
+    ],
+    "importance": 3,
+    "summary": "Russia annexed Crimea after sending unmarked troops to seize the peninsula and staging a disputed referendum condemned by Ukraine and the West.",
+    "details": "The March 16 referendum reported 97% backing for joining Russia; Moscow signed the treaty on March 18. The UN General Assembly declared the vote invalid, and Western sanctions followed.",
+    "whyItMattered": "Marked Europe's first forcible border change since WWII and triggered the war in eastern Ukraine.",
+    "people": [
+      "Vladimir Putin",
+      "Sergey Aksyonov",
+      "Oleksandr Turchynov"
+    ],
+    "source": "https://en.wikipedia.org/wiki/2014_Russian_annexation_of_Crimea"
+  },
+  {
+    "id": "isis-captures-mosul",
+    "title": "ISIS captures Mosul in Iraq offensive",
+    "category": "war",
+    "year": 2014,
+    "month": 6,
+    "day": 10,
+    "place": "Mosul",
+    "lat": 36.34,
+    "lng": 43.13,
+    "iso3": [
+      "IRQ",
+      "SYR",
+      "USA"
+    ],
+    "importance": 3,
+    "summary": "Islamic State militants captured Iraq's second city, routing Iraqi forces and declaring a cross-border caliphate days later.",
+    "details": "ISIS seized US-supplied weapons and freed prisoners, then proclaimed a caliphate on June 29, 2014, with Abu Bakr al-Baghdadi as caliph. A US-led coalition intervened as the group seized swaths of Iraq and Syria and targeted Yazidis.",
+    "whyItMattered": "Turned a regional insurgency into a global jihadist threat and drew Western powers back into Iraq.",
+    "people": [
+      "Abu Bakr al-Baghdadi",
+      "Nouri al-Maliki"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Fall_of_Mosul"
+  },
+  {
+    "id": "gaza-war-2014",
+    "title": "Israel and Hamas fight 50-day Gaza war",
+    "category": "war",
+    "year": 2014,
+    "month": 7,
+    "day": 8,
+    "place": "Gaza Strip",
+    "lat": 31.42,
+    "lng": 34.37,
+    "iso3": [
+      "ISR",
+      "PSE",
+      "EGY"
+    ],
+    "importance": 2,
+    "summary": "Israel launched a 50-day war on Gaza in 2014, killing more than 2,100 Palestinians and 73 Israelis.",
+    "details": "Israel's Iron Dome intercepted rockets while air strikes and ground incursions devastated Gaza; 67 Israeli soldiers and six civilians died. A ceasefire on August 26 ended the war, but Hamas remained armed and Gaza remained blockaded.",
+    "whyItMattered": "Deepened Gaza's isolation and set a pause that lasted until the next major war in 2021.",
+    "people": [
+      "Benjamin Netanyahu",
+      "Ismail Haniyeh"
+    ],
+    "source": "https://en.wikipedia.org/wiki/2014_Gaza_War"
+  },
+  {
+    "id": "ebola-west-africa",
+    "title": "WHO declares Ebola a global health emergency",
+    "category": "epidemic",
+    "year": 2014,
+    "month": 8,
+    "day": 8,
+    "endYear": 2016,
+    "place": "Guinea",
+    "lat": 9.95,
+    "lng": -9.7,
+    "iso3": [
+      "GIN",
+      "LBR",
+      "SLE",
+      "NGA",
+      "MLI",
+      "SEN",
+      "USA",
+      "ESP"
+    ],
+    "importance": 3,
+    "summary": "The largest Ebola outbreak in history began in Guinea and swept through Liberia and Sierra Leone, killing more than 11,300 people.",
+    "details": "The WHO declared a public health emergency on August 8, 2014; by the time the epidemic was declared over in 2016, 28,616 cases had been reported. Weak health systems and early international delay let the virus spread to cities.",
+    "whyItMattered": "Exposed the world's vulnerability to epidemic disease and accelerated work on Ebola vaccines and global health security.",
+    "people": [
+      "Sheik Umar Khan",
+      "Barack Obama",
+      "Margaret Chan"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Western_African_Ebola_epidemic"
+  }
+]

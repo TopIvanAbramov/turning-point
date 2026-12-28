@@ -1,0 +1,66 @@
+@font-face {
+  font-family: "Host Grotesk";
+  src: url("/fonts/host-grotesk-var.woff2") format("woff2");
+  font-weight: 400 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Atkinson Hyperlegible Mono";
+  src: url("/fonts/atkinson-mono-var.woff2") format("woff2");
+  font-weight: 400 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: dark;
+
+  /* Space: an 8px scale, 2px and 4px for optical nudges. */
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+
+  /* Type: app scale, roughly 1.2 steps, with display and figure sizes for the instrument. */
+  --text-2xs: 0.6875rem; --text-xs: 0.75rem; --text-sm: 0.875rem; --text-md: 1rem; --text-lg: 1.2rem; --text-xl: 1.44rem; --text-2xl: 1.728rem; --text-3xl: 2.074rem;
+  --text-display-s: 1.44rem; --text-display: 1.728rem; --text-section: 1.2rem; --text-title: 1rem; --text-lead: 1rem;
+  --text-year: clamp(4rem, 5.8vw, 5.5rem); --text-timeline-year: 1.5rem; --text-wordmark: 0.9375rem;
+
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-in: cubic-bezier(0.7, 0, 0.84, 0); --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 420ms;
+
+  /* Structure */
+  --topbar-h: 64px; --globe-toolbar-h: 48px; --panel-w: clamp(380px, 35vw, 500px); --timeline-h: 152px; --range-h: 58px; --thumb-w: 18px; --thumb-h: 30px;
+  --container: 1440px; --gutter: 64px; --gap-columns: 32px;
+  --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200; --z-sticky-nav: 300; --z-modal: 400; --z-toast: 500; --z-tooltip: 600;
+
+  /* Console graphite, with one signal for people and one cool reading for the instrument. */
+  --color-paper: oklch(17% 0.008 250); --color-paper-2: oklch(21% 0.009 250); --color-paper-3: oklch(13.5% 0.007 250);
+  --color-ink: oklch(95% 0.005 250); --color-ink-2: oklch(83% 0.008 250); --color-muted: oklch(71% 0.01 250);
+  --color-rule: oklch(31% 0.01 250); --color-rule-2: oklch(42% 0.012 250);
+  --color-accent: oklch(82% 0.15 80); --color-accent-ink: oklch(18% 0.04 75); --color-accent-soft: oklch(29% 0.05 80); --color-focus: oklch(82% 0.15 80);
+  --color-cool: oklch(77% 0.12 245); --color-cool-soft: oklch(29% 0.05 245);
+  --color-ok: oklch(76% 0.15 150); --color-ok-soft: oklch(24.5% 0.03 150); --color-bad: oklch(70% 0.17 25); --color-bad-soft: oklch(24.5% 0.035 25);
+  --color-scrim: oklch(8% 0.01 250 / 0.76); --color-selection: oklch(82% 0.15 80 / 0.24); --color-shadow: oklch(5% 0.01 250 / 0.5);
+
+  /* Seven lenses. Each hue is reserved for its theme across chips, rows, markers and countries. */
+  --cat-war: oklch(70% 0.19 26);
+  --cat-revolution: oklch(82% 0.11 195);
+  --cat-disaster: oklch(78% 0.15 55);
+  --cat-epidemic: oklch(75% 0.14 318);
+  --cat-migration: oklch(84% 0.14 122);
+  --cat-exploration: oklch(80% 0.13 155);
+  --cat-science: oklch(78% 0.12 240);
+
+  /* The globe reads its colours from tokens too. */
+  --globe-atmosphere: oklch(75% 0.12 245);
+  --globe-ambient: oklch(92% 0.01 250);
+  --globe-sun: oklch(98% 0.015 95);
+  --globe-specular: oklch(72% 0.04 245);
+  --star-ink: oklch(88% 0.02 250);
+  --star-ink-warm: oklch(88% 0.04 85);
+
+  --font-display: "Host Grotesk", ui-sans-serif, system-ui, sans-serif; --font-body: var(--font-display);
+  --font-outlier: "Atkinson Hyperlegible Mono", ui-monospace, monospace;
+  --radius-card: 10px; --radius-control: 6px; --radius-pill: 6px; --radius-tiny: 3px; --rule-hair: 1px;
+  --shadow-card: none; --shadow-pop: 0 8px 18px -10px oklch(5% 0.01 250 / 0.72);
+  --tracking-display: -0.03em; --display-weight: 500;
+}

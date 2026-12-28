@@ -1,0 +1,2434 @@
+[
+  {
+    "id": "eniac-dedicated",
+    "title": "ENIAC, first general-purpose electronic computer, dedicated",
+    "category": "science",
+    "year": 1946,
+    "month": 2,
+    "day": 15,
+    "place": "Philadelphia, USA",
+    "lat": 39.9522,
+    "lng": -75.1932,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 1,
+    "summary": "The University of Pennsylvania formally dedicates ENIAC, a 30-ton vacuum-tube computer that calculates artillery trajectories in seconds.",
+    "details": "Built by John Mauchly and J. Presper Eckert, ENIAC contained about 17,000 vacuum tubes and occupied roughly 1,800 square feet. Completed in 1945 and publicly demonstrated in February 1946, it could perform roughly 5,000 additions per second, pointing toward the computer age.",
+    "whyItMattered": "ENIAC proved electronic computation was practical and inspired the first stored-program computers and the modern computing industry.",
+    "people": [
+      "John Mauchly",
+      "J. Presper Eckert"
+    ],
+    "source": "https://en.wikipedia.org/wiki/ENIAC"
+  },
+  {
+    "id": "partition-mass-migration",
+    "title": "Partition triggers history's largest mass migration",
+    "category": "migration",
+    "year": 1947,
+    "month": 8,
+    "place": "Punjab and Bengal",
+    "lat": 31.634,
+    "lng": 74.8723,
+    "iso3": [
+      "IND",
+      "PAK",
+      "BGD"
+    ],
+    "importance": 3,
+    "summary": "Up to 15 million Muslims, Hindus and Sikhs flee across the new India-Pakistan borders, while up to two million die in communal violence.",
+    "details": "The division of Punjab and Bengal in August 1947 set off one of history's largest forced migrations. Trains arrived packed with corpses, villages were attacked and millions lost homes; estimates of the dead range from several hundred thousand to two million, and the trauma still marks both countries.",
+    "whyItMattered": "It created enduring refugee memories and cross-border tensions that have shaped India, Pakistan and Bangladesh for generations.",
+    "people": [
+      "Cyril Radcliffe",
+      "Louis Mountbatten"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Partition_of_India"
+  },
+  {
+    "id": "partition-of-india",
+    "title": "British India is partitioned into India and Pakistan",
+    "category": "revolution",
+    "year": 1947,
+    "month": 8,
+    "day": 15,
+    "place": "New Delhi and Karachi",
+    "lat": 28.6139,
+    "lng": 77.209,
+    "iso3": [
+      "IND",
+      "PAK",
+      "BGD",
+      "GBR"
+    ],
+    "importance": 3,
+    "summary": "British India is divided into independent India and Pakistan, ending two centuries of British rule and uprooting millions.",
+    "details": "The Indian Independence Act created two dominions on 14-15 August 1947, with Pakistan's first celebration on 14 August and India's on 15 August. The Radcliffe Line split Punjab and Bengal; princely states were asked to accede, and Kashmir's status soon sparked war.",
+    "whyItMattered": "Partition created two of the world's largest nations and a Kashmir dispute that still shapes South Asian politics and security.",
+    "people": [
+      "Louis Mountbatten",
+      "Jawaharlal Nehru",
+      "Muhammad Ali Jinnah",
+      "Mahatma Gandhi"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Partition_of_India"
+  },
+  {
+    "id": "transistor-invented",
+    "title": "Transistor invented at Bell Labs",
+    "category": "science",
+    "year": 1947,
+    "month": 12,
+    "day": 23,
+    "place": "Murray Hill, New Jersey",
+    "lat": 40.6843,
+    "lng": -74.401,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 3,
+    "summary": "Bell Labs scientists demonstrate the point-contact transistor, a tiny solid-state device that will replace vacuum tubes and power the digital age.",
+    "details": "On 23 December 1947, John Bardeen and Walter Brattain coaxed a germanium crystal to amplify an electrical signal at Bell Labs in Murray Hill, New Jersey. William Shockley soon developed the more robust junction transistor; the three shared the 1956 Nobel Prize in Physics.",
+    "whyItMattered": "The transistor became the basic building block of computers, radios, satellites and microchips, making the digital revolution possible.",
+    "people": [
+      "John Bardeen",
+      "Walter Brattain",
+      "William Shockley"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Transistor"
+  },
+  {
+    "id": "nakba-palestinian-exodus",
+    "title": "Nakba displaces Palestinians as Israel is founded",
+    "category": "migration",
+    "year": 1948,
+    "month": 5,
+    "day": 15,
+    "place": "Mandatory Palestine",
+    "lat": 31.7683,
+    "lng": 35.2137,
+    "iso3": [
+      "ISR",
+      "PSE",
+      "JOR",
+      "LBN",
+      "SYR",
+      "EGY"
+    ],
+    "importance": 3,
+    "summary": "Around 700,000 Palestinians flee or are expelled during the 1948 Arab-Israeli war, creating a refugee crisis that endures today.",
+    "details": "Israel declared independence on 14 May 1948; the next day Arab armies intervened and the first Arab-Israeli war began. By its end in 1949, roughly 700,000 Palestinians had fled or been driven from their homes, some 400 villages were depopulated, and the UN created UNRWA to aid refugees.",
+    "whyItMattered": "The Nakba remains central to Palestinian identity and the refugee question, one of the core unresolved issues of the Arab-Israeli conflict.",
+    "people": [
+      "David Ben-Gurion"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Nakba"
+  },
+  {
+    "id": "berlin-blockade",
+    "title": "Soviet Union blockades West Berlin",
+    "category": "war",
+    "year": 1948,
+    "month": 6,
+    "day": 24,
+    "endYear": 1949,
+    "place": "Berlin",
+    "lat": 52.52,
+    "lng": 13.405,
+    "iso3": [
+      "DEU",
+      "USA",
+      "GBR",
+      "FRA",
+      "RUS"
+    ],
+    "importance": 3,
+    "summary": "Stalin cuts road, rail and canal links to West Berlin, prompting a massive Western airlift that keeps the city supplied for nearly a year.",
+    "details": "The blockade began on 24 June 1948 after the Western powers introduced a new currency in their occupation zones. American and British aircraft flew about 2.3 million tons of supplies into Berlin until the Soviets lifted the blockade on 12 May 1949, turning the city into a Cold War symbol.",
+    "whyItMattered": "The airlift's success solidified the Western alliance, led to NATO and cemented Germany's division for four decades.",
+    "people": [
+      "Harry S. Truman",
+      "Joseph Stalin",
+      "Lucius D. Clay"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Berlin_Blockade"
+  },
+  {
+    "id": "nato-founded",
+    "title": "NATO founded as Western defensive alliance",
+    "category": "war",
+    "year": 1949,
+    "month": 4,
+    "day": 4,
+    "place": "Washington, D.C.",
+    "lat": 38.8951,
+    "lng": -77.0364,
+    "iso3": [
+      "USA",
+      "GBR",
+      "FRA",
+      "CAN",
+      "ITA",
+      "PRT",
+      "NLD",
+      "BEL",
+      "LUX",
+      "DNK",
+      "NOR",
+      "ISL"
+    ],
+    "importance": 2,
+    "summary": "Twelve Western nations sign the North Atlantic Treaty in Washington, pledging collective defense against the Soviet Union.",
+    "details": "The treaty was signed on 4 April 1949 by the United States, Canada, Britain, France, Italy, Portugal, the Netherlands, Belgium, Luxembourg, Denmark, Norway and Iceland. Article 5 committed members to treat an armed attack on one as an attack on all; Greece and Turkey joined in 1952 and West Germany in 1955.",
+    "whyItMattered": "NATO became the cornerstone of Western security in the Cold War and remains the world's most powerful military alliance.",
+    "people": [
+      "Harry S. Truman",
+      "Lester B. Pearson",
+      "Dean Acheson"
+    ],
+    "source": "https://en.wikipedia.org/wiki/NATO"
+  },
+  {
+    "id": "soviet-atomic-bomb-test",
+    "title": "Soviet Union tests its first atomic bomb",
+    "category": "science",
+    "year": 1949,
+    "month": 8,
+    "day": 29,
+    "place": "Semipalatinsk, Kazakh SSR",
+    "lat": 50.1167,
+    "lng": 78.7167,
+    "iso3": [
+      "RUS",
+      "KAZ"
+    ],
+    "importance": 2,
+    "summary": "The USSR detonates RDS-1, its first nuclear device, at Semipalatinsk, ending the American atomic monopoly and launching the nuclear arms race.",
+    "details": "The test on 29 August 1949 used a plutonium implosion design closely modeled on the US 'Fat Man' bomb, aided by espionage. The blast was detected by US monitors, and President Truman publicly confirmed Soviet possession of atomic weapons in September 1949.",
+    "whyItMattered": "It initiated the US-Soviet nuclear arms race and shaped Cold War deterrence, alliance politics and decades of disarmament talks.",
+    "people": [
+      "Igor Kurchatov",
+      "Yulii Khariton",
+      "Lavrentiy Beria"
+    ],
+    "source": "https://en.wikipedia.org/wiki/RDS-1"
+  },
+  {
+    "id": "prc-founded",
+    "title": "People's Republic of China is founded",
+    "category": "revolution",
+    "year": 1949,
+    "month": 10,
+    "day": 1,
+    "place": "Beijing",
+    "lat": 39.9042,
+    "lng": 116.4074,
+    "iso3": [
+      "CHN"
+    ],
+    "importance": 3,
+    "summary": "Mao Zedong proclaims the People's Republic of China after the Communists' victory in the civil war, as the Nationalists retreat to Taiwan.",
+    "details": "Mao declared the new state from Tiananmen Gate in Beijing on 1 October 1949. The Kuomintang government of Chiang Kai-shek had fled to Taiwan after losing the mainland civil war; the PRC soon nationalized industry, redistributed land and allied with the Soviet Union.",
+    "whyItMattered": "It brought a fifth of humanity under communist rule and reshaped Cold War geopolitics, especially the Korean War and later Sino-Soviet split.",
+    "people": [
+      "Mao Zedong",
+      "Zhou Enlai",
+      "Zhu De"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Proclamation_of_the_People%27s_Republic_of_China"
+  },
+  {
+    "id": "indonesia-independence-recognized",
+    "title": "Netherlands recognizes Indonesian independence",
+    "category": "revolution",
+    "year": 1949,
+    "month": 12,
+    "day": 27,
+    "place": "Amsterdam and Jakarta",
+    "lat": -6.2088,
+    "lng": 106.8456,
+    "iso3": [
+      "IDN",
+      "NLD"
+    ],
+    "importance": 1,
+    "summary": "The Dutch formally transfer sovereignty to the United States of Indonesia, ending four years of revolutionary war after Japan's occupation.",
+    "details": "Under the Dutch-Indonesian Round Table Conference agreement, Queen Juliana signed the transfer of sovereignty on 27 December 1949. Sukarno became president of a federal state that was soon dissolved into a unitary republic; the Dutch retained West New Guinea until 1963.",
+    "whyItMattered": "It ended Dutch colonial rule in the East Indies and established Indonesia as a leading voice of postcolonial non-alignment.",
+    "people": [
+      "Sukarno",
+      "Mohammad Hatta",
+      "Juliana of the Netherlands"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Indonesian_National_Revolution"
+  },
+  {
+    "id": "korean-war-begins",
+    "title": "Korean War begins as North invades South",
+    "category": "war",
+    "year": 1950,
+    "month": 6,
+    "day": 25,
+    "endYear": 1953,
+    "place": "Korean Peninsula",
+    "lat": 38,
+    "lng": 127,
+    "iso3": [
+      "KOR",
+      "PRK",
+      "USA",
+      "CHN"
+    ],
+    "importance": 3,
+    "summary": "North Korean forces cross the 38th parallel and capture Seoul, drawing the United States, China and others into a three-year war.",
+    "details": "The invasion began on 25 June 1950. UN forces under Douglas MacArthur pushed north after the Incheon landing, prompting Chinese intervention in October 1950; fighting see-sawed until the armistice of 27 July 1953. No peace treaty was signed, leaving Korea divided.",
+    "whyItMattered": "The war cemented the division of Korea, globalized the Cold War and left a nuclear-armed standoff that persists today.",
+    "people": [
+      "Kim Il-sung",
+      "Syngman Rhee",
+      "Douglas MacArthur",
+      "Mao Zedong"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Korean_War"
+  },
+  {
+    "id": "refugee-convention-adopted",
+    "title": "Refugee Convention defines who is a refugee",
+    "category": "migration",
+    "year": 1951,
+    "month": 7,
+    "day": 28,
+    "place": "Geneva",
+    "lat": 46.2044,
+    "lng": 6.1432,
+    "iso3": [
+      "CHE"
+    ],
+    "importance": 2,
+    "summary": "A UN conference in Geneva adopts the Refugee Convention, establishing the legal definition of a refugee and the principle of non-refoulement.",
+    "details": "Adopted on 28 July 1951, the convention initially applied to Europeans displaced before 1951. Its 1967 Protocol removed those time and geographic limits, and the treaty now has around 150 states parties; it remains the legal foundation of UNHCR's protection work.",
+    "whyItMattered": "It created the modern international refugee regime and the duty not to return refugees to countries where they face persecution.",
+    "people": [],
+    "source": "https://en.wikipedia.org/wiki/Convention_Relating_to_the_Status_of_Refugees"
+  },
+  {
+    "id": "mau-mau-rebellion",
+    "title": "Mau Mau rebellion challenges British rule in Kenya",
+    "category": "revolution",
+    "year": 1952,
+    "endYear": 1960,
+    "place": "Kenya",
+    "lat": 0.0236,
+    "lng": 37.9062,
+    "iso3": [
+      "KEN",
+      "GBR"
+    ],
+    "importance": 1,
+    "summary": "Kikuyu-led Mau Mau fighters launch an armed revolt against British colonial rule in Kenya, triggering years of emergency and detention camps.",
+    "details": "The uprising emerged from land grievances and anger at colonial rule, erupting in violence in 1952. Britain declared a State of Emergency in October 1952 and detained tens of thousands; Dedan Kimathi was captured in 1956 and hanged, and Kenya won independence in 1963 under Jomo Kenyatta.",
+    "whyItMattered": "Mau Mau exposed the brutality of British colonial rule and accelerated Kenya's path to independence.",
+    "people": [
+      "Dedan Kimathi",
+      "Jomo Kenyatta",
+      "Evelyn Baring"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Mau_Mau_rebellion"
+  },
+  {
+    "id": "great-smog-london",
+    "title": "Great Smog of London shrouds the capital",
+    "category": "disaster",
+    "year": 1952,
+    "month": 12,
+    "day": 5,
+    "place": "London",
+    "lat": 51.5074,
+    "lng": -0.1278,
+    "iso3": [
+      "GBR"
+    ],
+    "importance": 1,
+    "summary": "A thick blanket of coal smoke and fog settles over London for five days, causing thousands of deaths and a public-health crisis.",
+    "details": "From 5-9 December 1952, cold weather, coal burning and a temperature inversion trapped pollution over London. Ambulances stalled, visibility fell to near zero and official estimates counted 4,000 excess deaths, with later research suggesting 10,000 to 12,000; the disaster led to the Clean Air Act of 1956.",
+    "whyItMattered": "It forced Britain to confront air pollution and became a landmark case linking urban smog to public health.",
+    "people": [],
+    "source": "https://en.wikipedia.org/wiki/Great_Smog_of_London"
+  },
+  {
+    "id": "dna-double-helix",
+    "title": "Watson and Crick publish DNA double helix",
+    "category": "science",
+    "year": 1953,
+    "month": 4,
+    "day": 25,
+    "place": "Cambridge, UK",
+    "lat": 52.2053,
+    "lng": 0.1218,
+    "iso3": [
+      "GBR"
+    ],
+    "importance": 3,
+    "summary": "James Watson and Francis Crick publish the double-helix structure of DNA, relying on crucial X-ray images from Rosalind Franklin.",
+    "details": "Their one-page paper appeared in Nature on 25 April 1953, followed by papers from Franklin and Maurice Wilkins. The model showed complementary base pairing and immediately suggested how genetic information could be copied; Watson, Crick and Wilkins shared the 1962 Nobel Prize.",
+    "whyItMattered": "The double helix explained heredity at the molecular level and launched molecular biology, genomics and the biotechnology revolution.",
+    "people": [
+      "James Watson",
+      "Francis Crick",
+      "Rosalind Franklin",
+      "Maurice Wilkins"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Molecular_Structure_of_Nucleic_Acids%3A_A_Structure_for_Deoxyribose_Nucleic_Acid"
+  },
+  {
+    "id": "everest-first-ascent",
+    "title": "Hillary and Tenzing reach Everest summit",
+    "category": "exploration",
+    "year": 1953,
+    "month": 5,
+    "day": 29,
+    "place": "Mount Everest",
+    "lat": 27.9881,
+    "lng": 86.925,
+    "iso3": [
+      "NPL",
+      "CHN"
+    ],
+    "importance": 2,
+    "summary": "Edmund Hillary of New Zealand and Tenzing Norgay of Nepal become the first climbers known to reach the top of Mount Everest.",
+    "details": "The British expedition led by John Hunt reached the 8,849-metre summit on 29 May 1953. Hillary and Tenzing spent about 15 minutes on top, taking photographs and leaving offerings; news broke in London on the morning of Queen Elizabeth II's coronation.",
+    "whyItMattered": "The ascent was a landmark of exploration and made Everest and its climbers global symbols of human endurance.",
+    "people": [
+      "Edmund Hillary",
+      "Tenzing Norgay"
+    ],
+    "source": "https://en.wikipedia.org/wiki/1953_British_Mount_Everest_expedition"
+  },
+  {
+    "id": "guatemalan-coup",
+    "title": "CIA-backed coup topples Guatemala's Árbenz",
+    "category": "revolution",
+    "year": 1954,
+    "month": 6,
+    "day": 27,
+    "place": "Guatemala",
+    "lat": 14.6349,
+    "lng": -90.5069,
+    "iso3": [
+      "GTM",
+      "USA"
+    ],
+    "importance": 1,
+    "summary": "A US-backed coup ousts Guatemala's president Jacobo Árbenz, installing a military regime and deepening anti-American sentiment in Latin America.",
+    "details": "Launched in June 1954, Operation PBSuccess used CIA radio propaganda, aircraft and proxy forces under Carlos Castillo Armas against Árbenz, whose land reform had threatened the United Fruit Company. Árbenz resigned on 27 June 1954; military rule followed and a civil war erupted in 1960.",
+    "whyItMattered": "The coup became a symbol of US intervention, inspired Latin American guerrilla movements and helped radicalize Fidel Castro.",
+    "people": [
+      "Jacobo Árbenz",
+      "Carlos Castillo Armas",
+      "Dwight D. Eisenhower",
+      "Allen Dulles"
+    ],
+    "source": "https://en.wikipedia.org/wiki/1954_Guatemalan_coup_d%27%C3%A9tat"
+  },
+  {
+    "id": "polio-vaccine-announced",
+    "title": "Salk polio vaccine declared safe and effective",
+    "category": "science",
+    "year": 1955,
+    "month": 4,
+    "day": 12,
+    "place": "Ann Arbor, Michigan",
+    "lat": 42.2808,
+    "lng": -83.743,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 2,
+    "summary": "Jonas Salk's inactivated polio vaccine is pronounced safe and effective, launching mass immunization that drives polio toward eradication.",
+    "details": "On 12 April 1955, an evaluation led by Thomas Francis Jr. at the University of Michigan announced that the vaccine worked. A manufacturing error caused the 'Cutter incident' soon after, but vaccination campaigns cut US polio cases sharply; Albert Sabin's oral vaccine followed in 1961.",
+    "whyItMattered": "Polio vaccination became one of medicine's greatest triumphs, reducing a feared childhood plague to a handful of countries.",
+    "people": [
+      "Jonas Salk",
+      "Thomas Francis Jr."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Polio_vaccine"
+  },
+  {
+    "id": "warsaw-pact-founded",
+    "title": "Warsaw Pact formed as Soviet counterweight to NATO",
+    "category": "war",
+    "year": 1955,
+    "month": 5,
+    "day": 14,
+    "place": "Warsaw",
+    "lat": 52.2297,
+    "lng": 21.0122,
+    "iso3": [
+      "POL",
+      "RUS",
+      "BGR",
+      "CZE",
+      "SVK",
+      "DEU",
+      "HUN",
+      "ROU",
+      "ALB"
+    ],
+    "importance": 2,
+    "summary": "The Soviet Union and seven Eastern Bloc states sign a mutual-defense treaty in Warsaw, cementing Europe's Cold War divide.",
+    "details": "Signed on 14 May 1955, the Warsaw Treaty Organization paired the USSR with Albania, Bulgaria, Czechoslovakia, East Germany, Hungary, Poland and Romania. Soviet-led forces crushed the Hungarian uprising in 1956 and invaded Czechoslovakia in 1968; Albania left in 1968 and the pact dissolved in 1991.",
+    "whyItMattered": "It formalized Soviet control over Eastern Europe and turned the Iron Curtain into two rival armed blocs.",
+    "people": [
+      "Nikita Khrushchev"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Warsaw_Pact"
+  },
+  {
+    "id": "hungarian-revolution",
+    "title": "Hungarian Revolution crushed by Soviet tanks",
+    "category": "revolution",
+    "year": 1956,
+    "month": 10,
+    "day": 23,
+    "place": "Budapest",
+    "lat": 47.4979,
+    "lng": 19.0402,
+    "iso3": [
+      "HUN",
+      "RUS"
+    ],
+    "importance": 3,
+    "summary": "Hungarian protesters demand reform and independence; Soviet forces crush the uprising and install a loyal government.",
+    "details": "The revolt began on 23 October 1956 with student demonstrations in Budapest. Imre Nagy became premier, promised free elections and announced withdrawal from the Warsaw Pact; on 4 November Soviet tanks stormed Budapest. About 2,500 Hungarians died and some 200,000 fled abroad.",
+    "whyItMattered": "It exposed the limits of Soviet tolerance and became a lasting symbol of resistance to communist dictatorship in Eastern Europe.",
+    "people": [
+      "Imre Nagy",
+      "Nikita Khrushchev",
+      "János Kádár"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Hungarian_Revolution_of_1956"
+  },
+  {
+    "id": "suez-crisis",
+    "title": "Suez Crisis erupts after Egypt nationalizes canal",
+    "category": "war",
+    "year": 1956,
+    "month": 10,
+    "day": 29,
+    "place": "Suez Canal, Egypt",
+    "lat": 30.5852,
+    "lng": 32.2654,
+    "iso3": [
+      "EGY",
+      "GBR",
+      "FRA",
+      "ISR"
+    ],
+    "importance": 2,
+    "summary": "Israel invades Sinai while Britain and France bomb Egypt and seize the Suez Canal, triggering a Cold War showdown.",
+    "details": "After Gamal Abdel Nasser nationalized the Suez Canal in July 1956, Israel attacked Egypt on 29 October and Britain and France intervened two days later. US and Soviet pressure produced a UN ceasefire; Anglo-French forces withdrew, Anthony Eden resigned, and Nasser emerged stronger.",
+    "whyItMattered": "It marked the end of Britain and France as independent Middle Eastern powers and boosted Arab nationalism and UN peacekeeping.",
+    "people": [
+      "Gamal Abdel Nasser",
+      "Anthony Eden",
+      "David Ben-Gurion",
+      "Dwight D. Eisenhower"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Suez_Crisis"
+  },
+  {
+    "id": "asian-flu-pandemic",
+    "title": "Asian flu pandemic circles the globe",
+    "category": "epidemic",
+    "year": 1957,
+    "endYear": 1958,
+    "place": "Guizhou, China",
+    "lat": 26.647,
+    "lng": 106.6302,
+    "iso3": [
+      "CHN",
+      "SGP",
+      "IND",
+      "USA",
+      "GBR"
+    ],
+    "importance": 2,
+    "summary": "An H2N2 influenza virus emerges in southern China and spreads worldwide, killing an estimated one to four million people.",
+    "details": "The pandemic originated in Guizhou, China, in early 1957 and spread through Singapore and Hong Kong before reaching the Americas and Europe. H2N2 killed an estimated 1-4 million people, including about 70,000 in the United States; Maurice Hilleman's vaccine was produced within months.",
+    "whyItMattered": "It showed how air travel could globalize a new flu strain and accelerated international influenza surveillance and vaccine production.",
+    "people": [
+      "Maurice Hilleman"
+    ],
+    "source": "https://en.wikipedia.org/wiki/1957%E2%80%931958_influenza_pandemic"
+  },
+  {
+    "id": "ghana-independence",
+    "title": "Ghana gains independence from Britain",
+    "category": "revolution",
+    "year": 1957,
+    "month": 3,
+    "day": 6,
+    "place": "Accra",
+    "lat": 5.6037,
+    "lng": -0.187,
+    "iso3": [
+      "GHA"
+    ],
+    "importance": 2,
+    "summary": "Ghana becomes independent under Kwame Nkrumah, a beacon of postwar African decolonization and pan-Africanism.",
+    "details": "The former Gold Coast won independence on 6 March 1957 after decades of nationalist agitation and years of internal self-government. Nkrumah, prime minister since 1952, became president when Ghana became a republic in 1960; its example encouraged independence movements across Africa.",
+    "whyItMattered": "Ghana's independence accelerated the dismantling of European empires in Africa and made Nkrumah a global voice for pan-Africanism.",
+    "people": [
+      "Kwame Nkrumah"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Ghana"
+  },
+  {
+    "id": "sputnik-1-launched",
+    "title": "Sputnik 1 becomes first artificial satellite",
+    "category": "exploration",
+    "year": 1957,
+    "month": 10,
+    "day": 4,
+    "place": "Baikonur, Kazakh SSR",
+    "lat": 45.965,
+    "lng": 63.305,
+    "iso3": [
+      "RUS",
+      "KAZ"
+    ],
+    "importance": 3,
+    "summary": "The Soviet Union launches Sputnik 1, the first human-made satellite to orbit Earth, stunning the world and starting the space race.",
+    "details": "A modified R-7 missile lifted the 58-centimetre aluminium sphere into orbit on 4 October 1957. Its radio beeps were picked up around the world until the batteries died three weeks later; Sputnik orbited for three months, and the launch triggered the US Sputnik crisis and creation of NASA.",
+    "whyItMattered": "Sputnik opened the Space Age, escalated US-Soviet competition and transformed science education and satellite technology.",
+    "people": [
+      "Sergei Korolev",
+      "Nikita Khrushchev"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Sputnik_1"
+  },
+  {
+    "id": "great-leap-famine",
+    "title": "Great Leap Forward triggers mass famine in China",
+    "category": "epidemic",
+    "year": 1958,
+    "endYear": 1962,
+    "place": "China",
+    "lat": 35,
+    "lng": 105,
+    "iso3": [
+      "CHN"
+    ],
+    "importance": 3,
+    "summary": "Mao Zedong's crash industrialization and collectivization campaign leads to a famine that kills 15 to 45 million people.",
+    "details": "Launched in 1958, the campaign forced peasants into communes, diverted labour to backyard steel furnaces and overreported harvests while grain was exported. Error and coercion produced the Great Chinese Famine of 1959-1961; the party never officially acknowledged the toll, and estimates of deaths range from 15 to 45 million.",
+    "whyItMattered": "It was history's deadliest famine and a turning point that discredited radical Maoism and helped bring Deng Xiaoping to power.",
+    "people": [
+      "Mao Zedong",
+      "Zhou Enlai",
+      "Liu Shaoqi"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Great_Leap_Forward"
+  },
+  {
+    "id": "cuban-revolution",
+    "title": "Cuban Revolution triumphs as Batista flees",
+    "category": "revolution",
+    "year": 1959,
+    "month": 1,
+    "day": 1,
+    "place": "Havana",
+    "lat": 23.1136,
+    "lng": -82.3666,
+    "iso3": [
+      "CUB"
+    ],
+    "importance": 3,
+    "summary": "Fidel Castro's 26th of July Movement seizes power as Fulgencio Batista flees Cuba on New Year's Day.",
+    "details": "After a failed 1953 attack on the Moncada barracks, Castro rebuilt a guerrilla force in the Sierra Maestra with Che Guevara and others. Batista fled on 1 January 1959 and Castro entered Havana a week later; within two years Cuba allied with the USSR, prompting the Bay of Pigs and missile crisis.",
+    "whyItMattered": "It brought the first communist state to the Americas, reshaped US-Cuban relations and made Cuba a Cold War flashpoint.",
+    "people": [
+      "Fidel Castro",
+      "Che Guevara",
+      "Fulgencio Batista"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Cuban_Revolution"
+  },
+  {
+    "id": "sharpeville-massacre",
+    "title": "Sharpeville massacre shocks the world",
+    "category": "revolution",
+    "year": 1960,
+    "month": 3,
+    "day": 21,
+    "place": "Sharpeville, South Africa",
+    "lat": -26.6817,
+    "lng": 27.8719,
+    "iso3": [
+      "ZAF"
+    ],
+    "importance": 2,
+    "summary": "Police open fire on unarmed anti-apartheid protesters in Sharpeville, killing at least 69 and galvanizing global condemnation.",
+    "details": "On 21 March 1960, Pan Africanist Congress supporters protested against pass laws outside the Sharpeville police station. Police fired on the crowd, killing 69 by the official count and wounding 180; later research put the death toll at 91 or more. The government banned the ANC and PAC and declared a state of emergency.",
+    "whyItMattered": "Sharpeville exposed apartheid's violence, drove the ANC underground, prompted international sanctions and led to South Africa's isolation.",
+    "people": [
+      "Robert Sobukwe"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Sharpeville_massacre"
+  },
+  {
+    "id": "oral-contraceptive-pill-approved",
+    "title": "FDA approves the first oral contraceptive pill",
+    "category": "science",
+    "year": 1960,
+    "month": 5,
+    "day": 9,
+    "place": "Washington, D.C.",
+    "lat": 38.8951,
+    "lng": -77.0364,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 1,
+    "summary": "The US Food and Drug Administration approves Enovid as a birth-control pill, transforming reproductive health and gender roles worldwide.",
+    "details": "The FDA approved Enovid for contraceptive use on 9 May 1960, three years after it had been cleared for menstrual disorders. Gregory Pincus, John Rock, Margaret Sanger and Katharine McCormick drove its development; the Pill gave millions of women control over fertility and became a symbol of the sexual revolution.",
+    "whyItMattered": "Effective contraception reshaped family life and women's education and careers, though access and ethical battles continued for decades.",
+    "people": [
+      "Gregory Pincus",
+      "John Rock",
+      "Margaret Sanger",
+      "Katharine McCormick"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Combined_oral_contraceptive_pill"
+  },
+  {
+    "id": "valdivia-earthquake",
+    "title": "Valdivia earthquake is the strongest ever recorded",
+    "category": "disaster",
+    "year": 1960,
+    "month": 5,
+    "day": 22,
+    "place": "Valdivia, Chile",
+    "lat": -39.8142,
+    "lng": -73.2459,
+    "iso3": [
+      "CHL"
+    ],
+    "importance": 3,
+    "summary": "A magnitude 9.5 earthquake strikes southern Chile, triggering a Pacific-wide tsunami and killing thousands.",
+    "details": "The rupture on 22 May 1960, near Valdivia, released more energy than any earthquake in instrumental records. Tsunamis crossed the Pacific, killing hundreds in Hawaii and Japan, while landslides dammed a river near Valdivia; estimates of the total death toll range from about 1,000 to 6,000.",
+    "whyItMattered": "It advanced earthquake and tsunami science and led to the creation of the Pacific Tsunami Warning Center.",
+    "people": [],
+    "source": "https://en.wikipedia.org/wiki/1960_Valdivia_earthquake"
+  },
+  {
+    "id": "congo-crisis",
+    "title": "Congo Crisis erupts after independence",
+    "category": "war",
+    "year": 1960,
+    "month": 7,
+    "day": 5,
+    "endYear": 1965,
+    "place": "Léopoldville, Congo",
+    "lat": -4.4419,
+    "lng": 15.2663,
+    "iso3": [
+      "COD",
+      "BEL",
+      "USA",
+      "RUS"
+    ],
+    "importance": 2,
+    "summary": "Days after Congo's independence from Belgium, army mutinies and Katanga's secession trigger a five-year crisis and UN intervention.",
+    "details": "The Congo gained independence on 30 June 1960; the army mutinied on 5 July and Katanga declared secession days later. Patrice Lumumba was ousted and killed in 1961, UN Secretary-General Dag Hammarskjöld died in a plane crash, and Joseph Mobutu seized power in 1965 after a Cold War proxy struggle.",
+    "whyItMattered": "It exposed the dangers of hasty decolonization, created the modern UN peacekeeping model and set the stage for Mobutu's long dictatorship.",
+    "people": [
+      "Patrice Lumumba",
+      "Joseph Mobutu",
+      "Moïse Tshombe",
+      "Dag Hammarskjöld"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Congo_Crisis"
+  },
+  {
+    "id": "trieste-challenger-deep-dive",
+    "title": "Trieste dive reaches bottom of the Mariana Trench",
+    "category": "exploration",
+    "year": 1961,
+    "month": 1,
+    "day": 23,
+    "place": "Challenger Deep",
+    "lat": 11.3733,
+    "lng": 142.5917,
+    "iso3": [
+      "USA",
+      "CHE"
+    ],
+    "importance": 1,
+    "summary": "The bathyscaphe Trieste descends to the Challenger Deep, carrying Jacques Piccard and Don Walsh nearly 11,000 metres below the surface.",
+    "details": "On 23 January 1960, the Swiss-designed U.S. Navy bathyscaphe reached about 10,916 metres in the western Pacific. The dive lasted nearly nine hours, and the men stayed on the seabed for about 20 minutes, glimpsing a flatfish-like creature; no one returned to the spot until 2012.",
+    "whyItMattered": "It proved humans could reach the ocean's deepest point and opened the era of deep-sea exploration and oceanography.",
+    "people": [
+      "Jacques Piccard",
+      "Don Walsh"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Trieste_%28bathyscaphe%29"
+  },
+  {
+    "id": "gagarin-vostok-1",
+    "title": "Yuri Gagarin becomes first human in space",
+    "category": "exploration",
+    "year": 1961,
+    "month": 4,
+    "day": 12,
+    "place": "Baikonur, Kazakh SSR",
+    "lat": 45.965,
+    "lng": 63.305,
+    "iso3": [
+      "RUS",
+      "KAZ"
+    ],
+    "importance": 3,
+    "summary": "Soviet cosmonaut Yuri Gagarin orbits Earth aboard Vostok 1, becoming the first human to travel into space.",
+    "details": "Launched from Baikonur on 12 April 1961, Gagarin completed one orbit in 108 minutes. The flight was fully automatic and ended with an ejection and parachute landing; his 'Poyekhali!' ('Let's go!') became legendary, and the feat pushed President Kennedy to commit to landing a man on the Moon.",
+    "whyItMattered": "Gagarin's flight opened human spaceflight, scored a major Cold War triumph for the USSR and set the stage for Apollo.",
+    "people": [
+      "Yuri Gagarin",
+      "Sergei Korolev"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Vostok_1"
+  },
+  {
+    "id": "algerian-independence",
+    "title": "Algeria wins independence after eight-year war",
+    "category": "revolution",
+    "year": 1962,
+    "month": 7,
+    "day": 5,
+    "place": "Algiers",
+    "lat": 36.7538,
+    "lng": 3.0588,
+    "iso3": [
+      "DZA",
+      "FRA"
+    ],
+    "importance": 2,
+    "summary": "Algeria declares independence from France after a brutal war that reshaped French politics and decolonization.",
+    "details": "After the Évian Accords of March 1962 and a July referendum, Algeria proclaimed independence on 5 July 1962. The war had killed up to one million Algerians and displaced millions; some one million European settlers fled, and Ahmed Ben Bella became the first prime minister of the new state.",
+    "whyItMattered": "Algeria's victory dealt a decisive blow to the French colonial empire and made anti-colonial revolution a model across the developing world.",
+    "people": [
+      "Ahmed Ben Bella",
+      "Charles de Gaulle",
+      "Ferhat Abbas"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Algerian_War"
+  },
+  {
+    "id": "cuban-missile-crisis",
+    "title": "Cuban Missile Crisis brings world to nuclear brink",
+    "category": "war",
+    "year": 1962,
+    "month": 10,
+    "day": 16,
+    "place": "Cuba and the Caribbean",
+    "lat": 22,
+    "lng": -79.5,
+    "iso3": [
+      "CUB",
+      "USA",
+      "RUS"
+    ],
+    "importance": 3,
+    "summary": "US reconnaissance finds Soviet nuclear missiles in Cuba, sparking a 13-day standoff that risks nuclear war.",
+    "details": "U-2 photographs revealed missile sites on 14 October 1962; Kennedy announced a naval quarantine on 22 October. After tense exchanges and a US pledge not to invade Cuba and to remove missiles from Turkey, Khrushchev withdrew the weapons; a Moscow-Washington hotline was established in 1963.",
+    "whyItMattered": "It was the closest the Cold War came to nuclear war and led to arms-control steps and better crisis communication.",
+    "people": [
+      "John F. Kennedy",
+      "Nikita Khrushchev",
+      "Fidel Castro"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Cuban_Missile_Crisis"
+  },
+  {
+    "id": "march-on-washington",
+    "title": "March on Washington for Jobs and Freedom",
+    "category": "revolution",
+    "year": 1963,
+    "month": 8,
+    "day": 28,
+    "place": "Washington, D.C.",
+    "lat": 38.8893,
+    "lng": -77.0502,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 2,
+    "summary": "Some 250,000 people rally at the Lincoln Memorial, where Martin Luther King Jr. delivers his 'I Have a Dream' speech.",
+    "details": "The 28 August 1963 march brought together civil rights, labour and religious groups under A. Philip Randolph and Bayard Rustin's organization. King's speech to a quarter-million people, roughly a quarter of them white, built pressure for the Civil Rights Act of 1964 and the Voting Rights Act of 1965.",
+    "whyItMattered": "It is remembered as a high point of the US civil rights movement and one of the great speeches of the 20th century.",
+    "people": [
+      "Martin Luther King Jr.",
+      "A. Philip Randolph",
+      "John Lewis",
+      "Bayard Rustin"
+    ],
+    "source": "https://en.wikipedia.org/wiki/March_on_Washington_for_Jobs_and_Freedom"
+  },
+  {
+    "id": "civil-rights-act-1964",
+    "title": "US Civil Rights Act signed into law",
+    "category": "revolution",
+    "year": 1964,
+    "month": 7,
+    "day": 2,
+    "place": "Washington, D.C.",
+    "lat": 38.8951,
+    "lng": -77.0364,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 2,
+    "summary": "President Lyndon B. Johnson signs the Civil Rights Act, outlawing segregation and discrimination by race, color, religion, sex or national origin.",
+    "details": "Passed after a 75-day Senate filibuster, the Act was signed on 2 July 1964. It banned segregation in public places and employment discrimination, and barred unequal voter-registration standards; the Voting Rights Act followed in 1965. Its passage owed much to the movement led by King and countless local activists.",
+    "whyItMattered": "It transformed American law and society, providing the legal foundation for later civil rights, women's rights and anti-discrimination struggles.",
+    "people": [
+      "Lyndon B. Johnson",
+      "Martin Luther King Jr.",
+      "Everett Dirksen"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Civil_Rights_Act_of_1964"
+  },
+  {
+    "id": "vietnam-war-escalation",
+    "title": "Vietnam War escalates after Gulf of Tonkin incident",
+    "category": "war",
+    "year": 1964,
+    "month": 8,
+    "day": 7,
+    "endYear": 1975,
+    "place": "Vietnam",
+    "lat": 16,
+    "lng": 107,
+    "iso3": [
+      "VNM",
+      "USA",
+      "KOR",
+      "LAO",
+      "KHM"
+    ],
+    "importance": 3,
+    "summary": "Lyndon Johnson wins congressional authorization for force after reported North Vietnamese attacks, deepening US involvement in Vietnam.",
+    "details": "The Gulf of Tonkin Resolution passed on 7 August 1964 after disputed confrontations in the Gulf. US combat troops arrived in 1965, and by 1968 more than 500,000 were deployed; the Tet Offensive, antiwar protests and heavy casualties led to the Paris Accords in 1973 and Saigon's fall on 30 April 1975.",
+    "whyItMattered": "The war divided American society, killed millions of Vietnamese and Cambodians, and shaped Cold War restraint and anti-imperial politics.",
+    "people": [
+      "Ho Chi Minh",
+      "Lyndon B. Johnson",
+      "Vo Nguyen Giap",
+      "William Westmoreland"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Vietnam_War"
+  },
+  {
+    "id": "indonesian-mass-killings",
+    "title": "Indonesian anti-communist purge of 1965-66",
+    "category": "war",
+    "year": 1965,
+    "endYear": 1966,
+    "place": "Indonesia",
+    "lat": -6.2088,
+    "lng": 106.8456,
+    "iso3": [
+      "IDN"
+    ],
+    "importance": 2,
+    "summary": "After a failed coup blamed on communists, the army and militias kill hundreds of thousands of suspected PKI members and sympathizers.",
+    "details": "An abortive coup in Jakarta on 1 October 1965 was blamed on the Communist Party (PKI); Major General Suharto crushed it and then oversaw a nationwide purge. Estimates of those killed range from 500,000 to more than one million, and Sukarno was sidelined as Suharto took power in 1967.",
+    "whyItMattered": "The purge destroyed Indonesia's powerful communist party, brought Suharto's New Order to power and left a legacy of impunity and grief.",
+    "people": [
+      "Suharto",
+      "Sukarno"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Indonesian_mass_killings_of_1965%E2%80%9366"
+  },
+  {
+    "id": "cultural-revolution",
+    "title": "Mao launches China's Cultural Revolution",
+    "category": "revolution",
+    "year": 1966,
+    "month": 5,
+    "day": 16,
+    "endYear": 1976,
+    "place": "China",
+    "lat": 39.9042,
+    "lng": 116.4074,
+    "iso3": [
+      "CHN"
+    ],
+    "importance": 3,
+    "summary": "Mao Zedong launches a decade-long campaign to purge China's old culture and party rivals, mobilizing fanatical Red Guards.",
+    "details": "The movement began with a May 1966 party circular after Mao's influence had been curbed. Schools closed, Red Guards attacked intellectuals and 'Four Olds', and millions were persecuted or sent to the countryside; Mao's death in September 1976 and the arrest of the Gang of Four ended the upheaval.",
+    "whyItMattered": "The Cultural Revolution caused vast human suffering and cultural loss, and its rejection shaped China's turn toward reform after 1976.",
+    "people": [
+      "Mao Zedong",
+      "Jiang Qing",
+      "Lin Biao"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Cultural_Revolution"
+  },
+  {
+    "id": "cambodian-civil-war",
+    "title": "Cambodian Civil War draws in Vietnam War powers",
+    "category": "war",
+    "year": 1967,
+    "endYear": 1975,
+    "place": "Cambodia",
+    "lat": 11.5564,
+    "lng": 104.9282,
+    "iso3": [
+      "KHM",
+      "VNM",
+      "USA",
+      "CHN"
+    ],
+    "importance": 2,
+    "summary": "The Khmer Rouge, backed by North Vietnam and China, fight the US-backed Lon Nol government as Cambodia is dragged into the Vietnam War.",
+    "details": "The conflict grew out of the 1960s insurgency and escalated after Lon Nol overthrew Norodom Sihanouk in March 1970. US bombing and South Vietnamese incursions failed to defeat the Khmer Rouge, which captured Phnom Penh on 17 April 1975; an estimated two million Cambodians died in the war and its aftermath.",
+    "whyItMattered": "The war destabilized Cambodia, enabled the Khmer Rouge genocide and spread the Indochina conflict across a third country.",
+    "people": [
+      "Pol Pot",
+      "Lon Nol",
+      "Norodom Sihanouk",
+      "Richard Nixon"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Cambodian_Civil_War"
+  },
+  {
+    "id": "six-day-war",
+    "title": "Six-Day War redraws the Middle East map",
+    "category": "war",
+    "year": 1967,
+    "month": 6,
+    "day": 5,
+    "place": "Israel, Sinai, West Bank and Golan",
+    "lat": 31.5,
+    "lng": 34.5,
+    "iso3": [
+      "ISR",
+      "EGY",
+      "SYR",
+      "JOR",
+      "PSE"
+    ],
+    "importance": 2,
+    "summary": "Israel launches a preemptive air campaign and defeats Egypt, Jordan and Syria, capturing Sinai, Gaza, the West Bank and Golan.",
+    "details": "On 5 June 1967 Israel destroyed much of Egypt's air force on the ground and swept through Sinai, then took East Jerusalem and the West Bank from Jordan and the Golan Heights from Syria. The war ended on 10 June; UN Resolution 242 called for land for peace, and hundreds of thousands of Palestinians were displaced.",
+    "whyItMattered": "Israel's victory tripled the territory it controlled and created occupation and settlement issues that still define the conflict.",
+    "people": [
+      "Moshe Dayan",
+      "Levi Eshkol",
+      "Gamal Abdel Nasser",
+      "Hussein of Jordan"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Six-Day_War"
+  },
+  {
+    "id": "biafran-war",
+    "title": "Biafran War begins after Nigeria's eastern region secedes",
+    "category": "war",
+    "year": 1967,
+    "month": 7,
+    "day": 6,
+    "endYear": 1970,
+    "place": "Biafra and Nigeria",
+    "lat": 6.4584,
+    "lng": 7.5464,
+    "iso3": [
+      "NGA"
+    ],
+    "importance": 2,
+    "summary": "Nigeria's Igbo-dominated east declares independence as Biafra, sparking a three-year civil war and mass famine.",
+    "details": "Biafra declared independence on 30 May 1967 and fighting began on 6 July. A Nigerian blockade caused mass starvation; between 500,000 and two million civilians are thought to have died, mostly children. Biafra surrendered on 15 January 1970 and Ojukwu fled into exile.",
+    "whyItMattered": "Biafra's suffering created the modern humanitarian relief movement and set a precedent for international intervention in civil wars.",
+    "people": [
+      "Odumegwu Ojukwu",
+      "Yakubu Gowon"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Nigerian_Civil_War"
+  },
+  {
+    "id": "green-revolution",
+    "title": "Green Revolution transforms global agriculture",
+    "category": "science",
+    "year": 1968,
+    "place": "Mexico and South Asia",
+    "lat": 19.4326,
+    "lng": -99.1332,
+    "iso3": [
+      "MEX",
+      "IND",
+      "PAK",
+      "PHL"
+    ],
+    "importance": 3,
+    "summary": "High-yield wheat and rice varieties, chemical fertilizer and irrigation sharply raise crop output, staving off famine in Asia.",
+    "details": "Norman Borlaug's dwarf wheat, developed in Mexico, reached India and Pakistan in the mid-1960s, while IR8 'miracle rice' spread from the Philippines. The term 'Green Revolution' was coined in 1968; yields soared and hundreds of millions were spared hunger, though debt, water use and inequality brought criticism.",
+    "whyItMattered": "It prevented mass famine during rapid population growth and transformed farming, food security and economic development across Asia.",
+    "people": [
+      "Norman Borlaug",
+      "M. S. Swaminathan"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Green_Revolution"
+  },
+  {
+    "id": "prague-spring",
+    "title": "Prague Spring brings 'socialism with a human face'",
+    "category": "revolution",
+    "year": 1968,
+    "month": 1,
+    "day": 5,
+    "place": "Prague",
+    "lat": 50.0755,
+    "lng": 14.4378,
+    "iso3": [
+      "CZE",
+      "SVK",
+      "RUS"
+    ],
+    "importance": 2,
+    "summary": "Alexander Dubček's reforms loosen censorship and open political life in Czechoslovakia, alarming Soviet leaders.",
+    "details": "Dubček became Communist Party leader on 5 January 1968 and launched reforms including freedom of the press, travel and assembly. On the night of 20-21 August, Warsaw Pact armies invaded; nonviolent resistance met the occupiers, Dubček was removed, and the Brezhnev Doctrine proclaimed the right to intervene.",
+    "whyItMattered": "The crushed Prague Spring embodied the hope for humane communism and inspired later dissident movements, including Charter 77 and 1989.",
+    "people": [
+      "Alexander Dubček",
+      "Leonid Brezhnev"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Prague_Spring"
+  },
+  {
+    "id": "may-68-protests",
+    "title": "May 1968 protests shake France",
+    "category": "revolution",
+    "year": 1968,
+    "month": 5,
+    "place": "Paris",
+    "lat": 48.8566,
+    "lng": 2.3522,
+    "iso3": [
+      "FRA"
+    ],
+    "importance": 1,
+    "summary": "Student occupations and a general strike of up to ten million workers bring France to a standstill and rattle de Gaulle's government.",
+    "details": "Protests began at Nanterre and spread to the Sorbonne in early May 1968; barricades in the Latin Quarter were followed by a general strike on 13 May. President Charles de Gaulle secretly flew to Baden-Baden, then dissolved parliament and won a June landslide, while the revolt left a lasting cultural mark.",
+    "whyItMattered": "May 68 became a global symbol of youth revolt and reshaped French education, family life and cultural politics.",
+    "people": [
+      "Daniel Cohn-Bendit",
+      "Charles de Gaulle",
+      "Georges Pompidou"
+    ],
+    "source": "https://en.wikipedia.org/wiki/May_68"
+  },
+  {
+    "id": "hong-kong-flu-pandemic",
+    "title": "Hong Kong flu pandemic kills millions worldwide",
+    "category": "epidemic",
+    "year": 1968,
+    "month": 7,
+    "day": 13,
+    "endYear": 1970,
+    "place": "Hong Kong and worldwide",
+    "lat": 22.3193,
+    "lng": 114.1694,
+    "iso3": [
+      "CHN",
+      "USA",
+      "GBR",
+      "JPN",
+      "IND"
+    ],
+    "importance": 1,
+    "summary": "An H3N2 influenza virus first detected in Hong Kong spreads globally, causing an estimated one to four million deaths.",
+    "details": "The first recorded cases appeared in Hong Kong on 13 July 1968; the virus spread via travel and US troops returning from Vietnam, reaching the US and Europe by late 1968. It killed an estimated 1-4 million people through 1970, and its H3N2 strain still circulates in seasonal flu.",
+    "whyItMattered": "The pandemic showed how quickly new flu strains circle the planet and reinforced global surveillance and vaccine updating.",
+    "people": [],
+    "source": "https://en.wikipedia.org/wiki/Hong_Kong_flu"
+  },
+  {
+    "id": "apollo-11-moon-landing",
+    "title": "Apollo 11 lands first humans on the Moon",
+    "category": "exploration",
+    "year": 1969,
+    "month": 7,
+    "day": 20,
+    "place": "Cape Canaveral, USA",
+    "lat": 28.5729,
+    "lng": -80.649,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 3,
+    "summary": "Neil Armstrong and Buzz Aldrin land the lunar module Eagle in the Sea of Tranquility while Michael Collins orbits above.",
+    "details": "After launching from Florida on 16 July 1969, Apollo 11 reached lunar orbit three days later; Eagle touched down at 20:17 UTC on 20 July. Armstrong stepped onto the surface hours later, followed by Aldrin, and the crew returned safely to Earth on 24 July, fulfilling Kennedy's 1961 pledge.",
+    "whyItMattered": "The Moon landing was the first time humans walked on another world and the defining technological triumph of the 20th century.",
+    "people": [
+      "Neil Armstrong",
+      "Buzz Aldrin",
+      "Michael Collins"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Apollo_11"
+  },
+  {
+    "id": "arpanet-first-message",
+    "title": "ARPANET sends its first message",
+    "category": "science",
+    "year": 1969,
+    "month": 10,
+    "day": 29,
+    "place": "Los Angeles and Stanford",
+    "lat": 34.0689,
+    "lng": -118.4452,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 3,
+    "summary": "ARPANET, the precursor to the internet, sends its first message between UCLA and the Stanford Research Institute.",
+    "details": "On 29 October 1969, Leonard Kleinrock's team at UCLA tried to type 'LOGIN' to SRI; the network crashed after two letters, so the first message was 'LO'. Packet switching and TCP/IP later turned this experimental Defense Department network into the global internet.",
+    "whyItMattered": "ARPANET pioneered packet switching and networked computing, laying the technical and institutional foundations of the internet.",
+    "people": [
+      "Leonard Kleinrock",
+      "Charley Kline",
+      "Lawrence Roberts",
+      "Robert Taylor"
+    ],
+    "source": "https://en.wikipedia.org/wiki/ARPANET"
+  },
+  {
+    "id": "ancash-earthquake",
+    "title": "Ancash earthquake buries Yungay under avalanche",
+    "category": "disaster",
+    "year": 1970,
+    "month": 5,
+    "day": 31,
+    "place": "Ancash, Peru",
+    "lat": -9.4,
+    "lng": -78,
+    "iso3": [
+      "PER"
+    ],
+    "importance": 2,
+    "summary": "A magnitude 7.9 earthquake off Peru's coast triggers a massive rock-and-ice avalanche that buries the town of Yungay, killing about 70,000 people.",
+    "details": "On 31 May 1970, a subduction-zone rupture shook the Ancash region and loosened a glacier-capped peak of Mount Huascarán. A debris avalanche travelling at hundreds of kilometres per hour buried Yungay and other towns; the official death toll was about 66,800 to 70,000, making it Peru's worst natural disaster.",
+    "whyItMattered": "The catastrophe led Peru and international agencies to strengthen disaster planning and made Huascarán a benchmark for avalanche and seismic hazard research.",
+    "people": [],
+    "source": "https://en.wikipedia.org/wiki/1970_Ancash_earthquake"
+  },
+  {
+    "id": "bangladesh-liberation-war",
+    "title": "Bangladesh Liberation War begins",
+    "category": "war",
+    "year": 1971,
+    "month": 3,
+    "day": 26,
+    "place": "East Pakistan and India",
+    "lat": 23.8103,
+    "lng": 90.4125,
+    "iso3": [
+      "BGD",
+      "PAK",
+      "IND"
+    ],
+    "importance": 3,
+    "summary": "Pakistan's army cracks down in East Pakistan, sparking a war of independence that draws in India and creates Bangladesh.",
+    "details": "After Sheikh Mujibur Rahman's party won the 1970 election and autonomy talks failed, Pakistan launched Operation Searchlight on 26 March 1971. Some 10 million refugees fled to India, which invaded in December; Pakistan surrendered on 16 December, and Bangladesh became independent.",
+    "whyItMattered": "The war created Bangladesh, redrew South Asian geopolitics and is remembered for widespread atrocities and a vast refugee crisis.",
+    "people": [
+      "Sheikh Mujibur Rahman",
+      "Yahya Khan",
+      "Indira Gandhi"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Bangladesh_Liberation_War"
+  },
+  {
+    "id": "ugandan-asians-expelled",
+    "title": "Uganda expels its Asian minority",
+    "category": "migration",
+    "year": 1972,
+    "month": 8,
+    "day": 4,
+    "place": "Uganda",
+    "lat": 0.3476,
+    "lng": 32.5825,
+    "iso3": [
+      "UGA",
+      "GBR",
+      "IND",
+      "CAN"
+    ],
+    "importance": 1,
+    "summary": "Dictator Idi Amin orders tens of thousands of Ugandan Asians out of the country, triggering a mass exodus to Britain, India and Canada.",
+    "details": "On 4 August 1972, Amin gave the country's roughly 80,000 Asians, mostly Gujarati Indians, 90 days to leave. Many held British passports; Britain admitted about 27,000, while others went to India, Canada and elsewhere, and their businesses and property were confiscated, further damaging Uganda's economy.",
+    "whyItMattered": "The expulsion uprooted a prosperous community and became a symbol of xenophobic dictatorship and forced migration in postcolonial Africa.",
+    "people": [
+      "Idi Amin"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Expulsion_of_Asians_from_Uganda"
+  },
+  {
+    "id": "recombinant-dna-created",
+    "title": "Recombinant DNA technology created",
+    "category": "science",
+    "year": 1973,
+    "place": "San Francisco and Stanford",
+    "lat": 37.7749,
+    "lng": -122.4194,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 2,
+    "summary": "Scientists splice genes from one organism into another, launching genetic engineering and the modern biotechnology industry.",
+    "details": "In 1973, Stanley Cohen and Herbert Boyer inserted frog DNA into a bacterial plasmid and cloned it in E. coli, building on Paul Berg's earlier gene-splicing work. The 1975 Asilomar conference set safety guidelines, and engineered bacteria soon produced human insulin, founding modern biotech.",
+    "whyItMattered": "Gene splicing made it possible to redesign life for medicine and agriculture, raising profound scientific, ethical and commercial questions.",
+    "people": [
+      "Stanley Norman Cohen",
+      "Herbert Boyer",
+      "Paul Berg"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Recombinant_DNA"
+  },
+  {
+    "id": "yom-kippur-war",
+    "title": "Yom Kippur War surprises Israel",
+    "category": "war",
+    "year": 1973,
+    "month": 10,
+    "day": 6,
+    "place": "Sinai and Golan Heights",
+    "lat": 30,
+    "lng": 33.5,
+    "iso3": [
+      "EGY",
+      "SYR",
+      "ISR",
+      "USA",
+      "RUS"
+    ],
+    "importance": 2,
+    "summary": "Egypt and Syria launch a coordinated attack on Israel on Yom Kippur, triggering a near-superpower confrontation and an oil crisis.",
+    "details": "On 6 October 1973, Egyptian forces crossed the Suez Canal and Syrian troops attacked the Golan Heights. Israel recovered and encircled Egyptian troops; a US airlift and Soviet threats brought the world close to confrontation. The war ended in ceasefires and led to Egypt-Israel peace in 1979.",
+    "whyItMattered": "The war shattered Israeli invincibility, caused the 1973 oil shock and opened the path to Egypt's peace treaty with Israel.",
+    "people": [
+      "Anwar Sadat",
+      "Hafez al-Assad",
+      "Golda Meir",
+      "Moshe Dayan"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Yom_Kippur_War"
+  },
+  {
+    "id": "lucy-hominid-discovered",
+    "title": "Lucy, 3.2-million-year-old hominid, discovered",
+    "category": "science",
+    "year": 1974,
+    "month": 11,
+    "day": 24,
+    "place": "Hadar, Ethiopia",
+    "lat": 11.1,
+    "lng": 40.6,
+    "iso3": [
+      "ETH",
+      "USA",
+      "FRA"
+    ],
+    "importance": 1,
+    "summary": "Paleoanthropologists unearth a remarkably complete 3.2-million-year-old Australopithecus afarensis skeleton in Ethiopia, nicknamed Lucy.",
+    "details": "On 24 November 1974, Donald Johanson and Tom Gray found the first bone of AL 288-1 at Hadar; the team eventually recovered about 40% of the skeleton. Lucy's pelvis and leg bones showed she walked upright, and the find transformed understanding of early hominins.",
+    "whyItMattered": "Lucy became the best-known early human ancestor and a powerful symbol of human origins and paleoanthropology.",
+    "people": [
+      "Donald Johanson",
+      "Tom Gray",
+      "Maurice Taieb",
+      "Yves Coppens"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Lucy_%28hominid%29"
+  },
+  {
+    "id": "lebanese-civil-war",
+    "title": "Lebanese Civil War erupts in Beirut",
+    "category": "war",
+    "year": 1975,
+    "month": 4,
+    "day": 13,
+    "endYear": 1990,
+    "place": "Beirut",
+    "lat": 33.8938,
+    "lng": 35.5018,
+    "iso3": [
+      "LBN",
+      "SYR",
+      "ISR",
+      "PSE"
+    ],
+    "importance": 2,
+    "summary": "A bus attack on Palestinian guerrillas ignites a 15-year civil war that draws in Syria, Israel and multiple militias.",
+    "details": "On 13 April 1975, gunmen killed passengers on a bus in Beirut, sparking sectarian fighting. The conflict drew in Palestinian factions, Syria in 1976 and Israel in 1978 and 1982; the Sabra and Shatila massacre shocked the world. The Taif Agreement of 1989 helped end the fighting in October 1990.",
+    "whyItMattered": "The war devastated Lebanon, entrenched sectarian power-sharing and made it a proxy battlefield for regional and Cold War rivalries.",
+    "people": [
+      "Kamal Jumblatt",
+      "Pierre Gemayel",
+      "Bashir Gemayel",
+      "Hafez al-Assad"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Lebanese_Civil_War"
+  },
+  {
+    "id": "khmer-rouge-genocide",
+    "title": "Khmer Rouge seizes Cambodia and begins genocide",
+    "category": "war",
+    "year": 1975,
+    "month": 4,
+    "day": 17,
+    "endYear": 1979,
+    "place": "Cambodia",
+    "lat": 11.5564,
+    "lng": 104.9282,
+    "iso3": [
+      "KHM"
+    ],
+    "importance": 3,
+    "summary": "Pol Pot's Khmer Rouge empties Phnom Penh and launches a radical revolution that kills roughly two million Cambodians.",
+    "details": "Phnom Penh fell on 17 April 1975; within days the Khmer Rouge forced the cities' inhabitants into the countryside. Its drive to create an agrarian utopia targeted intellectuals, minorities, urban residents and perceived enemies; an estimated 1.5 to 2 million people died before Vietnam's December 1978 invasion ousted the regime.",
+    "whyItMattered": "The Cambodian genocide was one of the worst atrocities of the 20th century and led to a global movement for international criminal justice.",
+    "people": [
+      "Pol Pot",
+      "Nuon Chea",
+      "Khieu Samphan"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Cambodian_genocide"
+  },
+  {
+    "id": "angolan-civil-war",
+    "title": "Angolan Civil War begins at independence",
+    "category": "war",
+    "year": 1975,
+    "month": 11,
+    "day": 11,
+    "endYear": 2002,
+    "place": "Luanda",
+    "lat": -8.839,
+    "lng": 13.2894,
+    "iso3": [
+      "AGO",
+      "CUB",
+      "ZAF",
+      "USA",
+      "RUS"
+    ],
+    "importance": 2,
+    "summary": "After Portugal grants Angola independence, rival MPLA, FNLA and UNITA movements fight a decades-long war fuelled by Cold War patrons.",
+    "details": "Angola became independent on 11 November 1975, but the MPLA's Marxist government, backed by Cuban troops and Soviet arms, soon fought UNITA and the FNLA, supported by South Africa and the United States. The war killed hundreds of thousands and displaced millions; it continued with intervals until Savimbi's death in 2002.",
+    "whyItMattered": "Angola became one of the hottest Cold War proxy wars in Africa and its legacy of war, landmines and oil politics persists.",
+    "people": [
+      "Agostinho Neto",
+      "Jonas Savimbi",
+      "Holden Roberto",
+      "Fidel Castro"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Angolan_Civil_War"
+  },
+  {
+    "id": "soweto-uprising",
+    "title": "Soweto uprising erupts against Afrikaans schooling",
+    "category": "revolution",
+    "year": 1976,
+    "month": 6,
+    "day": 16,
+    "place": "Soweto, South Africa",
+    "lat": -26.2678,
+    "lng": 27.8585,
+    "iso3": [
+      "ZAF"
+    ],
+    "importance": 2,
+    "summary": "Thousands of black schoolchildren protest forced Afrikaans instruction in Soweto; police fire on them, sparking a nationwide revolt.",
+    "details": "On 16 June 1976, students marched against a decree requiring Afrikaans in black schools. Police opened fire, killing 13-year-old Hector Pieterson and many others; at least 176 died in Soweto and more than 700 nationwide by year's end. The uprising radicalized a generation and strengthened international sanctions.",
+    "whyItMattered": "Soweto became a turning point in the anti-apartheid struggle, swelling exile movements and isolating the white minority government.",
+    "people": [
+      "Hector Pieterson",
+      "Tsietsi Mashinini"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Soweto_uprising"
+  },
+  {
+    "id": "tangshan-earthquake",
+    "title": "Tangshan earthquake devastates northern China",
+    "category": "disaster",
+    "year": 1976,
+    "month": 7,
+    "day": 28,
+    "place": "Tangshan, China",
+    "lat": 39.6305,
+    "lng": 118.1802,
+    "iso3": [
+      "CHN"
+    ],
+    "importance": 3,
+    "summary": "A magnitude 7.6 earthquake strikes the industrial city of Tangshan before dawn, killing at least 242,000 people.",
+    "details": "At 03:42 on 28 July 1976, a shallow quake destroyed most of Tangshan's buildings and damaged railways and bridges. The official death toll was about 242,000, though historians and some estimates put it far higher; the Chinese government initially downplayed the disaster and rejected foreign aid.",
+    "whyItMattered": "It was the deadliest earthquake of the 20th century and exposed the limits of Mao-era disaster response and secrecy.",
+    "people": [],
+    "source": "https://en.wikipedia.org/wiki/1976_Tangshan_earthquake"
+  },
+  {
+    "id": "ebola-outbreak-1976",
+    "title": "Ebola virus first identified in Zaire and Sudan",
+    "category": "epidemic",
+    "year": 1976,
+    "month": 8,
+    "place": "Yambuku, Zaire",
+    "lat": 2.8,
+    "lng": 22.2,
+    "iso3": [
+      "COD",
+      "SSD"
+    ],
+    "importance": 1,
+    "summary": "Twin outbreaks of a deadly hemorrhagic fever in Zaire and Sudan reveal the Ebola virus, killing hundreds with no vaccine or treatment.",
+    "details": "In August-November 1976, an outbreak around Yambuku, Zaire, killed 280 of 318 patients, while a simultaneous Sudan outbreak killed 151 of 284. Peter Piot's team at the Institute of Tropical Medicine in Antwerp helped identify the virus, named after the Ebola River; spread was driven by unsafe injections and close contact.",
+    "whyItMattered": "The outbreaks established Ebola as a terrifying new pathogen and led to the containment, isolation and protective measures used in later epidemics.",
+    "people": [
+      "Peter Piot",
+      "Karl Johnson"
+    ],
+    "source": "https://en.wikipedia.org/wiki/1976_Zaire_Ebola_virus_outbreak"
+  },
+  {
+    "id": "mozambican-civil-war",
+    "title": "Mozambican Civil War erupts against Frelimo",
+    "category": "war",
+    "year": 1977,
+    "endYear": 1992,
+    "place": "Maputo",
+    "lat": -25.9692,
+    "lng": 32.5732,
+    "iso3": [
+      "MOZ",
+      "ZAF",
+      "ZWE",
+      "RUS"
+    ],
+    "importance": 2,
+    "summary": "Rhodesian- and later South African-backed RENAMO rebels wage a devastating 15-year war against Mozambique's Marxist Frelimo government.",
+    "details": "The conflict began in 1977 after Mozambique's 1975 independence, when Rhodesia sponsored RENAMO; South Africa took over support after Zimbabwe's independence in 1980. Frelimo was backed by the USSR, Cuba and Tanzania. An estimated one million people died and four million were displaced before the 1992 Rome peace accord.",
+    "whyItMattered": "The war left Mozambique among the world's poorest countries, littered with landmines and dependent on foreign aid for reconstruction.",
+    "people": [
+      "Samora Machel",
+      "Joaquim Chissano",
+      "Afonso Dhlakama"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Mozambican_Civil_War"
+  },
+  {
+    "id": "ogaden-war",
+    "title": "Ogaden War pits Somalia against Ethiopia",
+    "category": "war",
+    "year": 1977,
+    "month": 7,
+    "day": 13,
+    "endYear": 1978,
+    "place": "Ogaden, Ethiopia",
+    "lat": 7,
+    "lng": 44,
+    "iso3": [
+      "ETH",
+      "SOM",
+      "CUB",
+      "RUS"
+    ],
+    "importance": 1,
+    "summary": "Somalia invades Ethiopia's Ogaden region, but Soviet and Cuban intervention turns the tide in one of Africa's largest Cold War battles.",
+    "details": "Somalia's army swept into the Ogaden in July 1977, seeking to unite ethnic Somali territory. The USSR switched its backing to Ethiopia and airlifted Cuban troops and Soviet equipment; by March 1978 Somalia withdrew, leaving tens of thousands dead and a refugee crisis that destabilized the Horn of Africa.",
+    "whyItMattered": "The war showcased superpower flexibility in the Cold War and left unresolved Somali-Ethiopian tensions and displacement in the Ogaden.",
+    "people": [
+      "Siad Barre",
+      "Mengistu Haile Mariam",
+      "Fidel Castro"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Ogaden_War"
+  },
+  {
+    "id": "voyager-probes-launched",
+    "title": "Voyager probes launched to outer planets",
+    "category": "exploration",
+    "year": 1977,
+    "month": 8,
+    "day": 20,
+    "place": "Cape Canaveral, Florida",
+    "lat": 28.3922,
+    "lng": -80.6077,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 2,
+    "summary": "NASA launches Voyager 2 and Voyager 1 on a grand tour of the outer solar system, carrying the Golden Record meant for other civilizations.",
+    "details": "Voyager 2 lifted off on 20 August 1977 and Voyager 1 on 5 September, exploiting a rare planetary alignment. They returned unprecedented images of Jupiter, Saturn, Uranus and Neptune; Voyager 1 entered interstellar space in 2012, and both craft still carry the Golden Record and continue sending data.",
+    "whyItMattered": "The Voyagers revolutionized planetary science and became humanity's farthest and longest-operating emissaries to the stars.",
+    "people": [
+      "Carl Sagan",
+      "Edward C. Stone"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Voyager_program"
+  },
+  {
+    "id": "vietnamese-boat-people",
+    "title": "Vietnamese boat people flee by sea",
+    "category": "migration",
+    "year": 1978,
+    "endYear": 1995,
+    "place": "South China Sea",
+    "lat": 10,
+    "lng": 110,
+    "iso3": [
+      "VNM",
+      "MYS",
+      "IDN",
+      "THA",
+      "PHL",
+      "USA"
+    ],
+    "importance": 3,
+    "summary": "Hundreds of thousands of Vietnamese flee postwar communist rule in fragile boats, becoming one of the era's defining refugee crises.",
+    "details": "The exodus began after the fall of Saigon in 1975 and peaked in 1978-79, when ethnic Chinese and others fled Vietnam's new order. Refugees faced pirates, storms and overcrowded camps; nearly 800,000 left by mid-1979, and by 1995 about three million had been resettled or returned under a UN plan.",
+    "whyItMattered": "The boat people drew the world's attention to Indochina's postwar suffering and shaped refugee resettlement policies in the West.",
+    "people": [],
+    "source": "https://en.wikipedia.org/wiki/Vietnamese_boat_people"
+  },
+  {
+    "id": "ivf-baby-born",
+    "title": "World's first IVF baby is born",
+    "category": "science",
+    "year": 1978,
+    "month": 7,
+    "day": 25,
+    "place": "Oldham, UK",
+    "lat": 53.5409,
+    "lng": -2.1114,
+    "iso3": [
+      "GBR"
+    ],
+    "importance": 1,
+    "summary": "Louise Brown, the world's first baby conceived by in vitro fertilization, is born in England, opening a new era in reproductive medicine.",
+    "details": "Louise Joy Brown was born on 25 July 1978 in Oldham after a procedure developed by Robert Edwards and Patrick Steptoe, who overcame failed attempts and ethical objections. More than eight million children have since been born through IVF, and Edwards received the 2010 Nobel Prize in Medicine.",
+    "whyItMattered": "IVF turned infertility into a treatable medical condition and sparked ongoing debates over reproductive technology and ethics.",
+    "people": [
+      "Louise Brown",
+      "Robert Edwards",
+      "Patrick Steptoe"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Louise_Brown"
+  },
+  {
+    "id": "china-reform-opening",
+    "title": "China launches Reform and Opening Up",
+    "category": "revolution",
+    "year": 1978,
+    "month": 12,
+    "day": 18,
+    "place": "Beijing",
+    "lat": 39.9042,
+    "lng": 116.4074,
+    "iso3": [
+      "CHN"
+    ],
+    "importance": 2,
+    "summary": "Deng Xiaoping's supporters launch market-oriented reforms and open China to foreign investment, ending Maoist autarky.",
+    "details": "At the Third Plenum of December 1978, Deng outmaneuvered Hua Guofeng's faction and shifted the party's focus to economic development. Rural de-collectivization, special economic zones and foreign investment followed, lifting hundreds of millions out of poverty but also fuelling corruption and the 1989 protests.",
+    "whyItMattered": "The reforms made China one of the world's fastest-growing economies and reshaped global trade, manufacturing and geopolitics.",
+    "people": [
+      "Deng Xiaoping",
+      "Chen Yun",
+      "Hua Guofeng"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Reform_and_opening_up"
+  },
+  {
+    "id": "afghan-refugees",
+    "title": "Afghan refugees pour into Pakistan and Iran",
+    "category": "migration",
+    "year": 1979,
+    "endYear": 1990,
+    "place": "Pakistan and Iran",
+    "lat": 33.6844,
+    "lng": 73.0479,
+    "iso3": [
+      "AFG",
+      "PAK",
+      "IRN"
+    ],
+    "importance": 2,
+    "summary": "Millions of Afghans flee the Soviet invasion and civil war, forming the world's largest refugee population for decades.",
+    "details": "After the Soviet invasion of December 1979, refugees streamed across the borders into Pakistan and Iran; by 1990 more than six million had left, most living in camps dependent on UNHCR and foreign aid. Many returned after 1992, but renewed fighting and drought kept millions abroad.",
+    "whyItMattered": "The displacement reshaped Afghanistan, Pakistan and Iran and created a protracted refugee crisis that outlasted the Cold War.",
+    "people": [],
+    "source": "https://en.wikipedia.org/wiki/Afghan_refugees"
+  },
+  {
+    "id": "iranian-revolution",
+    "title": "Iranian Revolution topples the Shah",
+    "category": "revolution",
+    "year": 1979,
+    "month": 2,
+    "day": 11,
+    "place": "Tehran",
+    "lat": 35.6892,
+    "lng": 51.389,
+    "iso3": [
+      "IRN"
+    ],
+    "importance": 3,
+    "summary": "After months of mass protests, the Shah flees and Ayatollah Khomeini's followers seize power, creating an Islamic republic.",
+    "details": "Protests escalated through 1978 despite martial law and the 'Black Friday' shootings. The Shah left Iran on 16 January 1979, Khomeini returned on 1 February, and by 11 February the monarchy had collapsed; a referendum in April approved an Islamic republic, reversing Iran's Western alignment.",
+    "whyItMattered": "It created the world's first major Islamic theocracy, realigned the Middle East and set up decades of confrontation with the United States.",
+    "people": [
+      "Ruhollah Khomeini",
+      "Mohammad Reza Shah Pahlavi",
+      "Shapour Bakhtiar"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Iranian_Revolution"
+  },
+  {
+    "id": "three-mile-island",
+    "title": "Three Mile Island nuclear accident alarms US",
+    "category": "disaster",
+    "year": 1979,
+    "month": 3,
+    "day": 28,
+    "place": "Middletown, Pennsylvania",
+    "lat": 40.1536,
+    "lng": -76.7294,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 2,
+    "summary": "A partial meltdown at the Three Mile Island reactor releases radioactive gases, triggering evacuations and a nuclear-power backlash.",
+    "details": "On 28 March 1979, a stuck valve and operator errors caused loss of coolant at the plant near Harrisburg, Pennsylvania, exposing part of the core. About 140,000 people evacuated and no acute radiation injuries were recorded, but tighter regulation froze US reactor construction for decades.",
+    "whyItMattered": "It became the defining US nuclear accident, eroding public trust in atomic power and raising plant safety standards.",
+    "people": [],
+    "source": "https://en.wikipedia.org/wiki/Three_Mile_Island_accident"
+  },
+  {
+    "id": "nicaraguan-revolution",
+    "title": "Sandinistas seize Managua as Somoza falls",
+    "category": "revolution",
+    "year": 1979,
+    "month": 7,
+    "day": 19,
+    "place": "Managua",
+    "lat": 12.11499,
+    "lng": -86.2362,
+    "iso3": [
+      "NIC"
+    ],
+    "importance": 2,
+    "summary": "The Sandinista National Liberation Front captures Managua and ends the Somoza family's four-decade rule in Nicaragua.",
+    "details": "The FSLN, founded in 1961, built a broad insurrection after the 1972 earthquake and the murder of journalist Pedro Joaquín Chamorro in 1978. Anastasio Somoza Debayle fled on 17 July 1979; the Sandinistas entered Managua two days later, and Daniel Ortega became president in 1985.",
+    "whyItMattered": "The revolution brought the Cold War to Central America and triggered the US-backed Contra war that dominated the 1980s.",
+    "people": [
+      "Daniel Ortega",
+      "Anastasio Somoza Debayle",
+      "Carlos Fonseca"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Nicaraguan_Revolution"
+  },
+  {
+    "id": "soviet-afghan-war",
+    "title": "Soviet Union invades Afghanistan",
+    "category": "war",
+    "year": 1979,
+    "month": 12,
+    "day": 25,
+    "endYear": 1989,
+    "place": "Kabul",
+    "lat": 34.5553,
+    "lng": 69.2075,
+    "iso3": [
+      "AFG",
+      "RUS",
+      "PAK",
+      "USA"
+    ],
+    "importance": 3,
+    "summary": "Soviet troops enter Kabul and install a loyal regime, beginning a nine-year war that bleeds the USSR and fuels jihadism.",
+    "details": "On 25 December 1979 Soviet forces began airlifting into Kabul; two days later they stormed the presidential palace and killed Hafizullah Amin, installing Babrak Karmal. Mujahideen insurgents, backed by the US, Pakistan and Saudi Arabia, fought a long war that ended with Soviet withdrawal in February 1989.",
+    "whyItMattered": "The war drained the Soviet economy and army, deepened the USSR's decline and helped spawn transnational jihadist networks.",
+    "people": [
+      "Leonid Brezhnev",
+      "Hafizullah Amin",
+      "Babrak Karmal",
+      "Ahmad Shah Massoud"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Soviet%E2%80%93Afghan_War"
+  },
+  {
+    "id": "mariel-boatlift",
+    "title": "Mariel boatlift carries 125,000 Cubans to Florida",
+    "category": "migration",
+    "year": 1980,
+    "month": 4,
+    "day": 15,
+    "place": "Mariel, Cuba",
+    "lat": 22.9894,
+    "lng": -82.7536,
+    "iso3": [
+      "CUB",
+      "USA"
+    ],
+    "importance": 1,
+    "summary": "After Castro opens the port of Mariel, a flotilla of boats carries about 125,000 Cubans to Florida in five months.",
+    "details": "The boatlift began on 15 April 1980 after Cubans sought asylum at the Peruvian embassy. Cuban-Americans sailed to fetch relatives, and Castro also let out prisoners and psychiatric patients. Around 125,000 arrived by October, changing Miami's politics and demographics and becoming an issue in the 1980 US election.",
+    "whyItMattered": "Mariel demonstrated how a single migration wave can transform a city and turn immigration into a central political battleground.",
+    "people": [
+      "Fidel Castro",
+      "Jimmy Carter"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Mariel_boatlift"
+  },
+  {
+    "id": "smallpox-eradicated",
+    "title": "WHO declares smallpox eradicated",
+    "category": "epidemic",
+    "year": 1980,
+    "month": 5,
+    "day": 8,
+    "place": "Geneva",
+    "lat": 46.2044,
+    "lng": 6.1432,
+    "iso3": [
+      "CHE",
+      "SOM",
+      "IND"
+    ],
+    "importance": 3,
+    "summary": "The World Health Assembly certifies that smallpox has been wiped from the earth, the first human disease ever eradicated.",
+    "details": "The last natural case occurred in Somalia in October 1977, and a global commission certified eradication in December 1979. On 8 May 1980 the World Health Assembly made the declaration; a WHO campaign using ring vaccination and surveillance had beaten a disease that killed hundreds of millions, though virus stocks remain in labs.",
+    "whyItMattered": "Eradication saved tens of millions of lives and proved that coordinated global public health can eliminate a disease entirely.",
+    "people": [
+      "Donald Henderson",
+      "Ali Maow Maalin",
+      "Halfdan Mahler"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Smallpox"
+  },
+  {
+    "id": "mount-st-helens-eruption",
+    "title": "Mount St. Helens erupts in Washington state",
+    "category": "disaster",
+    "year": 1980,
+    "month": 5,
+    "day": 18,
+    "place": "Washington, USA",
+    "lat": 46.1914,
+    "lng": -122.1956,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 1,
+    "summary": "A massive lateral blast and lahars destroy hundreds of square miles of forest, killing 57 people and darkening skies across the West.",
+    "details": "After weeks of earthquakes and a bulging north flank, a magnitude 5.1 tremor triggered collapse and a sideways blast at 08:32 on 18 May 1980. The eruption killed 57 people, including volcanologist David Johnston, flattened 230 square miles of forest and sent ash across 11 US states.",
+    "whyItMattered": "It was the deadliest and most destructive volcanic eruption in US history and transformed volcano monitoring and hazard communication.",
+    "people": [
+      "David A. Johnston"
+    ],
+    "source": "https://en.wikipedia.org/wiki/1980_eruption_of_Mount_St._Helens"
+  },
+  {
+    "id": "solidarity-founded",
+    "title": "Solidarity emerges at Gdańsk Shipyard",
+    "category": "revolution",
+    "year": 1980,
+    "month": 8,
+    "day": 31,
+    "place": "Gdańsk, Poland",
+    "lat": 54.352,
+    "lng": 18.6466,
+    "iso3": [
+      "POL"
+    ],
+    "importance": 2,
+    "summary": "The Polish government signs the Gdańsk Agreement, recognizing the independent trade union Solidarity under Lech Wałęsa.",
+    "details": "After strikes led by Anna Walentynowicz and Wałęsa, the Gdańsk Agreement of 31 August 1980 legalized independent unions. Solidarity's first congress met on 17 September and the movement grew to about ten million members before martial law crushed it in December 1981; it returned to power in 1989.",
+    "whyItMattered": "Solidarity was the Soviet bloc's first independent mass union and helped inspire the revolutions that ended communist rule in Eastern Europe.",
+    "people": [
+      "Lech Wałęsa",
+      "Anna Walentynowicz"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Solidarity_%28Polish_trade_union%29"
+  },
+  {
+    "id": "iran-iraq-war",
+    "title": "Iran-Iraq War begins with Iraqi invasion",
+    "category": "war",
+    "year": 1980,
+    "month": 9,
+    "day": 22,
+    "endYear": 1988,
+    "place": "Iran and Iraq",
+    "lat": 30.5,
+    "lng": 48,
+    "iso3": [
+      "IRN",
+      "IRQ"
+    ],
+    "importance": 3,
+    "summary": "Saddam Hussein invades Iran, starting an eight-year war of attrition marked by trench warfare, chemical weapons and tanker attacks.",
+    "details": "Iraq attacked on 22 September 1980, seeking to exploit post-revolutionary turmoil and seize disputed border territory. Iran recaptured its land by 1982, then fought a gruelling war of cities, tankers and chemical strikes; a UN-brokered ceasefire took effect on 20 August 1988 with roughly half a million to a million dead.",
+    "whyItMattered": "The war devastated both countries, saw systematic chemical weapons use and shaped the Middle East's rivalries and US-Iran hostility.",
+    "people": [
+      "Saddam Hussein",
+      "Ruhollah Khomeini"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Iran%E2%80%93Iraq_War"
+  },
+  {
+    "id": "contras-war",
+    "title": "US-backed Contras wage war on Nicaragua",
+    "category": "war",
+    "year": 1981,
+    "endYear": 1990,
+    "place": "Nicaragua",
+    "lat": 12.11499,
+    "lng": -86.2362,
+    "iso3": [
+      "NIC",
+      "USA",
+      "HND"
+    ],
+    "importance": 1,
+    "summary": "CIA-backed Contra rebels fight the Sandinista government, turning Nicaragua into a flashpoint of 1980s Cold War proxy conflict.",
+    "details": "The Contras coalesced from former Somoza guardsmen and disaffected rebels after 1979 and received CIA funding and training from 1981. The war killed tens of thousands and displaced hundreds of thousands; mining of harbors, the World Court case and the Iran-Contra affair inflamed US politics before the 1990 peace settlement.",
+    "whyItMattered": "The Contra war tested the limits of US covert action and left Nicaragua scarred by war, economic collapse and political polarization.",
+    "people": [
+      "Ronald Reagan",
+      "Daniel Ortega",
+      "Oliver North"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Contras"
+  },
+  {
+    "id": "aids-first-reported",
+    "title": "AIDS first reported as a new disease",
+    "category": "epidemic",
+    "year": 1981,
+    "month": 6,
+    "day": 5,
+    "place": "Los Angeles and New York",
+    "lat": 34.0522,
+    "lng": -118.2437,
+    "iso3": [
+      "USA",
+      "FRA"
+    ],
+    "importance": 3,
+    "summary": "The US CDC reports rare pneumonia and cancers in gay men, marking the first official recognition of what becomes AIDS.",
+    "details": "On 5 June 1981, the CDC's Morbidity and Mortality Weekly Report described five previously healthy gay men in Los Angeles with Pneumocystis pneumonia. Similar cases followed in New York and elsewhere; HIV was identified in 1983, and the pandemic has since killed tens of millions of people worldwide.",
+    "whyItMattered": "The report marked the start of the global AIDS crisis, which transformed public health, medicine, sexuality and activism.",
+    "people": [
+      "Michael Gottlieb",
+      "Luc Montagnier",
+      "Françoise Barré-Sinoussi"
+    ],
+    "source": "https://en.wikipedia.org/wiki/HIV/AIDS"
+  },
+  {
+    "id": "falklands-war",
+    "title": "Falklands War erupts as Argentina invades",
+    "category": "war",
+    "year": 1982,
+    "month": 4,
+    "day": 2,
+    "place": "Falkland Islands",
+    "lat": -51.7963,
+    "lng": -59.5236,
+    "iso3": [
+      "GBR",
+      "ARG"
+    ],
+    "importance": 1,
+    "summary": "Argentina seizes the British-held Falkland Islands, prompting Margaret Thatcher to send a naval task force to retake them.",
+    "details": "Argentine forces landed on 2 April 1982 and took South Georgia soon after. Britain assembled a task force, sank the cruiser Belgrano on 2 May and landed troops on 21 May; Argentina surrendered on 14 June. The war killed 649 Argentines and 255 Britons and hastened the fall of General Galtieri.",
+    "whyItMattered": "The conflict revived Margaret Thatcher's political fortunes and left Argentina's claim to the islands a permanent national cause.",
+    "people": [
+      "Margaret Thatcher",
+      "Leopoldo Galtieri"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Falklands_War"
+  },
+  {
+    "id": "ethiopian-famine",
+    "title": "Ethiopian famine kills hundreds of thousands",
+    "category": "epidemic",
+    "year": 1983,
+    "endYear": 1985,
+    "place": "Tigray, Ethiopia",
+    "lat": 13.5,
+    "lng": 39.5,
+    "iso3": [
+      "ETH",
+      "ERI",
+      "SDN"
+    ],
+    "importance": 3,
+    "summary": "Drought and civil war produce a catastrophic famine in northern Ethiopia, killing as many as 1.2 million people.",
+    "details": "The famine struck Tigray, Wollo and Eritrea from 1983 to 1985, worsened by the Derg's forced resettlement, counterinsurgency and restrictions on aid. Up to 1.2 million people may have died; images of starving children pushed Bob Geldof to organize Band Aid and Live Aid, which raised hundreds of millions for relief.",
+    "whyItMattered": "It exposed the lethal mix of drought and dictatorship and gave birth to celebrity humanitarianism and modern global aid campaigns.",
+    "people": [
+      "Mengistu Haile Mariam",
+      "Bob Geldof"
+    ],
+    "source": "https://en.wikipedia.org/wiki/1983%E2%80%931985_famine_in_Ethiopia"
+  },
+  {
+    "id": "ethiopian-famine-refugees",
+    "title": "Ethiopian famine refugees flee to Sudan",
+    "category": "migration",
+    "year": 1984,
+    "endYear": 1985,
+    "place": "Tigray and Sudan",
+    "lat": 13.5,
+    "lng": 39.5,
+    "iso3": [
+      "ETH",
+      "SDN"
+    ],
+    "importance": 1,
+    "summary": "Hundreds of thousands of starving Ethiopians walk to refugee camps in Sudan as famine and war devastate the north.",
+    "details": "Between 1984 and 1985, roughly 300,000 to 400,000 Ethiopians crossed into eastern Sudan, while millions more were displaced inside the country. Camps such as Wad Kowli and Safawa were overwhelmed; many refugees later returned home, but the crisis entrenched a cycle of displacement and food insecurity in the region.",
+    "whyItMattered": "The exodus turned a national famine into a regional refugee emergency and helped trigger the international Live Aid response.",
+    "people": [],
+    "source": "https://en.wikipedia.org/wiki/1983%E2%80%931985_famine_in_Ethiopia"
+  },
+  {
+    "id": "bhopal-disaster",
+    "title": "Bhopal gas leak kills thousands in India",
+    "category": "disaster",
+    "year": 1984,
+    "month": 12,
+    "day": 2,
+    "place": "Bhopal, India",
+    "lat": 23.2599,
+    "lng": 77.4126,
+    "iso3": [
+      "IND",
+      "USA"
+    ],
+    "importance": 3,
+    "summary": "Methyl isocyanate escapes from a Union Carbide pesticide plant in Bhopal, killing thousands and injuring hundreds of thousands.",
+    "details": "On the night of 2-3 December 1984, water entered a Union Carbide storage tank in Bhopal, triggering a reaction that released about 40 tons of methyl isocyanate over nearby shantytowns. Official figures list over 2,000 dead, while estimates exceed 15,000; hundreds of thousands were injured and many still suffer chronic illness.",
+    "whyItMattered": "Bhopal was the world's worst industrial disaster, exposing corporate negligence and weak safety regulation in developing countries.",
+    "people": [
+      "Warren Anderson"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Bhopal_disaster"
+  },
+  {
+    "id": "gorbachev-general-secretary",
+    "title": "Gorbachev becomes Soviet leader",
+    "category": "revolution",
+    "year": 1985,
+    "month": 3,
+    "day": 11,
+    "place": "Moscow",
+    "lat": 55.7558,
+    "lng": 37.6173,
+    "iso3": [
+      "RUS"
+    ],
+    "importance": 2,
+    "summary": "The Politburo appoints Mikhail Gorbachev general secretary, setting the USSR on a path of reform that ultimately ends the Cold War.",
+    "details": "Gorbachev was chosen on 11 March 1985, a day after Konstantin Chernenko's death, at the relatively young age of 54. His policies of glasnost and perestroika eased censorship and introduced market reforms, while arms-control deals and withdrawal from Afghanistan reduced East-West tensions; the USSR collapsed in 1991.",
+    "whyItMattered": "Gorbachev's reforms unleashed forces that ended communist rule in Eastern Europe and dissolved the Soviet Union.",
+    "people": [
+      "Mikhail Gorbachev",
+      "Konstantin Chernenko",
+      "Andrei Gromyko"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Mikhail_Gorbachev"
+  },
+  {
+    "id": "nevado-del-ruiz-eruption",
+    "title": "Nevado del Ruiz eruption buries Armero",
+    "category": "disaster",
+    "year": 1985,
+    "month": 11,
+    "day": 13,
+    "place": "Armero, Colombia",
+    "lat": 4.964,
+    "lng": -74.906,
+    "iso3": [
+      "COL"
+    ],
+    "importance": 1,
+    "summary": "Volcanic mudflows sweep over the Colombian town of Armero, killing more than 23,000 people in the country's worst natural disaster.",
+    "details": "A relatively small eruption on 13 November 1985 melted part of the volcano's ice cap, sending lahars down river valleys and burying Armero within minutes. More than 23,000 people died; the image of trapped 13-year-old Omayra Sánchez shocked the world, and Colombia later strengthened volcano monitoring.",
+    "whyItMattered": "The tragedy exposed the failure to heed clear warnings and led to major reforms in disaster preparedness and volcano monitoring.",
+    "people": [],
+    "source": "https://en.wikipedia.org/wiki/Armero_tragedy"
+  },
+  {
+    "id": "challenger-disaster",
+    "title": "Space Shuttle Challenger explodes after launch",
+    "category": "disaster",
+    "year": 1986,
+    "month": 1,
+    "day": 28,
+    "place": "Cape Canaveral, Florida",
+    "lat": 28.5729,
+    "lng": -80.649,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 1,
+    "summary": "Challenger breaks apart 73 seconds after liftoff, killing all seven crew members and halting the shuttle program for nearly three years.",
+    "details": "On 28 January 1986, cold weather caused an O-ring seal in the right solid rocket booster to fail, and the external tank exploded. The crew, including Teacher in Space Christa McAuliffe, died; the Rogers Commission blamed NASA's flawed decision-making and culture, and the shuttle did not fly again until 1988.",
+    "whyItMattered": "The disaster shattered the shuttle's image of routine safety, halted US human spaceflight and forced NASA to reform its management.",
+    "people": [
+      "Francis Scobee",
+      "Christa McAuliffe"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Space_Shuttle_Challenger_disaster"
+  },
+  {
+    "id": "chernobyl-disaster",
+    "title": "Chernobyl reactor explodes in Soviet Ukraine",
+    "category": "disaster",
+    "year": 1986,
+    "month": 4,
+    "day": 26,
+    "place": "Pripyat, Ukraine",
+    "lat": 51.3889,
+    "lng": 30.0994,
+    "iso3": [
+      "UKR",
+      "BLR",
+      "RUS"
+    ],
+    "importance": 3,
+    "summary": "A botched safety test triggers a steam explosion and fire at Chernobyl, spreading radioactive fallout across Europe.",
+    "details": "At 01:23 on 26 April 1986, reactor No. 4 exploded during a low-power test, breaching its containment and starting a graphite fire. Thirty-one people died in the immediate aftermath, thousands more developed thyroid cancer, and about 350,000 were resettled; Soviet secrecy delayed disclosure and deepened distrust of the regime.",
+    "whyItMattered": "Chernobyl was history's worst nuclear disaster, costing billions and accelerating glasnost and the Soviet Union's decline.",
+    "people": [
+      "Anatoly Dyatlov",
+      "Valery Legasov",
+      "Mikhail Gorbachev"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Chernobyl_disaster"
+  },
+  {
+    "id": "inf-treaty-signed",
+    "title": "Reagan and Gorbachev sign INF Treaty",
+    "category": "war",
+    "year": 1987,
+    "month": 12,
+    "day": 8,
+    "place": "Washington, D.C.",
+    "lat": 38.8951,
+    "lng": -77.0364,
+    "iso3": [
+      "USA",
+      "RUS"
+    ],
+    "importance": 2,
+    "summary": "The US and Soviet Union agree to eliminate an entire class of nuclear missiles, the first treaty to cut nuclear arsenals rather than cap them.",
+    "details": "Signed in Washington on 8 December 1987, the Intermediate-Range Nuclear Forces Treaty banned ground-launched ballistic and cruise missiles with ranges of 500 to 5,500 km. It introduced intrusive on-site verification, and 2,692 missiles were destroyed by 1991; the US withdrew from the treaty in 2019.",
+    "whyItMattered": "The INF Treaty produced the first actual reduction in nuclear arsenals and helped bring the Cold War to a peaceful close.",
+    "people": [
+      "Ronald Reagan",
+      "Mikhail Gorbachev"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Intermediate-Range_Nuclear_Forces_Treaty"
+  },
+  {
+    "id": "halabja-massacre",
+    "title": "Iraqi forces gas Kurds in Halabja massacre",
+    "category": "war",
+    "year": 1988,
+    "month": 3,
+    "day": 16,
+    "place": "Halabja, Iraq",
+    "lat": 35.1778,
+    "lng": 45.9861,
+    "iso3": [
+      "IRQ",
+      "IRN"
+    ],
+    "importance": 2,
+    "summary": "Iraqi aircraft drop mustard gas and nerve agents on the Kurdish town of Halabja, killing thousands in the largest chemical attack on civilians.",
+    "details": "On 16 March 1988, near the end of the Iran-Iraq War, Iraqi forces bombarded Halabja with mustard gas, tabun, sarin and VX after Iranian troops and Kurdish peshmerga had taken the town. An estimated 3,200 to 5,000 civilians died and thousands more were injured; the attack became a symbol of the Anfal campaign's brutality.",
+    "whyItMattered": "Halabja galvanized international condemnation of chemical weapons and provided key evidence in later war-crimes proceedings against Saddam Hussein's regime.",
+    "people": [
+      "Saddam Hussein",
+      "Ali Hassan al-Majid"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Halabja_massacre"
+  },
+  {
+    "id": "world-wide-web-proposed",
+    "title": "Tim Berners-Lee proposes the World Wide Web",
+    "category": "science",
+    "year": 1989,
+    "month": 3,
+    "day": 12,
+    "place": "Geneva",
+    "lat": 46.2044,
+    "lng": 6.1432,
+    "iso3": [
+      "CHE"
+    ],
+    "importance": 3,
+    "summary": "Tim Berners-Lee circulates a proposal at CERN for a hyperlinked information system, laying the blueprint for the World Wide Web.",
+    "details": "His March 1989 report proposed combining hypertext, URLs, HTTP and HTML to let physicists share documents. Berners-Lee built the first browser and web server in 1990 and posted the first website in August 1991; CERN put the technology in the public domain in 1993, enabling explosive global growth.",
+    "whyItMattered": "The Web turned the internet into a mass medium, transforming communication, commerce, science, media and everyday life.",
+    "people": [
+      "Tim Berners-Lee",
+      "Robert Cailliau"
+    ],
+    "source": "https://en.wikipedia.org/wiki/World_Wide_Web"
+  },
+  {
+    "id": "tiananmen-crackdown",
+    "title": "Tiananmen Square protests crushed in Beijing",
+    "category": "revolution",
+    "year": 1989,
+    "month": 6,
+    "day": 4,
+    "place": "Beijing",
+    "lat": 39.9055,
+    "lng": 116.3976,
+    "iso3": [
+      "CHN"
+    ],
+    "importance": 3,
+    "summary": "After weeks of pro-democracy demonstrations, the Chinese army clears Tiananmen Square, killing hundreds or more.",
+    "details": "Protests began in April 1989 after the death of reformer Hu Yaobang and spread across China. After martial law was declared on 20 May, troops moved in on the night of 3-4 June; death toll estimates range from hundreds to thousands, and the crackdown brought international sanctions and a lasting taboo at home.",
+    "whyItMattered": "The crackdown ended China's most open political challenge since 1949 and shaped the country's authoritarian capitalism and global image.",
+    "people": [
+      "Wang Dan",
+      "Chai Ling",
+      "Deng Xiaoping",
+      "Li Peng"
+    ],
+    "source": "https://en.wikipedia.org/wiki/1989_Tiananmen_Square_protests_and_massacre"
+  },
+  {
+    "id": "pan-european-picnic",
+    "title": "Pan-European Picnic opens a hole in Iron Curtain",
+    "category": "migration",
+    "year": 1989,
+    "month": 8,
+    "day": 19,
+    "place": "Sopron, Hungary",
+    "lat": 47.6849,
+    "lng": 16.5905,
+    "iso3": [
+      "HUN",
+      "AUT",
+      "DEU"
+    ],
+    "importance": 2,
+    "summary": "East German refugees dash across the Hungary-Austria border at a peace picnic, foreshadowing the fall of the Iron Curtain.",
+    "details": "On 19 August 1989, thousands gathered near Sopron at a border gate symbolically opened by Hungarian reformers and Otto von Habsburg. Hundreds of East Germans crossed into Austria; Hungary opened its border fully on 11 September, and some 70,000 East Germans escaped through Hungary and Czechoslovakia before the Berlin Wall fell.",
+    "whyItMattered": "The picnic punctured the Iron Curtain and helped trigger the refugee exodus that brought down the Berlin Wall.",
+    "people": [
+      "Gyula Horn",
+      "Miklós Németh",
+      "Otto von Habsburg"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Pan-European_Picnic"
+  },
+  {
+    "id": "fall-of-berlin-wall",
+    "title": "Berlin Wall opens and the Cold War cracks",
+    "category": "revolution",
+    "year": 1989,
+    "month": 11,
+    "day": 9,
+    "place": "Berlin",
+    "lat": 52.5163,
+    "lng": 13.3777,
+    "iso3": [
+      "DEU"
+    ],
+    "importance": 3,
+    "summary": "East Germany opens its borders after a bungled press conference, and jubilant crowds dismantle the Berlin Wall.",
+    "details": "At a press conference on 9 November 1989, Politburo spokesman Günter Schabowski mistakenly said new travel rules took effect immediately. Thousands rushed to border crossings; overwhelmed guards raised the barriers, crowds climbed the Wall, and German reunification followed less than a year later.",
+    "whyItMattered": "The Wall's fall became the defining image of 1989 and heralded the collapse of communism in Europe and the end of the Cold War.",
+    "people": [
+      "Egon Krenz",
+      "Günter Schabowski",
+      "Helmut Kohl",
+      "Mikhail Gorbachev"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Fall_of_the_Berlin_Wall"
+  },
+  {
+    "id": "mandela-released",
+    "title": "Nelson Mandela walks free after 27 years",
+    "category": "revolution",
+    "year": 1990,
+    "month": 2,
+    "day": 11,
+    "place": "Paarl, South Africa",
+    "lat": -33.7342,
+    "lng": 18.9622,
+    "iso3": [
+      "ZAF"
+    ],
+    "importance": 2,
+    "summary": "Nelson Mandela is released from prison, setting South Africa on the path from apartheid to multiracial democracy.",
+    "details": "Mandela was freed on 11 February 1990, nine days after President F. W. de Klerk unbanned the ANC and other anti-apartheid groups. The release followed years of international sanctions and mass protest; Mandela won the 1993 Nobel Peace Prize with de Klerk and became South Africa's first black president in 1994.",
+    "whyItMattered": "Mandela's release marked the beginning of apartheid's end and became a global symbol of reconciliation and democratic change.",
+    "people": [
+      "Nelson Mandela",
+      "F. W. de Klerk",
+      "Winnie Madikizela-Mandela"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Nelson_Mandela"
+  },
+  {
+    "id": "gulf-war",
+    "title": "Gulf War begins with Iraq's invasion of Kuwait",
+    "category": "war",
+    "year": 1990,
+    "month": 8,
+    "day": 2,
+    "endYear": 1991,
+    "place": "Kuwait, Iraq and Saudi Arabia",
+    "lat": 29.3117,
+    "lng": 47.4818,
+    "iso3": [
+      "KWT",
+      "IRQ",
+      "USA",
+      "SAU",
+      "GBR",
+      "FRA"
+    ],
+    "importance": 3,
+    "summary": "Iraq invades and annexes Kuwait, triggering a US-led coalition war that expels Iraqi forces in early 1991.",
+    "details": "Iraqi troops overran Kuwait on 2 August 1990; the UN demanded withdrawal and imposed sanctions. After a UN deadline, a US-led coalition began Operation Desert Storm on 17 January 1991 with a five-week air campaign, then a 100-hour ground offensive; Kuwait was liberated and fighting ended on 28 February.",
+    "whyItMattered": "The war restored Kuwaiti sovereignty, left Saddam Hussein in power and entrenched US military primacy in the Persian Gulf.",
+    "people": [
+      "Saddam Hussein",
+      "George H. W. Bush",
+      "Norman Schwarzkopf",
+      "Colin Powell"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Gulf_War"
+  },
+  {
+    "id": "rwandan-civil-war",
+    "title": "Rwandan Civil War begins as RPF invades",
+    "category": "war",
+    "year": 1990,
+    "month": 10,
+    "day": 1,
+    "endYear": 1994,
+    "place": "Kigali",
+    "lat": -1.9441,
+    "lng": 30.0619,
+    "iso3": [
+      "RWA",
+      "UGA",
+      "FRA"
+    ],
+    "importance": 2,
+    "summary": "Tutsi-led Rwandan Patriotic Front rebels invade from Uganda, starting a civil war that ends in the 1994 genocide.",
+    "details": "On 1 October 1990, the RPF, made up largely of Tutsi refugees, crossed from Uganda. Its leader Fred Rwigyema was killed the next day and Paul Kagame took command; the war ended with the Arusha Accords in 1993, but Habyarimana's assassination in April 1994 unleashed the genocide, and the RPF seized power in July.",
+    "whyItMattered": "The war opened the path to the 1994 genocide and brought the RPF to power, reshaping Rwanda and the Great Lakes region.",
+    "people": [
+      "Paul Kagame",
+      "Juvénal Habyarimana",
+      "Fred Rwigyema"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Rwandan_Civil_War"
+  },
+  {
+    "id": "german-reunification",
+    "title": "Germany reunifies as a single state",
+    "category": "revolution",
+    "year": 1990,
+    "month": 10,
+    "day": 3,
+    "place": "Berlin",
+    "lat": 52.5163,
+    "lng": 13.3777,
+    "iso3": [
+      "DEU"
+    ],
+    "importance": 2,
+    "summary": "East and West Germany merge into one sovereign country, less than a year after the Berlin Wall fell.",
+    "details": "After East Germany's first free election in March 1990, the two states signed a treaty on monetary, economic and social union effective 1 July. On 3 October 1990 the East German states acceded to the Federal Republic; Berlin became the capital, and Soviet troops completed their withdrawal in 1994.",
+    "whyItMattered": "Reunification ended four decades of division, anchored a united Germany in NATO and confirmed the Cold War's peaceful end.",
+    "people": [
+      "Helmut Kohl",
+      "Lothar de Maizière",
+      "Hans-Dietrich Genscher"
+    ],
+    "source": "https://en.wikipedia.org/wiki/German_reunification"
+  },
+  {
+    "id": "yugoslav-wars",
+    "title": "Yugoslav Wars begin as federation breaks apart",
+    "category": "war",
+    "year": 1991,
+    "endYear": 2001,
+    "place": "Yugoslavia",
+    "lat": 44.7866,
+    "lng": 20.4489,
+    "iso3": [
+      "SRB",
+      "HRV",
+      "BIH",
+      "SVN",
+      "MKD",
+      "MNE"
+    ],
+    "importance": 3,
+    "summary": "Slovenia and Croatia declare independence, and Yugoslavia's breakup unleashes a decade of ethnic war and atrocities.",
+    "details": "Slovenia and Croatia declared independence on 25 June 1991, triggering the Ten-Day War and then a longer Croatian war. Bosnia's 1992 independence led to a brutal war and the Srebrenica genocide; later conflicts in Kosovo and southern Serbia ended in 2001, by which time Yugoslavia had dissolved and Milošević had fallen.",
+    "whyItMattered": "The wars killed over 100,000 people, produced Europe's worst atrocities since World War II and redrew the Balkans map.",
+    "people": [
+      "Slobodan Milošević",
+      "Franjo Tuđman",
+      "Alija Izetbegović"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Yugoslav_Wars"
+  },
+  {
+    "id": "dissolution-soviet-union",
+    "title": "Soviet Union is formally dissolved",
+    "category": "revolution",
+    "year": 1991,
+    "month": 12,
+    "day": 26,
+    "place": "Moscow",
+    "lat": 55.7558,
+    "lng": 37.6173,
+    "iso3": [
+      "RUS",
+      "UKR",
+      "BLR",
+      "KAZ",
+      "UZB"
+    ],
+    "importance": 3,
+    "summary": "The USSR ceases to exist as Gorbachev resigns and the Russian Federation takes the Soviet seat at the UN.",
+    "details": "After the Belovezha Accords of 8 December 1991, eleven republics signed the Alma-Ata Protocol on 21 December. Gorbachev resigned on 25 December and the Soviet flag was lowered over the Kremlin the next day, leaving fifteen independent states and ending the Cold War that had defined the postwar world.",
+    "whyItMattered": "The USSR's collapse ended the bipolar Cold War order and opened a new era of US primacy, nationalism and regional conflicts.",
+    "people": [
+      "Mikhail Gorbachev",
+      "Boris Yeltsin",
+      "Leonid Kravchuk"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Dissolution_of_the_Soviet_Union"
+  }
+]

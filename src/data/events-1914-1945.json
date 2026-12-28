@@ -1,0 +1,2483 @@
+[
+  {
+    "id": "assassination-of-archduke-franz-ferdinand",
+    "title": "Assassination of Archduke Franz Ferdinand",
+    "category": "war",
+    "year": 1914,
+    "month": 6,
+    "day": 28,
+    "place": "Sarajevo",
+    "lat": 43.86,
+    "lng": 18.41,
+    "iso3": [
+      "BIH",
+      "SRB",
+      "AUT",
+      "HUN"
+    ],
+    "importance": 3,
+    "summary": "Bosnian Serb Gavrilo Princip shoots Archduke Franz Ferdinand and his wife Sophie in Sarajevo, igniting the July Crisis.",
+    "details": "On 28 June 1914, Princip, a member of Young Bosnia, killed the heir to the Austro-Hungarian throne and his wife during a visit to Sarajevo. Austria-Hungary blamed Serbia, issued an ultimatum, and declared war on 28 July, drawing Europe's alliance system into war.",
+    "whyItMattered": "The assassination set off the July Crisis and the alliance chain that plunged Europe into World War I weeks later.",
+    "people": [
+      "Gavrilo Princip",
+      "Archduke Franz Ferdinand",
+      "Sophie, Duchess of Hohenberg"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Assassination_of_Archduke_Franz_Ferdinand"
+  },
+  {
+    "id": "world-war-i-begins",
+    "title": "World War I begins",
+    "category": "war",
+    "year": 1914,
+    "month": 7,
+    "day": 28,
+    "endYear": 1918,
+    "place": "Vienna, Austria-Hungary",
+    "lat": 48.21,
+    "lng": 16.37,
+    "iso3": [
+      "AUT",
+      "SRB",
+      "DEU",
+      "FRA",
+      "GBR",
+      "RUS",
+      "ITA",
+      "USA",
+      "TUR",
+      "JPN"
+    ],
+    "importance": 3,
+    "summary": "Austria-Hungary declares war on Serbia; within days Germany, Russia, France and Britain enter a conflict that becomes World War I.",
+    "details": "Austria-Hungary declared war on Serbia on 28 July 1914 after rejecting Belgrade's qualified reply to its ultimatum. Germany declared war on Russia and France in early August, Germany invaded Belgium, and Britain declared war, while Japan, the Ottoman Empire, Italy and the United States later joined.",
+    "whyItMattered": "The first total war among industrial powers redrew empires, killed 15 to 22 million people and set the stage for the 20th century.",
+    "people": [
+      "Franz Joseph I",
+      "Wilhelm II",
+      "Nicholas II",
+      "Raymond Poincaré"
+    ],
+    "source": "https://en.wikipedia.org/wiki/World_War_I"
+  },
+  {
+    "id": "shackletons-endurance-expedition-sets-sail",
+    "title": "Shackleton's Endurance expedition sets sail",
+    "category": "exploration",
+    "year": 1914,
+    "month": 8,
+    "day": 8,
+    "endYear": 1917,
+    "place": "Plymouth, United Kingdom",
+    "lat": 50.38,
+    "lng": -4.14,
+    "iso3": [
+      "GBR",
+      "ATA",
+      "SGS"
+    ],
+    "importance": 1,
+    "summary": "Ernest Shackleton's Imperial Trans-Antarctic Expedition departs Plymouth to attempt the first crossing of Antarctica.",
+    "details": "Endurance left Plymouth on 8 August 1914, aiming to cross Antarctica via the South Pole. Trapped and crushed by pack ice in the Weddell Sea in 1915, her 28-man crew survived on ice floes and Elephant Island; Shackleton's open-boat voyage to South Georgia secured their rescue in 1916.",
+    "whyItMattered": "Though it failed to cross Antarctica, the expedition became a legendary story of leadership and survival, and Endurance was located in 2022.",
+    "people": [
+      "Ernest Shackleton",
+      "Frank Wild",
+      "Frank Worsley",
+      "Tom Crean"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Imperial_Trans-Antarctic_Expedition"
+  },
+  {
+    "id": "panama-canal-opens",
+    "title": "Panama Canal opens to shipping",
+    "category": "science",
+    "year": 1914,
+    "month": 8,
+    "day": 15,
+    "place": "Panama Canal",
+    "lat": 9.08,
+    "lng": -79.68,
+    "iso3": [
+      "PAN",
+      "USA"
+    ],
+    "importance": 2,
+    "summary": "The 82-kilometer Panama Canal opens, creating a direct sea route between the Atlantic and Pacific oceans.",
+    "details": "After a French effort collapsed and the United States backed Panama's independence in 1903, American engineers completed the lock canal in 1914. The SS Ancon made the first official transit on 15 August 1914, cutting the New York-San Francisco sea voyage by thousands of miles.",
+    "whyItMattered": "The canal transformed global shipping and trade, tightening U.S. strategic reach across two oceans and tying Latin America to world markets.",
+    "people": [
+      "George Washington Goethals",
+      "Theodore Roosevelt"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Panama_Canal"
+  },
+  {
+    "id": "battle-of-tannenberg",
+    "title": "Battle of Tannenberg",
+    "category": "war",
+    "year": 1914,
+    "month": 8,
+    "day": 26,
+    "place": "Olsztyn, East Prussia",
+    "lat": 53.78,
+    "lng": 20.49,
+    "iso3": [
+      "DEU",
+      "RUS",
+      "POL"
+    ],
+    "importance": 1,
+    "summary": "Germany's Eighth Army encircles and destroys Russia's Second Army in East Prussia in the opening weeks of World War I.",
+    "details": "Between 26 and 30 August 1914, German forces under Paul von Hindenburg and Erich Ludendorff exploited intercepted Russian radio orders to surround Alexander Samsonov's Second Army. Samsonov shot himself; Russia lost about 170,000 killed, wounded or captured, and Germany gained a propaganda symbol on the Eastern Front.",
+    "whyItMattered": "The encirclement made Hindenburg and Ludendorff national heroes and stabilized Germany's Eastern Front for the next phase of the war.",
+    "people": [
+      "Paul von Hindenburg",
+      "Erich Ludendorff",
+      "Alexander Samsonov",
+      "Paul von Rennenkampf"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Tannenberg"
+  },
+  {
+    "id": "first-battle-of-the-marne",
+    "title": "First Battle of the Marne begins",
+    "category": "war",
+    "year": 1914,
+    "month": 9,
+    "day": 5,
+    "place": "Marne, France",
+    "lat": 49,
+    "lng": 3,
+    "iso3": [
+      "FRA",
+      "DEU",
+      "GBR"
+    ],
+    "importance": 2,
+    "summary": "French and British forces halt Germany's advance before Paris, ending hopes for a quick German victory in the west.",
+    "details": "Fought from 5-12 September 1914, the battle saw Allied forces counterattack as German armies exposed their flank east of Paris. The German retreat ended the Schlieffen Plan's drive on the capital and began the trench warfare of the Western Front.",
+    "whyItMattered": "By stopping Germany's opening offensive, it doomed the Schlieffen Plan and locked the Western Front into years of trench stalemate.",
+    "people": [
+      "Joseph Joffre",
+      "Helmuth von Moltke",
+      "John French"
+    ],
+    "source": "https://en.wikipedia.org/wiki/First_Battle_of_the_Marne"
+  },
+  {
+    "id": "gallipoli-campaign",
+    "title": "Gallipoli campaign begins",
+    "category": "war",
+    "year": 1915,
+    "month": 2,
+    "day": 19,
+    "endYear": 1916,
+    "place": "Gallipoli, Ottoman Empire",
+    "lat": 40.35,
+    "lng": 26.45,
+    "iso3": [
+      "TUR",
+      "AUS",
+      "NZL",
+      "GBR",
+      "FRA"
+    ],
+    "importance": 2,
+    "summary": "Britain and France launch a campaign to seize the Dardanelles and knock the Ottoman Empire out of World War I.",
+    "details": "The Allies began naval attacks on 19 February 1915 and landed troops on the peninsula in April, including the Australian and New Zealand Army Corps. Ottoman forces under Mustafa Kemal held the heights; after months of trench fighting and heavy casualties, the Allies evacuated in January 1916.",
+    "whyItMattered": "The costly failure strengthened Ottoman and Turkish national identity and became a founding memory for Australia, New Zealand and modern Turkey.",
+    "people": [
+      "Mustafa Kemal Atatürk",
+      "Ian Hamilton",
+      "Winston Churchill",
+      "Otto Liman von Sanders"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Gallipoli_campaign"
+  },
+  {
+    "id": "armenian-genocide-begins",
+    "title": "Armenian genocide begins",
+    "category": "war",
+    "year": 1915,
+    "month": 4,
+    "day": 24,
+    "endYear": 1923,
+    "place": "Constantinople, Ottoman Empire",
+    "lat": 41.01,
+    "lng": 28.98,
+    "iso3": [
+      "TUR",
+      "ARM",
+      "SYR",
+      "IRQ",
+      "LBN"
+    ],
+    "importance": 3,
+    "summary": "Ottoman authorities arrest Armenian leaders in Constantinople, opening a systematic genocide of Armenians during World War I.",
+    "details": "On 24 April 1915, Ottoman police detained hundreds of Armenian intellectuals and community leaders; mass deportations and death marches toward the Syrian desert followed. An estimated 800,000 to 1.2 million Armenians were deported, and around one million died through massacre, starvation and exhaustion.",
+    "whyItMattered": "The genocide killed roughly one million Armenians and remains a central trauma of Armenian identity and a point of international dispute.",
+    "people": [
+      "Talaat Pasha",
+      "Enver Pasha",
+      "Henry Morgenthau Sr."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Armenian_genocide"
+  },
+  {
+    "id": "einstein-presents-general-relativity",
+    "title": "Einstein presents general relativity equations",
+    "category": "science",
+    "year": 1915,
+    "month": 11,
+    "day": 25,
+    "place": "Berlin, Germany",
+    "lat": 52.52,
+    "lng": 13.4,
+    "iso3": [
+      "DEU"
+    ],
+    "importance": 3,
+    "summary": "Albert Einstein presents the field equations of general relativity to the Prussian Academy of Sciences in Berlin.",
+    "details": "On 25 November 1915, Einstein presented the final form of his general theory of relativity, describing gravity as the curvature of spacetime. The theory explained Mercury's puzzling orbit and predicted the bending of light by mass, confirmed during the 1919 solar eclipse.",
+    "whyItMattered": "General relativity reshaped physics and cosmology, replacing Newtonian gravity and underpinning later discoveries from black holes to GPS.",
+    "people": [
+      "Albert Einstein"
+    ],
+    "source": "https://en.wikipedia.org/wiki/General_relativity"
+  },
+  {
+    "id": "battle-of-verdun",
+    "title": "Battle of Verdun begins",
+    "category": "war",
+    "year": 1916,
+    "month": 2,
+    "day": 21,
+    "place": "Verdun, France",
+    "lat": 49.16,
+    "lng": 5.38,
+    "iso3": [
+      "FRA",
+      "DEU"
+    ],
+    "importance": 2,
+    "summary": "Germany launches a vast offensive at Verdun, beginning the longest battle of World War I on the Western Front.",
+    "details": "Fought from 21 February to 18 December 1916, Verdun was designed by German chief Erich von Falkenhayn to bleed France white. France's determination to hold the fortress city, symbolized by Philippe Pétain's rallying cry 'They shall not pass,' cost both sides roughly 700,000 casualties.",
+    "whyItMattered": "Verdun became a symbol of French endurance and of the grinding, industrial-scale attrition that defined World War I.",
+    "people": [
+      "Philippe Pétain",
+      "Erich von Falkenhayn",
+      "Robert Nivelle"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Verdun"
+  },
+  {
+    "id": "easter-rising",
+    "title": "Easter Rising begins in Dublin",
+    "category": "revolution",
+    "year": 1916,
+    "month": 4,
+    "day": 24,
+    "place": "Dublin, Ireland",
+    "lat": 53.35,
+    "lng": -6.26,
+    "iso3": [
+      "IRL",
+      "GBR"
+    ],
+    "importance": 2,
+    "summary": "Irish republicans seize key sites in Dublin and proclaim an Irish Republic during Easter Week, challenging British rule.",
+    "details": "On Easter Monday, 24 April 1916, about 1,200 Irish Volunteers and Citizen Army members under Patrick Pearse and James Connolly occupied the General Post Office and other Dublin landmarks. After six days of fighting, the rising was crushed; Britain's execution of 16 leaders swung public opinion toward independence.",
+    "whyItMattered": "Though militarily a failure, the Rising turned many Irish nationalists toward republicanism and paved the way for the War of Independence.",
+    "people": [
+      "Patrick Pearse",
+      "James Connolly",
+      "Éamon de Valera"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Easter_Rising"
+  },
+  {
+    "id": "battle-of-the-somme",
+    "title": "Battle of the Somme begins",
+    "category": "war",
+    "year": 1916,
+    "month": 7,
+    "day": 1,
+    "place": "Somme, France",
+    "lat": 50,
+    "lng": 2.7,
+    "iso3": [
+      "GBR",
+      "FRA",
+      "DEU",
+      "CAN",
+      "AUS",
+      "NZL",
+      "ZAF"
+    ],
+    "importance": 2,
+    "summary": "British and French armies launch a massive offensive on the Somme, suffering more than one million casualties by November.",
+    "details": "On 1 July 1916, the first day of the British offensive, the British Army suffered its worst single day's losses, with nearly 20,000 dead. Tanks appeared for the first time in September, but the battle gained little ground and ended on 18 November with over one million killed or wounded.",
+    "whyItMattered": "The Somme exposed the horror of industrial attrition and shaped British memory of World War I, while demonstrating the limits of artillery-led breakthroughs.",
+    "people": [
+      "Douglas Haig",
+      "Ferdinand Foch",
+      "Max von Gallwitz"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Battle_of_the_Somme"
+  },
+  {
+    "id": "february-revolution",
+    "title": "February Revolution begins in Petrograd",
+    "category": "revolution",
+    "year": 1917,
+    "month": 3,
+    "day": 8,
+    "place": "Petrograd, Russia",
+    "lat": 59.93,
+    "lng": 30.33,
+    "iso3": [
+      "RUS"
+    ],
+    "importance": 3,
+    "summary": "Food protests and strikes in Petrograd escalate into a revolution that topples Tsar Nicholas II and the Romanov monarchy.",
+    "details": "Beginning on 8 March 1917 (23 February Julian), women's bread marches and strikes spread through Petrograd. Soldiers mutinied, the Duma formed a Provisional Government, and Nicholas II abdicated on 15 March, ending three centuries of Romanov rule and creating a fragile dual-power system.",
+    "whyItMattered": "The fall of the Tsar opened the struggle between Russia's Provisional Government and the Petrograd Soviet that led to the Bolshevik takeover.",
+    "people": [
+      "Nicholas II",
+      "Alexander Kerensky",
+      "Mikhail Rodzianko"
+    ],
+    "source": "https://en.wikipedia.org/wiki/February_Revolution"
+  },
+  {
+    "id": "united-states-enters-world-war-i",
+    "title": "United States enters World War I",
+    "category": "war",
+    "year": 1917,
+    "month": 4,
+    "day": 6,
+    "place": "Washington, D.C.",
+    "lat": 38.9,
+    "lng": -77.04,
+    "iso3": [
+      "USA",
+      "DEU",
+      "GBR",
+      "FRA"
+    ],
+    "importance": 2,
+    "summary": "President Woodrow Wilson asks Congress for a declaration of war on Germany, bringing American manpower and industry into World War I.",
+    "details": "After Germany resumed unrestricted submarine warfare and the Zimmermann Telegram revealed a proposed German-Mexican alliance, Wilson addressed Congress on 2 April 1917. Congress declared war on 6 April, and U.S. troops and loans helped tip the Western Front toward the Allies in 1918.",
+    "whyItMattered": "American entry turned the balance of power on the Western Front and marked the United States' emergence as a global military and financial power.",
+    "people": [
+      "Woodrow Wilson"
+    ],
+    "source": "https://en.wikipedia.org/wiki/American_entry_into_World_War_I"
+  },
+  {
+    "id": "battle-of-caporetto",
+    "title": "Battle of Caporetto routs Italian army",
+    "category": "war",
+    "year": 1917,
+    "month": 10,
+    "day": 24,
+    "place": "Kobarid, Slovenia",
+    "lat": 46.25,
+    "lng": 13.58,
+    "iso3": [
+      "ITA",
+      "AUT",
+      "HUN",
+      "DEU",
+      "SVN"
+    ],
+    "importance": 1,
+    "summary": "German and Austro-Hungarian forces break the Italian front at Caporetto, forcing a retreat of more than 100 kilometers.",
+    "details": "From 24 October to 19 November 1917, Central Powers troops used gas, artillery and stormtrooper tactics to shatter the Italian Second Army near Kobarid. Italy lost around 10,000 killed, 30,000 wounded and 265,000 captured, regrouping on the Piave River with British and French help.",
+    "whyItMattered": "The disaster nearly knocked Italy out of the war and led to reforms that steadied the Italian army before its 1918 victory.",
+    "people": [
+      "Luigi Cadorna",
+      "Otto von Below",
+      "Svetozar Boroević"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Caporetto"
+  },
+  {
+    "id": "october-revolution",
+    "title": "October Revolution brings Bolsheviks to power",
+    "category": "revolution",
+    "year": 1917,
+    "month": 11,
+    "day": 7,
+    "place": "Petrograd, Russia",
+    "lat": 59.93,
+    "lng": 30.33,
+    "iso3": [
+      "RUS"
+    ],
+    "importance": 3,
+    "summary": "Lenin's Bolsheviks overthrow the Provisional Government in Petrograd, seizing power in the name of soviets and ending dual power.",
+    "details": "On 7 November 1917 (25 October Julian), Red Guards and sailors seized bridges, communications and the Winter Palace, arresting the Provisional Government. The Bolsheviks decreed peace, land and workers' control, but their coup sparked a civil war that lasted until 1922.",
+    "whyItMattered": "The October Revolution created the world's first communist state and made the Soviet model a century-long rival to liberal capitalism.",
+    "people": [
+      "Vladimir Lenin",
+      "Leon Trotsky",
+      "Alexander Kerensky"
+    ],
+    "source": "https://en.wikipedia.org/wiki/October_Revolution"
+  },
+  {
+    "id": "treaty-of-brest-litovsk",
+    "title": "Treaty of Brest-Litovsk ends Russian war",
+    "category": "war",
+    "year": 1918,
+    "month": 3,
+    "day": 3,
+    "place": "Brest, Belarus",
+    "lat": 52.1,
+    "lng": 23.73,
+    "iso3": [
+      "RUS",
+      "DEU",
+      "AUT",
+      "HUN",
+      "TUR",
+      "BGR",
+      "FIN",
+      "BLR",
+      "UKR",
+      "POL"
+    ],
+    "importance": 2,
+    "summary": "Bolshevik Russia signs a harsh separate peace with the Central Powers, ceding vast territory and leaving World War I.",
+    "details": "Signed at Brest-Litovsk on 3 March 1918, the treaty ended Russia's participation in World War I after months of negotiations and a renewed German advance. Russia recognized Finland and Ukraine, ceded Poland, the Baltic provinces, Belarus and Kars and Batum to the Central Powers, and lost 34% of its former population.",
+    "whyItMattered": "The treaty freed German forces for the Western Front and deepened Russia's civil war, while its territorial losses were later reversed by the USSR.",
+    "people": [
+      "Leon Trotsky",
+      "Richard von Kühlmann",
+      "Grigori Sokolnikov"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Treaty_of_Brest-Litovsk"
+  },
+  {
+    "id": "spanish-flu-pandemic-begins",
+    "title": "Spanish flu pandemic begins",
+    "category": "epidemic",
+    "year": 1918,
+    "month": 3,
+    "endYear": 1920,
+    "place": "Fort Riley, Kansas",
+    "lat": 39.06,
+    "lng": -96.8,
+    "iso3": [
+      "USA",
+      "ESP",
+      "FRA",
+      "GBR",
+      "IND",
+      "DEU",
+      "BRA"
+    ],
+    "importance": 3,
+    "summary": "A lethal H1N1 influenza pandemic emerges amid World War I and spreads worldwide, killing tens of millions between 1918 and 1920.",
+    "details": "The first major outbreak was recorded at Camp Funston, Fort Riley, Kansas, in March 1918; wartime troop movements carried the virus across continents. Three waves killed an estimated 17 to 50 million people, and perhaps up to 100 million, with unusual mortality among young adults.",
+    "whyItMattered": "The pandemic exposed the fragility of wartime public health and left lasting lessons about disease surveillance, censorship and global preparedness.",
+    "people": [],
+    "source": "https://en.wikipedia.org/wiki/Spanish_flu"
+  },
+  {
+    "id": "armistice-ends-world-war-i",
+    "title": "Armistice ends World War I",
+    "category": "war",
+    "year": 1918,
+    "month": 11,
+    "day": 11,
+    "place": "Compiègne, France",
+    "lat": 49.43,
+    "lng": 2.83,
+    "iso3": [
+      "FRA",
+      "DEU",
+      "GBR",
+      "USA"
+    ],
+    "importance": 3,
+    "summary": "Germany signs an armistice with the Allies in a railway carriage in Compiègne, ending fighting on the Western Front.",
+    "details": "The Armistice was signed at 5:00 a.m. and took effect at 11:00 a.m. on 11 November 1918. Germany accepted Allied terms including withdrawal from occupied territory and surrender of much of its military equipment, while the broader peace awaited the Paris Conference.",
+    "whyItMattered": "The ceasefire ended four years of industrial war, but the unresolved peace and harsh terms helped seed the grievances that fed World War II.",
+    "people": [
+      "Ferdinand Foch",
+      "Matthias Erzberger",
+      "Max von Baden"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Armistice_of_11_November_1918"
+  },
+  {
+    "id": "irish-war-of-independence-begins",
+    "title": "Irish War of Independence begins",
+    "category": "war",
+    "year": 1919,
+    "month": 1,
+    "day": 21,
+    "endYear": 1921,
+    "place": "County Tipperary, Ireland",
+    "lat": 52.47,
+    "lng": -8.16,
+    "iso3": [
+      "IRL",
+      "GBR"
+    ],
+    "importance": 2,
+    "summary": "IRA volunteers ambush police at Soloheadbeg as Sinn Féin convenes the first Dáil, launching Ireland's guerrilla war against British rule.",
+    "details": "On 21 January 1919, the same day Sinn Féin MPs formed Dáil Éireann in Dublin and declared independence, IRA volunteers killed two Royal Irish Constabulary officers at Soloheadbeg. The ensuing guerrilla campaign led by Michael Collins was met with British repression and ended with the 1921 truce and treaty.",
+    "whyItMattered": "The war forced Britain to negotiate the Anglo-Irish Treaty, creating the Irish Free State and partitioning Ireland along a border that endures.",
+    "people": [
+      "Michael Collins",
+      "Éamon de Valera",
+      "David Lloyd George"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Irish_War_of_Independence"
+  },
+  {
+    "id": "jallianwala-bagh-massacre",
+    "title": "Jallianwala Bagh massacre in Amritsar",
+    "category": "war",
+    "year": 1919,
+    "month": 4,
+    "day": 13,
+    "place": "Amritsar, India",
+    "lat": 31.62,
+    "lng": 74.88,
+    "iso3": [
+      "IND",
+      "GBR"
+    ],
+    "importance": 3,
+    "summary": "British troops under Brigadier-General Reginald Dyer fire on an unarmed crowd in Amritsar, killing hundreds and wounding over a thousand.",
+    "details": "On 13 April 1919, thousands gathered at Jallianwala Bagh to protest the Rowlatt Act and the arrest of local leaders. Dyer's soldiers blocked the exits and fired for about ten minutes; official figures listed 379 dead, while Indian estimates were far higher. The massacre shocked India and Britain.",
+    "whyItMattered": "The Amritsar massacre discredited British rule, turned many Indians toward nationalism and became a defining atrocity of the independence struggle.",
+    "people": [
+      "Reginald Dyer",
+      "Michael O'Dwyer"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Jallianwala_Bagh_massacre"
+  },
+  {
+    "id": "turkish-war-of-independence-begins",
+    "title": "Turkish War of Independence begins",
+    "category": "war",
+    "year": 1919,
+    "month": 5,
+    "day": 15,
+    "endYear": 1923,
+    "place": "Smyrna, Ottoman Empire",
+    "lat": 38.42,
+    "lng": 27.14,
+    "iso3": [
+      "TUR",
+      "GRC",
+      "ARM",
+      "FRA",
+      "GBR",
+      "ITA"
+    ],
+    "importance": 2,
+    "summary": "Greek forces land at Smyrna, sparking the Turkish nationalist struggle that creates the modern Republic of Turkey.",
+    "details": "Greece occupied Smyrna (Izmir) on 15 May 1919 under Allied auspices, while Mustafa Kemal organized resistance in Anatolia. The nationalists defeated Greece, Armenia and France, abolished the sultanate, and secured recognition in the 1923 Treaty of Lausanne.",
+    "whyItMattered": "The struggle led to the Treaty of Lausanne and Atatürk's secular republic, replacing the Ottoman Empire with a sovereign Turkish nation-state.",
+    "people": [
+      "Mustafa Kemal Atatürk",
+      "Eleftherios Venizelos",
+      "İsmet İnönü"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Turkish_War_of_Independence"
+  },
+  {
+    "id": "treaty-of-versailles",
+    "title": "Treaty of Versailles signed",
+    "category": "war",
+    "year": 1919,
+    "month": 6,
+    "day": 28,
+    "place": "Versailles, France",
+    "lat": 48.8,
+    "lng": 2.12,
+    "iso3": [
+      "DEU",
+      "FRA",
+      "GBR",
+      "USA",
+      "ITA",
+      "JPN"
+    ],
+    "importance": 3,
+    "summary": "Allied leaders and Germany sign the Treaty of Versailles, imposing territorial losses, disarmament and reparations five years after Sarajevo.",
+    "details": "Signed in the Hall of Mirrors on 28 June 1919, the treaty forced Germany to accept responsibility for the war, cede territory, limit its military and pay reparations. It also created the League of Nations and redrew European borders, but German resentment and unresolved enforcement weakened the new order.",
+    "whyItMattered": "Versailles reshaped Europe and became a symbol of punitive peace, fueling German resentment that the Nazis later exploited.",
+    "people": [
+      "Woodrow Wilson",
+      "David Lloyd George",
+      "Georges Clemenceau",
+      "Hermann Müller"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Treaty_of_Versailles"
+  },
+  {
+    "id": "league-of-nations-founded",
+    "title": "League of Nations is founded",
+    "category": "revolution",
+    "year": 1920,
+    "month": 1,
+    "day": 10,
+    "place": "Geneva, Switzerland",
+    "lat": 46.2,
+    "lng": 6.14,
+    "iso3": [
+      "CHE",
+      "GBR",
+      "FRA",
+      "ITA",
+      "JPN"
+    ],
+    "importance": 2,
+    "summary": "The League of Nations is founded to preserve peace through collective security, with its headquarters eventually in Geneva.",
+    "details": "The League's Covenant entered into force on 10 January 1920 as part of the Versailles settlement. It established a permanent secretariat, assembly and council to arbitrate disputes and address issues from refugees to labor, but the United States never joined and major powers could ignore it.",
+    "whyItMattered": "The League pioneered collective security and international cooperation, but its failure to stop 1930s aggression shaped the stronger United Nations.",
+    "people": [
+      "Woodrow Wilson",
+      "Léon Bourgeois",
+      "Eric Drummond"
+    ],
+    "source": "https://en.wikipedia.org/wiki/League_of_Nations"
+  },
+  {
+    "id": "us-women-win-right-to-vote",
+    "title": "US women win the right to vote",
+    "category": "revolution",
+    "year": 1920,
+    "month": 8,
+    "day": 18,
+    "place": "Nashville, Tennessee",
+    "lat": 36.16,
+    "lng": -86.78,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 2,
+    "summary": "Tennessee ratifies the Nineteenth Amendment, completing the required 36 states and enfranchising women across the United States.",
+    "details": "After the House and Senate passed the amendment in 1919, suffragists pressed state legislatures for ratification. On 18 August 1920, Tennessee became the 36th state to approve it, overcoming a final challenge in the state House by a single vote; the amendment barred denying the vote on account of sex.",
+    "whyItMattered": "It doubled the U.S. electorate and marked a landmark victory for women's suffrage, though many women of color remained disenfranchised by racism and law.",
+    "people": [
+      "Carrie Chapman Catt",
+      "Harry T. Burn",
+      "Woodrow Wilson"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Nineteenth_Amendment_to_the_United_States_Constitution"
+  },
+  {
+    "id": "gandhi-launches-non-cooperation-movement",
+    "title": "Gandhi launches Non-Cooperation Movement",
+    "category": "revolution",
+    "year": 1920,
+    "month": 9,
+    "day": 4,
+    "endYear": 1922,
+    "place": "Calcutta, India",
+    "lat": 22.57,
+    "lng": 88.36,
+    "iso3": [
+      "IND",
+      "GBR"
+    ],
+    "importance": 2,
+    "summary": "Gandhi launches a mass campaign of non-violent non-cooperation, urging Indians to boycott British goods, schools, courts and titles.",
+    "details": "Adopted by the Indian National Congress in September 1920, the movement combined boycotts of British cloth, schools and law courts with promotion of khadi and Hindu-Muslim cooperation. Gandhi called off the campaign in February 1922 after a mob burned a police station at Chauri Chaura.",
+    "whyItMattered": "It transformed the independence struggle into a mass movement and established non-violent civil disobedience as a powerful political method.",
+    "people": [
+      "Mahatma Gandhi",
+      "Motilal Nehru",
+      "Chittaranjan Das"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Non-cooperation_movement_(1919%E2%80%931922)"
+  },
+  {
+    "id": "rif-war-begins",
+    "title": "Rif War begins in Spanish Morocco",
+    "category": "war",
+    "year": 1921,
+    "endYear": 1926,
+    "place": "Rif, Morocco",
+    "lat": 35.25,
+    "lng": -3.93,
+    "iso3": [
+      "MAR",
+      "ESP",
+      "FRA"
+    ],
+    "importance": 1,
+    "summary": "Berber tribes under Abd el-Krim launch an anti-colonial war against Spain, defeating Spanish forces at Annual in northern Morocco.",
+    "details": "The Rif War pitted Abd el-Krim's guerrilla forces against Spain from 1921, culminating in the disaster at Annual where thousands of Spanish soldiers were killed. Spain later landed at Al Hoceima with tanks and aircraft, France joined in 1924, and Abd el-Krim surrendered in 1926 and was exiled.",
+    "whyItMattered": "The war became an early test of colonial airpower and chemical weapons, and a rallying symbol of anti-colonial resistance in North Africa.",
+    "people": [
+      "Abd el-Krim",
+      "Manuel Fernández Silvestre",
+      "Philippe Pétain"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Rif_War"
+  },
+  {
+    "id": "russian-famine-1921-1922",
+    "title": "Russian famine of 1921 to 1922",
+    "category": "epidemic",
+    "year": 1921,
+    "endYear": 1922,
+    "place": "Volga region, Russia",
+    "lat": 51.53,
+    "lng": 46.03,
+    "iso3": [
+      "RUS",
+      "UKR"
+    ],
+    "importance": 1,
+    "summary": "Drought, civil-war disruption and Bolshevik grain requisitioning cause a catastrophic famine in the Volga and Ural regions.",
+    "details": "Beginning in spring 1921, a severe drought combined with the effects of war communism and the Russian Civil War to devastate the Volga and Ural regions. An estimated five million people died; Herbert Hoover's American Relief Administration and Fridtjof Nansen's relief efforts fed millions before the famine ended in 1922.",
+    "whyItMattered": "The famine exposed the costs of war communism, prompted Lenin's New Economic Policy and drew unprecedented international humanitarian relief.",
+    "people": [
+      "Vladimir Lenin",
+      "Herbert Hoover",
+      "Fridtjof Nansen"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Russian_famine_of_1921%E2%80%931922"
+  },
+  {
+    "id": "anglo-irish-treaty",
+    "title": "Anglo-Irish Treaty creates Irish Free State",
+    "category": "revolution",
+    "year": 1921,
+    "month": 12,
+    "day": 6,
+    "place": "London, United Kingdom",
+    "lat": 51.5,
+    "lng": -0.12,
+    "iso3": [
+      "IRL",
+      "GBR"
+    ],
+    "importance": 1,
+    "summary": "British and Irish negotiators sign a treaty establishing the Irish Free State as a dominion, with Northern Ireland given the option to opt out.",
+    "details": "Signed in London on 6 December 1921, the treaty ended the Irish War of Independence and created a self-governing Irish Free State within the British Empire. It accepted the Crown and excluded Northern Ireland, splitting the Sinn Féin movement and triggering the Irish Civil War in 1922.",
+    "whyItMattered": "The treaty gave Ireland dominion self-government but partitioned the island, with consequences that shaped Irish politics for a century.",
+    "people": [
+      "Michael Collins",
+      "David Lloyd George",
+      "Winston Churchill",
+      "Arthur Griffith"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Anglo-Irish_Treaty"
+  },
+  {
+    "id": "first-insulin-treatment",
+    "title": "First successful insulin treatment",
+    "category": "science",
+    "year": 1922,
+    "month": 1,
+    "day": 11,
+    "place": "Toronto, Canada",
+    "lat": 43.66,
+    "lng": -79.39,
+    "iso3": [
+      "CAN"
+    ],
+    "importance": 2,
+    "summary": "Fourteen-year-old Leonard Thompson receives an insulin injection in Toronto, proving the hormone can control diabetes.",
+    "details": "Frederick Banting, Charles Best and James Collip developed a purified pancreatic extract at the University of Toronto. After a weak first dose, Thompson received an improved injection on 11 January 1922; his blood sugar fell dramatically, turning diabetes from a fatal diagnosis into a manageable condition.",
+    "whyItMattered": "Insulin transformed diabetes care and launched the modern era of hormone therapy, eventually saving millions of lives worldwide.",
+    "people": [
+      "Frederick Banting",
+      "Charles Best",
+      "James Collip",
+      "Leonard Thompson"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Insulin"
+  },
+  {
+    "id": "march-on-rome",
+    "title": "March on Rome brings Mussolini to power",
+    "category": "revolution",
+    "year": 1922,
+    "month": 10,
+    "day": 28,
+    "place": "Rome, Italy",
+    "lat": 41.9,
+    "lng": 12.5,
+    "iso3": [
+      "ITA"
+    ],
+    "importance": 2,
+    "summary": "Fascist Blackshirts converge on Rome, pressuring King Victor Emmanuel III to appoint Benito Mussolini prime minister.",
+    "details": "On 28 October 1922, tens of thousands of Fascist paramilitaries marched toward Rome while Mussolini remained in Milan. The king refused to declare a state of siege and appointed Mussolini prime minister on 30 October; the Fascists then dismantled democratic institutions and built a dictatorship.",
+    "whyItMattered": "The march made Fascism the first successful model for interwar authoritarian mass politics, inspiring movements including German Nazism.",
+    "people": [
+      "Benito Mussolini",
+      "Victor Emmanuel III",
+      "Luigi Facta"
+    ],
+    "source": "https://en.wikipedia.org/wiki/March_on_Rome"
+  },
+  {
+    "id": "tutankhamuns-tomb-discovered",
+    "title": "Tutankhamun's tomb discovered",
+    "category": "exploration",
+    "year": 1922,
+    "month": 11,
+    "day": 4,
+    "place": "Valley of the Kings, Egypt",
+    "lat": 25.74,
+    "lng": 32.6,
+    "iso3": [
+      "EGY",
+      "GBR"
+    ],
+    "importance": 1,
+    "summary": "Howard Carter unearths the steps to Tutankhamun's tomb in Egypt's Valley of the Kings, revealing an intact royal burial.",
+    "details": "On 4 November 1922, Carter's workmen found the first step of KV62, the tomb of the boy pharaoh Tutankhamun. Financed by Lord Carnarvon, Carter opened the burial chamber in February 1923 and catalogued thousands of treasures, including the gold funerary mask, fueling global Egyptomania.",
+    "whyItMattered": "The discovery was the best-preserved pharaonic tomb ever found and became a worldwide sensation that reshaped Egyptology and popular culture.",
+    "people": [
+      "Howard Carter",
+      "George Herbert, 5th Earl of Carnarvon"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Tomb_of_Tutankhamun"
+  },
+  {
+    "id": "soviet-union-established",
+    "title": "Soviet Union is formally established",
+    "category": "revolution",
+    "year": 1922,
+    "month": 12,
+    "day": 30,
+    "place": "Moscow, Russia",
+    "lat": 55.76,
+    "lng": 37.62,
+    "iso3": [
+      "RUS",
+      "UKR",
+      "BLR",
+      "GEO",
+      "ARM",
+      "AZE"
+    ],
+    "importance": 3,
+    "summary": "Delegates from four Soviet republics approve the treaty creating the Union of Soviet Socialist Republics, with Moscow as its capital.",
+    "details": "On 30 December 1922, the Russian SFSR, Ukrainian SSR, Byelorussian SSR and Transcaucasian SFSR approved the treaty and declaration forming the USSR. The new federal state combined the Bolsheviks' hold on power with a structure that would later encompass 15 republics and dominate global politics for nearly 70 years.",
+    "whyItMattered": "The USSR became the world's largest state and a superpower, shaping the 20th century through communism, industrialization, war and the Cold War.",
+    "people": [
+      "Vladimir Lenin",
+      "Joseph Stalin",
+      "Mikhail Kalinin"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Treaty_on_the_Creation_of_the_Union_of_Soviet_Socialist_Republics"
+  },
+  {
+    "id": "greco-turkish-population-exchange",
+    "title": "Greco-Turkish population exchange begins",
+    "category": "migration",
+    "year": 1923,
+    "month": 1,
+    "day": 30,
+    "endYear": 1924,
+    "place": "Thessaloniki, Greece",
+    "lat": 40.64,
+    "lng": 22.94,
+    "iso3": [
+      "GRC",
+      "TUR"
+    ],
+    "importance": 2,
+    "summary": "Greece and Turkey agree to a compulsory exchange of minorities, displacing about 1.6 million people and uprooting communities.",
+    "details": "The convention signed at Lausanne on 30 January 1923 required the transfer of roughly 1.2 million Greek Orthodox Christians from Turkey and 355,000 to 400,000 Muslims from Greece. Most Orthodox refugees had already fled the 1919 to 1922 war; the exchange uprooted centuries-old communities and was supervised by the League of Nations.",
+    "whyItMattered": "It was the first large-scale compulsory population exchange endorsed by an international treaty, setting a precedent for ethnic unmixing in the 20th century.",
+    "people": [
+      "Fridtjof Nansen",
+      "Eleftherios Venizelos",
+      "Mustafa Kemal Atatürk"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Population_exchange_between_Greece_and_Turkey"
+  },
+  {
+    "id": "treaty-of-lausanne",
+    "title": "Treaty of Lausanne defines modern Turkey",
+    "category": "war",
+    "year": 1923,
+    "month": 7,
+    "day": 24,
+    "place": "Lausanne, Switzerland",
+    "lat": 46.52,
+    "lng": 6.63,
+    "iso3": [
+      "CHE",
+      "TUR",
+      "GBR",
+      "FRA",
+      "ITA",
+      "GRC"
+    ],
+    "importance": 1,
+    "summary": "Turkey and the Allies sign the Treaty of Lausanne, recognizing the Turkish republic's borders and replacing the failed Treaty of Sèvres.",
+    "details": "Signed at Lausanne on 24 July 1923, the treaty ended the Allied-Turkish conflict and recognized the borders of modern Turkey. It abolished Ottoman-era capitulations, resolved Straits navigation and included minority protections, but made no provision for Armenian or Kurdish statehood.",
+    "whyItMattered": "Lausanne secured Turkey's sovereignty and international status, establishing the legal framework for the post-Ottoman Middle East.",
+    "people": [
+      "İsmet İnönü",
+      "Georges Curzon",
+      "Eleftherios Venizelos"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Treaty_of_Lausanne"
+  },
+  {
+    "id": "great-kanto-earthquake",
+    "title": "Great Kantō earthquake devastates Tokyo",
+    "category": "disaster",
+    "year": 1923,
+    "month": 9,
+    "day": 1,
+    "place": "Tokyo and Yokohama, Japan",
+    "lat": 35.68,
+    "lng": 139.75,
+    "iso3": [
+      "JPN"
+    ],
+    "importance": 2,
+    "summary": "A magnitude 8.0 earthquake and subsequent fires destroy Tokyo and Yokohama, killing an estimated 105,000 to 140,000 people.",
+    "details": "At 11:58 a.m. on 1 September 1923, a megathrust earthquake struck the Kantō Plain, toppling buildings and igniting firestorms that consumed over half of Tokyo and nearly all of Yokohama. About 2.5 million people were left homeless, and false rumors of Korean arson led to the Kantō Massacre.",
+    "whyItMattered": "The catastrophe reshaped Tokyo's urban planning and fueled Japanese militarism, while the massacre of Koreans exposed ethnic violence in disaster response.",
+    "people": [],
+    "source": "https://en.wikipedia.org/wiki/Great_Kant%C5%8D_Earthquake"
+  },
+  {
+    "id": "death-of-vladimir-lenin",
+    "title": "Death of Vladimir Lenin",
+    "category": "revolution",
+    "year": 1924,
+    "month": 1,
+    "day": 21,
+    "place": "Gorki Leninskiye, Russia",
+    "lat": 55.5,
+    "lng": 37.77,
+    "iso3": [
+      "RUS"
+    ],
+    "importance": 2,
+    "summary": "Vladimir Lenin dies at his estate near Moscow, triggering a succession struggle that Joseph Stalin ultimately wins.",
+    "details": "Lenin died on 21 January 1924, aged 53, after a series of strokes. His body was embalmed and placed in a mausoleum in Red Square, and Petrograd was renamed Leningrad. Stalin outmaneuvered Trotsky and other rivals to consolidate power, while Lenin's cult became central to Soviet legitimacy.",
+    "whyItMattered": "Lenin's death marked the end of the founding generation of the Soviet state and opened the way for Stalin's dictatorship.",
+    "people": [
+      "Vladimir Lenin",
+      "Nadezhda Krupskaya",
+      "Joseph Stalin"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Death_and_state_funeral_of_Vladimir_Lenin"
+  },
+  {
+    "id": "serum-run-to-nome",
+    "title": "Serum run races to halt Nome diphtheria",
+    "category": "epidemic",
+    "year": 1925,
+    "month": 1,
+    "day": 27,
+    "place": "Nome, Alaska",
+    "lat": 64.5,
+    "lng": -165.41,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 1,
+    "summary": "Dog-sled relays race diphtheria antitoxin 674 miles across Alaska to save Nome from an accelerating epidemic.",
+    "details": "When Nome's doctor warned of a diphtheria outbreak in January 1925, winter conditions ruled out sea and air delivery. Twenty mushers and about 150 sled dogs carried the serum from Nenana to Nome in five and a half days; Gunnar Kaasen's lead dog Balto became famous on the final leg.",
+    "whyItMattered": "The relay saved Nome and became a defining episode in Alaska's history, later commemorated by the Iditarod Trail Sled Dog Race and Balto's statue.",
+    "people": [
+      "Gunnar Kaasen",
+      "Leonhard Seppala",
+      "Curtis Welch"
+    ],
+    "source": "https://en.wikipedia.org/wiki/1925_serum_run_to_Nome"
+  },
+  {
+    "id": "goddard-launches-liquid-fuel-rocket",
+    "title": "Goddard launches first liquid-fuel rocket",
+    "category": "science",
+    "year": 1926,
+    "month": 3,
+    "day": 16,
+    "place": "Auburn, Massachusetts",
+    "lat": 42.2,
+    "lng": -71.84,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 1,
+    "summary": "Robert Goddard fires the world's first liquid-fueled rocket from his aunt's farm in Massachusetts, proving a key principle of modern spaceflight.",
+    "details": "On 16 March 1926, physicist Robert H. Goddard launched a small rocket powered by liquid oxygen and gasoline from a frame at Auburn, Massachusetts. The flight lasted 2.5 seconds and reached about 41 feet, but it demonstrated the feasibility of liquid propulsion that would power later rockets and space launch vehicles.",
+    "whyItMattered": "Goddard's flight is widely regarded as the birth of modern rocketry, laying groundwork for the V-2, intercontinental missiles and space exploration.",
+    "people": [
+      "Robert H. Goddard"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Robert_H._Goddard"
+  },
+  {
+    "id": "lindbergh-solo-transatlantic-flight",
+    "title": "Lindbergh flies solo across the Atlantic",
+    "category": "exploration",
+    "year": 1927,
+    "month": 5,
+    "day": 20,
+    "place": "New York City, USA",
+    "lat": 40.73,
+    "lng": -73.99,
+    "iso3": [
+      "USA",
+      "FRA"
+    ],
+    "importance": 2,
+    "summary": "Charles Lindbergh flies the Spirit of St. Louis nonstop from New York to Paris alone, completing the first solo transatlantic flight.",
+    "details": "Lindbergh took off from Roosevelt Field on 20 May 1927 and landed at Le Bourget near Paris about 33.5 hours later, winning the $25,000 Orteig Prize. The 3,600-mile flight was also the longest transatlantic crossing to date and made him an international celebrity.",
+    "whyItMattered": "Lindbergh's flight demonstrated the practicality of long-distance air travel and helped usher in the golden age of aviation.",
+    "people": [
+      "Charles Lindbergh"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Charles_Lindbergh"
+  },
+  {
+    "id": "chinese-civil-war-begins",
+    "title": "Chinese Civil War begins",
+    "category": "war",
+    "year": 1927,
+    "month": 8,
+    "day": 1,
+    "endYear": 1937,
+    "place": "Nanchang, China",
+    "lat": 28.68,
+    "lng": 115.86,
+    "iso3": [
+      "CHN"
+    ],
+    "importance": 3,
+    "summary": "The Chinese Communist Party launches the Nanchang Uprising, opening the first phase of its armed struggle against the Nationalist government.",
+    "details": "After Chiang Kai-shek's April 1927 purge of Communists ended the First United Front, Zhou Enlai, He Long and others led the Nanchang Uprising on 1 August. The Communists were soon driven from the city, but the revolt marked the start of the KMT-CCP civil war that lasted until the 1937 anti-Japanese united front.",
+    "whyItMattered": "The conflict shaped modern China, culminating in the Communist victory of 1949 and the Nationalist retreat to Taiwan.",
+    "people": [
+      "Chiang Kai-shek",
+      "Mao Zedong",
+      "Zhou Enlai",
+      "He Long"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Chinese_Civil_War"
+  },
+  {
+    "id": "fleming-discovers-penicillin",
+    "title": "Alexander Fleming discovers penicillin",
+    "category": "science",
+    "year": 1928,
+    "month": 9,
+    "day": 28,
+    "place": "London, United Kingdom",
+    "lat": 51.52,
+    "lng": -0.17,
+    "iso3": [
+      "GBR"
+    ],
+    "importance": 3,
+    "summary": "Alexander Fleming notices that mould contaminating a Petri dish kills bacteria, discovering the antibiotic penicillin.",
+    "details": "In September 1928, Fleming returned from holiday to find a Penicillium mould growing on a staphylococcus culture plate, with a bacteria-free zone around it. He named the substance penicillin and published his findings in 1929, though purification and mass production came in the 1940s.",
+    "whyItMattered": "Penicillin opened the antibiotic era, turning bacterial infections from frequent killers into treatable conditions and saving countless lives.",
+    "people": [
+      "Alexander Fleming"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Penicillin"
+  },
+  {
+    "id": "wall-street-crash",
+    "title": "Wall Street Crash triggers Great Depression",
+    "category": "disaster",
+    "year": 1929,
+    "month": 10,
+    "day": 29,
+    "place": "New York City, USA",
+    "lat": 40.71,
+    "lng": -74.01,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 3,
+    "summary": "U.S. stock prices collapse on Black Tuesday, wiping out fortunes and precipitating the worldwide Great Depression.",
+    "details": "After a speculative boom, New York stocks fell sharply in late October 1929; on 29 October, known as Black Tuesday, some 16.4 million shares traded amid panic selling. The crash eroded bank and business confidence, and the ensuing Depression spread worldwide, driving unemployment to mass levels.",
+    "whyItMattered": "The Crash and Depression discredited laissez-faire economics, fueled political extremism and prompted the New Deal and welfare-state reforms.",
+    "people": [],
+    "source": "https://en.wikipedia.org/wiki/Wall_Street_crash_of_1929"
+  },
+  {
+    "id": "salt-march-begins",
+    "title": "Gandhi begins the Salt March",
+    "category": "revolution",
+    "year": 1930,
+    "month": 3,
+    "day": 12,
+    "place": "Sabarmati, India",
+    "lat": 23.06,
+    "lng": 72.58,
+    "iso3": [
+      "IND",
+      "GBR"
+    ],
+    "importance": 3,
+    "summary": "Gandhi sets out from Sabarmati Ashram with 78 followers to make salt from seawater, defying Britain's salt monopoly.",
+    "details": "From 12 March to 6 April 1930, Gandhi marched 387 kilometers to Dandi on the Arabian Sea. On 6 April he picked up a handful of salt, breaking British tax law and triggering mass civil disobedience across India; tens of thousands were arrested, including Gandhi.",
+    "whyItMattered": "The Salt March turned Indian independence into a mass movement, demonstrated nonviolent resistance and inspired civil-rights campaigners worldwide.",
+    "people": [
+      "Mahatma Gandhi",
+      "Sarojini Naidu",
+      "Lord Irwin"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Salt_March"
+  },
+  {
+    "id": "dust-bowl-migration-begins",
+    "title": "Dust Bowl drives mass migration west",
+    "category": "migration",
+    "year": 1930,
+    "endYear": 1940,
+    "place": "Great Plains, USA",
+    "lat": 36,
+    "lng": -100,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 2,
+    "summary": "Drought and catastrophic dust storms devastate the southern Plains, forcing hundreds of thousands of families to migrate west.",
+    "details": "From 1930 to 1940, severe drought and decades of poor soil management turned parts of Kansas, Oklahoma, Texas, Colorado and New Mexico into the Dust Bowl. An estimated 2.5 million people left the Plains, with many 'Okies' moving to California in search of farm work.",
+    "whyItMattered": "The disaster spurred federal soil conservation and relief programs and became a lasting symbol of environmental collapse and climate-driven migration.",
+    "people": [],
+    "source": "https://en.wikipedia.org/wiki/Dust_Bowl"
+  },
+  {
+    "id": "china-floods-1931",
+    "title": "1931 China floods kill millions",
+    "category": "disaster",
+    "year": 1931,
+    "month": 8,
+    "place": "Wuhan, China",
+    "lat": 30.59,
+    "lng": 114.31,
+    "iso3": [
+      "CHN"
+    ],
+    "importance": 2,
+    "summary": "Monsoon rains and bursting dikes inundate central China, killing an estimated one to two million people in cities and farmland.",
+    "details": "From June to August 1931, huge rainfall and snowmelt swelled the Yangtze and Huai rivers, breaching dikes and flooding Wuhan, Nanjing and the surrounding plains. The official report counted 140,000 drowned and two million dead from drowning, starvation and disease, with a cholera epidemic following in 1932.",
+    "whyItMattered": "One of history's deadliest natural disasters exposed the weakness of Republican China's infrastructure and relief capacity amid civil war and Japanese pressure.",
+    "people": [],
+    "source": "https://en.wikipedia.org/wiki/1931_China_floods"
+  },
+  {
+    "id": "japanese-invasion-of-manchuria",
+    "title": "Japan invades Manchuria after Mukden Incident",
+    "category": "war",
+    "year": 1931,
+    "month": 9,
+    "day": 18,
+    "endYear": 1932,
+    "place": "Shenyang, China",
+    "lat": 41.8,
+    "lng": 123.43,
+    "iso3": [
+      "CHN",
+      "JPN"
+    ],
+    "importance": 3,
+    "summary": "Japan's Kwantung Army stages the Mukden Incident and invades Manchuria, establishing the puppet state of Manchukuo.",
+    "details": "On 18 September 1931, Japanese officers blew up a section of railway near Mukden (Shenyang) and blamed Chinese troops. The Kwantung Army rapidly occupied Manchuria, and in February 1932 proclaimed Manchukuo; the League of Nations condemned the aggression, prompting Japan to withdraw from the League.",
+    "whyItMattered": "The invasion marked the first major challenge to the postwar order, began Japan's expansion in Asia and set the stage for the Second Sino-Japanese War.",
+    "people": [
+      "Emperor Hirohito",
+      "Kanji Ishiwara",
+      "Seishirō Itagaki",
+      "Zhang Xueliang"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Japanese_invasion_of_Manchuria"
+  },
+  {
+    "id": "chadwick-discovers-neutron",
+    "title": "James Chadwick discovers the neutron",
+    "category": "science",
+    "year": 1932,
+    "month": 2,
+    "place": "Cambridge, United Kingdom",
+    "lat": 52.2,
+    "lng": 0.12,
+    "iso3": [
+      "GBR"
+    ],
+    "importance": 2,
+    "summary": "James Chadwick identifies the neutron, an uncharged particle in the atomic nucleus, at Cambridge's Cavendish Laboratory.",
+    "details": "In February 1932, Chadwick interpreted experiments by Walther Bothe and Irène and Frédéric Joliot-Curie as evidence for a neutral particle with roughly the proton's mass. His discovery completed the basic picture of the nucleus and won the 1935 Nobel Prize in Physics, enabling later work on nuclear fission.",
+    "whyItMattered": "The neutron made possible the nuclear era, from fission and reactors to isotopes in medicine, and became a cornerstone of modern physics.",
+    "people": [
+      "James Chadwick"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Neutron"
+  },
+  {
+    "id": "chaco-war-begins",
+    "title": "Chaco War begins between Bolivia and Paraguay",
+    "category": "war",
+    "year": 1932,
+    "month": 9,
+    "day": 9,
+    "endYear": 1935,
+    "place": "Gran Chaco, South America",
+    "lat": -21.5,
+    "lng": -61,
+    "iso3": [
+      "PRY",
+      "BOL"
+    ],
+    "importance": 1,
+    "summary": "Bolivia and Paraguay go to war over the oil-rich Chaco Boreal, beginning South America's bloodiest 20th-century conflict.",
+    "details": "Paraguayan forces besieged the Bolivian fort at Boquerón on 9 September 1932, opening a war that lasted until a 1935 truce. Poor logistics and harsh terrain wrecked Bolivia's larger army; Paraguay secured most of the Chaco, and both countries suffered tens of thousands of deaths.",
+    "whyItMattered": "The war redrew the Bolivia-Paraguay border, exposed the limits of foreign oil-company influence and militarized both states for decades.",
+    "people": [
+      "José Félix Estigarribia",
+      "Hans Kundt",
+      "Daniel Salamanca Urey"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Chaco_War"
+  },
+  {
+    "id": "holodomor-begins",
+    "title": "Holodomor famine devastates Soviet Ukraine",
+    "category": "epidemic",
+    "year": 1932,
+    "endYear": 1933,
+    "place": "Ukraine",
+    "lat": 50.45,
+    "lng": 30.52,
+    "iso3": [
+      "UKR",
+      "RUS",
+      "KAZ"
+    ],
+    "importance": 3,
+    "summary": "Collectivization, grain requisitions and famine policies kill millions in Soviet Ukraine during 1932 to 1933.",
+    "details": "Under Stalin's forced collectivization and unrealistic grain quotas, Soviet authorities seized food from Ukrainian villages while restricting movement and aid. Modern scholarship estimates 3.5 to 5 million deaths in Ukraine; the Holodomor is recognized as a genocide by Ukraine and over 30 states, while Russia rejects that label.",
+    "whyItMattered": "The Holodomor became a defining trauma in Ukrainian identity and a stark example of how state policy can weaponize famine.",
+    "people": [
+      "Joseph Stalin",
+      "Lazar Kaganovich",
+      "Vyacheslav Molotov"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Holodomor"
+  },
+  {
+    "id": "hitler-appointed-chancellor",
+    "title": "Hitler is appointed German chancellor",
+    "category": "revolution",
+    "year": 1933,
+    "month": 1,
+    "day": 30,
+    "place": "Berlin, Germany",
+    "lat": 52.52,
+    "lng": 13.4,
+    "iso3": [
+      "DEU"
+    ],
+    "importance": 3,
+    "summary": "President Paul von Hindenburg appoints Nazi leader Adolf Hitler chancellor, opening the path to dictatorship in Germany.",
+    "details": "After the Nazi Party became the largest in the Reichstag, Hindenburg appointed Hitler chancellor on 30 January 1933, with Franz von Papen as vice-chancellor. Within weeks the Reichstag fire, emergency decrees and the Enabling Act allowed Hitler to suspend civil liberties and assume dictatorial powers.",
+    "whyItMattered": "Hitler's appointment ended German democracy and set Germany on the path to rearmament, racial persecution and World War II.",
+    "people": [
+      "Adolf Hitler",
+      "Paul von Hindenburg",
+      "Franz von Papen"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Adolf_Hitler's_rise_to_power"
+  },
+  {
+    "id": "new-deal-begins",
+    "title": "Roosevelt launches the New Deal",
+    "category": "revolution",
+    "year": 1933,
+    "month": 3,
+    "day": 4,
+    "place": "Washington, D.C.",
+    "lat": 38.9,
+    "lng": -77.04,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 2,
+    "summary": "Franklin D. Roosevelt is inaugurated amid the Great Depression and launches federal reforms to stabilize banks and relieve unemployment.",
+    "details": "Roosevelt took office on 4 March 1933 as banks failed and unemployment approached a quarter of the workforce. His New Deal created agencies such as the CCC, TVA and WPA, regulated banks and securities, and established Social Security in 1935, permanently expanding the federal government's economic role.",
+    "whyItMattered": "The New Deal redefined the U.S. social contract and demonstrated that democratic governments could intervene decisively in economic crises.",
+    "people": [
+      "Franklin D. Roosevelt",
+      "Harry Hopkins",
+      "Frances Perkins"
+    ],
+    "source": "https://en.wikipedia.org/wiki/New_Deal"
+  },
+  {
+    "id": "long-march-begins",
+    "title": "Mao's Red Army begins the Long March",
+    "category": "migration",
+    "year": 1934,
+    "month": 10,
+    "endYear": 1935,
+    "place": "Ruijin, China",
+    "lat": 25.88,
+    "lng": 116.03,
+    "iso3": [
+      "CHN"
+    ],
+    "importance": 2,
+    "summary": "Encircled by Nationalist forces, the Chinese Red Army abandons its Jiangxi base and begins a year-long retreat across western China.",
+    "details": "In October 1934, after Chiang Kai-shek's fifth encirclement campaign, about 100,000 Communist troops broke out of the Jiangxi Soviet. The survivors marched roughly 10,000 kilometers over mountains and rivers to Yan'an in Shaanxi, losing most of their number but establishing Mao Zedong's leadership.",
+    "whyItMattered": "The Long March became the founding epic of Chinese Communism, securing Mao's authority and a new base from which the CCP rebuilt its strength.",
+    "people": [
+      "Mao Zedong",
+      "Zhou Enlai",
+      "Zhu De",
+      "Chiang Kai-shek"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Long_March"
+  },
+  {
+    "id": "nuremberg-laws",
+    "title": "Nuremberg Laws strip German Jews of rights",
+    "category": "revolution",
+    "year": 1935,
+    "month": 9,
+    "day": 15,
+    "place": "Nuremberg, Germany",
+    "lat": 49.45,
+    "lng": 11.08,
+    "iso3": [
+      "DEU"
+    ],
+    "importance": 3,
+    "summary": "Nazi Germany enacts the Nuremberg Laws, stripping Jewish citizens of citizenship and criminalizing relations with non-Jews.",
+    "details": "Proclaimed at the Nazi Party rally on 15 September 1935, the laws stripped Jews of Reich citizenship and banned marriages and sexual relations between Jews and Germans. Later decrees defined Jewishness by ancestry and extended persecution to Roma and others.",
+    "whyItMattered": "The laws gave antisemitism a legal foundation, preparing the ground for escalating persecution that led to the Holocaust.",
+    "people": [
+      "Adolf Hitler",
+      "Wilhelm Frick",
+      "Rudolf Hess"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Nuremberg_Laws"
+  },
+  {
+    "id": "italian-invasion-of-ethiopia",
+    "title": "Italy invades Ethiopia",
+    "category": "war",
+    "year": 1935,
+    "month": 10,
+    "day": 3,
+    "endYear": 1936,
+    "place": "Ethiopia",
+    "lat": 9.03,
+    "lng": 38.74,
+    "iso3": [
+      "ETH",
+      "ITA",
+      "ERI"
+    ],
+    "importance": 2,
+    "summary": "Fascist Italy invades Ethiopia from Eritrea without a declaration of war, beginning the largest colonial campaign in history.",
+    "details": "On 3 October 1935, roughly 200,000 Italian troops under Emilio De Bono attacked Ethiopia, later using aircraft and poison gas against Emperor Haile Selassie's forces. Italy captured Addis Ababa in May 1936 and annexed Ethiopia, but the League of Nations' limited sanctions failed to stop the aggression.",
+    "whyItMattered": "The invasion exposed the League's impotence, encouraged Hitler's expansion and made Ethiopia a potent symbol of anti-colonial resistance.",
+    "people": [
+      "Benito Mussolini",
+      "Haile Selassie",
+      "Pietro Badoglio",
+      "Emilio De Bono"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Second_Italo-Ethiopian_War"
+  },
+  {
+    "id": "remilitarisation-of-the-rhineland",
+    "title": "Germany remilitarizes the Rhineland",
+    "category": "war",
+    "year": 1936,
+    "month": 3,
+    "day": 7,
+    "place": "Rhineland, Germany",
+    "lat": 50.94,
+    "lng": 6.96,
+    "iso3": [
+      "DEU",
+      "FRA",
+      "GBR",
+      "BEL"
+    ],
+    "importance": 2,
+    "summary": "German troops march into the demilitarized Rhineland, violating the Treaty of Versailles and Locarno Treaties without Allied resistance.",
+    "details": "On 7 March 1936, three German battalions entered the Rhineland, a zone demilitarized after World War I. France and Britain protested but did not intervene, and Hitler later admitted the gamble could have collapsed if challenged; the move emboldened his rearmament and expansion.",
+    "whyItMattered": "The unchallenged breach of Versailles shifted the European balance toward Hitler and encouraged further acts of aggression.",
+    "people": [
+      "Adolf Hitler"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Remilitarisation_of_the_Rhineland"
+  },
+  {
+    "id": "spanish-civil-war-begins",
+    "title": "Spanish Civil War begins",
+    "category": "war",
+    "year": 1936,
+    "month": 7,
+    "day": 17,
+    "endYear": 1939,
+    "place": "Spain",
+    "lat": 40.42,
+    "lng": -3.7,
+    "iso3": [
+      "ESP",
+      "DEU",
+      "ITA",
+      "PRT",
+      "RUS",
+      "MEX"
+    ],
+    "importance": 3,
+    "summary": "Right-wing generals launch a coup against Spain's Popular Front government, triggering a three-year civil war.",
+    "details": "The uprising began in Spanish Morocco on 17 July 1936 and spread to mainland Spain, splitting the country between Nationalists under Francisco Franco and Republicans loyal to the Second Republic. Germany, Italy and Portugal aided the Nationalists, while the USSR and Mexico helped the Republic; the Nationalists won in April 1939.",
+    "whyItMattered": "The war became an international laboratory for total war and ideological conflict, a prelude to World War II and a lasting rupture in Spanish society.",
+    "people": [
+      "Francisco Franco",
+      "Manuel Azaña",
+      "Emilio Mola",
+      "José Sanjurjo"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Spanish_Civil_War"
+  },
+  {
+    "id": "great-purge-begins",
+    "title": "Stalin's Great Purge begins",
+    "category": "revolution",
+    "year": 1936,
+    "month": 8,
+    "day": 19,
+    "endYear": 1939,
+    "place": "Moscow, Russia",
+    "lat": 55.76,
+    "lng": 37.62,
+    "iso3": [
+      "RUS"
+    ],
+    "importance": 3,
+    "summary": "The first Moscow show trial opens, beginning Stalin's Great Purge of party rivals, military officers and ordinary citizens.",
+    "details": "On 19 August 1936, the first of three Moscow show trials opened, with Grigory Zinoviev, Lev Kamenev and others accused of plotting against Stalin. The NKVD's purges peaked in 1937-38, executing hundreds of thousands and imprisoning millions; Stalin's terror also decapitated the Red Army officer corps.",
+    "whyItMattered": "The purge entrenched Stalin's absolute power and weakened the Soviet state, with consequences for the coming war and decades of Soviet repression.",
+    "people": [
+      "Joseph Stalin",
+      "Nikolai Yezhov",
+      "Grigory Zinoviev",
+      "Lev Kamenev"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Great_Purge"
+  },
+  {
+    "id": "hindenburg-disaster",
+    "title": "Hindenburg airship erupts in flames",
+    "category": "disaster",
+    "year": 1937,
+    "month": 5,
+    "day": 6,
+    "place": "Lakehurst, New Jersey",
+    "lat": 40.03,
+    "lng": -74.35,
+    "iso3": [
+      "USA",
+      "DEU"
+    ],
+    "importance": 1,
+    "summary": "The German airship Hindenburg catches fire while docking in New Jersey, killing 36 people and ending the era of passenger zeppelins.",
+    "details": "The hydrogen-filled Hindenburg burst into flames on 6 May 1937 while mooring at Naval Air Station Lakehurst after a transatlantic flight from Germany. Thirty-five people aboard and one ground crew member died; newsreel footage and Herbert Morrison's radio report shocked the world and ended confidence in airship travel.",
+    "whyItMattered": "The disaster ended the brief age of rigid passenger airships and became an iconic media event of the 1930s.",
+    "people": [
+      "Max Pruss",
+      "Ernst Lehmann"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Hindenburg_disaster"
+  },
+  {
+    "id": "second-sino-japanese-war-begins",
+    "title": "Second Sino-Japanese War begins",
+    "category": "war",
+    "year": 1937,
+    "month": 7,
+    "day": 7,
+    "endYear": 1945,
+    "place": "Wanping, China",
+    "lat": 39.85,
+    "lng": 116.22,
+    "iso3": [
+      "CHN",
+      "JPN"
+    ],
+    "importance": 3,
+    "summary": "A clash at the Marco Polo Bridge near Beijing ignites full-scale war between China and Japan, merging into World War II.",
+    "details": "On 7 July 1937, Japanese troops on night maneuvers clashed with Chinese forces at Wanping's Marco Polo Bridge. The incident escalated into a full Japanese invasion; China's Nationalists and Communists formed a second united front, and the war merged into the global conflict after Pearl Harbor.",
+    "whyItMattered": "The war caused millions of Chinese deaths, tied down Japan's army and became the largest Asian conflict of the 20th century.",
+    "people": [
+      "Chiang Kai-shek",
+      "Emperor Hirohito",
+      "Mao Zedong"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Second_Sino-Japanese_War"
+  },
+  {
+    "id": "nanjing-massacre",
+    "title": "Nanjing Massacre begins in China",
+    "category": "war",
+    "year": 1937,
+    "month": 12,
+    "day": 13,
+    "endYear": 1938,
+    "place": "Nanjing, China",
+    "lat": 32.06,
+    "lng": 118.8,
+    "iso3": [
+      "CHN",
+      "JPN"
+    ],
+    "importance": 3,
+    "summary": "After capturing Nanjing, Japanese troops begin weeks of mass murder, rape and looting against Chinese civilians and prisoners of war.",
+    "details": "Japanese forces entered Nanjing on 13 December 1937 and, under commanders including Iwane Matsui and Prince Asaka, carried out killings, rapes and arson through March 1938. Death toll estimates range from tens of thousands to over 300,000; the International Military Tribunal for the Far East later estimated over 200,000 victims.",
+    "whyItMattered": "The massacre, known as the Rape of Nanking, became a global symbol of wartime atrocity and a source of enduring tension in East Asian memory politics.",
+    "people": [
+      "Iwane Matsui",
+      "Prince Asaka",
+      "John Rabe"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Nanjing_Massacre"
+  },
+  {
+    "id": "anschluss",
+    "title": "Germany annexes Austria in the Anschluss",
+    "category": "war",
+    "year": 1938,
+    "month": 3,
+    "day": 12,
+    "place": "Vienna, Austria",
+    "lat": 48.21,
+    "lng": 16.37,
+    "iso3": [
+      "AUT",
+      "DEU"
+    ],
+    "importance": 2,
+    "summary": "German troops march into Austria and Hitler proclaims its union with Germany, fulfilling a central Nazi goal without armed resistance.",
+    "details": "On 12 March 1938, Wehrmacht units crossed into Austria after Nazi pressure forced Chancellor Kurt Schuschnigg to resign. The annexation was ratified by a staged plebiscite, Austria became the Ostmark, and antisemitic violence immediately escalated against its Jewish population.",
+    "whyItMattered": "The Anschluss added Austria's territory, resources and people to the Reich and marked a major step toward the Greater German empire Hitler sought.",
+    "people": [
+      "Adolf Hitler",
+      "Kurt Schuschnigg",
+      "Arthur Seyss-Inquart"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Anschluss"
+  },
+  {
+    "id": "munich-agreement",
+    "title": "Munich Agreement cedes the Sudetenland",
+    "category": "war",
+    "year": 1938,
+    "month": 9,
+    "day": 30,
+    "place": "Munich, Germany",
+    "lat": 48.14,
+    "lng": 11.58,
+    "iso3": [
+      "DEU",
+      "GBR",
+      "FRA",
+      "ITA",
+      "CZE",
+      "SVK"
+    ],
+    "importance": 2,
+    "summary": "Britain, France, Germany and Italy agree to transfer Czechoslovakia's Sudetenland to Hitler, hoping to avoid war.",
+    "details": "Signed in Munich on 30 September 1938, the agreement handed Hitler the Sudetenland, home to three million ethnic Germans. Czechoslovakia was excluded from the talks and lost its border defenses; Neville Chamberlain promised 'peace for our time,' but Hitler seized the rest of Czech lands in March 1939.",
+    "whyItMattered": "Munich became the emblem of appeasement's failure, showing that concessions to expansionist dictators only increased their appetite.",
+    "people": [
+      "Neville Chamberlain",
+      "Adolf Hitler",
+      "Édouard Daladier",
+      "Benito Mussolini"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Munich_Agreement"
+  },
+  {
+    "id": "kristallnacht",
+    "title": "Kristallnacht pogrom sweeps Nazi Germany",
+    "category": "war",
+    "year": 1938,
+    "month": 11,
+    "day": 9,
+    "place": "Germany",
+    "lat": 51.16,
+    "lng": 10.45,
+    "iso3": [
+      "DEU",
+      "AUT",
+      "CZE"
+    ],
+    "importance": 2,
+    "summary": "Nazi stormtroopers and mobs burn synagogues, ransack Jewish businesses and arrest 30,000 Jewish men across Germany and Austria.",
+    "details": "On 9-10 November 1938, the Nazi regime orchestrated a nationwide pogrom using the assassination of diplomat Ernst vom Rath in Paris as a pretext. Over 1,400 synagogues and prayer rooms were destroyed, thousands of Jewish businesses were wrecked, and around 30,000 Jewish men were sent to concentration camps.",
+    "whyItMattered": "Kristallnacht marked a violent turning point from legal discrimination to open terror and accelerated Jewish emigration as the Holocaust approached.",
+    "people": [
+      "Joseph Goebbels",
+      "Reinhard Heydrich",
+      "Herschel Grynszpan"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Kristallnacht"
+  },
+  {
+    "id": "nuclear-fission-discovered",
+    "title": "Nuclear fission is discovered in Berlin",
+    "category": "science",
+    "year": 1938,
+    "month": 12,
+    "place": "Berlin, Germany",
+    "lat": 52.52,
+    "lng": 13.4,
+    "iso3": [
+      "DEU",
+      "SWE",
+      "AUT"
+    ],
+    "importance": 3,
+    "summary": "Otto Hahn and Fritz Strassmann split the uranium nucleus in Berlin, with Lise Meitner and Otto Frisch explaining the process.",
+    "details": "In December 1938, chemists Hahn and Strassmann bombarded uranium with neutrons at the Kaiser Wilhelm Institute and identified barium as a product. Meitner, exiled in Sweden, and her nephew Frisch interpreted the result as nuclear fission, calculating that it released enormous energy.",
+    "whyItMattered": "Fission made nuclear power and atomic weapons theoretically possible, triggering urgent wartime research in the United States and Germany.",
+    "people": [
+      "Otto Hahn",
+      "Fritz Strassmann",
+      "Lise Meitner",
+      "Otto Frisch"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Discovery_of_nuclear_fission"
+  },
+  {
+    "id": "einstein-szilard-letter",
+    "title": "Einstein-Szilárd letter warns of atomic weapons",
+    "category": "science",
+    "year": 1939,
+    "month": 8,
+    "day": 2,
+    "place": "Peconic, New York",
+    "lat": 41.03,
+    "lng": -72.46,
+    "iso3": [
+      "USA",
+      "DEU"
+    ],
+    "importance": 1,
+    "summary": "Albert Einstein signs a letter drafted by Leo Szilard warning President Roosevelt that Germany may build an atomic bomb.",
+    "details": "On 2 August 1939, Szilard, Edward Teller and Eugene Wigner persuaded Einstein to sign a letter to Franklin D. Roosevelt about recent uranium research. Delivered in October, it warned of powerful new bombs and urged U.S. action; it helped spur the advisory uranium committee that preceded the Manhattan Project.",
+    "whyItMattered": "The letter alerted Washington to the military potential of nuclear fission and is often cited as an early catalyst for the Manhattan Project.",
+    "people": [
+      "Albert Einstein",
+      "Leo Szilard",
+      "Franklin D. Roosevelt",
+      "Eugene Wigner"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Einstein%E2%80%93Szilard_letter"
+  },
+  {
+    "id": "germany-invades-poland",
+    "title": "Germany invades Poland; World War II begins",
+    "category": "war",
+    "year": 1939,
+    "month": 9,
+    "day": 1,
+    "place": "Westerplatte, Poland",
+    "lat": 54.41,
+    "lng": 18.67,
+    "iso3": [
+      "POL",
+      "DEU",
+      "SVK",
+      "RUS",
+      "GBR",
+      "FRA"
+    ],
+    "importance": 3,
+    "summary": "Nazi Germany invades Poland from the west, north and south, prompting Britain and France to declare war two days later.",
+    "details": "At dawn on 1 September 1939, German forces attacked Poland after staging the Gleiwitz incident, using blitzkrieg tactics of tanks and airpower. The Soviet Union invaded from the east on 17 September under the Molotov-Ribbentrop Pact, and Poland was partitioned by early October, starting World War II in Europe.",
+    "whyItMattered": "The invasion triggered the global conflict that killed tens of millions and ended with a divided Europe and a new international order.",
+    "people": [
+      "Adolf Hitler",
+      "Fedor von Bock",
+      "Gerd von Rundstedt",
+      "Edward Rydz-Śmigły"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Invasion_of_Poland"
+  },
+  {
+    "id": "winter-war-begins",
+    "title": "Soviet Union invades Finland in Winter War",
+    "category": "war",
+    "year": 1939,
+    "month": 11,
+    "day": 30,
+    "endYear": 1940,
+    "place": "Karelian Isthmus",
+    "lat": 60.5,
+    "lng": 29.5,
+    "iso3": [
+      "FIN",
+      "RUS"
+    ],
+    "importance": 1,
+    "summary": "The Soviet Union attacks Finland after border demands are refused, beginning a brutal winter war that shocks Soviet commanders.",
+    "details": "On 30 November 1939, Soviet forces invaded Finland without a declaration of war, seeking to push the border away from Leningrad. Finnish troops under Carl Gustaf Mannerheim used ski tactics and fortifications to inflict heavy losses, but Finland ceded Karelia in the March 1940 Moscow Peace Treaty; the League expelled the USSR.",
+    "whyItMattered": "The Winter War exposed the Red Army's weaknesses and encouraged Hitler's confidence, while Finland preserved its independence.",
+    "people": [
+      "Carl Gustaf Emil Mannerheim",
+      "Joseph Stalin",
+      "Kliment Voroshilov"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Winter_War"
+  },
+  {
+    "id": "fall-of-france",
+    "title": "Germany invades France and the Low Countries",
+    "category": "war",
+    "year": 1940,
+    "month": 5,
+    "day": 10,
+    "place": "Sedan, France",
+    "lat": 49.7,
+    "lng": 4.94,
+    "iso3": [
+      "FRA",
+      "DEU",
+      "GBR",
+      "BEL",
+      "NLD",
+      "LUX",
+      "ITA"
+    ],
+    "importance": 3,
+    "summary": "Germany launches a lightning offensive through Belgium, Luxembourg and the Netherlands, defeating France in six weeks.",
+    "details": "Beginning on 10 May 1940, German forces invaded the Low Countries and France, with armored columns crossing the Ardennes and breaking through at Sedan. Allied armies were split and pushed to the sea at Dunkirk; Paris fell on 14 June and France signed an armistice on 22 June.",
+    "whyItMattered": "The Fall of France stunned the world, left Britain alone against Hitler and brought German occupation and collaboration to much of Europe.",
+    "people": [
+      "Heinz Guderian",
+      "Erich von Manstein",
+      "Maurice Gamelin",
+      "Paul Reynaud"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Battle_of_France"
+  },
+  {
+    "id": "battle-of-britain",
+    "title": "Battle of Britain begins",
+    "category": "war",
+    "year": 1940,
+    "month": 7,
+    "day": 10,
+    "place": "London, United Kingdom",
+    "lat": 51.51,
+    "lng": -0.13,
+    "iso3": [
+      "GBR",
+      "DEU",
+      "ITA"
+    ],
+    "importance": 3,
+    "summary": "Germany opens a massive air campaign against Britain, beginning the first major battle fought entirely by air forces.",
+    "details": "From 10 July to 31 October 1940, the Luftwaffe attacked British shipping, airfields and cities to win air superiority for a planned invasion. RAF Fighter Command, aided by radar and the Dowding System, held out; Hitler postponed Operation Sea Lion, and Winston Churchill praised the 'Few' who defended Britain.",
+    "whyItMattered": "The first defeat of Nazi Germany halted invasion plans, kept Britain in the war and provided a base for the later Allied liberation of Europe.",
+    "people": [
+      "Winston Churchill",
+      "Hugh Dowding",
+      "Hermann Göring",
+      "Albert Kesselring"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Britain"
+  },
+  {
+    "id": "lascaux-cave-paintings-discovered",
+    "title": "Lascaux cave paintings discovered in France",
+    "category": "exploration",
+    "year": 1940,
+    "month": 9,
+    "day": 12,
+    "place": "Montignac, France",
+    "lat": 45.05,
+    "lng": 1.17,
+    "iso3": [
+      "FRA"
+    ],
+    "importance": 1,
+    "summary": "Four teenagers discover the Lascaux cave in southwestern France, revealing hundreds of prehistoric animal paintings.",
+    "details": "On 12 September 1940, Marcel Ravidat, Jacques Marsal, Georges Agniel and Simon Coencas entered a cave near Montignac after following a dog to its entrance. They found more than 600 paintings and engravings, mostly of horses, deer and bulls, later estimated to be 17,000 to 22,000 years old.",
+    "whyItMattered": "Lascaux became one of the world's most celebrated examples of Paleolithic art and transformed understanding of early human creativity.",
+    "people": [
+      "Marcel Ravidat",
+      "Jacques Marsal",
+      "Georges Agniel",
+      "Simon Coencas"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Lascaux"
+  },
+  {
+    "id": "operation-barbarossa",
+    "title": "Germany invades the Soviet Union",
+    "category": "war",
+    "year": 1941,
+    "month": 6,
+    "day": 22,
+    "place": "Brest, Belarus",
+    "lat": 52.1,
+    "lng": 23.73,
+    "iso3": [
+      "RUS",
+      "BLR",
+      "UKR",
+      "DEU",
+      "ROU",
+      "FIN",
+      "HUN",
+      "ITA",
+      "SVK"
+    ],
+    "importance": 3,
+    "summary": "Nazi Germany and its Axis allies launch Operation Barbarossa, the largest invasion in history, attacking the Soviet Union.",
+    "details": "On 22 June 1941, more than 3.8 million Axis troops invaded the Soviet Union along a 2,900-kilometer front, aiming to destroy the Red Army and seize land up to the Arkhangelsk-Astrakhan line. The offensive initially routed Soviet forces but stalled before Moscow in December, opening the war's deadliest theater.",
+    "whyItMattered": "Barbarossa brought the USSR into the Allied camp and opened the Eastern Front, where Nazi Germany ultimately suffered most of its military losses.",
+    "people": [
+      "Adolf Hitler",
+      "Franz Halder",
+      "Georgy Zhukov",
+      "Joseph Stalin"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Operation_Barbarossa"
+  },
+  {
+    "id": "holocaust-begins",
+    "title": "The Holocaust: Nazi genocide of the Jews",
+    "category": "war",
+    "year": 1941,
+    "endYear": 1945,
+    "place": "Occupied Europe",
+    "lat": 52.23,
+    "lng": 21.01,
+    "iso3": [
+      "DEU",
+      "POL",
+      "UKR",
+      "BLR",
+      "RUS",
+      "LTU",
+      "LVA",
+      "EST",
+      "HUN",
+      "NLD",
+      "FRA",
+      "AUT"
+    ],
+    "importance": 3,
+    "summary": "Nazi Germany and its collaborators begin the systematic genocide of European Jews, murdering about six million by 1945.",
+    "details": "Following the invasion of the Soviet Union in 1941, mobile killing units shot hundreds of thousands of Jews, while ghettos and extermination camps such as Auschwitz-Birkenau, Treblinka and Sobibor were established in occupied Poland. By 1945, around six million Jews, two-thirds of Europe's Jewish population, had been murdered.",
+    "whyItMattered": "The Holocaust was the most systematic genocide of the 20th century, shaping human-rights law, Holocaust memory and the concept of crimes against humanity.",
+    "people": [
+      "Adolf Hitler",
+      "Heinrich Himmler",
+      "Reinhard Heydrich",
+      "Adolf Eichmann"
+    ],
+    "source": "https://en.wikipedia.org/wiki/The_Holocaust"
+  },
+  {
+    "id": "siege-of-leningrad-begins",
+    "title": "Siege of Leningrad begins",
+    "category": "war",
+    "year": 1941,
+    "month": 9,
+    "day": 8,
+    "endYear": 1944,
+    "place": "Leningrad, Russia",
+    "lat": 59.93,
+    "lng": 30.33,
+    "iso3": [
+      "RUS",
+      "DEU",
+      "FIN"
+    ],
+    "importance": 2,
+    "summary": "German and Finnish forces cut Leningrad off from land supply, beginning an 872-day siege that kills an estimated 1.5 million people.",
+    "details": "On 8 September 1941, Axis troops severed the last land route to Leningrad and began a blockade intended to starve the city. Despite artillery bombardment and winter famine, the city never surrendered; supplies crossed Lake Ladoga, and the siege was lifted on 27 January 1944 at a cost of roughly 1.5 million lives.",
+    "whyItMattered": "Leningrad's endurance became a symbol of Soviet resistance, while the siege's civilian toll exemplified the suffering of the Eastern Front.",
+    "people": [
+      "Georgy Zhukov",
+      "Kliment Voroshilov",
+      "Wilhelm Ritter von Leeb",
+      "Andrei Zhdanov"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Siege_of_Leningrad"
+  },
+  {
+    "id": "battle-of-moscow",
+    "title": "Battle of Moscow begins",
+    "category": "war",
+    "year": 1941,
+    "month": 9,
+    "day": 30,
+    "endYear": 1942,
+    "place": "Moscow, Russia",
+    "lat": 55.76,
+    "lng": 37.62,
+    "iso3": [
+      "RUS",
+      "DEU"
+    ],
+    "importance": 2,
+    "summary": "Germany launches Operation Typhoon to capture Moscow, but Soviet defenses and a winter counteroffensive turn the tide.",
+    "details": "Beginning in late September 1941, German armies advanced to within about 30 kilometers of Moscow as Soviet civilians dug anti-tank ditches. Reinforced by Siberian divisions and fresh reserves, the Red Army halted the offensive and counterattacked in December, pushing the Wehrmacht back and ending the myth of its invincibility.",
+    "whyItMattered": "Moscow was the first major defeat of the German army in World War II and shattered hopes for a quick victory in the East.",
+    "people": [
+      "Georgy Zhukov",
+      "Fedor von Bock",
+      "Heinz Guderian",
+      "Konstantin Rokossovsky"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Moscow"
+  },
+  {
+    "id": "attack-on-pearl-harbor",
+    "title": "Japan attacks Pearl Harbor",
+    "category": "war",
+    "year": 1941,
+    "month": 12,
+    "day": 7,
+    "place": "Pearl Harbor, Hawaii",
+    "lat": 21.35,
+    "lng": -157.95,
+    "iso3": [
+      "USA",
+      "JPN"
+    ],
+    "importance": 3,
+    "summary": "Japan's surprise carrier air raid devastates the U.S. Pacific Fleet at Pearl Harbor, bringing the United States into World War II.",
+    "details": "On 7 December 1941, 353 Japanese aircraft attacked Pearl Harbor in two waves, sinking or damaging eight battleships and destroying 188 U.S. aircraft while missing the U.S. carriers. About 2,400 Americans died; Congress declared war on Japan the next day, and Germany and Italy declared war on the United States on 11 December.",
+    "whyItMattered": "Pearl Harbor ended U.S. neutrality and turned the war into a truly global conflict, uniting the Allies against the Axis.",
+    "people": [
+      "Franklin D. Roosevelt",
+      "Isoroku Yamamoto",
+      "Chūichi Nagumo"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Attack_on_Pearl_Harbor"
+  },
+  {
+    "id": "wannsee-conference",
+    "title": "Wannsee Conference coordinates the Holocaust",
+    "category": "war",
+    "year": 1942,
+    "month": 1,
+    "day": 20,
+    "place": "Wannsee, Berlin",
+    "lat": 52.42,
+    "lng": 13.17,
+    "iso3": [
+      "DEU"
+    ],
+    "importance": 1,
+    "summary": "Senior Nazi officials meet at Wannsee to organize the deportation and murder of Europe's Jews under the 'Final Solution.'",
+    "details": "Chaired by Reinhard Heydrich on 20 January 1942, the conference brought together state secretaries and SS officers at a villa in Berlin-Wannsee. They coordinated logistics for deporting Jews from across occupied Europe to extermination camps in Poland, where most would be murdered; Adolf Eichmann kept the minutes.",
+    "whyItMattered": "Wannsee symbolized the bureaucratized coordination of genocide, marking the transition from persecution to industrialized mass murder across Europe.",
+    "people": [
+      "Reinhard Heydrich",
+      "Adolf Eichmann"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Wannsee_Conference"
+  },
+  {
+    "id": "japanese-american-internment",
+    "title": "US orders Japanese American internment",
+    "category": "migration",
+    "year": 1942,
+    "month": 2,
+    "day": 19,
+    "place": "Western United States",
+    "lat": 37,
+    "lng": -119,
+    "iso3": [
+      "USA",
+      "JPN"
+    ],
+    "importance": 2,
+    "summary": "President Roosevelt signs Executive Order 9066, leading to the forced removal and incarceration of about 120,000 Japanese Americans.",
+    "details": "Issued on 19 February 1942, Executive Order 9066 authorized military exclusion zones, and about 120,000 people of Japanese descent, two-thirds U.S. citizens, were eventually confined in ten camps. Homes, farms and businesses were lost; the U.S. government later apologized and paid reparations in 1988.",
+    "whyItMattered": "The internment is remembered as a grave wartime civil-liberties violation and a warning against racial scapegoating in national emergencies.",
+    "people": [
+      "Franklin D. Roosevelt",
+      "John L. DeWitt"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Internment_of_Japanese_Americans"
+  },
+  {
+    "id": "battle-of-midway",
+    "title": "Battle of Midway turns the Pacific War",
+    "category": "war",
+    "year": 1942,
+    "month": 6,
+    "day": 4,
+    "place": "Midway Atoll",
+    "lat": 28.21,
+    "lng": -177.37,
+    "iso3": [
+      "USA",
+      "JPN"
+    ],
+    "importance": 2,
+    "summary": "U.S. carrier aircraft sink four Japanese fleet carriers at Midway, halting Japan's advance across the Pacific.",
+    "details": "Fought from 4-7 June 1942, Midway saw U.S. Pacific Fleet carriers ambush Japan's striking force under Chūichi Nagumo, sinking Akagi, Kaga, Sōryū and Hiryū for the loss of USS Yorktown. U.S. codebreakers had helped reveal the Japanese plan, and Japan's carrier air arm never recovered.",
+    "whyItMattered": "Midway shifted the strategic initiative in the Pacific to the United States and marked the turning point of the Pacific War.",
+    "people": [
+      "Chester W. Nimitz",
+      "Isoroku Yamamoto",
+      "Chūichi Nagumo",
+      "Raymond Spruance"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Midway"
+  },
+  {
+    "id": "quit-india-movement",
+    "title": "Gandhi launches Quit India Movement",
+    "category": "revolution",
+    "year": 1942,
+    "month": 8,
+    "day": 8,
+    "endYear": 1945,
+    "place": "Bombay, India",
+    "lat": 19.08,
+    "lng": 72.88,
+    "iso3": [
+      "IND",
+      "GBR"
+    ],
+    "importance": 2,
+    "summary": "Gandhi demands an immediate end to British rule and calls on Indians to 'do or die' as the Quit India Movement erupts.",
+    "details": "On 8 August 1942, the All India Congress Committee passed the Quit India resolution in Bombay and Gandhi delivered his 'Do or Die' speech. Britain arrested Gandhi, Nehru and nearly the entire Congress leadership within hours; strikes and sabotage spread, and the campaign continued until the leadership's release in 1945.",
+    "whyItMattered": "Quit India made clear that British rule had lost legitimacy and convinced London that India would have to be granted independence after the war.",
+    "people": [
+      "Mahatma Gandhi",
+      "Jawaharlal Nehru",
+      "Lord Linlithgow"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Quit_India_Movement"
+  },
+  {
+    "id": "manhattan-project-established",
+    "title": "Manhattan Project is formally established",
+    "category": "science",
+    "year": 1942,
+    "month": 8,
+    "day": 13,
+    "place": "New York City, USA",
+    "lat": 40.71,
+    "lng": -74.01,
+    "iso3": [
+      "USA",
+      "GBR",
+      "CAN"
+    ],
+    "importance": 3,
+    "summary": "The U.S. Army creates the Manhattan Engineer District, formalizing the secret atomic bomb program that will cost nearly $2 billion.",
+    "details": "On 13 August 1942, the Army created the Manhattan District, which became the name of the nuclear weapons effort. Under Leslie Groves and J. Robert Oppenheimer, it built fissile-material plants at Oak Ridge and Hanford and a weapons laboratory at Los Alamos, employing about 130,000 people at its peak.",
+    "whyItMattered": "The project produced the first atomic bombs, opening the nuclear age and reshaping postwar military strategy and international politics.",
+    "people": [
+      "Leslie Groves",
+      "J. Robert Oppenheimer",
+      "Enrico Fermi",
+      "Ernest Lawrence"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Manhattan_Project"
+  },
+  {
+    "id": "battle-of-stalingrad-begins",
+    "title": "Battle of Stalingrad begins",
+    "category": "war",
+    "year": 1942,
+    "month": 8,
+    "day": 23,
+    "endYear": 1943,
+    "place": "Stalingrad, Russia",
+    "lat": 48.71,
+    "lng": 44.51,
+    "iso3": [
+      "RUS",
+      "DEU",
+      "ROU",
+      "ITA",
+      "HUN"
+    ],
+    "importance": 3,
+    "summary": "Germany opens its assault on Stalingrad, beginning the deadliest battle of World War II and a turning point on the Eastern Front.",
+    "details": "Beginning on 23 August 1942 with heavy bombing, the battle drew Germany's Sixth Army into months of house-to-house fighting. A Soviet counteroffensive in November encircled the Germans; Field Marshal Friedrich Paulus surrendered on 2 February 1943, with roughly two million casualties on both sides.",
+    "whyItMattered": "Stalingrad broke the myth of German invincibility, turned the Eastern Front decisively toward the Soviets and marked a turning point of World War II.",
+    "people": [
+      "Vasily Chuikov",
+      "Georgy Zhukov",
+      "Friedrich Paulus",
+      "Erich von Manstein"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Stalingrad"
+  },
+  {
+    "id": "warsaw-ghetto-uprising",
+    "title": "Warsaw Ghetto Uprising begins",
+    "category": "war",
+    "year": 1943,
+    "month": 4,
+    "day": 19,
+    "place": "Warsaw, Poland",
+    "lat": 52.24,
+    "lng": 20.99,
+    "iso3": [
+      "POL",
+      "DEU"
+    ],
+    "importance": 2,
+    "summary": "Jewish fighters in the Warsaw Ghetto rise against Nazi deportations, fighting for nearly a month with meager weapons.",
+    "details": "On 19 April 1943, after the Grossaktion deportations of 1942, members of the Jewish Combat Organization and Jewish Military Union resisted Jürgen Stroop's SS units as they moved to liquidate the ghetto. The uprising lasted until 16 May; most fighters were killed or captured and the ghetto was razed.",
+    "whyItMattered": "It was the largest Jewish revolt against the Nazis, becoming a symbol of resistance during the Holocaust.",
+    "people": [
+      "Mordechai Anielewicz",
+      "Jürgen Stroop",
+      "Marek Edelman"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Warsaw_Ghetto_Uprising"
+  },
+  {
+    "id": "battle-of-kursk",
+    "title": "Battle of Kursk begins",
+    "category": "war",
+    "year": 1943,
+    "month": 7,
+    "day": 5,
+    "place": "Kursk, Russia",
+    "lat": 51.73,
+    "lng": 36.19,
+    "iso3": [
+      "RUS",
+      "DEU"
+    ],
+    "importance": 2,
+    "summary": "Germany launches Operation Citadel against the Kursk salient, sparking the largest tank battle in history and its last eastern offensive.",
+    "details": "On 5 July 1943, German forces attacked the Soviet-held Kursk salient from north and south. Forewarned by intelligence, the Red Army absorbed the blow at Prokhorovka and then counterattacked, inflicting heavy losses; Germany never regained the strategic initiative on the Eastern Front.",
+    "whyItMattered": "Kursk confirmed the Soviet turn to the offensive, paving the way for the Red Army's advance to Berlin and the liberation of Eastern Europe.",
+    "people": [
+      "Georgy Zhukov",
+      "Konstantin Rokossovsky",
+      "Erich von Manstein",
+      "Günther von Kluge"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Kursk"
+  },
+  {
+    "id": "bengal-famine-begins",
+    "title": "Bengal famine kills millions",
+    "category": "epidemic",
+    "year": 1943,
+    "endYear": 1944,
+    "place": "Bengal, India",
+    "lat": 22.57,
+    "lng": 88.36,
+    "iso3": [
+      "IND",
+      "BGD",
+      "GBR"
+    ],
+    "importance": 3,
+    "summary": "Famine and disease sweep British India's Bengal province during World War II, killing an estimated two to three million people.",
+    "details": "The Bengal famine of 1943 followed rice shortages, cyclone and flood damage, the Japanese occupation of Burma and British wartime priorities. Deaths from starvation, malaria and cholera continued into 1944; estimates range from 0.8 to 3.8 million, and Churchill's government was criticized for refusing to divert food.",
+    "whyItMattered": "The famine exposed the human cost of colonial wartime policy and remains central to debates over Churchill's legacy and Britain's role in India.",
+    "people": [
+      "Winston Churchill",
+      "Archibald Wavell",
+      "Leopold Amery"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Bengal_famine_of_1943"
+  },
+  {
+    "id": "tehran-conference",
+    "title": "Allied leaders meet at Tehran Conference",
+    "category": "war",
+    "year": 1943,
+    "month": 11,
+    "day": 28,
+    "place": "Tehran, Iran",
+    "lat": 35.69,
+    "lng": 51.39,
+    "iso3": [
+      "IRN",
+      "USA",
+      "GBR",
+      "RUS"
+    ],
+    "importance": 1,
+    "summary": "Roosevelt, Churchill and Stalin meet in Tehran for the first time, coordinating strategy for the defeat of Nazi Germany.",
+    "details": "From 28 November to 1 December 1943, the Big Three met at the Soviet embassy in Tehran. They agreed to launch a second front in France in 1944, shaped plans for postwar Europe and the United Nations, and discussed the Soviet Union's entry into the war against Japan.",
+    "whyItMattered": "Tehran cemented the Grand Alliance and set the diplomatic framework for the Allied victory and the postwar order.",
+    "people": [
+      "Franklin D. Roosevelt",
+      "Winston Churchill",
+      "Joseph Stalin"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Tehran_Conference"
+  },
+  {
+    "id": "d-day-normandy-landings",
+    "title": "D-Day: Allies land in Normandy",
+    "category": "war",
+    "year": 1944,
+    "month": 6,
+    "day": 6,
+    "place": "Normandy, France",
+    "lat": 49.37,
+    "lng": -0.6,
+    "iso3": [
+      "FRA",
+      "USA",
+      "GBR",
+      "CAN",
+      "DEU"
+    ],
+    "importance": 3,
+    "summary": "Allied forces land on five Normandy beaches on D-Day, opening the long-awaited second front in Western Europe.",
+    "details": "On 6 June 1944, Operation Overlord began with the largest seaborne invasion in history: about 156,000 Allied troops landed in Normandy after airborne drops and naval bombardment. Despite heavy casualties, the Allies established a beachhead, broke out in July and liberated Paris in August, driving Germany out of France.",
+    "whyItMattered": "D-Day opened the decisive Western Front, relieved pressure on the Soviet Union and set the stage for the Allied advance into Germany.",
+    "people": [
+      "Dwight D. Eisenhower",
+      "Bernard Montgomery",
+      "Erwin Rommel",
+      "Gerd von Rundstedt"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Normandy_landings"
+  },
+  {
+    "id": "bretton-woods-conference",
+    "title": "Bretton Woods Conference creates IMF, World Bank",
+    "category": "revolution",
+    "year": 1944,
+    "month": 7,
+    "day": 1,
+    "place": "Bretton Woods, New Hampshire",
+    "lat": 44.26,
+    "lng": -71.44,
+    "iso3": [
+      "USA",
+      "GBR"
+    ],
+    "importance": 2,
+    "summary": "Delegates from 44 Allied nations meet in New Hampshire to design the postwar global monetary and financial system.",
+    "details": "Held from 1-22 July 1944 at the Mount Washington Hotel, the conference created the International Monetary Fund and the International Bank for Reconstruction and Development, later part of the World Bank. It established the Bretton Woods system of pegged exchange rates tied to the U.S. dollar and gold.",
+    "whyItMattered": "Bretton Woods built the institutional architecture of the postwar world economy, shaping international finance until the system collapsed in the 1970s.",
+    "people": [
+      "John Maynard Keynes",
+      "Harry Dexter White"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Bretton_Woods_Conference"
+  },
+  {
+    "id": "warsaw-uprising",
+    "title": "Warsaw Uprising begins against Nazi occupation",
+    "category": "war",
+    "year": 1944,
+    "month": 8,
+    "day": 1,
+    "place": "Warsaw, Poland",
+    "lat": 52.23,
+    "lng": 21.01,
+    "iso3": [
+      "POL",
+      "DEU",
+      "RUS"
+    ],
+    "importance": 2,
+    "summary": "Poland's Home Army rises against German forces in Warsaw as the Soviet army approaches the city's eastern suburbs.",
+    "details": "On 1 August 1944, the Polish Home Army under Tadeusz Bór-Komorowski launched a 63-day uprising to liberate Warsaw before Soviet forces arrived. The Red Army paused on the Vistula, Germany crushed the revolt with brutal reprisals and razed much of the city; about 16,000 Polish fighters and up to 200,000 civilians died.",
+    "whyItMattered": "The uprising's defeat allowed a Soviet-backed government to take power in Poland and became a symbol of Polish resistance and betrayal.",
+    "people": [
+      "Tadeusz Bór-Komorowski",
+      "Erich von dem Bach-Zelewski",
+      "Heinrich Himmler"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Warsaw_Uprising"
+  },
+  {
+    "id": "auschwitz-liberated",
+    "title": "Soviet troops liberate Auschwitz",
+    "category": "war",
+    "year": 1945,
+    "month": 1,
+    "day": 27,
+    "place": "Oświęcim, Poland",
+    "lat": 50.03,
+    "lng": 19.22,
+    "iso3": [
+      "POL",
+      "RUS",
+      "DEU"
+    ],
+    "importance": 1,
+    "summary": "Soviet forces liberate the Auschwitz-Birkenau camp complex, revealing the scale of Nazi industrial genocide to the world.",
+    "details": "On 27 January 1945, Red Army troops entered Auschwitz and Birkenau after the SS had forced most prisoners on death marches west. About 7,000 sick and exhausted survivors remained; of roughly 1.3 million people sent to the camp, 1.1 million were murdered, most of them Jews. The date is now International Holocaust Remembrance Day.",
+    "whyItMattered": "Auschwitz became the central symbol of the Holocaust, and its liberation exposed Nazi crimes and gave the world a day of remembrance.",
+    "people": [],
+    "source": "https://en.wikipedia.org/wiki/Auschwitz_concentration_camp"
+  },
+  {
+    "id": "germany-surrenders",
+    "title": "Nazi Germany surrenders unconditionally",
+    "category": "war",
+    "year": 1945,
+    "month": 5,
+    "day": 8,
+    "place": "Berlin, Germany",
+    "lat": 52.52,
+    "lng": 13.4,
+    "iso3": [
+      "DEU",
+      "USA",
+      "GBR",
+      "FRA",
+      "RUS"
+    ],
+    "importance": 3,
+    "summary": "Nazi Germany signs an unconditional surrender in Berlin, ending World War II in Europe after nearly six years of fighting.",
+    "details": "The German Instrument of Surrender was signed at Soviet headquarters in Berlin-Karlshorst late on 8 May 1945, following an earlier signing at Reims the previous day. The surrender took effect on 8 May, celebrated as Victory in Europe Day; the Nazi regime had already collapsed with Hitler's suicide on 30 April.",
+    "whyItMattered": "The surrender ended the deadliest war in history in Europe and set the stage for Allied occupation, the Cold War division of Germany and the Nuremberg trials.",
+    "people": [
+      "Wilhelm Keitel",
+      "Georgy Zhukov",
+      "Alfred Jodl",
+      "Dwight D. Eisenhower"
+    ],
+    "source": "https://en.wikipedia.org/wiki/German_Instrument_of_Surrender"
+  },
+  {
+    "id": "atomic-bombings-hiroshima-nagasaki",
+    "title": "Atomic bombings of Hiroshima and Nagasaki",
+    "category": "war",
+    "year": 1945,
+    "month": 8,
+    "day": 6,
+    "place": "Hiroshima and Nagasaki, Japan",
+    "lat": 34.39,
+    "lng": 132.45,
+    "iso3": [
+      "JPN",
+      "USA"
+    ],
+    "importance": 3,
+    "summary": "The United States drops atomic bombs on Hiroshima and Nagasaki, killing tens of thousands and opening the nuclear age.",
+    "details": "On 6 August 1945, the uranium bomb 'Little Boy' devastated Hiroshima; on 9 August, the plutonium bomb 'Fat Man' struck Nagasaki. Between 150,000 and 246,000 people died by the end of 1945 from blast, fire and radiation, most of them civilians. Japan announced its surrender on 15 August.",
+    "whyItMattered": "The bombings ended World War II without a land invasion but remain the only wartime uses of nuclear weapons and a defining moral debate.",
+    "people": [
+      "Harry S. Truman",
+      "Paul Tibbets",
+      "Charles Sweeney",
+      "J. Robert Oppenheimer"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Atomic_bombings_of_Hiroshima_and_Nagasaki"
+  },
+  {
+    "id": "soviet-invasion-of-manchuria",
+    "title": "Soviet Union invades Japanese-held Manchuria",
+    "category": "war",
+    "year": 1945,
+    "month": 8,
+    "day": 9,
+    "place": "Manchuria, China",
+    "lat": 43.88,
+    "lng": 125.32,
+    "iso3": [
+      "CHN",
+      "RUS",
+      "JPN",
+      "MNG"
+    ],
+    "importance": 1,
+    "summary": "The Soviet Union declares war on Japan and launches a massive offensive into Manchuria, crushing the Kwantung Army within weeks.",
+    "details": "On 9 August 1945, more than 1.5 million Soviet and Mongolian troops under Aleksandr Vasilevsky attacked Japanese forces in Manchuria, Inner Mongolia and northern Korea. The Kwantung Army collapsed rapidly; the offensive, alongside the atomic bombings, helped compel Japan's surrender and expanded Soviet influence in East Asia.",
+    "whyItMattered": "The campaign hastened Japan's defeat and shaped the postwar division of Korea and the Soviet position in Northeast Asia.",
+    "people": [
+      "Alexander Vasilevsky",
+      "Rodion Malinovsky",
+      "Otozō Yamada"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Soviet_invasion_of_Manchuria"
+  },
+  {
+    "id": "japan-surrenders",
+    "title": "Japan surrenders; World War II ends",
+    "category": "war",
+    "year": 1945,
+    "month": 9,
+    "day": 2,
+    "place": "Tokyo Bay, Japan",
+    "lat": 35.35,
+    "lng": 139.75,
+    "iso3": [
+      "JPN",
+      "USA",
+      "CHN",
+      "GBR",
+      "RUS",
+      "AUS"
+    ],
+    "importance": 3,
+    "summary": "Japan signs its formal surrender aboard USS Missouri in Tokyo Bay, ending World War II after six years of global conflict.",
+    "details": "Emperor Hirohito had announced Japan's acceptance of the Potsdam Declaration on 15 August 1945. On 2 September, Japanese officials including Mamoru Shigemitsu signed the Instrument of Surrender aboard the USS Missouri in Tokyo Bay, with General Douglas MacArthur presiding for the Allies; the war was over.",
+    "whyItMattered": "Japan's surrender ended World War II and launched the U.S. occupation and reconstruction of Japan under a new pacifist constitution.",
+    "people": [
+      "Emperor Hirohito",
+      "Douglas MacArthur",
+      "Mamoru Shigemitsu",
+      "Harry S. Truman"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Surrender_of_Japan"
+  },
+  {
+    "id": "united-nations-founded",
+    "title": "United Nations is formally established",
+    "category": "revolution",
+    "year": 1945,
+    "month": 10,
+    "day": 24,
+    "place": "San Francisco, USA",
+    "lat": 37.78,
+    "lng": -122.42,
+    "iso3": [
+      "USA",
+      "GBR",
+      "FRA",
+      "RUS",
+      "CHN"
+    ],
+    "importance": 3,
+    "summary": "The United Nations Charter enters into force, formally establishing the UN as a global organization to maintain peace and security.",
+    "details": "The Charter was signed by 50 nations in San Francisco on 26 June 1945 and entered into force on 24 October after ratification by the five permanent Security Council members and a majority of signatories. The UN replaced the League of Nations and created the Security Council, General Assembly and specialized agencies.",
+    "whyItMattered": "The UN became the central forum for international diplomacy, peacekeeping, human rights and development, enduring far longer than the League it replaced.",
+    "people": [
+      "Harry S. Truman",
+      "Winston Churchill",
+      "Joseph Stalin"
+    ],
+    "source": "https://en.wikipedia.org/wiki/United_Nations"
+  }
+]

@@ -1,0 +1,160 @@
+import { useEffect, useRef, type CSSProperties } from 'react';
+import { X } from 'lucide-react';
+import { CATEGORIES } from '../lib/categories';
+
+interface AboutDialogProps {
+  open: boolean;
+  totalEvents: number;
+  onClose: () => void;
+}
+
+export function AboutDialog({ open, totalEvents, onClose }: AboutDialogProps) {
+  const dialogRef = useRef<HTMLDialogElement | null>(null);
+
+  useEffect(() => {
+    const dialog = dialogRef.current;
+    if (!dialog) return;
+    if (open && !dialog.open) dialog.showModal();
+    if (!open && dialog.open) dialog.close();
+  }, [open]);
+
+  return (
+    <dialog
+      ref={dialogRef}
+      className="about"
+      aria-labelledby="about-title"
+      onClose={onClose}
+      onCancel={(event) => {
+        event.preventDefault();
+        onClose();
+      }}
+      onClick={(event) => {
+        if (event.target === dialogRef.current) onClose();
+      }}
+    >
+      <div className="about__sheet">
+        <header className="about__head">
+          <div>
+            <h2 id="about-title">About this atlas</h2>
+            <p className="about__standfirst">
+              {totalEvents} turning points from 1600 to 2026, plotted where they happened and kept
+              alive for as long as they lasted.
+            </p>
+          </div>
+          <button type="button" className="icon-button" onClick={onClose} aria-label="Close about panel">
+            <X size={18} strokeWidth={2} aria-hidden="true" />
+          </button>
+        </header>
+
+        <div className="about__body" tabIndex={0} aria-label="Atlas notes and credits">
+          <section>
+            <h3>Reading the globe</h3>
+            <p>
+              Drag the globe to rotate it, and scroll or pinch to zoom. Coloured countries are those
+              connected to events active in the selected year; the fill follows the leading event in
+              each country. Markers sit at the place of each event. Hover for the headline, then
+              click to open its details and turn the globe toward it.
+            </p>
+            <p>
+              Rings mark landmark entries. A country can carry several active events, but it shows
+              only one colour at a time, chosen by significance and then by theme. When the year or
+              theme changes, the globe turns toward the centre of the active events; Recenter returns
+              it to the opening view.
+            </p>
+          </section>
+
+          <section>
+            <h3>Seven lenses</h3>
+            <ul className="about__categories">
+              {CATEGORIES.map((category) => (
+                <li key={category.id}>
+                  <span
+                    className="about__swatch"
+                    style={{ '--chip-color': `var(--cat-${category.id})` } as CSSProperties}
+                    aria-hidden="true"
+                  />
+                  <span>
+                    <strong>{category.fullLabel}</strong>
+                    <span>{category.blurb}</span>
+                  </span>
+                </li>
+              ))}
+            </ul>
+          </section>
+
+          <section>
+            <h3>Dates, borders and place</h3>
+            <p>
+              Long events stay active for every year from their start to their end, so a war begun in
+              1939 appears on every timeline stop through 1945. The stacked bars under the timeline
+              count events by the decade they begin, coloured by theme, so they will not always match
+              the active-event count. Modern borders are a reference frame, not a claim about historic
+              states: highlighting Germany for a 1648 treaty means the territory of present-day
+              Germany.
+            </p>
+            <p>
+              Worldwide events are pinned to a representative place, and space missions are pinned
+              to their Earth launch site. Dates before 1750 are given to the year, or the month where
+              sources agree, and the day is omitted when it is not secure.
+            </p>
+          </section>
+
+          <section>
+            <h3>What the record leaves out</h3>
+            <p>
+              This is a curated list, not a complete chronology. Everyday life, local history and
+              slow change appear only where they meet a dated turning point. Each entry links to an
+              encyclopedia article or a news report for the full narrative; where a linked account
+              and this summary differ, follow the linked source. Entries for the current year are
+              current as of December 2026.
+            </p>
+          </section>
+
+          <section>
+            <h3>Keyboard and playback</h3>
+            <dl className="about__keys">
+              <div>
+                <dt>
+                  <kbd>Space</kbd>
+                </dt>
+                <dd>Play or pause the timeline.</dd>
+              </div>
+              <div>
+                <dt>
+                  <kbd>←</kbd> <kbd>→</kbd>
+                </dt>
+                <dd>Step one year back or forward.</dd>
+              </div>
+              <div>
+                <dt>
+                  <kbd>/</kbd>
+                </dt>
+                <dd>Search events, people and places.</dd>
+              </div>
+              <div>
+                <dt>Arrow keys</dt>
+                <dd>Rotate the globe while it has focus. Plus and minus zoom; Home resets the view.</dd>
+              </div>
+              <div>
+                <dt>
+                  <kbd>Esc</kbd>
+                </dt>
+                <dd>Close this panel or the search results.</dd>
+              </div>
+            </dl>
+          </section>
+
+          <section>
+            <h3>Credits</h3>
+            <p>
+              Earth imagery: NASA Blue Marble, distributed for three-globe. Country outlines:
+              Natural Earth, via world-atlas. Typefaces: Host Grotesk and Atkinson Hyperlegible
+              Mono, both under the SIL Open Font License. Event summaries are original; each entry
+              links to its source.
+            </p>
+          </section>
+        </div>
+      </div>
+    </dialog>
+  );
+}
