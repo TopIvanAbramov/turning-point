@@ -1,227 +1,267 @@
 [
   {
-    "id": "cabral-reaches-brazil-1500",
-    "title": "Cabral reaches Brazil",
+    "id": "cabral-arrives-brazil-1500",
+    "title": "Cabral lands in Brazil",
     "category": "exploration",
     "year": 1500,
     "month": 4,
     "day": 22,
     "place": "Porto Seguro, Brazil",
-    "lat": -16.43,
-    "lng": -39.06,
+    "lat": -16.4435,
+    "lng": -39.0647,
     "iso3": [
       "BRA",
       "PRT"
     ],
-    "importance": 2,
-    "summary": "A Portuguese fleet bound for India swings west across the Atlantic and makes landfall on the coast of Brazil.",
-    "details": "Pedro Álvares Cabral claimed the coast for Portugal and stayed about ten days, trading with the Tupiniquim people before sailing on to India. The accidental landfall gave Portugal a vast American colony and shifted the Atlantic economy toward sugar and later gold.",
-    "whyItMattered": "It brought Brazil into the Portuguese empire and began five centuries of European colonisation in South America.",
+    "importance": 3,
+    "summary": "Pedro Álvares Cabral's fleet sights the Brazilian coast and lands at Porto Seguro, claiming the region for Portugal.",
+    "details": "Cabral was leading a Portuguese expedition to India when his fleet sighted Monte Pascoal on 22 April 1500 and landed at Porto Seguro. He claimed the land for Portugal, sent a ship back to Lisbon with news and continued to Calicut, opening the way for Portuguese colonization of Brazil.",
+    "whyItMattered": "It began Portugal's colonization of Brazil and gave Lisbon a foothold in South America alongside its African and Asian trade empire.",
     "people": [
-      "Pedro Álvares Cabral"
+      "Pedro Álvares Cabral",
+      "Pero Vaz de Caminha"
     ],
+    "source": "https://en.wikipedia.org/wiki/Discovery_of_Brazil",
     "facts": [
-      "Cabral sent a ship back to Lisbon to report the discovery while the rest of the fleet continued to India.",
-      "The first Portuguese name for the land was Terra de Vera Cruz, “Land of the True Cross”, soon shortened to Brazil."
-    ],
-    "source": "https://en.wikipedia.org/wiki/Pedro_%C3%81lvares_Cabral"
+      "The fleet's scribe Pero Vaz de Caminha sent King Manuel I a detailed letter describing the land and its Tupiniquim inhabitants, often called Brazil's first written document.",
+      "Cabral's landfall at Porto Seguro is celebrated in Brazil as Discovery Day, though the coast had already been sighted by Spanish navigator Vicente Yáñez Pinzón in January 1500."
+    ]
   },
   {
-    "id": "safavid-empire-founded-1501",
-    "title": "Ismail I founds the Safavid Empire",
+    "id": "ismail-i-safavid-shah-1501",
+    "title": "Ismail I crowned shah of Iran",
     "category": "revolution",
     "year": 1501,
     "month": 7,
     "place": "Tabriz, Iran",
     "lat": 38.08,
-    "lng": 46.29,
+    "lng": 46.2919,
     "iso3": [
       "IRN",
-      "AZE"
+      "AZE",
+      "TUR"
     ],
     "importance": 3,
-    "summary": "The teenage Safavid leader Ismail proclaims himself shah in Tabriz and makes Twelver Shiism the state religion of Iran.",
-    "details": "Ismail’s Qizilbash cavalry swept across Iran and Iraq, and his movement turned a Sufi order into a empire. The Safavids fought the Ottomans and Uzbeks for a century and made Twelver Shiism central to Iranian identity, ruling until 1736.",
-    "whyItMattered": "It created modern Iran’s Shia identity and set up the long Ottoman-Safavid rivalry.",
+    "summary": "The teenage Qizilbash leader Ismail seizes Tabriz and proclaims himself shah, founding the Safavid dynasty and a Shiite Iranian state.",
+    "details": "After capturing Tabriz in 1501, Ismail took the title Padshah-i Iran and made Twelver Shi'ism the official religion, forcing conversion across much of a previously Sunni-majority country. His Safavid empire became one of the three great gunpowder empires of the Islamic world and made Iran a distinct Shiite power.",
+    "whyItMattered": "It created the Safavid state, turned Iran into a Twelver Shiite power and set the stage for centuries of conflict with the Sunni Ottoman Empire.",
     "people": [
-      "Ismail I"
+      "Ismail I",
+      "Husayn Beg Shamlu"
     ],
+    "source": "https://en.wikipedia.org/wiki/Ismail_I",
     "facts": [
-      "Ismail was only about 14 or 15 when he took Tabriz.",
-      "The Safavids made Persian the court language and promoted elaborate tilework and mosque building."
-    ],
-    "source": "https://en.wikipedia.org/wiki/Safavid_Iran"
+      "Ismail was probably no older than 14 when he was crowned shah in 1501, having emerged from hiding two years earlier to lead the Qizilbash.",
+      "He wrote much of his poetry in a Turkic dialect under the pen name Khata'i, using verse to spread his religious and political message among his followers."
+    ]
   },
   {
-    "id": "africans-arrive-caribbean-1502",
-    "title": "Enslaved Africans are brought to the Spanish Caribbean",
-    "category": "migration",
-    "year": 1502,
-    "place": "Santo Domingo, Dominican Republic",
-    "lat": 18.49,
-    "lng": -69.93,
+    "id": "sack-of-kilwa-1505",
+    "title": "Portuguese sack Kilwa",
+    "category": "war",
+    "year": 1505,
+    "month": 7,
+    "day": 24,
+    "place": "Kilwa, Tanzania",
+    "lat": -8.9333,
+    "lng": 39.5167,
     "iso3": [
-      "DOM",
-      "ESP"
+      "TZA",
+      "PRT"
+    ],
+    "importance": 2,
+    "summary": "A Portuguese fleet storms Kilwa, sacks the wealthy Swahili port and forces it to accept Portuguese overlordship.",
+    "details": "On 24 July 1505, Francisco de Almeida's 500 landing troops fought their way through Kilwa after the city refused to pay tribute. The Portuguese sacked the town, installed a compliant ruler and tightened their grip on the Swahili coast, redirecting Indian Ocean trade toward their fortified bases.",
+    "whyItMattered": "It was an early step in Portugal's bid to control Indian Ocean trade by force and broke the prosperity of one of the great Swahili city-states.",
+    "people": [
+      "Francisco de Almeida",
+      "Lourenço de Almeida"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Portuguese_conquest_of_the_East_African_coast",
+    "facts": [
+      "Almeida split his 500 landing troops into two forces, one led by his son Lourenço; the sultan escaped through a hidden door during a feigned surrender.",
+      "Kilwa had grown rich as a Swahili trading hub linking the African gold trade to Indian Ocean merchants, and its ruins at Kilwa Kisiwani are now a UNESCO World Heritage Site."
+    ]
+  },
+  {
+    "id": "waldseemuller-map-1507",
+    "title": "Waldseemüller map names America",
+    "category": "science",
+    "year": 1507,
+    "month": 4,
+    "place": "Saint-Dié, France",
+    "lat": 48.289,
+    "lng": 6.949,
+    "iso3": [
+      "FRA",
+      "DEU",
+      "USA"
     ],
     "importance": 3,
-    "summary": "Spanish settlers bring the first recorded enslaved Africans to the Caribbean, beginning the transatlantic slave trade to the Americas.",
-    "details": "Enslaved people from West Africa were carried to Hispaniola in 1502, soon after Spanish colonisation began. The trade expanded rapidly with sugar plantations, forcibly moving millions of Africans across the Atlantic over the next three centuries and enriching European empires through racial slavery.",
-    "whyItMattered": "It began the forced migration of enslaved Africans to the Americas, one of the largest and deadliest migrations in history.",
-    "people": [],
-    "facts": [
-      "The first enslaved Africans in the Americas arrived on Hispaniola only a decade after Columbus’s first voyage.",
-      "By the 19th century, more than 12 million Africans had been forcibly shipped across the Atlantic, with millions dying on the crossing."
+    "summary": "Martin Waldseemüller's world map, printed in April 1507, is the first known map to label the New World 'America'.",
+    "details": "Published at Saint-Dié in Lorraine with the book Cosmographiae Introductio, the map honored Amerigo Vespucci and showed the Americas as a separate landmass from Asia. About 1,000 copies were printed; only one complete copy survives, now at the Library of Congress in Washington.",
+    "whyItMattered": "It popularized the name America and reflected a new understanding that Columbus had reached a separate continent, not Asia.",
+    "people": [
+      "Martin Waldseemüller",
+      "Amerigo Vespucci"
     ],
-    "source": "https://en.wikipedia.org/wiki/Atlantic_slave_trade"
+    "source": "https://en.wikipedia.org/wiki/Waldseem%C3%BCller_map",
+    "facts": [
+      "The surviving copy was rediscovered in 1901 in a German castle library and bought by the Library of Congress for ten million dollars in 2001.",
+      "Waldseemüller placed the name America on South America, not North America, and also produced matching globe gores meant to be cut out and pasted onto spheres."
+    ]
   },
   {
     "id": "battle-of-diu-1509",
-    "title": "Portugal wins the Battle of Diu",
+    "title": "Battle of Diu",
     "category": "war",
     "year": 1509,
     "month": 2,
     "day": 3,
     "place": "Diu, India",
-    "lat": 20.71,
-    "lng": 70.98,
+    "lat": 20.7144,
+    "lng": 70.9874,
     "iso3": [
       "IND",
       "PRT",
       "EGY"
     ],
-    "importance": 2,
-    "summary": "A Portuguese fleet under Francisco de Almeida defeats a combined Gujarat-Mamluk fleet, opening the Indian Ocean to Portuguese sea power.",
-    "details": "The battle off Diu pitted Portuguese cannon-armed carracks against a larger allied fleet backed by the Gujarat Sultanate, the Mamluks and Venice. Portugal’s victory let it enforce a trading monopoly along the sea routes to India and seize key ports.",
-    "whyItMattered": "It marked the rise of European naval dominance in the Indian Ocean trade.",
+    "importance": 3,
+    "summary": "A Portuguese fleet under Francisco de Almeida defeats a joint Gujarat, Mamluk and Calicut force at Diu, securing the Indian Ocean spice route.",
+    "details": "On 3 February 1509, Almeida's heavily gunned ships broke a larger allied fleet assembled by the Sultan of Gujarat, the Mamluk Sultanate of Egypt and the Zamorin of Calicut. The victory let Portugal dominate the Arabian Sea, capture Goa, Malacca and Hormuz and route the spice trade around Africa to Lisbon.",
+    "whyItMattered": "It marked the start of European naval dominance in the Indian Ocean and shifted the spice trade from Arab and Venetian middlemen to Portugal.",
     "people": [
-      "Francisco de Almeida"
+      "Francisco de Almeida",
+      "Malik Ayyaz",
+      "Amir Hussain Al-Kurdi"
     ],
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Diu",
     "facts": [
-      "The Portuguese fleet was outnumbered but outgunned, with superior naval artillery.",
-      "The battle helped Portugal establish forts at Goa, Malacca and Hormuz within a few years."
-    ],
-    "source": "https://en.wikipedia.org/wiki/Battle_of_Diu"
+      "Portuguese spoils included three galleys, three carracks, 600 bronze artillery pieces and three Mamluk flags sent to the Convent of Christ in Tomar.",
+      "Almeida's son Lourenço had been killed at Chaul the previous year; the Portuguese viceroy fought at Diu partly to avenge him."
+    ]
   },
   {
-    "id": "portuguese-capture-goa-1510",
-    "title": "Portugal captures Goa",
+    "id": "portuguese-conquest-goa-1510",
+    "title": "Portuguese conquest of Goa",
     "category": "war",
     "year": 1510,
     "month": 11,
     "day": 25,
     "place": "Goa, India",
-    "lat": 16.3,
-    "lng": 73.92,
+    "lat": 15.5009,
+    "lng": 73.9116,
     "iso3": [
       "IND",
       "PRT"
     ],
-    "importance": 2,
-    "summary": "Afonso de Albuquerque takes the island city of Goa from the Bijapur Sultanate, making it Portugal’s headquarters in Asia.",
-    "details": "After a first assault failed, Albuquerque returned with a larger force and captured Goa in November 1510. The city became the capital of Portuguese India, a hub for spice trade, shipbuilding and Catholic missions, and remained Portuguese until 1961.",
-    "whyItMattered": "Goa became the centre of Portugal’s maritime empire in Asia and a crossroads of Indian Ocean trade.",
+    "importance": 3,
+    "summary": "Afonso de Albuquerque captures Goa from the Sultanate of Bijapur, making it the capital of Portuguese India.",
+    "details": "On 25 November 1510, Albuquerque's troops, aided by the Hindu privateer Timoji, stormed Goa and sacked it for four days. The city became the seat of Portuguese power in Asia, a naval base and a hub for the spice and horse trades, remaining under Portuguese rule until India annexed it in 1961.",
+    "whyItMattered": "Goa gave Portugal a permanent, well-fortified Asian capital and became the anchor of its maritime empire from East Africa to the Moluccas.",
     "people": [
-      "Afonso de Albuquerque"
+      "Afonso de Albuquerque",
+      "Timoji",
+      "Ismail Adil Shah"
     ],
+    "source": "https://en.wikipedia.org/wiki/Portuguese_conquest_of_Goa",
     "facts": [
-      "Goa remained under Portuguese rule for 451 years, until India annexed it in 1961.",
-      "Albuquerque encouraged Portuguese soldiers to marry local women, creating a mixed Indo-Portuguese society."
-    ],
-    "source": "https://en.wikipedia.org/wiki/Portuguese_India"
+      "Albuquerque's expedition included 1,200 Portuguese soldiers, 400 sailors, 220 Malabarese auxiliaries and 3,000 combat slaves.",
+      "The Portuguese held Goa for 451 years, longer than almost any other European colonial possession in Asia."
+    ]
   },
   {
-    "id": "portuguese-capture-malacca-1511",
-    "title": "Portugal captures Malacca",
+    "id": "capture-of-malacca-1511",
+    "title": "Portuguese capture Malacca",
     "category": "war",
     "year": 1511,
     "month": 8,
     "day": 24,
     "place": "Malacca, Malaysia",
-    "lat": 2.19,
-    "lng": 102.25,
+    "lat": 2.1896,
+    "lng": 102.2501,
     "iso3": [
       "MYS",
-      "PRT"
-    ],
-    "importance": 2,
-    "summary": "Afonso de Albuquerque storms the wealthy Malay port of Malacca, giving Portugal control of the strait linking India and China.",
-    "details": "Malacca was the great emporium of Southeast Asia, where Indian, Chinese, Arab and Javanese merchants met. Albuquerque’s force took the city after a month of fighting and built a fortress, A Famosa, to control the narrow sea lane between Sumatra and the Malay Peninsula.",
-    "whyItMattered": "It gave Portugal the key to Asian spice trade and drew Southeast Asia into European colonial rivalry.",
-    "people": [
-      "Afonso de Albuquerque"
-    ],
-    "facts": [
-      "The capture opened the way for Portuguese trade with China and Japan.",
-      "A Famosa’s Porta de Santiago gate still stands in modern Melaka."
-    ],
-    "source": "https://en.wikipedia.org/wiki/Capture_of_Malacca_(1511)"
-  },
-  {
-    "id": "balboa-reaches-pacific-1513",
-    "title": "Vasco Núñez de Balboa reaches the Pacific",
-    "category": "exploration",
-    "year": 1513,
-    "month": 9,
-    "day": 25,
-    "place": "Darién, Panama",
-    "lat": 8,
-    "lng": -77.5,
-    "iso3": [
-      "PAN",
-      "ESP"
+      "PRT",
+      "IDN"
     ],
     "importance": 3,
-    "summary": "Spanish explorer Balboa crosses the Isthmus of Panama and becomes the first European to sight the eastern Pacific Ocean.",
-    "details": "Balboa marched through dense jungle with about 190 Spaniards and hundreds of indigenous guides, reaching the coast after weeks. He claimed the sea and its shores for Spain, revealing that a vast ocean lay between the Americas and Asia.",
-    "whyItMattered": "It showed the Americas were separated from Asia by an ocean and opened the way for Spanish exploration of the Pacific.",
+    "summary": "Afonso de Albuquerque seizes the great Malay trading port of Malacca, giving Portugal command of the Strait of Malacca.",
+    "details": "After a first failed attack, Albuquerque's forces took Malacca on 24 August 1511, overcoming its sultan and merchant defenders after fierce street fighting. The Portuguese built a fortress and made Malacca their eastern HQ, controlling the narrow sea lane between China and India and reaching the spice islands beyond.",
+    "whyItMattered": "Malacca was the commercial crossroads of Asia, and its capture gave Portugal a base for trade with China, Japan and the Moluccas while disrupting Muslim networks.",
     "people": [
-      "Vasco Núñez de Balboa"
+      "Afonso de Albuquerque",
+      "Sultan Mahmud Shah"
     ],
+    "source": "https://en.wikipedia.org/wiki/Capture_of_Malacca_(1511)",
     "facts": [
-      "Balboa waded into the sea in full armour to take formal possession of it for Spain.",
-      "His rival Pedro Arias Dávila had him executed four years later."
-    ],
-    "source": "https://en.wikipedia.org/wiki/Vasco_N%C3%BA%C3%B1ez_de_Balboa"
+      "Malacca's population was about 40,000 by modern estimates, and the Portuguese apothecary Tomé Pires reported 84 languages spoken there.",
+      "The Portuguese lost 28 men in the capture; Sultan Mahmud Shah escaped and later mounted attacks to retake the city."
+    ]
   },
   {
     "id": "battle-of-chaldiran-1514",
-    "title": "Ottomans defeat Safavids at Chaldiran",
+    "title": "Battle of Chaldiran",
     "category": "war",
     "year": 1514,
     "month": 8,
     "day": 23,
     "place": "Chaldiran, Iran",
-    "lat": 39.09,
-    "lng": 44.33,
+    "lat": 39.35,
+    "lng": 44.35,
     "iso3": [
-      "TUR",
-      "IRN"
+      "IRN",
+      "TUR"
     ],
-    "importance": 2,
-    "summary": "Sultan Selim I routs Shah Ismail’s cavalry with artillery and muskets, checking Safavid expansion westward.",
-    "details": "At Chaldiran the Ottomans deployed field guns and janissary muskets against the Safavids’ fast cavalry. Ismail was wounded and his army scattered, letting Selim briefly occupy Tabriz, though the Ottomans soon withdrew and the frontier remained contested for centuries.",
-    "whyItMattered": "It set the Ottoman-Safavid border and showed gunpowder armies could beat traditional cavalry.",
+    "importance": 3,
+    "summary": "Sultan Selim I's Ottoman army, armed with artillery and muskets, defeats Shah Ismail's Safavid cavalry at Chaldiran.",
+    "details": "On 23 August 1514, Ottoman janissaries and cannon broke the Qizilbash cavalry charges, and Ismail was wounded and nearly captured. The Ottomans briefly occupied Tabriz and annexed eastern Anatolia, halting Safavid expansion westward and beginning 41 years of intermittent Ottoman-Safavid war.",
+    "whyItMattered": "It proved gunpowder weapons could defeat mounted archers, fixed the Ottoman-Safavid frontier and ended Ismail's aura of invincibility.",
     "people": [
       "Selim I",
       "Ismail I"
     ],
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Chaldiran",
     "facts": [
-      "Ismail’s aura of invincibility was broken; he never again led an army in person.",
-      "The Ottomans briefly took Tabriz but could not hold it far from their supply lines."
-    ],
-    "source": "https://en.wikipedia.org/wiki/Battle_of_Chaldiran"
+      "Ismail never again led his army in battle after Chaldiran; he withdrew from government and died in 1524.",
+      "The Ottomans briefly held Tabriz, Ismail's capital, but withdrew because the janissaries were unwilling to campaign further."
+    ]
   },
   {
-    "id": "ottoman-conquest-egypt-1517",
+    "id": "idah-war-1515",
+    "title": "Benin defeats Igala in the Idah War",
+    "category": "war",
+    "year": 1515,
+    "endYear": 1516,
+    "place": "Idah, Nigeria",
+    "lat": 7.111,
+    "lng": 6.739,
+    "iso3": [
+      "NGA"
+    ],
+    "importance": 2,
+    "summary": "Oba Esigie of Benin, assisted by his mother Idia, defeats an Igala invasion from across the Niger River.",
+    "details": "Around 1515 to 1516, Igala warriors crossed the Niger to challenge Benin's northern territories. Esigie's forces defeated them, securing the frontier and consolidating his rule; his mother Idia was honored as the first Iyoba, or queen mother, and became one of the most celebrated figures in Benin history.",
+    "whyItMattered": "The victory strengthened the Benin Kingdom at its height and created the Iyoba title and artistic tradition that still symbolize royal power.",
+    "people": [
+      "Oba Esigie",
+      "Queen Idia"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Idia",
+    "facts": [
+      "Idia is credited with raising an army to secure the throne for Esigie against his rival brother Arhuaran before the Igala war.",
+      "Her face is commemorated in famous ivory pendant masks held in the British Museum and the Metropolitan Museum of Art, among the best-known works of Benin art."
+    ]
+  },
+  {
+    "id": "ottoman-mamluk-war-1516",
     "title": "Ottomans conquer the Mamluk Sultanate",
     "category": "war",
-    "year": 1517,
-    "month": 1,
-    "day": 22,
+    "year": 1516,
+    "endYear": 1517,
     "place": "Cairo, Egypt",
-    "lat": 30.04,
-    "lng": 31.24,
+    "lat": 30.0444,
+    "lng": 31.2357,
     "iso3": [
       "EGY",
       "TUR",
@@ -229,69 +269,103 @@
       "SAU"
     ],
     "importance": 3,
-    "summary": "Selim I defeats the Mamluks at Ridaniya and takes Cairo, making the Ottoman sultan ruler of Egypt and guardian of the holy cities.",
-    "details": "The Mamluk cavalry charged into Ottoman artillery and musketry at Ridaniya, and Cairo fell soon after; Sultan Tuman Bay was hanged at the city gate. The conquest brought Syria, Egypt and the Hejaz under Ottoman rule, along with the prestige of the caliphate and control of Red Sea trade.",
-    "whyItMattered": "It made the Ottoman Empire the leading Sunni power and gave it the wealth of Egypt and the holy cities of Islam.",
+    "summary": "Selim I's armies overrun Syria and Egypt, ending the Mamluk Sultanate and bringing Mecca, Medina and Cairo under Ottoman rule.",
+    "details": "After routing the Mamluks at Marj Dabiq in 1516, Selim I defeated them again at Ridaniya, captured and sacked Cairo in January 1517 and hanged the last sultan, Tuman Bay. The conquest added Egypt, the Levant and the Hejaz to the Ottoman Empire and made the sultan guardian of the holy cities.",
+    "whyItMattered": "It turned the Ottomans from a Balkan-Anatolian power into the leading Sunni empire of the Islamic world and shifted the caliphate's center to Istanbul.",
     "people": [
       "Selim I",
-      "Tuman Bay II"
+      "Tuman Bay",
+      "Al-Ashraf Qansuh al-Ghawri"
     ],
+    "source": "https://en.wikipedia.org/wiki/Ottoman%E2%80%93Mamluk_War_(1516%E2%80%931517)",
     "facts": [
-      "The last Mamluk sultan, Tuman Bay, was captured and executed in 1517.",
-      "Ottoman rule in Egypt lasted until the early 19th century, though the Mamluks remained powerful for centuries."
-    ],
-    "source": "https://en.wikipedia.org/wiki/Ottoman%E2%80%93Mamluk_War_(1516%E2%80%931517)"
+      "Cairo's last Mamluk sultan, Tuman Bay, was captured and hanged at a city gate after a few months of guerrilla resistance.",
+      "The conquest brought the Hejaz, including Mecca and Medina, under Ottoman protection and gave Istanbul control of the Red Sea route toward the Portuguese."
+    ]
   },
   {
-    "id": "reformation-ninety-five-theses-1517",
-    "title": "Luther’s Ninety-five Theses spark the Reformation",
+    "id": "ninety-five-theses-1517",
+    "title": "Luther issues the Ninety-five Theses",
     "category": "revolution",
     "year": 1517,
     "month": 10,
     "day": 31,
     "place": "Wittenberg, Germany",
-    "lat": 51.88,
-    "lng": 12.65,
+    "lat": 51.866,
+    "lng": 12.649,
     "iso3": [
       "DEU"
     ],
     "importance": 3,
-    "summary": "Martin Luther attacks the sale of indulgences in a list of 95 arguments, setting off the Protestant Reformation.",
-    "details": "Luther’s theses questioned papal authority over penance and salvation and were rapidly printed and circulated across Germany. The printing press turned a university dispute into a mass movement that split Western Christianity and reshaped European politics, war and culture.",
-    "whyItMattered": "It shattered the religious unity of Western Europe and created Protestant churches across northern Europe and beyond.",
+    "summary": "Martin Luther sends his Ninety-five Theses against indulgence sales to Archbishop Albert of Mainz, igniting the Protestant Reformation.",
+    "details": "On 31 October 1517, Luther attacked the sale of indulgences and questioned papal authority in a set of propositions for academic debate. Printed and circulated across Germany soon afterward, the Theses turned a local dispute into a continental challenge to the Roman Church.",
+    "whyItMattered": "It is the conventional starting point of the Protestant Reformation, which permanently split Western Christianity and reshaped European politics.",
     "people": [
-      "Martin Luther"
+      "Martin Luther",
+      "Albert of Brandenburg",
+      "Pope Leo X"
     ],
+    "source": "https://en.wikipedia.org/wiki/Ninety-five_Theses",
     "facts": [
-      "Luther may have posted the theses on the Wittenberg church door, but the story is based on a later account by his colleague Philipp Melanchthon.",
-      "They were written in Latin for scholars but translated into German and spread across Europe within weeks."
-    ],
-    "source": "https://en.wikipedia.org/wiki/Ninety-five_Theses"
+      "Whether Luther actually nailed the Theses to the door of Wittenberg's All Saints' Church is debated; the story comes from Philip Melanchthon years later.",
+      "The Latin Theses were printed as a pamphlet in Basel and as placards in Leipzig and Nuremberg, and a German translation was circulating by late 1517."
+    ]
   },
   {
     "id": "hispaniola-smallpox-1518",
-    "title": "Smallpox epidemic devastates Hispaniola",
+    "title": "Smallpox reaches Hispaniola",
     "category": "epidemic",
     "year": 1518,
     "month": 12,
     "place": "Santo Domingo, Dominican Republic",
-    "lat": 18.49,
-    "lng": -69.93,
+    "lat": 18.4861,
+    "lng": -69.9312,
     "iso3": [
       "DOM",
       "HTI",
       "ESP"
     ],
     "importance": 3,
-    "summary": "A smallpox epidemic sweeps through Hispaniola, killing a large share of the Taíno population and spreading toward Mexico.",
-    "details": "The disease arrived with European ships and struck a population with no prior immunity. It killed many Taíno laborers and spread to Cuba, Puerto Rico and in 1520 to Mexico, where it contributed to the collapse of the Aztec Empire and the deaths of millions of indigenous people.",
-    "whyItMattered": "It was one of the first and most catastrophic epidemics of the Columbian Exchange, which killed most of the Americas’ indigenous population.",
-    "people": [],
-    "facts": [
-      "Smallpox was only one of several Old World diseases, including measles, influenza and typhus, that devastated indigenous Americans.",
-      "Some historians estimate that 90 percent or more of the indigenous population of the Americas died in the century after 1492."
+    "summary": "The first documented smallpox epidemic in the Americas breaks out on Hispaniola, killing a large share of the remaining Taíno population.",
+    "details": "The outbreak began in December 1518, reportedly among enslaved African miners, and spread quickly through a population with no immunity, killing up to a third of the remaining Taínos by May 1519. It then traveled to Mexico with Spanish expeditions, where it devastated Tenochtitlan and helped Cortés conquer the Aztec Empire.",
+    "whyItMattered": "It opened the era of catastrophic epidemic disease in the Americas, which killed far more Indigenous people than European weapons did.",
+    "people": [
+      "Bartolomé de las Casas"
     ],
-    "source": "https://en.wikipedia.org/wiki/Smallpox"
+    "source": "https://en.wikipedia.org/wiki/Hispaniola",
+    "facts": [
+      "The Taíno population of Hispaniola had already fallen from about 400,000 in 1508 to 26,334 in 1514 under forced labor and disease, before this epidemic struck.",
+      "Historians still debate the pre-1492 population of Hispaniola, with estimates ranging from tens of thousands to hundreds of thousands."
+    ]
+  },
+  {
+    "id": "cortes-lands-mexico-1519",
+    "title": "Cortés lands in Mexico",
+    "category": "exploration",
+    "year": 1519,
+    "month": 4,
+    "day": 22,
+    "place": "Veracruz, Mexico",
+    "lat": 19.1738,
+    "lng": -96.1342,
+    "iso3": [
+      "MEX",
+      "ESP"
+    ],
+    "importance": 3,
+    "summary": "Hernán Cortés lands on Mexico's Gulf coast on Good Friday and founds Veracruz, beginning the Spanish campaign against the Aztec Empire.",
+    "details": "Cortés arrived with about 500 soldiers and founded Villa Rica de la Vera Cruz, using a town council to free himself from Cuba's governor. He scuttled his ships to prevent retreat, allied with the Tlaxcalans and other enemies of the Aztecs, and marched inland to Tenochtitlan with La Malinche as interpreter.",
+    "whyItMattered": "It launched the Spanish conquest of the Aztec Empire, which became the foundation of New Spain and Spain's mainland American empire.",
+    "people": [
+      "Hernán Cortés",
+      "La Malinche",
+      "Moctezuma II"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Spanish_conquest_of_the_Aztec_Empire",
+    "facts": [
+      "Cortés scuttled his ships rather than burning them; the popular image of burning ships is a later myth, possibly from a mistranslation.",
+      "He founded Veracruz on Good Friday 1519, naming it La Villa Rica de la Vera Cruz, or Rich Town of the True Cross."
+    ]
   },
   {
     "id": "magellan-elcano-circumnavigation-1519",
@@ -301,83 +375,31 @@
     "month": 9,
     "day": 20,
     "endYear": 1522,
-    "place": "Seville, Spain",
-    "lat": 37.39,
-    "lng": -5.98,
+    "place": "Sanlúcar de Barrameda, Spain",
+    "lat": 36.7784,
+    "lng": -6.3515,
     "iso3": [
       "ESP",
       "PRT",
       "PHL",
       "IDN",
-      "ARG",
-      "CHL"
+      "CHL",
+      "ARG"
     ],
     "importance": 3,
-    "summary": "Ferdinand Magellan sails west to reach the Spice Islands; after his death Juan Sebastián Elcano brings one ship home, completing the first circumnavigation.",
-    "details": "Five ships left Spain in 1519, found the strait at the tip of South America and crossed the Pacific to the Philippines, where Magellan was killed in 1521. Only the Victoria, commanded by Elcano, returned to Spain in 1522 with 18 of the original 270 crew, proving the world could be circled by sea.",
-    "whyItMattered": "It proved the Earth could be circumnavigated and showed how vast the Pacific is, transforming European geography and trade.",
+    "summary": "Ferdinand Magellan's Spanish fleet sails west in search of the Spice Islands, completing the first circumnavigation of the Earth three years later.",
+    "details": "Five ships and about 270 men left Spain on 20 September 1519, crossed the Atlantic, found the Strait of Magellan and crossed the Pacific to the Philippines, where Magellan was killed in 1521. Juan Sebastián Elcano brought the Victoria home on 6 September 1522 with 18 survivors and a cargo of spices.",
+    "whyItMattered": "It proved the Earth could be sailed around and that the Americas were separate from Asia, while revealing the true vastness of the Pacific.",
     "people": [
       "Ferdinand Magellan",
-      "Juan Sebastián Elcano"
+      "Juan Sebastián Elcano",
+      "Charles I of Spain"
     ],
+    "source": "https://en.wikipedia.org/wiki/Magellan_expedition",
     "facts": [
-      "Magellan himself did not complete the voyage; he was killed at the Battle of Mactan in the Philippines in 1521.",
-      "The expedition showed that sailing west to the Spice Islands was far longer than sailing east, weakening Portuguese objections to Spanish claims."
-    ],
-    "source": "https://en.wikipedia.org/wiki/Magellan%E2%80%93Elcano_circumnavigation"
-  },
-  {
-    "id": "smallpox-mexico-1520",
-    "title": "Smallpox reaches Mexico",
-    "category": "epidemic",
-    "year": 1520,
-    "month": 9,
-    "place": "Tenochtitlan, Mexico",
-    "lat": 19.43,
-    "lng": -99.13,
-    "iso3": [
-      "MEX",
-      "ESP"
-    ],
-    "importance": 3,
-    "summary": "Smallpox spreads into the Valley of Mexico during the Spanish siege, killing hundreds of thousands and including the Aztec emperor Cuitláhuac.",
-    "details": "Brought by a sick member of Narváez’s expedition, smallpox reached Tenochtitlan in 1520 while Cortés was absent. It killed Cuitláhuac within weeks and left the city weakened and leaderless before the final Spanish and indigenous siege in 1521.",
-    "whyItMattered": "The epidemic was a central reason the Aztec Empire fell, and it began a century of devastating disease across Mesoamerica.",
-    "people": [
-      "Cuitláhuac"
-    ],
-    "facts": [
-      "Cuitláhuac ruled Tenochtitlan for only about 80 days before dying of smallpox.",
-      "The Spaniards themselves had some immunity, while indigenous Americans had none."
-    ],
-    "source": "https://en.wikipedia.org/wiki/Smallpox"
-  },
-  {
-    "id": "diet-of-worms-1521",
-    "title": "Luther is outlawed at the Diet of Worms",
-    "category": "revolution",
-    "year": 1521,
-    "month": 5,
-    "day": 25,
-    "place": "Worms, Germany",
-    "lat": 49.63,
-    "lng": 8.36,
-    "iso3": [
-      "DEU"
-    ],
-    "importance": 2,
-    "summary": "Martin Luther refuses to recant before Emperor Charles V, and the Edict of Worms declares him an outlaw and a heretic.",
-    "details": "At the imperial diet in Worms, Luther was shown his books and asked to retract them; he refused unless shown error from scripture. Charles V declared him an outlaw, but Luther was hidden by Frederick the Wise of Saxony and translated the New Testament into German while in hiding.",
-    "whyItMattered": "It made Luther a European figurehead and showed that the new printing press could protect ideas from imperial authority.",
-    "people": [
-      "Martin Luther",
-      "Charles V"
-    ],
-    "facts": [
-      "The edict was dated 25 May 1521 but signed by Charles V only after many princes had already left Worms.",
-      "Luther’s German New Testament, printed in 1522, helped standardise the German language."
-    ],
-    "source": "https://en.wikipedia.org/wiki/Diet_of_Worms"
+      "The voyage covered about 60,440 km; only 18 of roughly 270 crew returned on the Victoria, along with three Moluccans who had come aboard at Tidore.",
+      "When the crew reached Cape Verde in 1522, they found their calendar was a day behind, an early discovery of what became the international date line."
+    ]
   },
   {
     "id": "fall-of-tenochtitlan-1521",
@@ -386,388 +408,551 @@
     "year": 1521,
     "month": 8,
     "day": 13,
-    "place": "Tenochtitlan, Mexico",
-    "lat": 19.43,
-    "lng": -99.13,
+    "place": "Mexico City, Mexico",
+    "lat": 19.4326,
+    "lng": -99.1332,
     "iso3": [
       "MEX",
       "ESP"
     ],
     "importance": 3,
-    "summary": "Hernán Cortés and his indigenous allies capture the Aztec capital after a siege of nearly three months, ending the Aztec Empire.",
-    "details": "Cortés’s Spanish troops, reinforced by thousands of Tlaxcalan and other indigenous allies, cut off Tenochtitlan’s causeways and water supply. Smallpox had already killed many inhabitants, including the emperor Cuitláhuac; the last ruler Cuauhtémoc was captured and the city was largely destroyed.",
-    "whyItMattered": "It ended Aztec rule and let Spain build Mexico City on the ruins, beginning the Spanish conquest of Mesoamerica.",
+    "summary": "Cortés and tens of thousands of Indigenous allies capture Tenochtitlan, ending the Aztec Empire after a brutal siege.",
+    "details": "After cutting off the city's drinking water and launching armed brigantines on Lake Texcoco, Spanish and Tlaxcalan forces closed in on the starving city; Cuauhtémoc surrendered on 13 August 1521. Smallpox had already killed much of the Aztec leadership, and the city was then sacked and demolished as New Spain was built on its ruins.",
+    "whyItMattered": "It destroyed the most powerful state in Mesoamerica and established Spanish rule over Mexico, the template for conquest across the Americas.",
     "people": [
       "Hernán Cortés",
       "Cuauhtémoc",
-      "La Malinche"
+      "La Malinche",
+      "Pedro de Alvarado"
     ],
+    "source": "https://en.wikipedia.org/wiki/Fall_of_Tenochtitlan",
     "facts": [
-      "Smallpox, brought by Europeans, killed millions of indigenous people and was more deadly than Spanish weapons.",
-      "The Spanish built Mexico City directly on the ruins of Tenochtitlan, burying its temples beneath the new capital."
-    ],
-    "source": "https://en.wikipedia.org/wiki/Fall_of_Tenochtitlan"
-  },
-  {
-    "id": "suleiman-captures-rhodes-1522",
-    "title": "Suleiman the Magnificent captures Rhodes",
-    "category": "war",
-    "year": 1522,
-    "month": 12,
-    "day": 20,
-    "place": "Rhodes, Greece",
-    "lat": 36.43,
-    "lng": 28.22,
-    "iso3": [
-      "GRC",
-      "TUR"
-    ],
-    "importance": 1,
-    "summary": "Ottoman forces take the island fortress of Rhodes from the Knights Hospitaller after a six-month siege.",
-    "details": "The Knights of St John had held Rhodes for two centuries and were a major naval nuisance in the eastern Mediterranean. Suleiman’s huge army and siege guns forced them to surrender on honourable terms, and the knights relocated to Malta in 1530.",
-    "whyItMattered": "It removed a Christian naval base from the Aegean and strengthened Ottoman control of the eastern Mediterranean.",
-    "people": [
-      "Suleiman the Magnificent",
-      "Philippe Villiers de L’Isle-Adam"
-    ],
-    "facts": [
-      "The Knights were allowed to leave with their weapons and religious goods, and many later settled on Malta.",
-      "The siege lasted six months and cost the Ottomans thousands of men."
-    ],
-    "source": "https://en.wikipedia.org/wiki/Siege_of_Rhodes_(1522)"
+      "As many as 40,000 Aztec bodies were reported floating in canals or awaiting burial after the siege, according to one estimate.",
+      "The Tlaxcalans, longtime enemies of the Aztecs, supplied tens of thousands of warriors and continued to kill and loot survivors after the surrender."
+    ]
   },
   {
     "id": "german-peasants-war-1524",
-    "title": "German Peasants’ War erupts",
+    "title": "German Peasants' War",
     "category": "revolution",
     "year": 1524,
-    "month": 6,
-    "day": 13,
     "endYear": 1525,
-    "place": "Stühlingen, Germany",
-    "lat": 47.76,
-    "lng": 8.45,
+    "place": "Frankenhausen, Germany",
+    "lat": 51.36,
+    "lng": 11.101,
     "iso3": [
       "DEU",
-      "AUT",
-      "CHE"
+      "FRA",
+      "AUT"
+    ],
+    "importance": 3,
+    "summary": "Peasants and radical preachers across German-speaking Central Europe rise against lords and tithes in Europe's largest pre-1789 revolt.",
+    "details": "Beginning in 1524 and peaking in 1525, as many as 300,000 poorly armed peasants and farmers demanded an end to serfdom and clerical abuses, inspired partly by Reformation ideas. Aristocratic armies crushed them at battles such as Frankenhausen and Böblingen, killing up to 100,000 and executing leaders including Thomas Müntzer.",
+    "whyItMattered": "Its defeat hardened class and confessional divisions in Germany and showed that the Reformation's leaders would side with established authority against social revolution.",
+    "people": [
+      "Thomas Müntzer",
+      "Martin Luther",
+      "Georg von Waldburg"
+    ],
+    "source": "https://en.wikipedia.org/wiki/German_Peasants%27_War",
+    "facts": [
+      "Luther condemned the rebels in a pamphlet titled Against the Murderous, Thieving Hordes of Peasants and urged the princes to crush them.",
+      "At Frankenhausen in May 1525, thousands of peasants were slaughtered, and Müntzer was captured, tortured and executed days later."
+    ]
+  },
+  {
+    "id": "battle-of-pavia-1525",
+    "title": "Battle of Pavia",
+    "category": "war",
+    "year": 1525,
+    "month": 2,
+    "day": 24,
+    "place": "Pavia, Italy",
+    "lat": 45.1847,
+    "lng": 9.1582,
+    "iso3": [
+      "ITA",
+      "FRA",
+      "ESP",
+      "DEU"
     ],
     "importance": 2,
-    "summary": "Peasants across the Holy Roman Empire rise against serfdom and rent, issuing the Twelve Articles of their demands.",
-    "details": "The revolt began with the Peasants’ War in Swabia and spread through Franconia, Thuringia and Alsace; rebels cited Luther and the gospel to demand an end to serfdom and tithes. Luther condemned the rebels, and princely armies crushed them in 1525, killing tens of thousands.",
-    "whyItMattered": "It was the largest popular uprising in Europe before the French Revolution and showed how Reformation ideas could fuel social revolt.",
+    "summary": "Habsburg forces defeat the French army at Pavia and capture King Francis I, deciding the Italian War of 1521 to 1526.",
+    "details": "On the morning of 24 February 1525, Imperial Spanish and German troops attacked the besieging French army in fog, breaking its Swiss pikemen and cavalry with arquebus fire and landsknecht pikes. Francis I was unhorsed and taken prisoner, and many of his leading nobles were killed; he was forced to accept harsh terms before returning to France.",
+    "whyItMattered": "It confirmed Habsburg dominance in Italy, demonstrated the power of combined pike-and-shot infantry and shaped the Franco-Habsburg rivalry for decades.",
     "people": [
-      "Thomas Müntzer"
+      "Francis I of France",
+      "Charles V",
+      "Charles de Lannoy",
+      "Georg von Frundsberg"
     ],
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Pavia",
     "facts": [
-      "The rebels called themselves “Christian Brothers” and organised in bands.",
-      "Thomas Müntzer, a radical preacher who led rebels at Mühlhausen, was captured and executed after the battle of Frankenhausen."
+      "Francis I's horse was killed under him and he was wounded in the face and hand before being captured; his exact captor remains disputed.",
+      "The French army included about 8,000 Swiss mercenaries, many of whom were killed or drowned trying to flee across the Ticino River."
+    ]
+  },
+  {
+    "id": "afonso-i-kongo-slave-letter-1526",
+    "title": "Afonso I of Kongo protests slave raids",
+    "category": "migration",
+    "year": 1526,
+    "place": "Mbanza Kongo, Angola",
+    "lat": -6.267,
+    "lng": 14.247,
+    "iso3": [
+      "AGO",
+      "COD",
+      "PRT"
     ],
-    "source": "https://en.wikipedia.org/wiki/German_Peasants%27_War"
+    "importance": 2,
+    "summary": "King Afonso I of Kongo writes to Portugal's John III denouncing traders who kidnap freeborn Kongolese and ship them into slavery.",
+    "details": "In 1526 Afonso protested that Portuguese merchants and their Kongolese partners were seizing nobles, family members and commoners despite laws banning the enslavement of free Kongolese. His letters show how the Atlantic slave trade was already undermining Kongo's population and royal authority, even as Afonso himself sold captives from his wars.",
+    "whyItMattered": "It is one of the earliest African testimonies against the Atlantic slave trade and shows how Kongo's rulers tried and failed to control the traffic in human beings.",
+    "people": [
+      "Afonso I of Kongo",
+      "John III of Portugal"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Afonso_I_of_Kongo",
+    "facts": [
+      "Afonso wrote that 'each day the traders are kidnapping our people', and that the corruption was so widespread his land was being depopulated.",
+      "Kongo law banned the sale of freeborn Kongolese and the export of enslaved women, but Portuguese demand led nobles and merchants to bypass both rules."
+    ]
   },
   {
     "id": "first-battle-of-panipat-1526",
-    "title": "Babur wins the First Battle of Panipat",
+    "title": "First Battle of Panipat",
     "category": "war",
     "year": 1526,
     "month": 4,
     "day": 21,
     "place": "Panipat, India",
-    "lat": 29.39,
-    "lng": 76.97,
+    "lat": 29.3909,
+    "lng": 76.9635,
     "iso3": [
       "IND",
       "AFG",
       "UZB"
     ],
     "importance": 3,
-    "summary": "Babur’s smaller army uses field guns and the tulughma flanking tactic to defeat Ibrahim Lodi and found the Mughal Empire.",
-    "details": "Babur, a Timurid prince from Central Asia, faced the far larger army of the Delhi Sultan Ibrahim Lodi. He anchored his line with carts and artillery and used flying columns to break the Sultan’s flanks, killing Ibrahim and occupying Delhi and Agra soon after.",
-    "whyItMattered": "It founded the Mughal Empire, which ruled most of the Indian subcontinent for over three centuries.",
+    "summary": "Babur's smaller but gunpowder-armed army defeats Ibrahim Lodi's far larger Delhi Sultanate force, founding the Mughal Empire.",
+    "details": "On 21 April 1526, Babur's roughly 12,000 troops used wagons, trenches and cannon to pin Ibrahim Lodi's much larger army, reputedly 50,000 to 70,000 men with 1,000 war elephants. Ibrahim and about 20,000 of his men were killed, opening the way for Babur to take Delhi and Agra and establish Mughal rule in India.",
+    "whyItMattered": "It founded the Mughal Empire, which ruled most of the Indian subcontinent for more than three centuries, and was among the first Indian battles decided by gunpowder arms.",
     "people": [
       "Babur",
       "Ibrahim Lodi"
     ],
+    "source": "https://en.wikipedia.org/wiki/First_Battle_of_Panipat",
     "facts": [
-      "Babur wrote in his memoirs that he had fewer than 10,000 men against perhaps 100,000 opponents, though numbers are disputed.",
-      "The victory gave the Mughals the treasury of Delhi and Agra, including the Koh-i-Noor diamond."
-    ],
-    "source": "https://en.wikipedia.org/wiki/First_Battle_of_Panipat"
+      "Babur fielded only 15 to 20 cannons and 700 wagons tied together as a mobile barrier, while his horse archers attacked the Lodi flanks.",
+      "The noise of Babur's cannon panicked Ibrahim's war elephants, adding to the Lodi casualties."
+    ]
   },
   {
     "id": "battle-of-mohacs-1526",
-    "title": "Ottomans crush Hungary at Mohács",
+    "title": "Battle of Mohács",
     "category": "war",
     "year": 1526,
     "month": 8,
     "day": 29,
     "place": "Mohács, Hungary",
     "lat": 45.99,
-    "lng": 18.71,
+    "lng": 18.683,
     "iso3": [
       "HUN",
-      "TUR"
+      "TUR",
+      "HRV"
     ],
-    "importance": 2,
-    "summary": "Suleiman the Magnificent destroys the Hungarian army at Mohács, killing King Louis II and partitioning Hungary.",
-    "details": "The Hungarian heavy cavalry and infantry were overwhelmed by Ottoman artillery and janissaries in about two hours. The young king died fleeing the field, and the succession dispute between Habsburgs and Ottomans split Hungary into three parts for more than a century.",
-    "whyItMattered": "It ended the independent Kingdom of Hungary and opened central Europe to Ottoman expansion.",
+    "importance": 3,
+    "summary": "Suleiman the Magnificent destroys the Hungarian army at Mohács, killing King Louis II and opening Hungary to Ottoman conquest.",
+    "details": "On 29 August 1526, Suleiman's veteran janissaries and artillery crushed the Hungarian heavy cavalry in a deadly encirclement. Louis II died in the retreat along with much of the nobility, and the dispute over his successor led to Hungary's partition between the Ottomans, the Habsburgs and eastern Hungarian rivals.",
+    "whyItMattered": "It ended Hungary as an independent great power and began 150 years of Ottoman-Habsburg warfare in central Europe.",
     "people": [
       "Suleiman the Magnificent",
-      "Louis II of Hungary"
+      "Louis II of Hungary",
+      "Pargalı Ibrahim Pasha",
+      "Pál Tomori"
     ],
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Moh%C3%A1cs",
     "facts": [
-      "Louis II was 20 years old and drowned in a stream while fleeing the battlefield.",
-      "The Ottoman victory led to the 1529 siege of Vienna, which failed."
-    ],
-    "source": "https://en.wikipedia.org/wiki/Battle_of_Moh%C3%A1cs"
-  },
-  {
-    "id": "sack-of-rome-1527",
-    "title": "Mutinous imperial troops sack Rome",
-    "category": "war",
-    "year": 1527,
-    "month": 5,
-    "day": 6,
-    "place": "Rome, Italy",
-    "lat": 41.9,
-    "lng": 12.5,
-    "iso3": [
-      "ITA",
-      "ESP",
-      "DEU"
-    ],
-    "importance": 2,
-    "summary": "Unpaid troops of Charles V storm Rome; the pope flees and the city is plundered for months, ending the Italian Renaissance’s golden age.",
-    "details": "The imperial army, a mix of Spanish, German and Italian mercenaries, attacked after a year-long standoff. Thousands were killed, women assaulted and treasures looted while Pope Clement VII took refuge in Castel Sant’Angelo, shocking Europe and weakening the papacy’s political role.",
-    "whyItMattered": "It marked the end of Rome as a centre of Renaissance patronage and showed the destructiveness of the Habsburg-Valois wars.",
-    "people": [
-      "Charles V",
-      "Clement VII",
-      "Charles III, Duke of Bourbon"
-    ],
-    "facts": [
-      "The attackers were unpaid and largely out of control of Charles V, who was elsewhere.",
-      "Benvenuto Cellini claimed he shot the Duke of Bourbon from Castel Sant’Angelo."
-    ],
-    "source": "https://en.wikipedia.org/wiki/Sack_of_Rome_(1527)"
+      "More than 1,000 Hungarian nobles, seven bishops and twenty-eight barons died, and Suleiman was reportedly astonished that so small an army had marched out.",
+      "The Hungarian defeat gave rise to the saying 'More was lost at Mohács', still used to describe a national catastrophe."
+    ]
   },
   {
     "id": "siege-of-vienna-1529",
-    "title": "First Ottoman siege of Vienna fails",
+    "title": "Siege of Vienna",
     "category": "war",
     "year": 1529,
     "month": 9,
     "day": 27,
+    "endYear": 1529,
     "place": "Vienna, Austria",
-    "lat": 48.21,
-    "lng": 16.37,
+    "lat": 48.2082,
+    "lng": 16.3738,
     "iso3": [
       "AUT",
-      "TUR"
+      "TUR",
+      "HUN"
     ],
     "importance": 3,
-    "summary": "Suleiman the Magnificent besieges Vienna but withdraws after three weeks as winter, rain and shortages cripple his army.",
-    "details": "The Ottoman army reached Vienna in late September with a huge siege train, but the walls held and early snow and rain made the camps miserable. With supplies short and no decisive breach, Suleiman withdrew, leaving Habsburg Austria as the bulwark of Christian Europe.",
-    "whyItMattered": "It halted Ottoman expansion into central Europe for more than a century and became a founding legend of Habsburg power.",
+    "summary": "Suleiman the Magnificent's first siege of Vienna fails after two weeks of bombardment and costly assaults, halting Ottoman expansion up the Danube.",
+    "details": "Suleiman's army, perhaps 75,000 to 100,000 fighting men, reached Vienna in late September 1529, but heavy rains had bogged down his siege guns and the defenders under Niklas Salm held the walls. A final assault on 14 October was repelled, and early snow and supply shortages forced the Ottomans to retreat.",
+    "whyItMattered": "It marked the high point of Ottoman advance into central Europe and began 150 years of Habsburg-Ottoman rivalry, making Vienna a symbol of Christian resistance.",
     "people": [
       "Suleiman the Magnificent",
-      "Nicholas, Count of Salm"
+      "Niklas Salm",
+      "Ferdinand I"
     ],
+    "source": "https://en.wikipedia.org/wiki/Siege_of_Vienna_(1529)",
     "facts": [
-      "The Ottoman army had marched through flooded roads and abandoned much of its heavy artillery.",
-      "Vienna’s defenders included German landsknechts and Spanish musketeers."
-    ],
-    "source": "https://en.wikipedia.org/wiki/Siege_of_Vienna_(1529)"
+      "Suleiman's heavy siege artillery was largely left behind because the rain-soaked roads could not carry it, weakening his bombardment.",
+      "Ottoman troops pillaged the countryside around Vienna and enslaved an estimated 20,000 people during the campaign."
+    ]
   },
   {
-    "id": "battle-of-cajamarca-1532",
-    "title": "Pizarro captures Atahualpa at Cajamarca",
+    "id": "spanish-conquest-inca-1532",
+    "title": "Spanish conquest of the Inca Empire",
     "category": "war",
     "year": 1532,
     "month": 11,
     "day": 16,
+    "endYear": 1533,
     "place": "Cajamarca, Peru",
-    "lat": -7.16,
-    "lng": -78.51,
+    "lat": -7.1638,
+    "lng": -78.5003,
     "iso3": [
       "PER",
-      "ESP"
+      "ESP",
+      "BOL",
+      "ECU"
     ],
     "importance": 3,
-    "summary": "Francisco Pizarro ambushes the Inca emperor Atahualpa in a town square, killing thousands of his attendants and seizing him for ransom.",
-    "details": "Pizarro’s tiny force of about 170 Spaniards hid around Cajamarca’s square and attacked Atahualpa’s procession with horses, steel and gunpowder. The emperor was captured alive; a room filled with gold and silver was promised as ransom, but the Spanish executed him anyway in 1533.",
-    "whyItMattered": "It decapitated the Inca Empire and opened the way for Spain to conquer the Andes and its silver mines.",
+    "summary": "Francisco Pizarro's small force captures Inca emperor Atahualpa at Cajamarca, beginning the Spanish conquest of the Inca Empire.",
+    "details": "On 16 November 1532, 168 Spaniards ambushed Atahualpa and thousands of unarmed followers at Cajamarca, killing many and taking the emperor hostage. Atahualpa filled a room with gold and silver as ransom, but Pizarro had him executed in August 1533; Spanish forces then took Cusco and installed a puppet Inca.",
+    "whyItMattered": "It toppled the largest state in the Americas and gave Spain control of Peru's silver wealth, reshaping the global economy.",
     "people": [
       "Francisco Pizarro",
-      "Atahualpa"
+      "Atahualpa",
+      "Diego de Almagro",
+      "Vicente de Valverde"
     ],
+    "source": "https://en.wikipedia.org/wiki/Spanish_conquest_of_the_Inca_Empire",
     "facts": [
-      "The Inca had never seen horses or steel weapons, and their roads and messengers could not match Spanish mounted raids.",
-      "Atahualpa offered a room full of gold and two rooms of silver as ransom; it was delivered, but he was still killed."
-    ],
-    "source": "https://en.wikipedia.org/wiki/Battle_of_Cajamarca"
+      "Atahualpa's ransom filled a large room with gold and twice that amount in silver, delivered from Cuzco by May 1533, yet he was still killed.",
+      "Smallpox and a civil war between Atahualpa and his brother Huáscar had already weakened the Inca before Pizarro arrived."
+    ]
   },
   {
-    "id": "cartier-claims-canada-1534",
-    "title": "Jacques Cartier claims Canada for France",
+    "id": "munster-rebellion-1534",
+    "title": "Münster Anabaptist rebellion",
+    "category": "revolution",
+    "year": 1534,
+    "endYear": 1535,
+    "place": "Münster, Germany",
+    "lat": 51.9607,
+    "lng": 7.6261,
+    "iso3": [
+      "DEU",
+      "NLD"
+    ],
+    "importance": 2,
+    "summary": "Radical Anabaptists seize Münster and establish a millenarian theocracy, which is crushed after a year-long siege.",
+    "details": "In February 1534 Anabaptists led by Jan Matthys and John of Leiden seized Münster, expelling Catholics and Lutherans and proclaiming a new Zion. Leiden later crowned himself king, introduced polygamy and ruled during a siege until the city fell in June 1535; he and his lieutenants were tortured and executed, and their bodies hung in cages from St. Lambert's church.",
+    "whyItMattered": "It discredited militant Anabaptism and led both Catholic and Lutheran authorities to suppress the movement, shaping the peaceful Mennonite tradition that followed.",
+    "people": [
+      "John of Leiden",
+      "Jan Matthys",
+      "Bernhard Knipperdolling"
+    ],
+    "source": "https://en.wikipedia.org/wiki/M%C3%BCnster_rebellion",
+    "facts": [
+      "The cages that held the bodies of John of Leiden and his followers still hang from St. Lambert's Church in Münster today.",
+      "Among the city's radical innovations were compulsory polygamy and a wave of iconoclasm in churches."
+    ]
+  },
+  {
+    "id": "cartier-arrives-st-lawrence-1534",
+    "title": "Cartier reaches the St. Lawrence",
     "category": "exploration",
     "year": 1534,
     "month": 7,
     "day": 24,
     "place": "Gaspé, Canada",
-    "lat": 48.83,
-    "lng": -64.48,
+    "lat": 48.8316,
+    "lng": -64.4869,
     "iso3": [
       "CAN",
       "FRA"
     ],
     "importance": 2,
-    "summary": "French explorer Jacques Cartier plants a cross at Gaspé and claims the St. Lawrence region for King Francis I.",
-    "details": "Cartier sailed into the Gulf of St. Lawrence seeking a western route to Asia and met the St. Lawrence Iroquoians, who guided him to Stadacona and Hochelaga. His three voyages laid the basis for New France, though the colony struggled until the 17th century.",
-    "whyItMattered": "It began French exploration and settlement in North America and gave France a claim to Canada.",
+    "summary": "Jacques Cartier lands at Gaspé and claims the St. Lawrence region for France, laying the basis for New France.",
+    "details": "Sailing under Francis I's commission to find a western passage to Asia, Cartier reached the Gulf of St. Lawrence in 1534 and planted a 10-metre cross at Gaspé on 24 July. He kidnapped the sons of a St. Lawrence Iroquoian chief and returned to France, where his account and the name 'Canada' helped inspire later colonization.",
+    "whyItMattered": "It gave France its first sustained claim to North America and began French exploration of the St. Lawrence River, the core of New France.",
     "people": [
       "Jacques Cartier",
+      "Donnacona",
       "Francis I"
     ],
+    "source": "https://en.wikipedia.org/wiki/Jacques_Cartier",
     "facts": [
-      "Cartier kidnapped two Iroquoian youths, Taignoagny and Domagaya, and took them to France to learn French.",
-      "The name “Canada” came from the Iroquoian word kanata for village, which Cartier used for the St. Lawrence region."
-    ],
-    "source": "https://en.wikipedia.org/wiki/Jacques_Cartier"
+      "The name Canada comes from kanata, a St. Lawrence Iroquoian word for village, which Cartier used for the region around Stadacona.",
+      "Cartier kidnapped Chief Donnacona's two sons at Gaspé, then seized Donnacona himself on his second voyage and took him to France."
+    ]
   },
   {
-    "id": "english-reformation-supremacy-1534",
-    "title": "Henry VIII becomes head of the Church of England",
+    "id": "affair-of-placards-1534",
+    "title": "Affair of the Placards",
+    "category": "revolution",
+    "year": 1534,
+    "month": 10,
+    "place": "Paris, France",
+    "lat": 48.8566,
+    "lng": 2.3522,
+    "iso3": [
+      "FRA",
+      "CHE"
+    ],
+    "importance": 2,
+    "summary": "Anti-Catholic posters appear across France, one on King Francis I's bedchamber door, triggering a fierce crackdown on Protestants.",
+    "details": "In the night of 17-18 October 1534, anonymous placards denouncing the Mass were posted in Paris, Blois, Rouen, Tours and Orléans, and one was fixed to the door of Francis I's room at Amboise. The king, shaken and furious, ended his policy of relative moderation; Protestants were arrested and burned, and John Calvin and other leaders fled into exile.",
+    "whyItMattered": "It ended early hopes of toleration in France and helped push Calvin and French Protestantism toward a more radical, organized movement.",
+    "people": [
+      "Francis I",
+      "Antoine Marcourt",
+      "John Calvin"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Affair_of_the_Placards",
+    "facts": [
+      "The first person burned in response was a disabled man named Barthélemi Milon, on 13 November 1534.",
+      "The outcry forced several prominent Protestant leaders, including John Calvin, and the poet Clément Marot to flee France."
+    ]
+  },
+  {
+    "id": "english-act-of-supremacy-1534",
+    "title": "Act of Supremacy splits England from Rome",
     "category": "revolution",
     "year": 1534,
     "month": 11,
     "day": 3,
     "place": "London, England",
-    "lat": 51.5,
-    "lng": -0.12,
+    "lat": 51.5074,
+    "lng": -0.1278,
     "iso3": [
       "GBR"
     ],
     "importance": 3,
-    "summary": "Parliament passes the Act of Supremacy, making Henry VIII the supreme head of the Church of England after his break with Rome.",
-    "details": "Henry wanted his marriage to Catherine of Aragon annulled so he could marry Anne Boleyn, and when the pope refused he pushed through laws ending papal authority in England. The dissolution of the monasteries transferred vast wealth to the crown and reshaped English religion and land ownership.",
-    "whyItMattered": "It created the Church of England and set England on a Protestant path that shaped its politics and empire.",
+    "summary": "Parliament declares Henry VIII supreme head of the Church of England, severing the English Church from papal authority.",
+    "details": "Passed on 3 November 1534, the Act of Supremacy made Henry VIII 'the only supreme head on Earth of the Church of England' after Rome refused to annul his marriage to Catherine of Aragon. It led to the dissolution of the monasteries, the execution of resisters such as Thomas More and the creation of a national church that became Protestant under Edward VI.",
+    "whyItMattered": "It made the English Reformation permanent and established royal supremacy over the Church, with consequences for English religion, politics and empire.",
     "people": [
       "Henry VIII",
       "Thomas Cromwell",
-      "Anne Boleyn"
+      "Thomas More",
+      "Thomas Cranmer"
     ],
+    "source": "https://en.wikipedia.org/wiki/Acts_of_Supremacy",
     "facts": [
-      "Henry had already been named “Defender of the Faith” by the pope for attacking Luther in 1521.",
-      "The dissolution of the monasteries closed hundreds of institutions between 1536 and 1541."
-    ],
-    "source": "https://en.wikipedia.org/wiki/Acts_of_Supremacy"
+      "The Act was repealed under the Catholic Mary I and re-enacted in 1558 under Elizabeth I, who took the title Supreme Governor of the Church of England.",
+      "Thomas More and Cardinal John Fisher were executed in 1535 under the Treasons Act for refusing to deny the royal supremacy."
+    ]
   },
   {
-    "id": "calvin-institutes-1536",
-    "title": "John Calvin publishes the Institutes of the Christian Religion",
-    "category": "revolution",
-    "year": 1536,
-    "month": 7,
-    "place": "Basel, Switzerland",
-    "lat": 47.56,
-    "lng": 7.59,
+    "id": "battle-of-preveza-1538",
+    "title": "Battle of Preveza",
+    "category": "war",
+    "year": 1538,
+    "month": 9,
+    "day": 28,
+    "place": "Preveza, Greece",
+    "lat": 38.957,
+    "lng": 20.751,
     "iso3": [
-      "CHE",
-      "FRA"
+      "GRC",
+      "TUR",
+      "ITA",
+      "ESP"
     ],
     "importance": 2,
-    "summary": "Calvin’s systematic defence of Reformed theology becomes the seminal text of Calvinism and a blueprint for Reformed churches.",
-    "details": "Written in Latin as an introduction to his fellow French Protestants, the Institutes set out predestination, the sovereignty of God and a disciplined church. Calvin settled in Geneva and turned it into a model Reformed city, sending pastors and ideas across Europe and later North America.",
-    "whyItMattered": "It gave Reformed Protestants a coherent theology and shaped churches from Scotland to New England.",
+    "summary": "Hayreddin Barbarossa's Ottoman fleet defeats a larger Holy League armada under Andrea Doria off western Greece.",
+    "details": "On 28 September 1538, Barbarossa's galleys used the coastline and superior handling to outmaneuver the Holy League fleet, whose Genoese commander Andrea Doria was accused of failing to press his numerical advantage. The Ottomans kept all their ships, and the victory secured their naval dominance in the Mediterranean for decades.",
+    "whyItMattered": "It established Ottoman sea power as the leading force in the central Mediterranean until it was broken at Lepanto in 1571.",
     "people": [
-      "John Calvin"
+      "Hayreddin Barbarossa",
+      "Andrea Doria",
+      "Pope Paul III"
     ],
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Preveza",
     "facts": [
-      "Calvin first published the Institutes in 1536 at age 26 and kept expanding it for the rest of his life.",
-      "The 1559 edition was five times longer than the first."
+      "The battle was fought near Actium, where Octavian defeated Mark Antony and Cleopatra in 31 BC.",
+      "By Ottoman and English accounts about 3,000 prisoners were taken, while the Ottomans lost some 400 dead and 800 wounded."
+    ]
+  },
+  {
+    "id": "sher-shah-suri-found-sur-empire-1540",
+    "title": "Sher Shah Suri founds the Sur Empire",
+    "category": "revolution",
+    "year": 1540,
+    "month": 5,
+    "day": 17,
+    "place": "Kannauj, India",
+    "lat": 27.054,
+    "lng": 79.923,
+    "iso3": [
+      "IND",
+      "AFG",
+      "BGD"
     ],
-    "source": "https://en.wikipedia.org/wiki/Institutes_of_the_Christian_Religion"
+    "importance": 2,
+    "summary": "Sher Shah Suri defeats Mughal emperor Humayun, drives him into exile and founds the Sur Empire in northern India.",
+    "details": "After beating Humayun at Chausa in 1539 and again at Kannauj in 1540, Sher Shah had himself crowned emperor on 17 May 1540 and took Delhi. His five-year rule rebuilt the Grand Trunk Road, standardized the silver rupee and improved administration, but his successors could not hold the empire against the returning Mughals.",
+    "whyItMattered": "The Sur interregnum showed how fragile Babur's new Mughal state was and left administrative and coinage reforms that the Mughals adopted.",
+    "people": [
+      "Sher Shah Suri",
+      "Humayun"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Sur_Empire",
+    "facts": [
+      "Sher Shah's silver rupee weighed 178 grains and became the precursor of the modern Indian rupee.",
+      "He died in 1545 when gunpowder from a bursting cannon wounded him during the siege of Kalinjar Fort."
+    ]
   },
   {
     "id": "copernicus-de-revolutionibus-1543",
-    "title": "Copernicus publishes De revolutionibus",
+    "title": "Copernicus publishes On the Revolutions",
     "category": "science",
     "year": 1543,
-    "month": 5,
-    "day": 24,
-    "place": "Frombork, Poland",
-    "lat": 54.36,
-    "lng": 19.68,
+    "place": "Nuremberg, Germany",
+    "lat": 49.4521,
+    "lng": 11.0767,
     "iso3": [
+      "DEU",
       "POL"
     ],
     "importance": 3,
-    "summary": "Nicolaus Copernicus publishes his heliocentric theory, placing the Sun at the centre of the planetary system.",
-    "details": "Copernicus argued that the Earth rotates daily and orbits the Sun, challenging the ancient Ptolemaic model. The book appeared the year he died, with an anonymous preface calling the model a calculating device; astronomers took decades to accept it, but it launched the scientific revolution.",
-    "whyItMattered": "It displaced the Earth from the centre of the cosmos and set the stage for Kepler, Galileo and Newton.",
+    "summary": "Nicolaus Copernicus's De revolutionibus orbium coelestium presents a heliocentric model of the universe, challenging ancient astronomy.",
+    "details": "Printed at Nuremberg in 1543 just before Copernicus died, the work placed the Sun near the center of the planetary system and described Earth's daily rotation and annual orbit. An unsigned preface by Andreas Osiander called the model a mathematical hypothesis, softening initial reactions; the Church later placed the book on its Index of Forbidden Books.",
+    "whyItMattered": "It supplied the first full mathematical heliocentric system, launching the Scientific Revolution and eventually displacing the Earth-centered cosmos of Ptolemy and the Church.",
     "people": [
-      "Nicolaus Copernicus"
+      "Nicolaus Copernicus",
+      "Georg Joachim Rheticus",
+      "Andreas Osiander"
     ],
+    "source": "https://en.wikipedia.org/wiki/De_revolutionibus_orbium_coelestium",
     "facts": [
-      "Copernicus reportedly received the first printed copy on the day he died.",
-      "The book was placed on the Catholic Church’s index of forbidden books in 1616 and removed only in 1835."
+      "Copernicus dedicated the book to Pope Paul III and died the year it was published, so he never saw the controversy it later caused.",
+      "De revolutionibus stayed on the Index of Forbidden Books until 1758, though from 1620 corrected copies could be read with permission."
+    ]
+  },
+  {
+    "id": "portuguese-arrive-japan-1543",
+    "title": "Portuguese traders reach Japan",
+    "category": "exploration",
+    "year": 1543,
+    "place": "Tanegashima, Japan",
+    "lat": 30.38,
+    "lng": 130.92,
+    "iso3": [
+      "JPN",
+      "PRT",
+      "CHN"
     ],
-    "source": "https://en.wikipedia.org/wiki/De_revolutionibus_orbium_coelestium"
+    "importance": 2,
+    "summary": "Portuguese merchants arrive on a Chinese junk at Tanegashima, beginning direct trade and cultural contact between Japan and Europe.",
+    "details": "António da Mota and Francisco Zeimoto landed on Tanegashima in 1543 carrying matchlock arquebuses, which Japanese smiths soon copied as tanegashima guns. The Portuguese became middlemen in the China-Japan trade, exchanging Chinese silk for Japanese silver, until Japan's seclusion policy ended the traffic in the 1630s.",
+    "whyItMattered": "It introduced matchlock firearms and Christianity to Japan, transformed Sengoku warfare and opened a century of Nanban trade and cultural exchange.",
+    "people": [
+      "António da Mota",
+      "Francisco Zeimoto"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Nanban_trade",
+    "facts": [
+      "Japanese swordsmiths reproduced the matchlock mechanism within a year of the Portuguese arrival, and the arquebus became known as the tanegashima.",
+      "Portuguese traders also introduced items such as clocks, soap and tobacco to Japan, while Jesuit missionaries arrived in 1549."
+    ]
   },
   {
     "id": "vesalius-fabrica-1543",
-    "title": "Vesalius publishes On the Fabric of the Human Body",
+    "title": "Vesalius publishes the Fabrica",
     "category": "science",
     "year": 1543,
-    "month": 6,
     "place": "Basel, Switzerland",
-    "lat": 47.56,
-    "lng": 7.59,
+    "lat": 47.5596,
+    "lng": 7.5886,
     "iso3": [
       "CHE",
       "ITA",
       "BEL"
     ],
-    "importance": 2,
-    "summary": "Andreas Vesalius publishes a richly illustrated anatomy book based on human dissections, correcting centuries of Galenic error.",
-    "details": "Vesalius, a professor at Padua, dissected human cadavers himself and showed that many of Galen’s anatomical claims were based on animals. His seven-volume Fabrica combined careful observation with woodcut illustrations, revolutionising medical education.",
-    "whyItMattered": "It founded modern human anatomy and made direct observation central to medicine.",
+    "importance": 3,
+    "summary": "Andreas Vesalius's illustrated anatomy book, De humani corporis fabrica, reshapes medicine by grounding anatomy in human dissection.",
+    "details": "Published at Basel in 1543 when Vesalius was 28, the seven-volume work combined his Padua dissections with more than 250 fine woodcut illustrations, probably made in Titian's studio. It corrected many of Galen's errors, including the ideas that the human jaw had two bones and that men had fewer ribs than women.",
+    "whyItMattered": "It replaced centuries of animal-based Galenic anatomy with direct observation of the human body and is a founding text of modern medicine.",
     "people": [
-      "Andreas Vesalius"
+      "Andreas Vesalius",
+      "Johannes Oporinus"
     ],
+    "source": "https://en.wikipedia.org/wiki/De_Humani_Corporis_Fabrica_Libri_Septem",
     "facts": [
-      "Galen had described a five-lobed human liver and a rete mirabile in the brain, structures humans do not have; Vesalius showed the errors.",
-      "The Fabrica’s detailed woodcuts are attributed in part to the workshop of Titian."
-    ],
-    "source": "https://en.wikipedia.org/wiki/De_humani_corporis_fabrica"
+      "The woodcuts, often showing skeletons and dissected figures in dramatic poses, are now generally attributed to artists in the studio of Titian.",
+      "Vesalius dedicated the Fabrica to Charles V and published a cheaper companion, the Epitome, so students could afford the illustrations."
+    ]
   },
   {
-    "id": "potosi-founded-1545",
-    "title": "Potosí is founded beneath a silver mountain",
+    "id": "battle-of-wayna-daga-1543",
+    "title": "Battle of Wayna Daga",
+    "category": "war",
+    "year": 1543,
+    "month": 2,
+    "day": 21,
+    "place": "Lake Tana, Ethiopia",
+    "lat": 12,
+    "lng": 37.3,
+    "iso3": [
+      "ETH",
+      "PRT",
+      "TUR",
+      "SOM"
+    ],
+    "importance": 2,
+    "summary": "Ethiopian and Portuguese troops defeat the Adal-Ottoman army, killing Imam Ahmad and ending his conquest of Ethiopia.",
+    "details": "On 21 February 1543, Emperor Galawdewos's army, supported by surviving Portuguese musketeers, routed the forces of Imam Ahmad ibn Ibrahim al-Ghazi east of Lake Tana. Ahmad, who had conquered much of Ethiopia, was killed and the Adal Sultanate withdrew, preserving Ethiopian independence and Christian rule.",
+    "whyItMattered": "It saved the Ethiopian Empire from conquest by Adal and halted Ottoman-aligned expansion in the Horn of Africa, keeping Ethiopia a Christian state.",
+    "people": [
+      "Galawdewos",
+      "Ahmad ibn Ibrahim al-Ghazi"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Wayna_Daga",
+    "facts": [
+      "The Portuguese commander Cristóvão da Gama had been captured and executed at Wofla months earlier, and only a remnant of his force joined Galawdewos.",
+      "Portuguese sources say a musketeer shot Ahmad, while Ethiopian chronicles credit one of the emperor's own soldiers with killing him."
+    ]
+  },
+  {
+    "id": "potosi-silver-boom-1545",
+    "title": "Potosí silver boom begins",
     "category": "city",
     "year": 1545,
-    "month": 4,
     "place": "Potosí, Bolivia",
-    "lat": -19.59,
-    "lng": -65.75,
+    "lat": -19.5836,
+    "lng": -65.7531,
     "iso3": [
       "BOL",
       "ESP"
     ],
     "importance": 3,
-    "summary": "Spaniards found Potosí after discovering the silver-rich Cerro Rico, and the city grows into one of the largest in the world.",
-    "details": "The mountain’s silver made Potosí a byword for immense wealth and drew tens of thousands of indigenous forced labourers under the mita system. Silver flowed through Spain to Europe and Asia, while mercury from Huancavelica and brutal conditions killed many workers.",
-    "whyItMattered": "It powered the global silver economy and funded the Spanish Empire, at enormous human cost.",
+    "summary": "Silver discoveries at Cerro Rico spark the founding of Potosí, which becomes one of the world's largest and richest cities.",
+    "details": "Founded in 1545 after an Indigenous prospector, Diego Huallpa, was credited with finding silver at Cerro Rico, Potosí grew at 4,000 metres into a boomtown of more than 200,000 people. Its mines supplied an estimated 60 percent of the world's silver in the second half of the 16th century, worked by Indigenous conscripts under the mita.",
+    "whyItMattered": "Potosí's silver financed the Spanish Empire, flowed into European and Asian markets and made the city a symbol of colonial extraction and Indigenous suffering.",
     "people": [
-      "Diego de Centeno"
+      "Diego Huallpa",
+      "Francisco de Toledo"
     ],
+    "source": "https://en.wikipedia.org/wiki/Potos%C3%AD",
     "facts": [
-      "At its 17th-century peak Potosí had perhaps 150,000 inhabitants, larger than most European cities.",
-      "The expression “vale un Potosí” (“worth a Potosí”) became Spanish for something immensely valuable."
-    ],
-    "source": "https://en.wikipedia.org/wiki/Potos%C3%AD"
+      "At 4,067 metres, Potosí is one of the highest cities in the world, and its historic center and Cerro Rico are a UNESCO World Heritage Site.",
+      "The Spanish expression valer un Potosí, meaning to be worth a fortune, comes from the city's silver wealth."
+    ]
   },
   {
     "id": "council-of-trent-1545",
@@ -778,431 +963,532 @@
     "day": 13,
     "endYear": 1563,
     "place": "Trento, Italy",
-    "lat": 46.07,
-    "lng": 11.12,
+    "lat": 46.0679,
+    "lng": 11.1211,
     "iso3": [
-      "ITA"
+      "ITA",
+      "DEU"
     ],
-    "importance": 2,
-    "summary": "The Catholic Church convenes an ecumenical council at Trent to answer the Reformation and reform its own institutions.",
-    "details": "Meeting in three sessions between 1545 and 1563, the council defined Catholic doctrine on salvation, scripture and the sacraments, rejected Protestant positions and ordered reforms of bishops, seminaries and parishes. Its decrees launched the Counter-Reformation and shaped Catholicism for centuries.",
-    "whyItMattered": "It clarified Catholic teaching and reorganised the Church, halting Protestant expansion in much of southern Europe.",
+    "importance": 3,
+    "summary": "Pope Paul III opens the Council of Trent, the Catholic Church's sweeping response to the Protestant Reformation.",
+    "details": "Meeting in 25 sessions between 13 December 1545 and 4 December 1563, the council defined Catholic doctrine on justification, the sacraments and the Mass while reforming abuses, clerical education and discipline. Its decrees launched the Counter-Reformation and shaped Catholic worship, art and censorship for centuries.",
+    "whyItMattered": "It gave the Catholic Church a clear doctrinal and institutional answer to Protestantism, ensuring that Western Christianity would remain permanently divided.",
     "people": [
       "Pope Paul III",
-      "Pope Pius IV"
+      "Pope Julius III",
+      "Pope Pius IV",
+      "Charles V"
     ],
+    "source": "https://en.wikipedia.org/wiki/Council_of_Trent",
     "facts": [
-      "The council met in Trento because it was an imperial city between Italy and Germany, though it was interrupted by war and plague.",
-      "Its reforms required bishops to reside in their dioceses and created seminaries to train priests."
-    ],
-    "source": "https://en.wikipedia.org/wiki/Council_of_Trent"
+      "None of the three popes who oversaw the council ever attended it, despite Charles V's insistence that the pope should be present.",
+      "More than 300 years passed before the next ecumenical council, the First Vatican Council of 1869 to 1870."
+    ]
   },
   {
     "id": "ivan-iv-crowned-tsar-1547",
-    "title": "Ivan IV is crowned first Tsar of Russia",
+    "title": "Ivan IV crowned first tsar of Russia",
     "category": "revolution",
     "year": 1547,
     "month": 1,
     "day": 16,
     "place": "Moscow, Russia",
-    "lat": 55.75,
-    "lng": 37.62,
+    "lat": 55.7558,
+    "lng": 37.6173,
     "iso3": [
       "RUS"
     ],
-    "importance": 2,
-    "summary": "Sixteen-year-old Ivan IV is crowned tsar, adopting a title claiming succession from Byzantium and strengthening Moscow’s imperial claims.",
-    "details": "The coronation in the Dormition Cathedral made “tsar” (Caesar) the official title of Moscow’s rulers. Ivan initially reformed law and the army and expanded Russia east and south, but later launched the destructive Livonian War and terrorised elites with the oprichnina.",
-    "whyItMattered": "It formalised the Russian tsardom and the ideology of Moscow as the heir to Orthodox Byzantium.",
+    "importance": 3,
+    "summary": "At 16, Ivan IV is crowned Tsar of All Russia, adopting an imperial title and launching Russia's transformation into a centralized state.",
+    "details": "Crowned in the Dormition Cathedral on 16 January 1547, Ivan took the title tsar, derived from Caesar, to claim parity with emperors and the Byzantine legacy. His early reign brought legal reforms and conquests of Kazan and Astrakhan, but his later years were marked by terror and the long Livonian War.",
+    "whyItMattered": "It created the Tsardom of Russia, strengthened central authority and set Russia on the path to becoming a multiethnic empire.",
     "people": [
-      "Ivan IV"
+      "Ivan IV",
+      "Metropolitan Macarius"
     ],
+    "source": "https://en.wikipedia.org/wiki/Ivan_the_Terrible",
     "facts": [
-      "The word “tsar” derives from “Caesar”, the title of Roman and Byzantine emperors.",
-      "Ivan was crowned at 16 and was the first Russian ruler to use the title officially at his coronation."
+      "Two weeks after his coronation, Ivan married Anastasia Romanovna, the first Russian tsaritsa; her death in 1560 is often linked to his later cruelty.",
+      "Ivan was three years old when he inherited the throne, and his coronation at 16 made him the first Moscow ruler formally titled tsar."
+    ]
+  },
+  {
+    "id": "sao-paulo-founded-1554",
+    "title": "Jesuits found São Paulo",
+    "category": "city",
+    "year": 1554,
+    "month": 1,
+    "day": 25,
+    "place": "São Paulo, Brazil",
+    "lat": -23.5505,
+    "lng": -46.6333,
+    "iso3": [
+      "BRA",
+      "PRT"
     ],
-    "source": "https://en.wikipedia.org/wiki/Ivan_the_Terrible"
+    "importance": 2,
+    "summary": "Jesuit priests José de Anchieta and Manuel da Nóbrega found a mission village on the Piratininga plateau, the future city of São Paulo.",
+    "details": "The inaugural mass on 25 January 1554 marked the founding of São Paulo dos Campos de Piratininga, about 68 km inland from the coastal settlement of São Vicente. The mission became a base for the bandeirantes, slave-raiding and gold-seeking expeditions that expanded Portuguese control deep into the South American interior.",
+    "whyItMattered": "São Paulo grew into Brazil's largest city and the headquarters of the bandeirante expansion that shaped Brazil's borders and interior.",
+    "people": [
+      "José de Anchieta",
+      "Manuel da Nóbrega",
+      "Tibiriçá"
+    ],
+    "source": "https://en.wikipedia.org/wiki/S%C3%A3o_Paulo_dos_Campos_de_Piratininga",
+    "facts": [
+      "The settlement's first mass was celebrated on the feast of the Conversion of Saint Paul, which gave the mission its name.",
+      "São Paulo's Jesuit college, the Pátio do Colégio, still marks the traditional birthplace of the city in downtown São Paulo."
+    ]
   },
   {
     "id": "muscovy-company-founded-1555",
     "title": "Muscovy Company is chartered",
     "category": "company",
     "year": 1555,
-    "month": 2,
     "place": "London, England",
-    "lat": 51.51,
-    "lng": -0.09,
+    "lat": 51.5074,
+    "lng": -0.1278,
     "iso3": [
       "GBR",
       "RUS"
     ],
     "importance": 2,
-    "summary": "English merchants receive a royal charter for the Muscovy Company, opening direct trade with Russia through the Arctic port of Arkhangelsk.",
-    "details": "The company grew out of Richard Chancellor’s 1553 voyage, when his ship reached Muscovy after a storm separated the fleet. Ivan IV granted favourable trading terms, and the company exported wool, timber, furs and rope while importing English cloth and metals.",
-    "whyItMattered": "It was one of England’s first chartered joint-stock trading companies and began direct Anglo-Russian commerce.",
+    "summary": "Mary I recharters English merchants seeking a northeast passage as the Muscovy Company, the first major joint-stock trading firm.",
+    "details": "The company received its charter in 1555 and secured trading privileges from Ivan IV after Richard Chancellor reached Moscow in 1553 by sailing around Scandinavia. It monopolized English trade with Russia until 1698, importing furs and other Russian goods and serving as a diplomatic bridge between the two kingdoms.",
+    "whyItMattered": "It pioneered the joint-stock company and the search for a northern sea route to Asia, models that later English explorers and merchants built on.",
     "people": [
       "Richard Chancellor",
+      "Mary I of England",
+      "Ivan IV",
       "Sebastian Cabot"
     ],
+    "source": "https://en.wikipedia.org/wiki/Muscovy_Company",
     "facts": [
-      "Chancellor reached Moscow and dined with Ivan the Terrible, but drowned on the return voyage in 1556.",
-      "The company’s charter was granted by Mary I and Philip, months before Elizabeth I became queen."
-    ],
-    "source": "https://en.wikipedia.org/wiki/Muscovy_Company"
+      "Chancellor's 1553 expedition lost Hugh Willoughby's crew, found frozen aboard their ship in the Russian Arctic, while Chancellor reached Ivan IV's court overland.",
+      "The company still exists as a charity, the Russia Company, more than four centuries later."
+    ]
   },
   {
     "id": "peace-of-augsburg-1555",
-    "title": "Peace of Augsburg legalises Lutheranism",
+    "title": "Peace of Augsburg",
     "category": "revolution",
     "year": 1555,
     "month": 9,
     "day": 25,
     "place": "Augsburg, Germany",
-    "lat": 48.37,
-    "lng": 10.9,
+    "lat": 48.3705,
+    "lng": 10.8978,
     "iso3": [
       "DEU"
     ],
-    "importance": 2,
-    "summary": "The Holy Roman Empire recognises Lutheranism and Catholicism as legal faiths, letting each prince choose the religion of his territory.",
-    "details": "The peace ended decades of religious war in Germany by adopting the principle cuius regio, eius religio: the ruler’s faith determined the state’s faith. Calvinists, Anabaptists and individual dissenters were excluded, and the settlement held until the Thirty Years’ War exposed its weaknesses.",
-    "whyItMattered": "It gave Protestantism legal standing in the Empire and created a framework for religious coexistence between states.",
+    "importance": 3,
+    "summary": "Charles V's settlement gives princes the right to choose Lutheranism or Catholicism, entrenching religious division in the Holy Roman Empire.",
+    "details": "Signed on 25 September 1555, the Peace recognized Lutheranism and allowed each imperial prince to set his territory's confession under the principle later summarized as cuius regio, eius religio. Calvinists and Anabaptists were not legally recognized, and the compromise held until the Thirty Years' War reopened the religious conflict.",
+    "whyItMattered": "It ended the first wave of religious warfare in Germany and made permanent the split between Catholic and Lutheran states in the Empire.",
     "people": [
       "Charles V",
       "Ferdinand I"
     ],
+    "source": "https://en.wikipedia.org/wiki/Peace_of_Augsburg",
     "facts": [
-      "Subjects who chose a different faith from their prince had the right to emigrate.",
-      "Calvinists were left out, a grievance that helped trigger the Thirty Years’ War."
+      "The principle cuius regio, eius religio, meaning whose realm, his religion, forced most subjects to follow their prince's faith or emigrate.",
+      "Calvinism was not legally recognized in the Empire until the Peace of Westphalia in 1648."
+    ]
+  },
+  {
+    "id": "abdication-of-charles-v-1556",
+    "title": "Charles V abdicates and divides his empire",
+    "category": "revolution",
+    "year": 1556,
+    "month": 1,
+    "day": 16,
+    "place": "Brussels, Belgium",
+    "lat": 50.8503,
+    "lng": 4.3517,
+    "iso3": [
+      "ESP",
+      "AUT",
+      "BEL",
+      "DEU"
     ],
-    "source": "https://en.wikipedia.org/wiki/Peace_of_Augsburg"
+    "importance": 3,
+    "summary": "Charles V gives Spain and its global empire to his son Philip and the imperial title to his brother Ferdinand, splitting the Habsburgs.",
+    "details": "After publicly abdicating the Netherlands in Brussels in October 1555, Charles formally handed Spain and the Indies to Philip II on 16 January 1556 and resigned the imperial crown to Ferdinand I. The division created separate Spanish and Austrian Habsburg lines; Charles retired to the monastery of Yuste, where he died in 1558.",
+    "whyItMattered": "It ended the dream of a single universal Habsburg monarchy and created the Spanish and Austrian branches whose rivalry and alliances shaped early modern Europe.",
+    "people": [
+      "Charles V",
+      "Philip II of Spain",
+      "Ferdinand I"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Charles_V,_Holy_Roman_Emperor",
+    "facts": [
+      "Charles was born in Ghent in 1500 and ruled Spain, the Netherlands, the Holy Roman Empire and vast American territories, often called the first empire on which the sun never set.",
+      "He abdicated the imperial title in 1556, but the electors did not formally accept it until 1558."
+    ]
   },
   {
     "id": "shaanxi-earthquake-1556",
-    "title": "Shaanxi earthquake kills hundreds of thousands",
+    "title": "Deadliest earthquake strikes Shaanxi",
     "category": "disaster",
     "year": 1556,
     "month": 1,
     "day": 23,
-    "place": "Shaanxi, China",
-    "lat": 34.5,
-    "lng": 109.7,
+    "place": "Huaxian, China",
+    "lat": 34.51,
+    "lng": 109.76,
     "iso3": [
       "CHN"
     ],
     "importance": 3,
-    "summary": "The deadliest earthquake on record strikes Ming China’s Shaanxi province, destroying cities and killing an estimated 830,000 people.",
-    "details": "The magnitude-8 quake devastated Wei River valley cities such as Huaxian, where many residents lived in loess cave dwellings that collapsed. Aftershocks, landslides and famine increased the toll, and the Ming government sent relief officials and rebuilt some walls and temples.",
-    "whyItMattered": "It remains the deadliest earthquake in recorded history and exposed the vulnerability of cave-dwelling communities in the loess plateau.",
+    "summary": "A massive earthquake in the early morning destroys Hua County and surrounding towns in Ming China, killing hundreds of thousands.",
+    "details": "The earthquake struck on 23 January 1556 in the Wei River basin, collapsing yaodong, the loess cave dwellings where many residents slept. Modern estimates put direct deaths near 100,000, while the loss of 830,000 people in imperial household registers reflects deaths, migration and the famine and plague that followed.",
+    "whyItMattered": "It is the deadliest earthquake in recorded history and shows how geology, poverty and building types combine to turn a natural hazard into a catastrophe.",
     "people": [
       "Jiajing Emperor"
     ],
+    "source": "https://en.wikipedia.org/wiki/1556_Shaanxi_earthquake",
     "facts": [
-      "The official Ming history recorded about 830,000 deaths, a figure still widely cited though some historians question it.",
-      "Shaking was felt in more than 100 counties and caused damage hundreds of kilometres away."
-    ],
-    "source": "https://en.wikipedia.org/wiki/1556_Shaanxi_earthquake"
+      "In some counties, as much as 60 percent of the population was killed, and the registered population of the region fell by about 830,000.",
+      "A Portuguese friar, Gaspar da Cruz, later described the disaster in one of the first European books about China."
+    ]
   },
   {
-    "id": "charles-v-abdicates-1556",
-    "title": "Charles V abdicates his crowns",
-    "category": "revolution",
+    "id": "second-battle-of-panipat-1556",
+    "title": "Second Battle of Panipat",
+    "category": "war",
     "year": 1556,
-    "month": 10,
-    "place": "Brussels, Belgium",
-    "lat": 50.85,
-    "lng": 4.35,
+    "month": 11,
+    "day": 5,
+    "place": "Panipat, India",
+    "lat": 29.3909,
+    "lng": 76.9635,
     "iso3": [
-      "BEL",
-      "ESP",
-      "DEU",
-      "AUT"
+      "IND",
+      "AFG"
     ],
-    "importance": 2,
-    "summary": "Holy Roman Emperor Charles V gives up his Spanish and imperial titles, dividing the Habsburg inheritance between his son Philip II and brother Ferdinand I.",
-    "details": "Exhausted by wars against France, the Ottomans and Protestant princes, Charles retired to a monastery in Spain. Philip II received Spain, the Low Countries, Italy and the American empire, while Ferdinand took Austria and the imperial title, creating the Spanish and Austrian Habsburg branches.",
-    "whyItMattered": "It split the Habsburg inheritance and produced the Spanish and Austrian branches that shaped early modern Europe.",
+    "importance": 3,
+    "summary": "The young Mughal emperor Akbar and regent Bairam Khan defeat Hemu, recovering Delhi and securing the restored Mughal throne.",
+    "details": "Fought on 5 November 1556, the battle turned when Hemu, a general serving the Sur dynasty who had crowned himself Vikramaditya weeks earlier, was struck in the eye by an arrow and collapsed. His army fled; Hemu was captured and executed, and Akbar's victory ended the Sur interregnum and let the Mughals consolidate northern India.",
+    "whyItMattered": "It secured Akbar's throne and allowed him to build the Mughal Empire into the dominant power of the Indian subcontinent.",
     "people": [
-      "Charles V",
-      "Philip II",
-      "Ferdinand I"
+      "Akbar",
+      "Bairam Khan",
+      "Hemu"
     ],
+    "source": "https://en.wikipedia.org/wiki/Second_Battle_of_Panipat",
     "facts": [
-      "Charles had ruled the largest European empire since Charlemagne, spanning Spain, the Netherlands, Germany, Italy and the Americas.",
-      "He spent his last two years at the monastery of Yuste and died in 1558."
-    ],
-    "source": "https://en.wikipedia.org/wiki/Charles_V,_Holy_Roman_Emperor"
+      "Akbar was 13 during the battle and stayed miles behind the front with Bairam Khan while his generals commanded the army.",
+      "The victors captured 120 of Hemu's war elephants, which the Mughals soon made a standard part of their military."
+    ]
   },
   {
-    "id": "macau-settled-1557",
-    "title": "Portugal establishes a settlement at Macau",
+    "id": "macau-settlement-1557",
+    "title": "Portuguese establish Macau trading post",
     "category": "city",
     "year": 1557,
-    "place": "Macau",
-    "lat": 22.2,
-    "lng": 113.55,
+    "place": "Macau, China",
+    "lat": 22.1987,
+    "lng": 113.5439,
     "iso3": [
       "CHN",
       "PRT"
     ],
     "importance": 2,
-    "summary": "Portuguese traders gain permission from Ming authorities to settle on the Macau peninsula, creating a gateway between China, Japan and Europe.",
-    "details": "Macau became a fortified trading post governed loosely by Portugal under Chinese sovereignty, thriving on the China-Japan silk and silver trade. Its churches, forts and mixed Portuguese-Chinese community made it a unique cultural crossroads until sovereignty returned to China in 1999.",
-    "whyItMattered": "It was Europe’s main entry point to China for three centuries and a meeting point of East Asian and European cultures.",
+    "summary": "Ming China leases Macau to Portuguese traders as a permanent trading post, creating a gateway between China, Japan and Europe.",
+    "details": "In 1557 Portugal secured a lease on the Macau peninsula and agreed to pay 500 taels of silver in annual rent to Ming authorities. Portuguese merchants made Macau a hub for shipping Chinese silk to Japan in exchange for silver, while the settlement remained under Chinese sovereignty until 1887.",
+    "whyItMattered": "For decades Macau was Europe's main commercial and missionary doorway into China and Japan, linking the silk and silver trades of three continents.",
     "people": [],
+    "source": "https://en.wikipedia.org/wiki/Macau",
     "facts": [
-      "Portugal paid rent to China for the settlement for centuries, and China retained nominal sovereignty.",
-      "Macau returned to Chinese rule in 1999, two years after Hong Kong."
-    ],
-    "source": "https://en.wikipedia.org/wiki/Macau"
+      "The Diocese of Macau was created in 1576, and by 1583 the settlement had its own municipal council to handle local affairs.",
+      "Portugal paid 500 taels of silver a year in rent to Ming China, which retained sovereignty over Macau until 1887."
+    ]
   },
   {
-    "id": "elizabeth-i-queen-1558",
-    "title": "Elizabeth I becomes Queen of England",
-    "category": "revolution",
-    "year": 1558,
-    "month": 11,
-    "day": 17,
-    "place": "London, England",
-    "lat": 51.5,
-    "lng": -0.12,
+    "id": "battle-of-okehazama-1560",
+    "title": "Battle of Okehazama",
+    "category": "war",
+    "year": 1560,
+    "month": 6,
+    "day": 12,
+    "place": "Okehazama, Japan",
+    "lat": 35.05,
+    "lng": 136.99,
     "iso3": [
-      "GBR"
+      "JPN"
     ],
     "importance": 2,
-    "summary": "Elizabeth Tudor succeeds her half-sister Mary I and restores Protestantism, beginning a 44-year reign that stabilises England.",
-    "details": "Elizabeth inherited a country divided by religion and at war with France. She re-established the Church of England with the Acts of Supremacy and Uniformity, avoided open war with Spain and France and presided over a cultural golden age that included Shakespeare and the defeat of the Spanish Armada.",
-    "whyItMattered": "Her reign secured the Church of England and set England on a path to naval and commercial power.",
+    "summary": "Outnumbered Oda Nobunaga routs Imagawa Yoshimoto's army and kills the warlord, emerging as a leading contender to unify Japan.",
+    "details": "On 12 June 1560, Nobunaga's force of roughly 2,000 to 3,000 attacked Imagawa Yoshimoto's camp of about 25,000 during a thunderstorm. Yoshimoto was killed in the fighting, and the victory gave Nobunaga the prestige to expand toward Kyoto and begin unifying Japan.",
+    "whyItMattered": "It is considered one of the great turning points of Japan's Sengoku period, launching Nobunaga's rise and eventually leading to national unification.",
     "people": [
-      "Elizabeth I"
+      "Oda Nobunaga",
+      "Imagawa Yoshimoto"
     ],
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Okehazama",
     "facts": [
-      "Elizabeth never married, despite decades of diplomatic courtships, earning the nickname the Virgin Queen.",
-      "She was the last Tudor monarch; her successor was James VI of Scotland, uniting the crowns in 1603."
-    ],
-    "source": "https://en.wikipedia.org/wiki/Elizabeth_I"
+      "Popular accounts say Nobunaga struck the camp during a thunderstorm; some historians now think the attack was a frontal assault rather than a secret flanking march.",
+      "Imagawa Yoshimoto was not killed in his tent as legend often claims, but while fighting Oda samurai after fleeing the camp."
+    ]
   },
   {
-    "id": "peace-cateau-cambresis-1559",
-    "title": "Peace of Cateau-Cambrésis ends the Italian Wars",
-    "category": "war",
-    "year": 1559,
-    "month": 4,
-    "day": 3,
-    "place": "Le Cateau-Cambrésis, France",
-    "lat": 50.1,
-    "lng": 3.55,
-    "iso3": [
-      "FRA",
-      "ESP",
-      "ITA",
-      "GBR"
-    ],
-    "importance": 2,
-    "summary": "France and Spain sign a peace ending more than 60 years of Italian Wars, confirming Spanish dominance in Italy and Habsburg control of the Low Countries.",
-    "details": "The treaties ended the long Franco-Habsburg struggle over Italy and Burgundy. Spain kept Milan, Naples, Sicily and the Low Countries, while France gave up most Italian claims but kept Calais and the Three Bishoprics; the peace was sealed by dynastic marriages, including Philip II’s marriage to Elizabeth of Valois.",
-    "whyItMattered": "It settled the map of Italy and western Europe for a century and allowed both kingdoms to turn to religious conflicts at home.",
-    "people": [
-      "Henry II of France",
-      "Philip II of Spain"
-    ],
-    "facts": [
-      "Henry II was fatally injured in a joust during the celebrations for the peace.",
-      "The treaty left Spain as the dominant power in Italy until the War of the Spanish Succession."
-    ],
-    "source": "https://en.wikipedia.org/wiki/Italian_Wars"
-  },
-  {
-    "id": "french-wars-of-religion-1562",
-    "title": "French Wars of Religion begin",
-    "category": "war",
+    "id": "hawkins-slave-voyage-1562",
+    "title": "John Hawkins's first slave voyage",
+    "category": "migration",
     "year": 1562,
-    "month": 3,
-    "day": 1,
-    "endYear": 1598,
-    "place": "Wassy, France",
-    "lat": 48.5,
-    "lng": 4.97,
+    "place": "Sierra Leone, West Africa",
+    "lat": 8.482,
+    "lng": -13.234,
     "iso3": [
-      "FRA"
+      "SLE",
+      "DOM",
+      "GBR"
     ],
-    "importance": 3,
-    "summary": "The massacre of a Protestant congregation at Wassy ignites decades of civil war between Catholics and Huguenots in France.",
-    "details": "The Duke of Guise’s men attacked a Huguenot meeting in a barn at Wassy, killing dozens and triggering open war. Eight wars followed over 36 years, culminating in the St Bartholomew’s Day massacre and the Edict of Nantes, which granted Protestants limited toleration.",
-    "whyItMattered": "It showed how the Reformation could tear a kingdom apart and produced the first major European settlement of religious toleration.",
+    "importance": 2,
+    "summary": "English privateer John Hawkins seizes about 300 Africans along the Sierra Leone coast and sells them in the Spanish Caribbean.",
+    "details": "Hawkins sailed from England in 1562 with three ships and raided the West African coast as far as Sierra Leone, taking about 300 captives. He sold them at Isabela, Puerto Plata and Monte Christi on Hispaniola, trading enslaved people for pearls, hides and sugar, and returned home to royal favour.",
+    "whyItMattered": "It was a pioneering English slave-trading voyage that helped draw England into the Atlantic slave trade and strained relations with Spain.",
     "people": [
-      "Catherine de’ Medici",
-      "Henry IV of France"
+      "John Hawkins"
     ],
+    "source": "https://en.wikipedia.org/wiki/John_Hawkins_(naval_commander)",
     "facts": [
-      "The Edict of Nantes in 1598 ended the wars by granting Huguenots rights to worship in certain towns.",
-      "Henry IV, a former Huguenot, converted to Catholicism in 1593 to be accepted as king."
-    ],
-    "source": "https://en.wikipedia.org/wiki/French_Wars_of_Religion"
+      "Hawkins traded the captives for pearls, hides and sugar because local Spanish officials lacked permission to trade with him but chose to buy anyway.",
+      "On a later voyage in 1564, Hawkins chartered the 700-ton Jesus of Lübeck from Queen Elizabeth I and seized or bought more than 400 Africans."
+    ]
   },
   {
     "id": "battle-of-talikota-1565",
-    "title": "Deccan sultanates destroy Vijayanagara at Talikota",
+    "title": "Battle of Talikota",
     "category": "war",
     "year": 1565,
     "month": 1,
     "day": 23,
     "place": "Talikota, India",
     "lat": 16.47,
-    "lng": 76.25,
+    "lng": 76.31,
     "iso3": [
       "IND"
     ],
-    "importance": 2,
-    "summary": "A coalition of Deccan sultanates defeats the Vijayanagara Empire, whose capital is later sacked and abandoned.",
-    "details": "The battle pitted the combined forces of Ahmadnagar, Bijapur, Golconda and Bidar against Vijayanagara’s army. After the defeat, the capital Hampi was plundered for months, and the empire never recovered, shifting power in southern India toward the Deccan sultanates and later the Mughals.",
-    "whyItMattered": "It ended the last great Hindu empire of southern India and changed the balance of power in the Deccan.",
+    "importance": 3,
+    "summary": "An alliance of Deccan sultanates defeats Vijayanagara at Talikota, leading to the sack of its capital and the empire's collapse.",
+    "details": "On 23 January 1565, the armies of Ahmadnagar, Bijapur, Golconda and Bidar defeated Aliya Rama Raya's forces; Rama Raya was captured and beheaded, and his army disintegrated. The victors then plundered Vijayanagara, whose ruins at Hampi became a symbol of the empire's sudden downfall.",
+    "whyItMattered": "It ended Vijayanagara's dominance of southern India and left the Deccan sultanates and rising Nayaka states to contest the region.",
     "people": [
-      "Rama Raya",
+      "Aliya Rama Raya",
+      "Hussain Nizam Shah I",
       "Ali Adil Shah I"
     ],
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Talikota",
     "facts": [
-      "The victors’ armies sacked Hampi so thoroughly that it was never reoccupied and is now a UNESCO ruin.",
-      "Rama Raya was captured and executed during or after the battle."
+      "Modern scholars reject older claims that the battle was simply a Hindu-Muslim clash, noting Vijayanagara's shifting alliances with Muslim sultanates.",
+      "The ruins of the capital, Hampi, are now a UNESCO World Heritage Site and among India's most visited archaeological landscapes."
+    ]
+  },
+  {
+    "id": "great-siege-of-malta-1565",
+    "title": "Great Siege of Malta",
+    "category": "war",
+    "year": 1565,
+    "month": 5,
+    "day": 18,
+    "endYear": 1565,
+    "place": "Malta",
+    "lat": 35.8989,
+    "lng": 14.5146,
+    "iso3": [
+      "MLT",
+      "TUR",
+      "ITA",
+      "ESP"
     ],
-    "source": "https://en.wikipedia.org/wiki/Battle_of_Talikota"
+    "importance": 3,
+    "summary": "After nearly four months, the Knights Hospitaller and Maltese defenders turn back a massive Ottoman siege of Malta.",
+    "details": "From 18 May to 8 September 1565, Suleiman's forces battered the fortresses of St Elmo, Birgu and Senglea, while Grand Master Jean de Valette held the defenders together until a relief force from Sicily arrived. The Ottomans withdrew, having lost tens of thousands of men, and Malta became a celebrated symbol of Christian resistance.",
+    "whyItMattered": "It checked Ottoman expansion in the central Mediterranean and gave Europe confidence that the seemingly invincible Ottomans could be defeated.",
+    "people": [
+      "Jean de Valette",
+      "Suleiman the Magnificent",
+      "Mustafa Pasha",
+      "Piyale Pasha"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Great_Siege_of_Malta",
+    "facts": [
+      "Contemporary chronicler Balbi claimed the Ottomans fired some 130,000 cannonballs during the siege.",
+      "Malta lost about a third of its inhabitants, and the Knights lost a third of their number, but about 6,000 defenders held out."
+    ]
   },
   {
     "id": "st-augustine-founded-1565",
-    "title": "Spanish found St. Augustine in Florida",
+    "title": "Spanish found St. Augustine",
     "category": "city",
     "year": 1565,
     "month": 9,
     "day": 8,
-    "place": "St. Augustine, Florida",
-    "lat": 29.9,
-    "lng": -81.31,
+    "place": "St. Augustine, United States",
+    "lat": 29.9012,
+    "lng": -81.3124,
     "iso3": [
       "USA",
       "ESP"
     ],
     "importance": 2,
-    "summary": "Admiral Pedro Menéndez de Avilés founds St. Augustine, the oldest continuously inhabited European-established city in the United States.",
-    "details": "Spain founded the settlement to secure Florida against French Huguenot colonists and to protect treasure fleets sailing from the Caribbean. St. Augustine survived repeated English attacks and sieges and remained the capital of Spanish Florida until 1821.",
-    "whyItMattered": "It anchored Spanish power in southeastern North America and became the first enduring European city in what is now the United States.",
+    "summary": "Pedro Menéndez de Avilés founds St. Augustine, the oldest continuously occupied European settlement in the contiguous United States.",
+    "details": "On 8 September 1565, Menéndez landed at a Timucua village called Seloy and proclaimed the settlement of San Agustín, named for the saint whose feast had been sighted days earlier. It served as the capital of Spanish Florida for over 200 years and remains the oldest European-founded city in the contiguous United States.",
+    "whyItMattered": "It established Spain's long-lasting presence on the North American mainland and became the first permanent European town in the future United States.",
     "people": [
-      "Pedro Menéndez de Avilés"
+      "Pedro Menéndez de Avilés",
+      "Philip II of Spain"
     ],
+    "source": "https://en.wikipedia.org/wiki/St._Augustine,_Florida",
     "facts": [
-      "Founded in 1565, St. Augustine is more than 40 years older than Jamestown and 55 years older than Plymouth.",
-      "The Castillo de San Marcos, begun in 1672, is the oldest masonry fort in the continental United States."
-    ],
-    "source": "https://en.wikipedia.org/wiki/St._Augustine,_Florida"
+      "A French attack on the new settlement was broken by a violent squall; Menéndez then marched overland, captured Fort Caroline and killed most of its garrison.",
+      "Construction of the stone Castillo de San Marcos began in 1672 and took more than two decades to complete."
+    ]
   },
   {
-    "id": "iconoclastic-fury-1566",
-    "title": "Iconoclastic Fury sweeps the Low Countries",
-    "category": "revolution",
-    "year": 1566,
-    "month": 8,
-    "place": "Steenvoorde, Belgium",
-    "lat": 50.82,
-    "lng": 2.89,
+    "id": "manila-galleon-route-1565",
+    "title": "Manila galleon route opens",
+    "category": "company",
+    "year": 1565,
+    "month": 10,
+    "day": 8,
+    "place": "Acapulco, Mexico",
+    "lat": 16.8531,
+    "lng": -99.8237,
     "iso3": [
-      "BEL",
-      "NLD"
-    ],
-    "importance": 2,
-    "summary": "Calvinist crowds storm churches across the Habsburg Netherlands, smashing statues and altars in a wave of religious destruction.",
-    "details": "Beginning in West Flanders, the “Beeldenstorm” spread through Flanders, Brabant, Holland and beyond within weeks. It provoked Philip II to send the Duke of Alba with an army, turning a religious protest into the Dutch Revolt and the Eighty Years’ War.",
-    "whyItMattered": "It triggered harsh Spanish repression that helped unite the northern Netherlands against Habsburg rule.",
-    "people": [
-      "Philip II",
-      "Fernando Álvarez de Toledo, Duke of Alba"
-    ],
-    "facts": [
-      "Calvinist preachers often led crowds that destroyed religious art accumulated over centuries.",
-      "The following year Alba established the Council of Troubles, nicknamed the Council of Blood."
-    ],
-    "source": "https://en.wikipedia.org/wiki/Beeldenstorm"
-  },
-  {
-    "id": "dutch-revolt-begins-1568",
-    "title": "Dutch Revolt begins against Spain",
-    "category": "revolution",
-    "year": 1568,
-    "endYear": 1648,
-    "place": "The Hague, Netherlands",
-    "lat": 52.08,
-    "lng": 4.31,
-    "iso3": [
-      "NLD",
-      "BEL",
+      "MEX",
+      "PHL",
       "ESP",
-      "DEU"
+      "CHN"
     ],
     "importance": 3,
-    "summary": "The northern provinces of the Netherlands rise against Spanish Habsburg rule, beginning the Eighty Years’ War.",
-    "details": "Resentment over taxes, centralisation, the Inquisition and religious persecution erupted into revolt under William of Orange. The northern provinces declared independence in 1581 as the Dutch Republic and fought Spain until the Peace of Westphalia in 1648 recognised their independence.",
-    "whyItMattered": "It created the Dutch Republic, a commercial and naval power, and became a landmark struggle for religious and political liberty.",
+    "summary": "Andrés de Urdaneta's ship reaches Acapulco, proving a return route across the Pacific and inaugurating the Manila galleon trade.",
+    "details": "Urdaneta sailed north to about the 38th parallel to catch the westerlies, completing the Philippines-to-Mexico crossing in 129 days and arriving at Acapulco on 8 October 1565. The route linked Asia and the Americas for 250 years, carrying Chinese silk and spices east and silver west until the trade ended in 1815.",
+    "whyItMattered": "It created the first regular trade route across the Pacific, connecting Asia, the Americas and Europe in a single global silver economy.",
     "people": [
-      "William of Orange",
-      "Philip II"
+      "Andrés de Urdaneta",
+      "Alonso de Arellano",
+      "Miguel López de Legazpi"
     ],
+    "source": "https://en.wikipedia.org/wiki/Manila_galleon",
     "facts": [
-      "The Dutch Republic was a federation of seven provinces governed by the States General, not a kingdom at first.",
-      "The war lasted 80 years, with a twelve-year truce from 1609 to 1621."
+      "Galleons sailed from Cavite in Manila Bay and reached Acapulco months later, while return voyages stopped in the Marianas before reaching Manila.",
+      "The galleons mostly carried Chinese silk, porcelain and spices to America in exchange for New World silver, which was highly prized in Asia."
+    ]
+  },
+  {
+    "id": "mendana-solomon-islands-1568",
+    "title": "Spanish expedition reaches Solomon Islands",
+    "category": "exploration",
+    "year": 1568,
+    "month": 2,
+    "day": 7,
+    "place": "Santa Isabel, Solomon Islands",
+    "lat": -8,
+    "lng": 159,
+    "iso3": [
+      "SLB",
+      "PER",
+      "ESP"
     ],
-    "source": "https://en.wikipedia.org/wiki/Dutch_Revolt"
+    "importance": 2,
+    "summary": "Álvaro de Mendaña's expedition from Peru sights Santa Isabel, making the first recorded European contact with the Solomon Islands.",
+    "details": "Mendaña's two ships left Callao in November 1567 and reached Santa Isabel on 7 February 1568, naming the archipelago after the biblical King Solomon. Early friendly contact gave way to conflict over food and pigs, and the Spanish sailed home via the Pacific and Mexico without founding a colony.",
+    "whyItMattered": "It was one of Spain's earliest Pacific explorations and brought the Solomon Islands into European maps, though Spain established no lasting presence there.",
+    "people": [
+      "Álvaro de Mendaña",
+      "Pedro Sarmiento de Gamboa"
+    ],
+    "source": "https://en.wikipedia.org/wiki/%C3%81lvaro_de_Menda%C3%B1a_de_Neira",
+    "facts": [
+      "Mendaña's two ships, Los Reyes and Todos Santos, carried about 150 sailors, soldiers, priests and slaves.",
+      "The Spanish named the islands Islas Salomón; the expedition found only a few indications of gold and no spices, and had decided to sail home by August 1568."
+    ]
+  },
+  {
+    "id": "dutch-revolt-1568",
+    "title": "Dutch Revolt begins",
+    "category": "revolution",
+    "year": 1568,
+    "month": 5,
+    "day": 23,
+    "place": "Heiligerlee, Netherlands",
+    "lat": 53.15,
+    "lng": 7.02,
+    "iso3": [
+      "NLD",
+      "ESP",
+      "BEL"
+    ],
+    "importance": 3,
+    "summary": "Dutch rebels led by William of Orange rise against Spanish rule, starting the Eighty Years' War for Dutch independence.",
+    "details": "The first rebel victory came at Heiligerlee on 23 May 1568, when Louis and Adolf of Nassau defeated a Spanish force in Groningen. Under William the Silent, the northern provinces eventually formed an independent Dutch Republic, recognized by Spain only in 1648.",
+    "whyItMattered": "It began the Eighty Years' War, which created the Dutch Republic, a major commercial and colonial power, and became a symbol of resistance to Habsburg absolutism.",
+    "people": [
+      "William the Silent",
+      "Louis of Nassau",
+      "Adolf of Nassau",
+      "Philip II of Spain"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Eighty_Years%27_War",
+    "facts": [
+      "The rebel victory at Heiligerlee cost the life of Adolf of Nassau, who is commemorated in the Dutch national anthem.",
+      "The revolt's causes combined resentment at Spanish taxes and centralization with Calvinist resistance to Catholic rule."
+    ]
+  },
+  {
+    "id": "great-plague-lisbon-1569",
+    "title": "Great plague devastates Lisbon",
+    "category": "epidemic",
+    "year": 1569,
+    "endYear": 1570,
+    "place": "Lisbon, Portugal",
+    "lat": 38.7223,
+    "lng": -9.1393,
+    "iso3": [
+      "PRT"
+    ],
+    "importance": 2,
+    "summary": "A severe plague outbreak strikes Lisbon, killing tens of thousands in a city of about 120,000 people.",
+    "details": "The epidemic that began in 1569 and continued into 1570 killed an estimated 50,000 to 60,000 people in a city of about 120,000. It was one of several deadly outbreaks that struck Portugal in the late 16th century, followed by a severe epidemic in 1579 to 1583 that killed more than 40,000 in Lisbon.",
+    "whyItMattered": "It was one of the deadliest epidemics in early modern Portugal and shows how plague repeatedly disrupted Europe's growing Atlantic port cities.",
+    "people": [],
+    "source": "https://en.wikipedia.org/wiki/Black_Death_in_Portugal",
+    "facts": [
+      "Lisbon's population was about 120,000 at the time, making the death toll equivalent to roughly half the city.",
+      "Plague returned in 1579 to 1583, killing more than 40,000 in Lisbon and about 25,000 in Évora."
+    ]
   },
   {
     "id": "union-of-lublin-1569",
-    "title": "Union of Lublin creates the Polish-Lithuanian Commonwealth",
+    "title": "Union of Lublin",
     "category": "revolution",
     "year": 1569,
     "month": 7,
     "day": 1,
     "place": "Lublin, Poland",
-    "lat": 51.25,
-    "lng": 22.57,
+    "lat": 51.2465,
+    "lng": 22.5684,
     "iso3": [
       "POL",
       "LTU",
       "UKR",
       "BLR"
     ],
-    "importance": 2,
-    "summary": "Poland and Lithuania merge into a single elective monarchy, the Polish-Lithuanian Commonwealth, one of Europe’s largest states.",
-    "details": "The union created a common monarch, parliament and foreign policy while preserving separate armies, laws and offices. The Commonwealth became a multi-ethnic powerhouse stretching from the Baltic to the Black Sea, known for noble democracy and religious toleration, before its partitions in 1772 to 1795.",
-    "whyItMattered": "It created a vast federal state and a distinctive parliamentary culture that shaped the politics of central and eastern Europe.",
+    "importance": 3,
+    "summary": "Poland and Lithuania sign a real union at Lublin, creating the Polish-Lithuanian Commonwealth, one of Europe's largest states.",
+    "details": "Signed on 1 July 1569, the union replaced a loose dynastic link with a single elected monarch, common Sejm and coordinated foreign policy, while preserving Lithuanian laws and offices. The Commonwealth lasted until the partitions of Poland in 1795 and became a byword for noble republicanism and religious diversity.",
+    "whyItMattered": "It created one of early modern Europe's largest and most pluralistic states and made the szlachta's elective monarchy a distinctive model of government.",
     "people": [
       "Sigismund II Augustus"
     ],
+    "source": "https://en.wikipedia.org/wiki/Union_of_Lublin",
     "facts": [
-      "The Commonwealth was one of the few early modern states with an elected king and a parliament that limited royal power.",
-      "Its nobility elected kings, including foreign candidates such as Henry of Valois and Stephen Báthory."
-    ],
-    "source": "https://en.wikipedia.org/wiki/Union_of_Lublin"
-  },
-  {
-    "id": "mercator-map-1569",
-    "title": "Mercator publishes his world map with the Mercator projection",
-    "category": "science",
-    "year": 1569,
-    "month": 8,
-    "place": "Duisburg, Germany",
-    "lat": 51.43,
-    "lng": 6.76,
-    "iso3": [
-      "DEU"
-    ],
-    "importance": 2,
-    "summary": "Gerardus Mercator’s world map introduces a projection that keeps compass bearings straight, revolutionising navigation.",
-    "details": "Mercator’s projection stretches the polar regions so that rhumb lines appear as straight lines, making it invaluable for plotting courses at sea. It remains the most familiar world map projection, though its distortion of high-latitude land area is now well understood.",
-    "whyItMattered": "It became the standard chart projection for navigation for centuries and still shapes how the world is pictured.",
-    "people": [
-      "Gerardus Mercator"
-    ],
-    "facts": [
-      "Mercator coined the word “atlas” for a book of maps in 1595.",
-      "On a Mercator map Greenland looks as large as Africa, though Africa is about 14 times larger in reality."
-    ],
-    "source": "https://en.wikipedia.org/wiki/Mercator_projection"
+      "The union was signed at Lublin Castle while King Sigismund II Augustus, childless and the last Jagiellonian, pressed for closer ties between the two realms.",
+      "The Duchy of Livonia became a joint Polish-Lithuanian condominium under the agreement."
+    ]
   },
   {
     "id": "manila-founded-1571",
@@ -1212,468 +1498,673 @@
     "month": 6,
     "day": 24,
     "place": "Manila, Philippines",
-    "lat": 14.6,
-    "lng": 120.98,
+    "lat": 14.5995,
+    "lng": 120.9842,
     "iso3": [
       "PHL",
-      "ESP"
+      "ESP",
+      "MEX"
     ],
-    "importance": 2,
-    "summary": "Miguel López de Legazpi founds Spanish Manila, which becomes the hub of the galleon trade linking Asia and the Americas.",
-    "details": "Legazpi declared Manila the capital of the Spanish East Indies and built fortified Intramuros beside the Pasig River. For 250 years the Manila galleons carried Chinese silk and porcelain to Acapulco in exchange for American silver, creating the first sustained trade link across the Pacific.",
-    "whyItMattered": "It connected Asia and the Americas through the galleon trade and made the Philippines a Spanish colony for more than three centuries.",
+    "importance": 3,
+    "summary": "Miguel López de Legazpi makes Manila the capital of Spain's new Philippine colony, building the walled city of Intramuros.",
+    "details": "Legazpi arrived on 24 June 1571 after his forces defeated the local ruler Rajah Sulayman at Bangkusay and established a city council on the ruins of an older settlement. Manila became the capital of the Spanish East Indies, the hub of the galleon trade and the base for Catholic missions across Asia.",
+    "whyItMattered": "Manila became the Asian terminus of the galleon trade and the political and religious center of Spanish rule in the Philippines for more than three centuries.",
     "people": [
-      "Miguel López de Legazpi"
+      "Miguel López de Legazpi",
+      "Rajah Sulayman",
+      "Juan de Salcedo"
     ],
+    "source": "https://en.wikipedia.org/wiki/Manila",
     "facts": [
-      "The Manila galleon trade ran from 1565 to 1815, linking Manila and Acapulco with silver and Asian goods.",
-      "Manila’s Intramuros was the walled Spanish city and remains a historic district today."
-    ],
-    "source": "https://en.wikipedia.org/wiki/Manila"
+      "Manila was garrisoned by 400 Tlaxcalan fighters from Mexico who had accompanied Juan de Salcedo from Cebu.",
+      "The walled district of Intramuros, begun after 1571, remained the seat of Spanish power until the end of colonial rule."
+    ]
   },
   {
     "id": "battle-of-lepanto-1571",
-    "title": "Holy League defeats the Ottoman fleet at Lepanto",
+    "title": "Battle of Lepanto",
     "category": "war",
     "year": 1571,
     "month": 10,
     "day": 7,
     "place": "Gulf of Patras, Greece",
-    "lat": 38.25,
-    "lng": 21.15,
+    "lat": 38.35,
+    "lng": 21.65,
     "iso3": [
       "GRC",
-      "TUR",
       "ESP",
-      "ITA"
+      "ITA",
+      "TUR"
     ],
     "importance": 3,
-    "summary": "A Holy League fleet led by Don John of Austria destroys the Ottoman navy at Lepanto in one of the largest naval battles in history.",
-    "details": "More than 400 galleys clashed in the Gulf of Patras; superior Spanish and Venetian gunnery and the six Venetian galeasses broke the Ottoman line. The victory ended Ottoman naval dominance in the Mediterranean, though the Ottomans rebuilt their fleet and Cyprus remained theirs.",
-    "whyItMattered": "It shattered the myth of Ottoman invincibility at sea and was celebrated across Christian Europe.",
+    "summary": "A Holy League fleet under John of Austria destroys much of the Ottoman navy in the last great galley battle of the Mediterranean.",
+    "details": "On 7 October 1571, more than 450 warships clashed off western Greece; the Holy League's galleasses and boarding parties broke the Ottoman line, killing Ottoman commander Ali Pasha. The Ottomans lost most of their fleet and about 30,000 men, though they rebuilt within a year, while the victory checked Ottoman naval dominance and boosted Christian morale.",
+    "whyItMattered": "It was the largest naval battle in Western history since antiquity and ended the Ottoman navy's aura of invincibility, even though the Ottomans quickly rebuilt.",
     "people": [
-      "Don John of Austria",
+      "John of Austria",
       "Ali Pasha",
-      "Miguel de Cervantes"
+      "Miguel de Cervantes",
+      "Sebastiano Venier"
     ],
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Lepanto",
     "facts": [
-      "Miguel de Cervantes, author of Don Quixote, fought at Lepanto and lost the use of his left hand.",
-      "The Ottomans rebuilt their fleet within a year, but never again challenged the Holy League for mastery of the Mediterranean."
-    ],
-    "source": "https://en.wikipedia.org/wiki/Battle_of_Lepanto"
+      "About 10,000 Ottoman soldiers were taken prisoner, and thousands of Christian galley slaves were freed and armed to join the fighting.",
+      "The Ottomans rebuilt more than 250 ships within about six months, but the loss of experienced crews hurt their naval initiative for years."
+    ]
   },
   {
-    "id": "st-bartholomews-day-massacre-1572",
-    "title": "St Bartholomew’s Day massacre",
+    "id": "st-bartholomew-massacre-1572",
+    "title": "St. Bartholomew's Day massacre",
     "category": "war",
     "year": 1572,
     "month": 8,
     "day": 24,
     "place": "Paris, France",
-    "lat": 48.86,
-    "lng": 2.35,
+    "lat": 48.8566,
+    "lng": 2.3522,
     "iso3": [
       "FRA"
     ],
     "importance": 3,
-    "summary": "Catholic mobs and royal troops kill thousands of Huguenots in Paris and across France, starting in the early hours after St Bartholomew’s Day.",
-    "details": "The massacre began with the assassination of Huguenot leaders gathered in Paris for a royal wedding, then spread to ordinary Protestants. Killings continued for weeks in Paris and other cities, killing thousands and shocking Europe; it hardened the French religious wars until the Edict of Nantes in 1598.",
-    "whyItMattered": "It was one of the worst atrocities of the European religious wars and a turning point that made compromise between Catholics and Protestants harder.",
+    "summary": "Catholic mobs and royal troops massacre thousands of Huguenots in Paris, beginning weeks of killings across France.",
+    "details": "The killing began in the night of 23-24 August 1572, two days after an attempt on Gaspard de Coligny's life, when Charles IX's court ordered Huguenot leaders killed. Coligny was murdered and violence spread to the provinces, with modern estimates of the dead ranging from 5,000 to 30,000; the Huguenot cause grew more radical and the wars intensified.",
+    "whyItMattered": "It crippled the Huguenot leadership, hardened religious war in France and became a byword for sectarian massacre across Europe.",
     "people": [
-      "Charles IX of France",
-      "Catherine de’ Medici",
-      "Gaspard de Coligny"
+      "Gaspard de Coligny",
+      "Charles IX",
+      "Catherine de' Medici",
+      "Henry of Navarre"
     ],
+    "source": "https://en.wikipedia.org/wiki/St._Bartholomew%27s_Day_massacre",
     "facts": [
-      "The signal for the killings is traditionally said to have been the tolling of the bell at the church of Saint-Germain-l’Auxerrois.",
-      "Pope Gregory XIII had a medal struck to commemorate the event, while Protestant Europe reacted with horror."
-    ],
-    "source": "https://en.wikipedia.org/wiki/St._Bartholomew%27s_Day_massacre"
+      "The massacre began days after the wedding of Henry of Navarre and Margaret of Valois, which had drawn Huguenot nobles to Paris.",
+      "Henry of Navarre, later Henry IV, survived by promising to convert to Catholicism; he later became the first Bourbon king of France."
+    ]
   },
   {
-    "id": "huguenot-refugees-1572",
-    "title": "Huguenots flee France after the St Bartholomew’s Day massacre",
-    "category": "migration",
-    "year": 1572,
-    "month": 9,
-    "place": "Geneva, Switzerland",
-    "lat": 46.2,
-    "lng": 6.14,
-    "iso3": [
-      "CHE",
-      "FRA",
-      "GBR",
-      "NLD"
-    ],
-    "importance": 2,
-    "summary": "Protestants escape France in fear after the massacre, creating Huguenot communities in Switzerland, England, the Netherlands and Germany.",
-    "details": "The killings in Paris and the provinces drove thousands of Huguenots abroad, especially to Geneva, London and the Dutch Republic. A second, larger exodus followed Louis XIV’s revocation of the Edict of Nantes in 1685, when perhaps 200,000 fled and strengthened rival Protestant economies.",
-    "whyItMattered": "It began the Huguenot diaspora, spreading French skills, capital and Calvinist networks across Protestant Europe and later the world.",
-    "people": [],
-    "facts": [
-      "Geneva, already a Calvinist city, received a large influx of French refugees and became a centre of the Huguenot diaspora.",
-      "Many Huguenot refugees were skilled artisans, merchants and bankers who boosted the economies of their new homes."
-    ],
-    "source": "https://en.wikipedia.org/wiki/Huguenots"
-  },
-  {
-    "id": "tycho-supernova-1572",
-    "title": "Tycho Brahe observes a new star in Cassiopeia",
-    "category": "science",
-    "year": 1572,
-    "month": 11,
-    "day": 11,
-    "place": "Herrevad, Sweden",
-    "lat": 56.08,
-    "lng": 13.23,
-    "iso3": [
-      "SWE",
-      "DNK"
-    ],
-    "importance": 2,
-    "summary": "Tycho Brahe studies a brilliant supernova in Cassiopeia and shows it lies far beyond the Moon, challenging the belief that the heavens never change.",
-    "details": "The “new star” appeared suddenly in November 1572 and faded over months. Tycho’s careful measurements showed it had no measurable parallax, proving it was in the sphere of fixed stars, not the atmosphere; his observations helped undermine Aristotelian cosmology and inspired his later precision astronomy.",
-    "whyItMattered": "It struck a blow against the unchanging heavens of ancient cosmology and made Tycho’s reputation as Europe’s leading observer.",
-    "people": [
-      "Tycho Brahe"
-    ],
-    "facts": [
-      "The supernova is now known as SN 1572 and was a Type Ia supernova in the Milky Way.",
-      "Tycho’s observations of the supernova were so precise that he was asked to write a book about it, De nova stella."
-    ],
-    "source": "https://en.wikipedia.org/wiki/SN_1572"
-  },
-  {
-    "id": "cocoliztli-epidemic-1576",
-    "title": "Cocoliztli epidemic devastates New Spain",
-    "category": "epidemic",
+    "id": "luanda-founded-1576",
+    "title": "Portuguese found Luanda",
+    "category": "city",
     "year": 1576,
-    "place": "Mexico City, Mexico",
-    "lat": 19.43,
-    "lng": -99.13,
+    "month": 1,
+    "day": 25,
+    "place": "Luanda, Angola",
+    "lat": -8.839,
+    "lng": 13.2894,
     "iso3": [
-      "MEX",
-      "ESP"
+      "AGO",
+      "PRT"
     ],
     "importance": 2,
-    "summary": "A mysterious hemorrhagic fever known as cocoliztli sweeps through New Spain, killing an estimated two million or more people.",
-    "details": "The 1576 epidemic followed a severe drought and famine and struck indigenous communities hardest. Its symptoms included fever, bleeding and black urine; DNA from victims suggests Salmonella enterica may have been involved, though the exact cause remains debated.",
-    "whyItMattered": "It was one of the deadliest epidemics in colonial Mexican history and accelerated the collapse of indigenous society.",
-    "people": [],
-    "facts": [
-      "Cocoliztli is a Nahuatl word meaning “pestilence” or “disease”.",
-      "The 1545 and 1576 cocoliztli epidemics together may have killed 7 to 17 million people in New Spain."
+    "summary": "Paulo Dias de Novais founds Luanda, which becomes Portugal's main foothold on the Angolan coast and a major slave-trade port.",
+    "details": "Founded on 25 January 1576 as São Paulo da Assunção de Loanda, the settlement began with about 100 settler families and 400 soldiers. It grew into the administrative center of Portuguese Angola and the principal port shipping enslaved Africans to Brazil until the trade was abolished.",
+    "whyItMattered": "Luanda became the hub of Portugal's South Atlantic slave trade and the colonial capital of Angola, shaping the country's modern identity.",
+    "people": [
+      "Paulo Dias de Novais"
     ],
-    "source": "https://en.wikipedia.org/wiki/Cocoliztli_epidemic"
+    "source": "https://en.wikipedia.org/wiki/Luanda",
+    "facts": [
+      "Luanda served as the center of the Portuguese slave trade to Brazil for centuries, with Brazilian ships the most numerous in its port.",
+      "Luanda is now Angola's capital and largest city, with a metropolitan population of more than 8 million."
+    ]
   },
   {
     "id": "drake-circumnavigation-1577",
-    "title": "Francis Drake sets out to circle the globe",
+    "title": "Drake completes second circumnavigation",
     "category": "exploration",
     "year": 1577,
     "month": 12,
     "day": 13,
     "endYear": 1580,
     "place": "Plymouth, England",
-    "lat": 50.37,
-    "lng": -4.14,
+    "lat": 50.3755,
+    "lng": -4.1427,
     "iso3": [
       "GBR",
       "CHL",
       "PER",
-      "IDN"
+      "IDN",
+      "USA"
     ],
     "importance": 2,
-    "summary": "English privateer Francis Drake sails from Plymouth with five ships, raids Spanish Pacific ports and returns in 1580 as the first Englishman to circumnavigate the globe.",
-    "details": "Drake passed through the Strait of Magellan, plundered Spanish settlements and treasure ships along Chile and Peru, and claimed “New Albion” on the California coast for England. He continued across the Pacific and Indian Oceans, returning with one ship, the Golden Hind, laden with Spanish treasure.",
-    "whyItMattered": "It broke Spain’s Pacific monopoly, enriched Elizabeth I and encouraged English seafaring and privateering against Spain.",
+    "summary": "Francis Drake returns to England in 1580 with treasure and spices, completing the first English circumnavigation of the globe.",
+    "details": "Drake left Plymouth in December 1577 with five ships, passed through the Strait of Magellan, raided Spanish ports and treasure ships along South America's Pacific coast and claimed New Albion in California. Only the Golden Hind completed the voyage, returning in September 1580; Elizabeth I knighted Drake aboard the ship in 1581, angering Philip II of Spain.",
+    "whyItMattered": "It was the second completed circumnavigation, exposed Spain's Pacific defenses and helped provoke the Anglo-Spanish War.",
     "people": [
       "Francis Drake",
-      "Elizabeth I"
+      "Elizabeth I",
+      "Philip II of Spain"
     ],
+    "source": "https://en.wikipedia.org/wiki/Francis_Drake%27s_circumnavigation",
     "facts": [
-      "Drake’s share of the plunder was so large that Elizabeth I knighted him aboard the Golden Hind in 1581.",
-      "Only one of his five ships, the Golden Hind, completed the voyage."
-    ],
-    "source": "https://en.wikipedia.org/wiki/Francis_Drake%27s_circumnavigation"
+      "Drake captured the Spanish treasure galleon Nuestra Señora de la Concepción on 1 March 1579, one of the richest prizes in English maritime history.",
+      "Elizabeth I knighted Drake aboard the Golden Hind at Deptford on 4 April 1581, with a French diplomat performing the ceremony."
+    ]
   },
   {
     "id": "battle-of-alcacer-quibir-1578",
-    "title": "Portugal’s army is destroyed at Alcácer Quibir",
+    "title": "Morocco crushes Portugal at Alcácer Quibir",
     "category": "war",
     "year": 1578,
     "month": 8,
     "day": 4,
-    "place": "Ksar el-Kebir, Morocco",
-    "lat": 34.99,
+    "place": "Ksar El Kebir, Morocco",
+    "lat": 35,
     "lng": -5.9,
     "iso3": [
       "MAR",
-      "PRT"
+      "PRT",
+      "ESP"
     ],
-    "importance": 2,
-    "summary": "Saadian Moroccan forces crush a Portuguese invasion at Alcácer Quibir, killing King Sebastian I and triggering a succession crisis in Portugal.",
-    "details": "Young King Sebastian led an army of about 20,000 into Morocco to support a deposed rival sultan. The Saadian army under Abd al-Malik destroyed the Portuguese force; Sebastian and most of his nobles died, and the disaster led to the Spanish takeover of Portugal in 1580.",
-    "whyItMattered": "It ended Portugal’s brief golden age of independent expansion and brought the Iberian Union under Philip II.",
+    "importance": 3,
+    "summary": "Moroccan forces annihilate King Sebastian's crusader army, killing the young king and plunging Portugal into a succession crisis.",
+    "details": "On 4 August 1578, the Saadian army under Abd al-Malik defeated a larger Portuguese force near Ksar El Kebir; about 8,000 Portuguese died, including most of the nobility, and some 15,000 were captured. Sebastian's body was never found, and the disaster led to the extinction of the Aviz dynasty and Portugal's union with Spain in 1580.",
+    "whyItMattered": "It destroyed Portugal's crusading army, ended its Aviz dynasty and opened the way for the Iberian Union under Philip II.",
     "people": [
-      "Sebastian of Portugal",
-      "Abd al-Malik of Morocco"
+      "Sebastian I of Portugal",
+      "Abd al-Malik I",
+      "Abu Abdallah Mohammed II",
+      "Thomas Stukley"
     ],
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Alc%C3%A1cer_Quibir",
     "facts": [
-      "The battle is known as the Battle of the Three Kings because two claimant sultans and King Sebastian all died.",
-      "Sebastian’s body was never identified with certainty, giving rise to the legend that he would return to save Portugal."
+      "The battle is called the Battle of the Three Kings because Sebastian, Sultan Abd al-Malik and the deposed Abu Abdallah Mohammed II all died.",
+      "The captive Portuguese nobles were ransomed at enormous cost, nearly bankrupting Portugal and fueling resentment of the campaign."
+    ]
+  },
+  {
+    "id": "union-of-utrecht-1579",
+    "title": "Union of Utrecht",
+    "category": "revolution",
+    "year": 1579,
+    "month": 1,
+    "day": 23,
+    "place": "Utrecht, Netherlands",
+    "lat": 52.0907,
+    "lng": 5.1214,
+    "iso3": [
+      "NLD",
+      "BEL"
     ],
-    "source": "https://en.wikipedia.org/wiki/Battle_of_Alc%C3%A1cer_Quibir"
+    "importance": 3,
+    "summary": "Northern Dutch provinces sign a defensive alliance at Utrecht, laying the foundation for the Dutch Republic.",
+    "details": "Signed on 23 January 1579 by Holland, Zeeland, Utrecht and Groningen, the Union pledged joint defense, taxation and religious policy against Philip II. It became the constitutional basis of the independent Dutch Republic in 1588; earlier that month, Catholic southern provinces had formed the rival Union of Arras.",
+    "whyItMattered": "It turned a loose rebellion into a lasting federal state and is often seen as a precursor to the Dutch constitution and Dutch independence.",
+    "people": [
+      "William the Silent",
+      "John of Nassau"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Union_of_Utrecht",
+    "facts": [
+      "The Union of Utrecht is regarded as a first version or precursor of a later Dutch constitution.",
+      "Catholic southern provinces formed the rival Union of Arras earlier in January 1579 and eventually remained under Spanish rule."
+    ]
   },
   {
     "id": "iberian-union-1580",
     "title": "Spain and Portugal unite under Philip II",
     "category": "revolution",
     "year": 1580,
-    "month": 9,
     "place": "Lisbon, Portugal",
-    "lat": 38.72,
-    "lng": -9.14,
+    "lat": 38.7223,
+    "lng": -9.1393,
     "iso3": [
       "PRT",
       "ESP"
     ],
     "importance": 2,
-    "summary": "After the Portuguese succession crisis, Philip II of Spain is recognised as King Philip I of Portugal, beginning the Iberian Union.",
-    "details": "Philip secured Portugal through a combination of dynastic claims, bribes and a short military campaign led by the Duke of Alba. The union joined the two overseas empires for 60 years, and Portugal kept its own laws and administration until a revolution in 1640 restored independence.",
-    "whyItMattered": "It created the largest combined overseas empire in the world and drew Portugal into Spain’s wars with England and the Netherlands.",
+    "summary": "Philip II of Spain secures the Portuguese crown after a succession crisis, uniting the Iberian Peninsula and both colonial empires.",
+    "details": "After King Sebastian died in Morocco in 1578 and his successor Henry died in 1580, Philip II pressed his claim by force, defeating supporters of António, Prior of Crato, at Alcântara. The Cortes of Tomar recognized Philip as king in 1581, preserving Portuguese laws and overseas administration within a personal union that lasted 60 years.",
+    "whyItMattered": "It created the largest empire in the world under one monarch and gave Spain control of Portugal's African, Asian and Brazilian possessions until 1640.",
     "people": [
-      "Philip II of Spain"
+      "Philip II of Spain",
+      "António, Prior of Crato"
     ],
+    "source": "https://en.wikipedia.org/wiki/Iberian_Union",
     "facts": [
-      "Portugal’s overseas empire was combined with Spain’s, but the Portuguese language and laws remained separate.",
-      "The Iberian Union lasted until 1640, when Portuguese nobles restored independence under John IV."
+      "Portugal kept its own laws, colonial administration and viceroys during the union, and Philip promised to respect Portuguese autonomy.",
+      "The union lasted until 1640, when the Portuguese Restoration War placed the House of Braganza on the throne."
+    ]
+  },
+  {
+    "id": "honnoji-incident-1582",
+    "title": "Akechi Mitsuhide betrays Oda Nobunaga",
+    "category": "war",
+    "year": 1582,
+    "month": 6,
+    "day": 21,
+    "place": "Kyoto, Japan",
+    "lat": 35.0116,
+    "lng": 135.7681,
+    "iso3": [
+      "JPN"
     ],
-    "source": "https://en.wikipedia.org/wiki/Iberian_Union"
+    "importance": 2,
+    "summary": "Akechi Mitsuhide attacks Oda Nobunaga at Honnō-ji temple, forcing the unifier of Japan to take his own life.",
+    "details": "On 21 June 1582, Mitsuhide surrounded the temple in Kyoto with a far larger force, and Nobunaga committed seppuku in the burning building after a brief defense. His son Nobutada also died; within two weeks Toyotomi Hideyoshi defeated Mitsuhide at Yamazaki and seized leadership of the Oda legacy.",
+    "whyItMattered": "It cut short Nobunaga's unification of Japan and opened the struggle that ended with Toyotomi Hideyoshi completing it and Tokugawa Ieyasu inheriting the prize.",
+    "people": [
+      "Oda Nobunaga",
+      "Akechi Mitsuhide",
+      "Toyotomi Hideyoshi"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Honn%C5%8D-ji_Incident",
+    "facts": [
+      "Nobunaga's body was never found in the burnt temple, and historians still do not know why Mitsuhide rebelled.",
+      "Nobunaga's son and heir Nobutada also committed seppuku after defending Nijō Castle, ending the immediate Oda line in Kyoto."
+    ]
   },
   {
     "id": "gregorian-calendar-1582",
-    "title": "Pope Gregory XIII introduces the Gregorian calendar",
+    "title": "Gregorian calendar takes effect",
     "category": "science",
     "year": 1582,
-    "month": 2,
-    "day": 24,
+    "month": 10,
+    "day": 15,
     "place": "Rome, Italy",
-    "lat": 41.9,
-    "lng": 12.5,
+    "lat": 41.9028,
+    "lng": 12.4964,
     "iso3": [
       "ITA",
       "ESP",
-      "FRA",
+      "PRT",
       "POL"
     ],
     "importance": 2,
-    "summary": "The papal bull Inter gravissimas reforms the Julian calendar, dropping ten days and introducing leap-year rules that bring the year back in line with the seasons.",
-    "details": "The Julian calendar had drifted about ten days from the solar year, pushing Easter later. The Gregorian reform omitted ten days in October 1582 and established a more precise leap-year rule; Catholic countries adopted it at once, while Protestant and Orthodox lands resisted for decades or centuries.",
-    "whyItMattered": "It produced the calendar used across most of the world today and showed how science and religion interacted in early modern Europe.",
+    "summary": "The Gregorian calendar takes effect, skipping ten days to bring the date of Easter back into line with the seasons.",
+    "details": "Pope Gregory XIII's bull Inter gravissimas, issued in February 1582, reformed the Julian calendar's leap-year rule; Thursday 4 October 1582 was followed by Friday 15 October. Catholic states adopted it quickly, while Protestant and Orthodox countries resisted for decades or centuries, with Britain and its colonies switching only in 1752.",
+    "whyItMattered": "It became the world's dominant civil calendar and showed how astronomy and papal authority could reshape the daily reckoning of time.",
     "people": [
       "Pope Gregory XIII",
-      "Christopher Clavius",
-      "Aloysius Lilius"
+      "Aloysius Lilius",
+      "Christopher Clavius"
     ],
+    "source": "https://en.wikipedia.org/wiki/Gregorian_calendar",
     "facts": [
-      "October 1582 had only 21 days in countries that adopted the new calendar: 5-14 October never happened there.",
-      "Britain and its American colonies did not adopt the Gregorian calendar until 1752, and Russia until 1918."
-    ],
-    "source": "https://en.wikipedia.org/wiki/Gregorian_calendar"
+      "The reform dropped ten days, and its leap-year rule makes the average year 365.2425 days long, far closer to the solar year.",
+      "Many Protestants feared the calendar was a Catholic plot, and Britain and its American colonies did not adopt it until 1752."
+    ]
   },
   {
-    "id": "roanoke-colony-founded-1585",
-    "title": "England founds the Roanoke Colony",
+    "id": "yermak-siberia-1582",
+    "title": "Yermak seizes the Siberian Khanate's capital",
+    "category": "exploration",
+    "year": 1582,
+    "month": 10,
+    "day": 26,
+    "place": "Qashliq, Russia",
+    "lat": 58.15,
+    "lng": 68.25,
+    "iso3": [
+      "RUS"
+    ],
+    "importance": 2,
+    "summary": "Cossack ataman Yermak captures Kuchum Khan's capital of Qashliq, opening Siberia to Russian conquest and the fur trade.",
+    "details": "Financed by the Stroganov merchant family, Yermak set out with about 840 men in 1582 and took Qashliq on 26 October after defeating Kuchum Khan's forces. Though Yermak drowned in 1585, his campaign opened the vast fur-rich lands of Siberia to Russian expansion.",
+    "whyItMattered": "It began Russia's conquest of Siberia, which transformed the country into a transcontinental empire and made furs a pillar of its economy.",
+    "people": [
+      "Yermak Timofeyevich",
+      "Kuchum Khan"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Yermak_Timofeyevich",
+    "facts": [
+      "The Stroganovs recruited Yermak's Cossacks to protect their frontier and exploit the fur trade beyond the Urals.",
+      "Yermak is a hero in Russian folklore, and his life is known mainly from chronicles written long after his death, with dates still disputed."
+    ]
+  },
+  {
+    "id": "roanoke-colony-1585",
+    "title": "English Lost Colony vanishes at Roanoke",
     "category": "city",
     "year": 1585,
-    "place": "Roanoke Island, North Carolina",
-    "lat": 35.94,
-    "lng": -75.68,
+    "endYear": 1590,
+    "place": "Roanoke Island, United States",
+    "lat": 35.93,
+    "lng": -75.71,
     "iso3": [
       "USA",
       "GBR"
     ],
-    "importance": 1,
-    "summary": "Sir Walter Raleigh’s expedition establishes England’s first colony in North America on Roanoke Island, off the coast of present-day North Carolina.",
-    "details": "The first settlers struggled with shortages and conflict with local Algonquian peoples and returned to England in 1586. A second group arrived in 1587, including Virginia Dare, the first English child born in America; when supplies arrived in 1590, the colony had vanished, leaving only the word “Croatoan” carved on a post.",
-    "whyItMattered": "It was England’s first attempt at a permanent American colony and its mysterious disappearance became a founding legend of American history.",
+    "importance": 2,
+    "summary": "England's first colony in North America is found abandoned on Roanoke Island, with the word 'CROATOAN' carved into a palisade.",
+    "details": "Sir Walter Raleigh's first outpost was established in 1585 and evacuated in 1586; a second group of about 115 settlers arrived in 1587 under John White. When White returned from England in 1590, the settlement was deserted and the word CROATOAN was carved into a palisade; the fate of the colonists remains unknown.",
+    "whyItMattered": "It was England's first attempt at a permanent American colony, and its mysterious failure became a founding legend of English America.",
     "people": [
       "Walter Raleigh",
       "John White",
+      "Ralph Lane",
       "Virginia Dare"
     ],
+    "source": "https://en.wikipedia.org/wiki/Roanoke_Colony",
     "facts": [
-      "Virginia Dare, born in August 1587, was the first English child born in the Americas.",
-      "The word “Croatoan” carved on a post suggested the colonists may have gone to nearby Croatoan Island, but their fate remains unknown."
+      "The Lost Colony included John White's granddaughter Virginia Dare, the first English child born on what would become United States soil.",
+      "The word CROATOAN may have meant the colonists moved to Croatoan Island, but rough weather prevented White from searching there."
+    ]
+  },
+  {
+    "id": "abbas-i-safavid-shah-1587",
+    "title": "Abbas I becomes Safavid shah",
+    "category": "revolution",
+    "year": 1587,
+    "month": 10,
+    "day": 1,
+    "place": "Qazvin, Iran",
+    "lat": 36.2688,
+    "lng": 50.0041,
+    "iso3": [
+      "IRN"
     ],
-    "source": "https://en.wikipedia.org/wiki/Roanoke_Colony"
+    "importance": 3,
+    "summary": "The Safavid nobles crown teenage Abbas I at Qazvin after his father's abdication, beginning a reign that rebuilds Persian power.",
+    "details": "On 1 October 1587, Abbas's father Mohammad Khodabanda abdicated as the Safavid state faced Ottoman and Uzbek invasions and Qizilbash factionalism. Abbas later curtailed Qizilbash power, built a new army, moved the capital to Isfahan and recovered most lost territory before his death in 1629.",
+    "whyItMattered": "Abbas the Great restored Safavid power at its height, made Isfahan a world-class capital and left a lasting model of centralized rule in Iran.",
+    "people": [
+      "Abbas I",
+      "Mohammad Khodabanda",
+      "Murshid Qoli Khan"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Abbas_the_Great",
+    "facts": [
+      "Abbas was born in 1571 and was 16 when crowned; he reigned for almost 42 years, until 1629.",
+      "He moved the capital from Qazvin to Isfahan in 1598 and forced thousands of Armenian artisans to resettle near the new capital."
+    ]
   },
   {
     "id": "spanish-armada-1588",
-    "title": "Spanish Armada is defeated",
+    "title": "Spanish Armada fails to invade England",
     "category": "war",
     "year": 1588,
-    "month": 7,
-    "day": 31,
-    "endYear": 1588,
-    "place": "English Channel",
-    "lat": 50.2,
-    "lng": -1,
+    "month": 8,
+    "day": 8,
+    "place": "Gravelines, France",
+    "lat": 50.986,
+    "lng": 2.127,
     "iso3": [
       "GBR",
       "ESP",
-      "PRT"
+      "PRT",
+      "IRL",
+      "FRA"
     ],
     "importance": 3,
-    "summary": "Philip II sends the Spanish Armada to invade England; English ships and storms scatter the fleet, and fewer than half the ships return.",
-    "details": "The Armada of about 130 ships planned to escort a Spanish army from Flanders across the Channel. English faster ships and fireships broke its crescent formation at Gravelines, and gales drove the fleet around Scotland and Ireland, wrecking dozens of ships. The defeat became a symbol of English naval power.",
-    "whyItMattered": "It prevented a Spanish invasion, boosted English confidence and began the long decline of Spanish naval dominance.",
+    "summary": "Philip II's great fleet is battered by English attacks and storms while trying to escort an invasion of England, and barely makes it home.",
+    "details": "The Armada left Lisbon in May 1588, fought through the English Channel and was scattered by fireships at Calais and defeated off Gravelines in early August. Winds drove the fleet around Scotland and Ireland, where many ships wrecked; the invasion never landed, and England remained Protestant.",
+    "whyItMattered": "It checked Spanish naval power, secured the Protestant English state and became a founding myth of English sea power and national identity.",
     "people": [
-      "Philip II",
+      "Philip II of Spain",
+      "Alonso de Guzmán, Duke of Medina Sidonia",
       "Elizabeth I",
-      "Alonso Pérez de Guzmán",
       "Francis Drake"
     ],
+    "source": "https://en.wikipedia.org/wiki/Spanish_Armada",
     "facts": [
-      "Most of the Armada’s losses came from storms and disease around Scotland and Ireland, not from battle.",
-      "The English used fireships at Calais to break the Armada’s tight defensive formation."
-    ],
-    "source": "https://en.wikipedia.org/wiki/Spanish_Armada"
+      "Only 13,399 of the 25,696 men who left Coruña returned, and up to 24 ships were wrecked on the voyage home.",
+      "Medina Sidonia, a land commander with no naval experience, led the Armada after the death of its original admiral, Álvaro de Bazán."
+    ]
   },
   {
-    "id": "hideyoshi-unifies-japan-1590",
-    "title": "Toyotomi Hideyoshi completes the unification of Japan",
-    "category": "revolution",
+    "id": "treaty-of-constantinople-1590",
+    "title": "Ottomans impose harsh peace on Safavids",
+    "category": "war",
     "year": 1590,
-    "month": 8,
-    "day": 4,
+    "month": 3,
+    "day": 21,
+    "place": "Istanbul, Turkey",
+    "lat": 41.0082,
+    "lng": 28.9784,
+    "iso3": [
+      "TUR",
+      "IRN",
+      "GEO",
+      "AZE"
+    ],
+    "importance": 2,
+    "summary": "The Treaty of Constantinople ends the Ottoman-Safavid War of 1578 to 1590, leaving the Ottomans in control of the Caucasus and Baghdad.",
+    "details": "Signed on 21 March 1590, the treaty confirmed Ottoman annexation of Georgia, Azerbaijan, Karabakh, Shirvan and Tabriz, along with Baghdad. Shah Abbas I accepted the terms to buy time; after rebuilding his army, he recovered most of the lost lands in the early 1600s.",
+    "whyItMattered": "It marked the high point of Ottoman expansion into Safavid territory and set up the Safavid reconquest that followed under Abbas the Great.",
+    "people": [
+      "Abbas I",
+      "Murad III",
+      "Ferhad Pasha"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Treaty_of_Constantinople_(1590)",
+    "facts": [
+      "The treaty is also called the Peace of Istanbul or the Treaty of Ferhad Pasha, after the Ottoman negotiator.",
+      "The terms required the Safavids to stop cursing the first three Sunni caliphs and to show obeisance to Sunni religious leaders."
+    ]
+  },
+  {
+    "id": "siege-of-odawara-1590",
+    "title": "Hideyoshi captures Odawara and unifies Japan",
+    "category": "war",
+    "year": 1590,
+    "month": 5,
+    "endYear": 1590,
     "place": "Odawara, Japan",
-    "lat": 35.25,
-    "lng": 139.15,
+    "lat": 35.256,
+    "lng": 139.156,
     "iso3": [
       "JPN"
     ],
-    "importance": 3,
-    "summary": "Toyotomi Hideyoshi defeats the Hojo clan at Odawara, ending a century of civil war and unifying Japan under one ruler.",
-    "details": "Hideyoshi, born a commoner, rose through the ranks under Oda Nobunaga and completed the unification through sieges, alliances and a nationwide land survey. He disarmed peasants, froze social classes and launched two invasions of Korea before dying in 1598, leaving Tokugawa Ieyasu to inherit power.",
-    "whyItMattered": "It ended the Sengoku period of civil war and created the political system that the Tokugawa shogunate later stabilised.",
+    "importance": 2,
+    "summary": "Toyotomi Hideyoshi's huge army forces the Hōjō clan to surrender at Odawara, completing his unification of Japan.",
+    "details": "Hideyoshi launched his campaign in May 1590 with an army vastly outnumbering the Hōjō defenders, who stayed behind Odawara's walls while detached castles fell around them. After a three-month standoff, Hōjō Ujimasa and his brother committed seppuku and the clan submitted; Hideyoshi granted their Kanto lands to Tokugawa Ieyasu, a crucial step toward Tokugawa rule.",
+    "whyItMattered": "It ended the last major resistance to Hideyoshi's unification and gave Tokugawa Ieyasu the Kanto base from which he later founded the Tokugawa shogunate.",
     "people": [
-      "Toyotomi Hideyoshi"
+      "Toyotomi Hideyoshi",
+      "Hōjō Ujimasa",
+      "Hōjō Ujinao",
+      "Tokugawa Ieyasu"
     ],
+    "source": "https://en.wikipedia.org/wiki/Siege_of_Odawara_(1590)",
     "facts": [
-      "Hideyoshi was born a commoner and rose to become the most powerful man in Japan, a rare feat in its rigid society.",
-      "His “sword hunt” of 1588 disarmed farmers and separated samurai and peasants more sharply."
+      "Hideyoshi's siege lines became famous for their entertainment, with musicians, acrobats and fire-eaters brought in to amuse his troops.",
+      "Tokugawa Ieyasu's transfer to the rich Kanto region around Edo gave him the base from which he later took power."
+    ]
+  },
+  {
+    "id": "battle-of-tondibi-1591",
+    "title": "Morocco destroys the Songhai Empire",
+    "category": "war",
+    "year": 1591,
+    "month": 3,
+    "day": 13,
+    "place": "Tondibi, Mali",
+    "lat": 16.27,
+    "lng": -0.04,
+    "iso3": [
+      "MLI",
+      "MAR"
     ],
-    "source": "https://en.wikipedia.org/wiki/Toyotomi_Hideyoshi"
+    "importance": 3,
+    "summary": "A Moroccan army carrying firearms defeats the Songhai at Tondibi, ending one of West Africa's largest and richest empires.",
+    "details": "On 13 March 1591, Judar Pasha's force of about 4,000 men, including many émigrés from Granada, routed Askia Ishaq II's much larger Songhai army north of Gao. A Songhai cattle stampede failed against gunfire; Morocco's victory shattered Songhai authority, though the victors could not control the region and it fragmented into smaller states.",
+    "whyItMattered": "It ended Songhai supremacy in the western Sahel and showed how gunpowder armies from North Africa could reshape West African politics.",
+    "people": [
+      "Judar Pasha",
+      "Askia Ishaq II",
+      "Ahmad al-Mansur"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Tondibi",
+    "facts": [
+      "Judar Pasha, the Moroccan commander, was a Spanish eunuch captured as a child who became a Saadian general.",
+      "The Moroccan army crossed the Sahara with 8,000 camels and eight cannons in a four-month march."
+    ]
   },
   {
     "id": "imjin-war-1592",
-    "title": "Japan invades Korea, beginning the Imjin War",
+    "title": "Japan invades Korea, starting the Imjin War",
     "category": "war",
     "year": 1592,
     "month": 5,
     "day": 23,
     "endYear": 1598,
     "place": "Busan, South Korea",
-    "lat": 35.18,
-    "lng": 129.08,
+    "lat": 35.1796,
+    "lng": 129.0756,
     "iso3": [
       "KOR",
       "JPN",
       "CHN"
     ],
     "importance": 3,
-    "summary": "Toyotomi Hideyoshi launches a massive invasion of Joseon Korea, aiming to conquer China through the peninsula.",
-    "details": "Japanese armies landed at Busan and overran Korea within weeks, but Korean admiral Yi Sun-sin’s turtle ships and navy cut their supply lines. Ming China intervened, and six years of fighting devastated Korea until Japanese forces withdrew after Hideyoshi’s death in 1598.",
-    "whyItMattered": "It caused enormous devastation in Korea, weakened the Ming dynasty and shaped East Asian politics for centuries.",
+    "summary": "Toyotomi Hideyoshi's armies land at Busan, launching a six-year war in Korea that draws in Ming China and ends in Japanese withdrawal.",
+    "details": "On 23 May 1592, Japanese forces landed at Busan and quickly overran much of Korea, but Admiral Yi Sun-sin's navy cut supply lines and Ming China sent a large army to intervene. The war devastated Korea, cost perhaps a million lives including civilians, and ended in 1598 after Hideyoshi's death with Japanese forces withdrawing.",
+    "whyItMattered": "It was East Asia's first regional war with massed gunpowder armies, preserved Korea and Ming China but devastated the Korean peninsula and weakened the Ming.",
     "people": [
       "Toyotomi Hideyoshi",
       "Yi Sun-sin",
-      "Seonjo of Joseon"
+      "Konishi Yukinaga",
+      "Wanli Emperor"
     ],
+    "source": "https://en.wikipedia.org/wiki/Imjin_War",
     "facts": [
-      "Admiral Yi Sun-sin won a series of naval victories, including the 1597 Battle of Myeongnyang against a far larger Japanese fleet.",
-      "The war is known in Korea as the Imjin War and in Japan as the Bunroku-Keichō campaigns."
-    ],
-    "source": "https://en.wikipedia.org/wiki/Japanese_invasions_of_Korea_(1592%E2%80%931598)"
+      "Japanese forces took 50,000 to 60,000 captives, many of whom were sold to Portuguese traders in Macau.",
+      "Admiral Yi Sun-sin's armoured turtle ships and victories at Hansan and Myeongnyang are celebrated in Korea as masterpieces of naval warfare."
+    ]
   },
   {
-    "id": "dutch-first-east-indies-voyage-1595",
-    "title": "Dutch ships sail to the East Indies for the first time",
-    "category": "exploration",
-    "year": 1595,
-    "month": 4,
-    "day": 2,
-    "endYear": 1597,
-    "place": "Amsterdam, Netherlands",
-    "lat": 52.37,
-    "lng": 4.9,
+    "id": "levant-company-founded-1592",
+    "title": "Levant Company is chartered",
+    "category": "company",
+    "year": 1592,
+    "month": 9,
+    "day": 11,
+    "place": "London, England",
+    "lat": 51.5074,
+    "lng": -0.1278,
     "iso3": [
-      "NLD",
-      "IDN"
+      "GBR",
+      "TUR",
+      "SYR",
+      "EGY"
     ],
     "importance": 2,
-    "summary": "Cornelis de Houtman leads four Dutch ships to Java, breaking Portugal’s spice-trade monopoly and opening the Dutch route to Asia.",
-    "details": "The fleet reached Banten in 1596 after a brutal voyage and returned in 1597 with a modest cargo of pepper, but the route was proved. Dutch merchants formed companies that merged in 1602 as the VOC, which drove Portugal from much of the Indonesian spice trade.",
-    "whyItMattered": "It launched Dutch direct trade with Asia and set the stage for the Dutch East India Company and colonial rule in Indonesia.",
+    "summary": "Elizabeth I charters the Levant Company, merging English trade to the Ottoman Empire and Venice into a single monopoly.",
+    "details": "Approved on 11 September 1592, the company merged the Venice and Turkey Companies and established factories at Aleppo, Constantinople, Alexandria and Smyrna. It regulated English trade and diplomacy with the Ottoman Empire for centuries before the government took it over in 1821 and dissolved it in 1825.",
+    "whyItMattered": "It expanded England's commercial reach into the eastern Mediterranean and tied merchant capital to diplomatic and consular power in the Ottoman world.",
     "people": [
-      "Cornelis de Houtman"
+      "Elizabeth I",
+      "Edward Osborne",
+      "William Harborne"
     ],
+    "source": "https://en.wikipedia.org/wiki/Levant_Company",
     "facts": [
-      "The voyage lost more than half its crew to scurvy and disease.",
-      "De Houtman’s high-handed conduct in Banten nearly ruined the expedition, but the spice cargo still found a market."
+      "The company paid the expenses of the English ambassador at Constantinople, including gifts for the sultan's court.",
+      "Aleppo served as the company's central hub for its Middle East operations."
+    ]
+  },
+  {
+    "id": "mendana-marquesas-1595",
+    "title": "Spanish expedition reaches the Marquesas",
+    "category": "exploration",
+    "year": 1595,
+    "month": 7,
+    "day": 21,
+    "place": "Marquesas Islands, French Polynesia",
+    "lat": -9.45,
+    "lng": -139.38,
+    "iso3": [
+      "PYF",
+      "PER",
+      "ESP"
     ],
-    "source": "https://en.wikipedia.org/wiki/Cornelis_de_Houtman"
+    "importance": 1,
+    "summary": "Álvaro de Mendaña's expedition from Peru makes the first recorded European contact with the Marquesas Islands in eastern Polynesia.",
+    "details": "On 21 July 1595, four ships carrying 378 men, women and children reached the Marquesas, which Mendaña named for the wife of the viceroy of Peru. The expedition soon sailed on to Santa Cruz, where conflict and disease killed many, including Mendaña; only about 100 of the 378 survived to reach Manila.",
+    "whyItMattered": "It was one of Europe's earliest contacts with eastern Polynesia and a grim example of how exploration voyages brought violence and disease to Pacific islanders.",
+    "people": [
+      "Álvaro de Mendaña",
+      "Isabel Barreto",
+      "Pedro Fernandes de Queirós"
+    ],
+    "source": "https://en.wikipedia.org/wiki/%C3%81lvaro_de_Menda%C3%B1a_de_Neira",
+    "facts": [
+      "Queirós estimated that about 200 Marquesans were killed during the expedition's two-week stay, after relations with the islanders deteriorated.",
+      "Of the 378 people who sailed from Peru, only about 100 survived to reach Manila; Mendaña died at Santa Cruz in October 1595."
+    ]
   },
   {
     "id": "abbas-moves-capital-isfahan-1598",
-    "title": "Shah Abbas I makes Isfahan his capital",
+    "title": "Abbas moves Safavid capital to Isfahan",
     "category": "city",
     "year": 1598,
     "place": "Isfahan, Iran",
-    "lat": 32.65,
-    "lng": 51.67,
+    "lat": 32.6546,
+    "lng": 51.668,
     "iso3": [
-      "IRN"
+      "IRN",
+      "AZE",
+      "ARM"
     ],
     "importance": 2,
-    "summary": "Shah Abbas I moves the Safavid capital to Isfahan and begins rebuilding it as a grand city of mosques, bridges and gardens.",
-    "details": "Abbas relocated the capital from Qazvin to Isfahan, then built the Naqsh-e Jahan Square, the Shah Mosque, the Sheikh Lotfollah Mosque and the Si-o-se-pol bridge. The city became one of the largest and most beautiful in the world, and the saying “Isfahan is half the world” reflects its splendour.",
-    "whyItMattered": "It became the showpiece of Safavid power and a model of Persian urban design.",
+    "summary": "Shah Abbas I moves the Safavid capital from Qazvin to Isfahan and rebuilds it as a showcase of Persian architecture and trade.",
+    "details": "After choosing Isfahan in 1598, Abbas laid out a vast new square, the Maidan, a royal mosque, a palace and the Chahar Bagh avenue, while forcibly resettling Armenian craftsmen from Julfa in the New Julfa quarter. The city became one of the largest and most cosmopolitan in the world, inspiring the proverb 'Isfahan is half the world'.",
+    "whyItMattered": "It made Isfahan the political and cultural heart of Safavid Iran and one of the great planned cities of the early modern world.",
     "people": [
-      "Abbas I of Persia"
+      "Abbas I",
+      "Allahverdi Khan",
+      "Sheikh Bahai"
     ],
+    "source": "https://en.wikipedia.org/wiki/Isfahan",
     "facts": [
-      "Abbas resettled thousands of Armenian craftsmen from Julfa to Isfahan’s New Julfa quarter, making it a centre of silk trade.",
-      "The Naqsh-e Jahan Square is one of the largest public squares in the world and a UNESCO World Heritage Site."
-    ],
-    "source": "https://en.wikipedia.org/wiki/Isfahan"
+      "During Abbas's reign as many as 300,000 Armenians were forcibly resettled, some of them brought to Isfahan's New Julfa district.",
+      "Naqsh-e Jahan Square, the centerpiece of Abbas's new city, is now a UNESCO World Heritage Site."
+    ]
   },
   {
     "id": "edict-of-nantes-1598",
-    "title": "Henry IV issues the Edict of Nantes",
+    "title": "Henry IV grants rights to Huguenots",
     "category": "revolution",
     "year": 1598,
     "month": 4,
-    "day": 13,
+    "day": 18,
     "place": "Nantes, France",
-    "lat": 47.22,
-    "lng": -1.55,
+    "lat": 47.2184,
+    "lng": -1.5536,
     "iso3": [
       "FRA"
     ],
-    "importance": 2,
-    "summary": "The Edict of Nantes grants France’s Huguenots limited rights to worship and hold public office, ending the French Wars of Religion.",
-    "details": "Henry IV, who had converted from Protestantism to Catholicism to secure the crown, issued the edict to heal a kingdom torn by 36 years of civil war. Protestants gained freedom of conscience, worship in specified towns and control of some fortified cities, though Catholicism remained the state religion.",
-    "whyItMattered": "It was a landmark of religious toleration in early modern Europe and allowed France to rebuild after decades of civil war.",
+    "importance": 3,
+    "summary": "Henry IV's Edict of Nantes grants France's Huguenots limited religious and political rights, ending decades of religious war.",
+    "details": "Signed on 18 April 1598, the edict upheld Catholicism as the state religion but gave Protestants freedom of conscience and worship in specified places, plus fortified safe havens and subsidies. It pacified France until Louis XIV revoked it in 1685.",
+    "whyItMattered": "It was an unusual act of official toleration in an age of confessional uniformity and ended the French Wars of Religion for nearly a century.",
     "people": [
       "Henry IV of France"
     ],
+    "source": "https://en.wikipedia.org/wiki/Edict_of_Nantes",
     "facts": [
-      "Henry IV was assassinated by a Catholic fanatic in 1610, and the edict was revoked by Louis XIV in 1685.",
-      "The revocation forced thousands of Huguenots to flee France, weakening its economy."
+      "The original signed edict has disappeared; its text survives through copies, including one sent to Geneva for safekeeping.",
+      "Louis XIV's Edict of Fontainebleau revoked the Edict of Nantes in 1685, prompting a mass Huguenot exodus from France."
+    ]
+  },
+  {
+    "id": "battle-of-curalaba-1598",
+    "title": "Mapuche rout Spanish at Curalaba",
+    "category": "war",
+    "year": 1598,
+    "month": 12,
+    "endYear": 1598,
+    "place": "Curalaba, Chile",
+    "lat": -38.17,
+    "lng": -72.9,
+    "iso3": [
+      "CHL",
+      "ESP"
     ],
-    "source": "https://en.wikipedia.org/wiki/Edict_of_Nantes"
+    "importance": 2,
+    "summary": "Mapuche warriors ambush and destroy a Spanish column at Curalaba, killing the governor of Chile and triggering the destruction of seven cities.",
+    "details": "In December 1598, Mapuche leaders Pelantaru and Paillamachu attacked the camp of Governor Martín García Óñez de Loyola, killing him and most of his party. The uprising that followed destroyed seven Spanish settlements south of the Biobío River, ended Spain's advance into Araucanía and established a frontier that lasted for centuries.",
+    "whyItMattered": "It ended the Spanish conquest phase in Chile and preserved Mapuche independence until the late 19th century, a rare long-term Indigenous victory in the Americas.",
+    "people": [
+      "Pelantaru",
+      "Paillamachu",
+      "Martín García Óñez de Loyola"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Curalaba",
+    "facts": [
+      "The governor was the second Spanish governor of Chile killed by the Mapuche.",
+      "The Mapuche retained their independence until Chile's occupation of Araucanía in 1883, nearly three centuries after Curalaba."
+    ]
   }
 ]

@@ -59,7 +59,9 @@
   --globe-specular: oklch(72% 0.04 245);
   --globe-border: oklch(96% 0.01 250);
   --fire-ember: oklch(70% 0.2 36);
-  --fire-core: oklch(86% 0.16 70);
+  --fire-core: oklch(88% 0.16 74);
+  --fire-trail: oklch(72% 0.17 45);
+  --plague-bone: oklch(92% 0.03 95);
   --star-ink: oklch(88% 0.02 250);
   --star-ink-warm: oklch(88% 0.04 85);
 

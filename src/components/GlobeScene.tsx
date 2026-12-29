@@ -8,10 +8,12 @@ import {
 } from 'react';
 import Globe, { type GlobeInstance } from 'globe.gl';
 import { AmbientLight, Color, DirectionalLight, MeshPhongMaterial, PerspectiveCamera } from 'three';
+import { Bone, Rocket, Skull } from 'lucide-react';
 import { Starfield } from './Starfield';
 import { CATEGORY_BY_ID } from '../lib/categories';
 import { categoryColor, tokenRgba } from '../lib/color';
 import { eventDateLabel } from '../lib/dates';
+import { markerEffect } from '../lib/effects';
 import { countryName, loadCountryFeatures } from '../lib/geo';
 import { impactMetrics, migrationFlows } from '../lib/impact';
 import {
@@ -745,16 +747,18 @@ export function GlobeScene({
         onKeyDown={handleKeyDown}
       />
       <div className="globe-labels" ref={labelsRef} aria-hidden="true">
-        {markers.map((marker) => {
+        {markers.map((marker, markerIndex) => {
           const parts = placeParts(marker.top.place);
           const colorStyle = { '--pin-color': `var(--cat-${marker.top.category})` } as CSSProperties;
-          const hasWar = marker.events.some((event) => event.category === 'war');
+          const effect = markerEffect(marker);
           const fireStyle = {
             '--fire-scale': marker.selected ? 1.3 : marker.importance === 3 ? 1.14 : 1,
+            // Stagger strike animations so several air raids do not all vanish at the same instant.
+            '--strike-delay': `-${((markerIndex * 0.53) % 2.4).toFixed(2)}s`,
           } as CSSProperties;
           return (
             <div key={marker.key} className="globe-label-anchor" data-marker-key={marker.key}>
-              {hasWar && (
+              {effect === 'fire' && (
                 <span className="globe-fire" style={fireStyle} aria-hidden="true">
                   <i />
                   <i />
@@ -763,6 +767,25 @@ export function GlobeScene({
                   <i />
                   <i />
                   <i />
+                </span>
+              )}
+              {effect === 'missile' && (
+                <span className="globe-strike" style={fireStyle} aria-hidden="true">
+                  <i className="globe-strike__trail" />
+                  <i className="globe-strike__impact" />
+                  <Rocket
+                    className="globe-strike__missile"
+                    size={18}
+                    strokeWidth={2.1}
+                    fill="var(--fire-trail)"
+                  />
+                </span>
+              )}
+              {effect === 'plague' && (
+                <span className="globe-plague" aria-hidden="true">
+                  <Bone className="globe-plague__bone globe-plague__bone--a" size={20} strokeWidth={2} />
+                  <Bone className="globe-plague__bone globe-plague__bone--b" size={20} strokeWidth={2} />
+                  <Skull className="globe-plague__skull" size={13} strokeWidth={1.9} />
                 </span>
               )}
               {marker.selected ? (

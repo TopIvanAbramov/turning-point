@@ -77,9 +77,12 @@ export function AboutDialog({ open, totalEvents, onClose }: AboutDialogProps) {
               overlapping events.
             </p>
             <p>
-              Fires rise from active war markers, and moving dashed arcs trace refugee and migration
-              routes where a direction is known. With reduced motion enabled, embers are hidden and
-              routes appear as still lines. Hovering any marker shows its leading human-toll figure.
+              Battle markers burn with flickering flames and rising embers, while air raids and
+              missile strikes show a falling projectile with an impact ring. Epidemic markers carry a
+              small drifting skull-and-crossbones badge, and moving dashed arcs trace refugee and
+              migration routes where a direction is known. With reduced motion enabled, flames and
+              missiles are hidden, plague badges stay still and routes appear as still lines. Hovering
+              any marker shows its leading human-toll figure.
             </p>
           </section>
 

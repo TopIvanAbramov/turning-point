@@ -6,7 +6,7 @@
   "axes": "dark/grotesk-sans/chromatic-amber",
   "nav": "top bar with brand, search combobox and About dialog",
   "signature": "floating Earth with highlighted countries, named city pins, war flames, migration arcs and a scrubbable stacked-event timeline",
-  "imagery": "NASA Blue Marble texture, Natural Earth 110m outlines, 1,086 sourced historical events from year 0 to 2026, 956 impact, legacy and outcome entries, 144 migration flow routes, 790 verified facts",
+  "imagery": "NASA Blue Marble texture, Natural Earth 110m outlines, 1,100 sourced historical events from year 0 to 2026, 970 impact, legacy and outcome entries, 143 migration flow routes, 818 verified facts",
   "photos": [],
   "entry": "turning-point",
   "fingerprint": "app/globe-timeline-ledger/dark/grotesk/restrained",

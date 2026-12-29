@@ -1,322 +1,523 @@
 {
-  "cabral-reaches-brazil-1500": {
-    "result": "Portugal claimed Brazil and built a sugar and gold economy there; the colony became independent in 1822."
-  },
-  "safavid-empire-founded-1501": {
-    "deaths": "Not reliably recorded",
-    "result": "Established Safavid rule over Iran until 1736 and made Twelver Shiism the state religion.",
-    "note": "Early conquests were rapid; casualty figures for the campaigns are not recorded."
-  },
-  "battle-of-diu-1509": {
-    "deaths": "Hundreds killed on both sides",
-    "result": "Portuguese victory secured control of Indian Ocean trade routes and weakened the Mamluk-Gujarat alliance.",
-    "note": "Casualty figures are approximate and contested."
-  },
-  "portuguese-capture-goa-1510": {
-    "deaths": "Several thousand killed in the two assaults and sack of 1510",
-    "result": "Portugal made Goa the capital of its Asian empire, which lasted until 1961.",
-    "note": "Contemporary accounts give uncertain figures."
-  },
-  "portuguese-capture-malacca-1511": {
-    "deaths": "Not reliably recorded",
-    "result": "Portugal held Malacca until 1641, when the Dutch took it after a long siege.",
-    "note": "Accounts of the 1511 assault give widely varying casualties."
-  },
-  "balboa-reaches-pacific-1513": {
-    "deaths": "Some indigenous guides and porters died on the march",
-    "result": "Spain learned of the Pacific and built a route across Panama to ship Andean silver to Europe."
-  },
-  "battle-of-chaldiran-1514": {
-    "deaths": "Several thousand killed on both sides",
-    "result": "Ottoman victory checked Safavid expansion and hardened the Sunni-Shia frontier.",
-    "note": "Casualty numbers are uncertain."
-  },
-  "ottoman-conquest-egypt-1517": {
-    "deaths": "Thousands killed in the campaign",
-    "result": "The Mamluks lost Syria, Egypt and the Hejaz; the Ottomans became the leading Sunni power.",
-    "note": "Battle casualties are not reliably recorded."
-  },
-  "reformation-ninety-five-theses-1517": {
-    "deaths": "Not directly fatal",
-    "result": "Opened the Protestant Reformation, which led to decades of religious conflict and permanently divided Western Christianity.",
-    "note": "The theses themselves were an academic protest; the deaths came in later religious wars."
-  },
-  "magellan-elcano-circumnavigation-1519": {
-    "deaths": "About 250 of roughly 270 crew died, mostly from scurvy, starvation and fighting",
-    "result": "The survivors proved the globe could be circled and opened the Pacific to European exploration.",
-    "note": "Many died after the expedition split; only 18 returned on the Victoria."
-  },
-  "fall-of-tenochtitlan-1521": {
-    "deaths": "Tens of thousands of Aztecs and allies died in the siege and epidemics",
-    "displaced": "Much of the city’s population was killed or driven out",
-    "result": "The Aztec Empire fell and Spain established Mexico City as the capital of New Spain.",
-    "note": "Estimates of the siege and smallpox deaths vary widely."
-  },
-  "diet-of-worms-1521": {
-    "deaths": "None directly",
-    "result": "Luther was outlawed but protected in Saxony; the Reformation spread despite imperial bans.",
-    "note": "The dispute was political and religious at this stage, not a military battle."
-  },
-  "suleiman-captures-rhodes-1522": {
-    "deaths": "Thousands of Ottoman soldiers and hundreds of knights and islanders died",
-    "result": "The Knights Hospitaller left Rhodes for Malta; the Ottomans secured the eastern Aegean.",
-    "note": "Casualty figures are not reliably recorded."
-  },
-  "german-peasants-war-1524": {
-    "deaths": "About 70,000 to 100,000 rebels and others",
-    "result": "Princes crushed the revolt and serfdom hardened in much of Germany; the Reformation survived in moderate forms.",
-    "note": "Estimates vary; most victims were peasants killed after battles."
-  },
-  "first-battle-of-panipat-1526": {
-    "deaths": "Thousands of Lodi soldiers, including Sultan Ibrahim Lodi",
-    "result": "Babur founded the Mughal Empire, which ruled India until 1857.",
-    "note": "Army sizes and casualties in medieval battles are often exaggerated; estimates vary."
-  },
-  "battle-of-mohacs-1526": {
-    "deaths": "About 14,000 to 20,000 Hungarian soldiers and thousands of Ottomans",
-    "result": "Hungary lost its independence and was divided between the Ottomans, Habsburgs and Transylvania.",
-    "note": "Estimates vary; the battle lasted only about two hours."
-  },
-  "sack-of-rome-1527": {
-    "deaths": "Thousands of Romans and defenders killed",
-    "displaced": "Tens of thousands fled the city",
-    "result": "Rome was devastated, the pope lost political leverage and the Italian Renaissance declined.",
-    "note": "Casualty figures vary widely."
-  },
-  "siege-of-vienna-1529": {
-    "deaths": "Thousands of Ottoman soldiers died from disease, cold and fighting",
-    "result": "The Ottomans withdrew; Habsburg Austria emerged as the leading Christian power in central Europe.",
-    "note": "Casualty estimates vary; disease killed more than battle."
-  },
-  "battle-of-cajamarca-1532": {
-    "deaths": "About 2,000 to 7,000 Inca attendants killed",
-    "result": "Atahualpa’s capture led to the Spanish conquest of the Inca Empire and the silver mines of Potosí.",
-    "note": "Spanish accounts give the only detailed figures and may be inflated."
-  },
-  "english-reformation-supremacy-1534": {
-    "deaths": "Not reliably recorded",
-    "result": "The Church of England broke from Rome; centuries of religious conflict and the dissolution of the monasteries followed.",
-    "note": "Executions of those who refused the oath came later and numbered in the hundreds."
-  },
-  "cartier-claims-canada-1534": {
-    "deaths": "Not reliably recorded",
-    "result": "France claimed the St. Lawrence valley and founded New France, which it lost to Britain in 1763."
-  },
-  "calvin-institutes-1536": {
-    "deaths": "Not directly fatal",
-    "result": "Calvinism became a major branch of Protestantism and shaped the politics of Geneva, the Dutch Republic, Scotland and New England."
-  },
-  "copernicus-de-revolutionibus-1543": {
-    "deaths": "Not applicable",
-    "result": "Heliocentrism became the foundation of modern astronomy after decades of debate."
-  },
-  "vesalius-fabrica-1543": {
-    "deaths": "Not applicable",
-    "result": "Human anatomy replaced animal-based authority in medicine and transformed how doctors were trained."
-  },
-  "potosi-founded-1545": {
-    "deaths": "Tens of thousands of indigenous labourers over three centuries",
-    "displaced": "Thousands of mitayo workers were forcibly relocated to Potosí",
-    "result": "Potosí became the silver engine of the Spanish Empire and a global economic hub."
-  },
-  "council-of-trent-1545": {
-    "deaths": "Not directly fatal",
-    "result": "The Catholic Church reformed itself and drew a firm line against Protestantism, shaping modern Catholicism."
-  },
-  "ivan-iv-crowned-tsar-1547": {
-    "deaths": "Not directly fatal",
-    "result": "The tsardom became Russia’s central political institution and lasted until 1917."
-  },
-  "peace-of-augsburg-1555": {
-    "deaths": "Not directly fatal",
-    "result": "Lutheranism gained legal recognition and the Empire avoided major religious war for 63 years."
-  },
-  "muscovy-company-founded-1555": {
-    "deaths": "Not applicable",
-    "result": "The Muscovy Company pioneered English chartered trade and helped inspire the Levant and East India companies."
-  },
-  "shaanxi-earthquake-1556": {
-    "deaths": "About 830,000 (official Ming estimate)",
-    "affected": "Hundreds of thousands more injured or left homeless",
-    "result": "Cities across Shaanxi were rebuilt; the disaster remains the deadliest earthquake on record.",
-    "note": "The 830,000 figure is an official chronicle count and may include later famine and epidemic deaths."
-  },
-  "charles-v-abdicates-1556": {
-    "deaths": "Not directly fatal",
-    "result": "The Habsburg lands were split between Philip II and Ferdinand I, creating two enduring dynastic powers."
-  },
-  "macau-settled-1557": {
-    "deaths": "Not applicable",
-    "result": "Macau grew into a major trade and missionary gateway and later a global gambling and tourism centre."
-  },
-  "elizabeth-i-queen-1558": {
-    "deaths": "Not directly fatal",
-    "result": "Elizabeth restored Protestantism, stabilised England after decades of religious turmoil and made it a major naval power."
-  },
-  "peace-cateau-cambresis-1559": {
-    "deaths": "Not directly fatal",
-    "result": "Spain became the dominant power in Italy and the Low Countries, and France turned to its Wars of Religion."
-  },
-  "french-wars-of-religion-1562": {
-    "deaths": "2 to 4 million soldiers and civilians",
-    "result": "The Edict of Nantes gave Huguenots limited toleration and ended 36 years of civil war.",
-    "note": "Estimates vary widely; the wars also caused famine and disease."
-  },
-  "battle-of-talikota-1565": {
-    "deaths": "Tens of thousands of soldiers and civilians",
-    "result": "Vijayanagara collapsed and Hampi was abandoned; the Deccan sultanates dominated the region until Mughal expansion.",
-    "note": "Casualty figures are uncertain."
-  },
-  "st-augustine-founded-1565": {
-    "deaths": "Not directly fatal",
-    "result": "St. Augustine became the base of Spanish Florida and remains the oldest European-founded city in the continental United States."
-  },
-  "iconoclastic-fury-1566": {
-    "deaths": "Not reliably recorded in the iconoclastic riots themselves",
-    "result": "Spanish reprisals drove the Netherlands into open revolt and a long war for independence."
-  },
-  "dutch-revolt-begins-1568": {
-    "deaths": "Tens of thousands of soldiers and civilians",
-    "result": "The northern Netherlands won independence as the Dutch Republic; the southern provinces stayed under Spain and later became Belgium.",
-    "note": "The war was long and casualty estimates are approximate."
-  },
-  "union-of-lublin-1569": {
-    "deaths": "Not directly fatal",
-    "result": "The Commonwealth became a major European power for two centuries before being partitioned by Russia, Prussia and Austria."
-  },
-  "mercator-map-1569": {
-    "deaths": "Not applicable",
-    "result": "Mercator’s projection became the standard for nautical charts and the most widely recognised world map image."
-  },
-  "battle-of-lepanto-1571": {
-    "deaths": "About 25,000 to 30,000 killed on both sides",
-    "affected": "Thousands wounded and thousands of galley slaves freed",
-    "result": "The Holy League victory broke Ottoman naval dominance and checked expansion in the western Mediterranean.",
-    "note": "Estimates vary; about 12,000 Christian galley slaves were freed."
-  },
-  "manila-founded-1571": {
-    "deaths": "Not directly fatal",
-    "result": "Manila became the centre of Spanish rule in the Philippines and the western end of the trans-Pacific silver trade."
-  },
-  "st-bartholomews-day-massacre-1572": {
-    "deaths": "About 5,000 to 30,000 across France, including about 3,000 in Paris",
-    "result": "The massacre intensified the French Wars of Religion and discredited the crown’s claim to moderate religious policy.",
-    "note": "Estimates vary widely by city and source."
-  },
-  "tycho-supernova-1572": {
-    "deaths": "Not applicable",
-    "result": "It helped demolish the idea of an unchanging cosmos and established Tycho’s fame as an astronomer."
-  },
-  "drake-circumnavigation-1577": {
-    "deaths": "About 70 of the roughly 160 crew survived the voyage",
-    "result": "Drake’s raid enriched England and helped fuel open war with Spain, while showing the Pacific was open to English ships."
-  },
-  "battle-of-alcacer-quibir-1578": {
-    "deaths": "About 8,000 to 12,000 Portuguese and allied dead; thousands captured",
-    "result": "Portugal lost its army and king, and Spain annexed Portugal in 1580.",
-    "note": "Estimates vary; thousands were taken prisoner."
-  },
-  "iberian-union-1580": {
-    "deaths": "Not directly fatal",
-    "result": "The united Iberian crowns controlled the world’s largest overseas empire until Portugal broke away in 1640."
-  },
-  "gregorian-calendar-1582": {
-    "deaths": "Not applicable",
-    "result": "The Gregorian calendar became the global civil standard, though adoption took centuries in some countries."
-  },
-  "roanoke-colony-founded-1585": {
-    "deaths": "The fate of the roughly 115 lost colonists is unknown",
-    "displaced": "The entire second colony disappeared",
-    "result": "Roanoke failed, but the mystery helped inspire later English settlement at Jamestown in 1607."
-  },
-  "spanish-armada-1588": {
-    "deaths": "About 15,000 to 20,000 Spanish and Portuguese died, mostly from storms and disease",
-    "affected": "Thousands captured or shipwrecked",
-    "result": "Spain’s invasion failed, England remained Protestant and independent, and English sea power grew.",
-    "note": "Estimates vary; most losses came after the battle."
-  },
-  "hideyoshi-unifies-japan-1590": {
-    "deaths": "Not directly fatal in 1590, though the wars of unification killed many",
-    "result": "Japan was unified under Hideyoshi and then the Tokugawa shogunate, which ruled until 1868."
-  },
-  "imjin-war-1592": {
-    "deaths": "Hundreds of thousands of soldiers and civilians, perhaps up to a million",
-    "result": "Japan withdrew; Korea was devastated, the Ming dynasty was weakened, and Korea remained independent.",
-    "note": "Estimates vary widely; Korea’s civilian toll was especially severe."
-  },
-  "dutch-first-east-indies-voyage-1595": {
-    "deaths": "More than half of the roughly 250 crew died, mostly of scurvy",
-    "result": "The voyage proved the Dutch route to the Spice Islands and led directly to the founding of the VOC in 1602."
-  },
-  "edict-of-nantes-1598": {
-    "deaths": "Not directly fatal",
-    "result": "The edict ended the French Wars of Religion and gave Huguenots limited toleration until its revocation in 1685."
+  "abbas-i-safavid-shah-1587": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Launched a reign of more than 41 years that rebuilt Safavid power and made Isfahan a great capital."
   },
   "abbas-moves-capital-isfahan-1598": {
-    "deaths": "Not applicable",
-    "result": "Isfahan became the Safavid capital and one of the great cities of the Islamic world, famed for its squares, mosques and bridges."
+    "deaths": null,
+    "affected": "Armenian artisans and merchants forcibly resettled in New Julfa",
+    "displaced": null,
+    "result": "Isfahan became the Safavid capital and one of the world's largest and finest cities."
   },
-  "africans-arrive-caribbean-1502": {
-    "deaths": "Millions died during capture, the Middle Passage and enslavement",
-    "displaced": "Over 12 million Africans forcibly transported across the Atlantic",
-    "result": "Created plantation economies and racial slavery across the Americas that shaped societies for centuries.",
-    "note": "Totals span the entire transatlantic trade from the 16th to the 19th century."
+  "abdication-of-charles-v-1556": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Split the Habsburg inheritance into Spanish and Austrian branches under Philip II and Ferdinand I."
   },
-  "hispaniola-smallpox-1518": {
-    "deaths": "Thousands to hundreds of thousands on Hispaniola; millions across the Americas within decades",
-    "result": "Taíno society collapsed, and smallpox became a decisive ally of Spanish conquest in Mexico and beyond.",
-    "note": "Estimates of Taíno population and deaths vary widely."
+  "affair-of-placards-1534": {
+    "deaths": "Not reliably recorded; several Protestants burned",
+    "affected": "Calvin and other Protestants fled France",
+    "displaced": null,
+    "result": "Francis I abandoned conciliation and began harsh repression of French Protestants.",
+    "note": "Exact execution toll is unrecorded; the first victim was burned on 13 November 1534."
   },
-  "smallpox-mexico-1520": {
-    "deaths": "Hundreds of thousands in the Valley of Mexico during the 1520 outbreak",
-    "result": "The Aztec leadership was decimated and Tenochtitlan fell to Cortés the following year.",
-    "note": "Estimates vary widely; the epidemic spread far beyond the capital."
-  },
-  "huguenot-refugees-1572": {
-    "deaths": "Thousands killed in the massacres that triggered the flight",
-    "displaced": "Tens of thousands fled after 1572; about 200,000 after 1685",
-    "result": "Huguenot communities took root across Protestant Europe and later in North America and South Africa.",
-    "note": "The 1685 exodus was far larger than the flight after 1572.",
+  "afonso-i-kongo-slave-letter-1526": {
+    "deaths": null,
+    "affected": "Freeborn Kongolese kidnapped and shipped into slavery",
+    "displaced": "Thousands enslaved and exported",
+    "result": "Afonso's protest failed to stop Kongo's growing slave trade with Portugal.",
+    "note": "Exact numbers exported in the 1520s are unknown; Portuguese demand kept rising.",
     "flows": [
       {
         "from": [
-          48.86,
-          2.35
+          -6.267,
+          14.247
         ],
         "to": [
-          46.2,
-          6.14
+          38.7223,
+          -9.1393
         ],
-        "label": "Paris to Geneva"
-      },
-      {
-        "from": [
-          48.86,
-          2.35
-        ],
-        "to": [
-          51.51,
-          -0.13
-        ],
-        "label": "Paris to London"
-      },
-      {
-        "from": [
-          48.86,
-          2.35
-        ],
-        "to": [
-          52.37,
-          4.9
-        ],
-        "label": "Paris to Amsterdam"
+        "label": "Mbanza Kongo to Lisbon"
       }
     ]
   },
-  "cocoliztli-epidemic-1576": {
-    "deaths": "About 2 to 2.5 million in 1576; 7 to 17 million across both epidemics",
-    "affected": "Much of the surviving indigenous population was weakened",
-    "result": "Indigenous society in central Mexico was devastated and Spanish colonial structures expanded into the depopulated land.",
-    "note": "The cause is still debated; estimates of the toll vary."
+  "battle-of-alcacer-quibir-1578": {
+    "deaths": "About 8,000 Portuguese and allied dead",
+    "affected": "About 15,000 captured and enslaved",
+    "displaced": null,
+    "result": "Moroccan victory killed King Sebastian and led to Portugal's union with Spain in 1580.",
+    "note": "Figures are approximate; nearly the whole Portuguese nobility was killed or captured."
+  },
+  "battle-of-chaldiran-1514": {
+    "deaths": "Not reliably recorded",
+    "affected": "Safavid army routed; Tabriz briefly occupied and plundered",
+    "displaced": null,
+    "result": "Ottoman victory halted Safavid westward expansion and began 41 years of Ottoman-Safavid war.",
+    "note": "Casualties are not reliably recorded; Ismail was wounded and never campaigned again."
+  },
+  "battle-of-curalaba-1598": {
+    "deaths": "Not reliably recorded; governor and most of his party killed",
+    "affected": "Seven Spanish settlements destroyed; survivors fled or died",
+    "displaced": null,
+    "result": "Mapuche victory ended Spanish conquest in southern Chile and held the frontier for centuries.",
+    "note": "The ambush took place in December 1598; English and Spanish sources differ on the exact day."
+  },
+  "battle-of-diu-1509": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": null,
+    "result": "Portuguese naval victory broke the Gujarat-Mamluk-Calicut alliance and opened the Indian Ocean to Portuguese trade.",
+    "note": "Casualties are not reliably recorded; Portuguese spoils included 600 bronze guns."
+  },
+  "battle-of-lepanto-1571": {
+    "deaths": "About 7,500 Christian and 30,000 Ottoman dead",
+    "affected": "About 10,000 Ottoman prisoners; thousands of slaves freed",
+    "displaced": null,
+    "result": "Holy League smashed the Ottoman fleet, checking Ottoman naval dominance in the Mediterranean.",
+    "note": "Some sources give higher losses, up to 10,000 Christian and 40,000 Ottoman dead."
+  },
+  "battle-of-mohacs-1526": {
+    "deaths": "About 14,000 in battle plus 2,000 executed",
+    "affected": "Hungarian army destroyed; Louis II killed",
+    "displaced": null,
+    "result": "Ottoman victory led to the partition of Hungary and ended its independence.",
+    "note": "Ottoman losses were lighter; Hungarian figures are estimates from chronicles."
+  },
+  "battle-of-okehazama-1560": {
+    "deaths": "Not reliably recorded; Yoshimoto and senior officers killed",
+    "affected": "Imagawa army collapsed and fled",
+    "displaced": null,
+    "result": "Oda Nobunaga's victory made him a leading contender to unify Japan.",
+    "note": "Casualties were not reliably recorded; Yoshimoto's death was the decisive loss."
+  },
+  "battle-of-pavia-1525": {
+    "deaths": "Not reliably recorded",
+    "affected": "Francis I and many French nobles captured",
+    "displaced": null,
+    "result": "Habsburg victory captured Francis I and ended French hopes in Italy for a generation.",
+    "note": "Casualties were not reliably recorded; Francis was held in Spain until 1526."
+  },
+  "battle-of-preveza-1538": {
+    "deaths": "About 400 Ottoman dead; Christian toll unrecorded",
+    "affected": "About 3,000 prisoners by Ottoman and English accounts",
+    "displaced": null,
+    "result": "Ottoman naval victory secured Ottoman supremacy in the Mediterranean until Lepanto.",
+    "note": "Christian losses are uncertain; sources disagree sharply on ships and prisoners."
+  },
+  "battle-of-talikota-1565": {
+    "deaths": "Not reliably recorded",
+    "affected": "Vijayanagara sacked and abandoned; Rama Raya beheaded",
+    "displaced": null,
+    "result": "Deccan sultanates broke Vijayanagara, ending its imperial power in southern India.",
+    "note": "The battle's casualties are not reliably recorded; primary accounts differ sharply."
+  },
+  "battle-of-tondibi-1591": {
+    "deaths": "Not reliably recorded",
+    "affected": "Songhai army routed; Gao, Timbuktu and Djenné sacked",
+    "displaced": null,
+    "result": "Moroccan victory destroyed the Songhai Empire, which fragmented into smaller states.",
+    "note": "Casualty figures are not reliably recorded; the battle lasted about two hours."
+  },
+  "battle-of-wayna-daga-1543": {
+    "deaths": "Not reliably recorded; Imam Ahmad killed",
+    "affected": "Adal army routed; Ottoman contingent nearly wiped out",
+    "displaced": null,
+    "result": "Ethiopian-Portuguese victory killed Imam Ahmad and preserved Ethiopian independence.",
+    "note": "Casualties are unrecorded, and sources give different dates for the battle."
+  },
+  "cabral-arrives-brazil-1500": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Opened Portuguese colonization of Brazil and secured Portugal's claim in South America."
+  },
+  "capture-of-malacca-1511": {
+    "deaths": "Not reliably recorded for Malaccans; 28 Portuguese killed",
+    "affected": "About 40,000 inhabitants; city sacked",
+    "displaced": null,
+    "result": "Portugal controlled Malacca and its Strait, redirecting Asian spice trade through Portuguese ports.",
+    "note": "Malaccan casualties were not reliably recorded; Portuguese losses were 28 dead."
+  },
+  "cartier-arrives-st-lawrence-1534": {
+    "deaths": null,
+    "affected": "Donnacona's two sons kidnapped",
+    "displaced": null,
+    "result": "Cartier claimed Canada for France and opened French exploration of the St. Lawrence."
+  },
+  "copernicus-de-revolutionibus-1543": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Offered the first full heliocentric model of the solar system and began the scientific revolution."
+  },
+  "cortes-lands-mexico-1519": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Cortés founded Veracruz, scuttled his ships and marched inland, opening the conquest of the Aztec Empire."
+  },
+  "council-of-trent-1545": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Defined Catholic doctrine and launched the Counter-Reformation, shaping the Church for centuries."
+  },
+  "drake-circumnavigation-1577": {
+    "deaths": "Many crew died or were lost on the voyage",
+    "affected": "Survivors returned on the Golden Hind",
+    "displaced": null,
+    "result": "Second completed circumnavigation and first by an English captain; it challenged Spanish power and enriched England.",
+    "note": "Five ships sailed; only the Golden Hind returned in 1580, carrying treasure and spices."
+  },
+  "dutch-revolt-1568": {
+    "deaths": "Not reliably recorded for the opening campaign",
+    "affected": null,
+    "displaced": null,
+    "result": "Started the Eighty Years' War, which ended with an independent Dutch Republic in 1648.",
+    "note": "Full war casualties are debated; the revolt began with the rebel victory at Heiligerlee."
+  },
+  "edict-of-nantes-1598": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Ended the French Wars of Religion and granted Huguenots limited rights until the edict was revoked in 1685."
+  },
+  "english-act-of-supremacy-1534": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Made Henry VIII head of the Church of England, severing England from papal authority."
+  },
+  "fall-of-tenochtitlan-1521": {
+    "deaths": "100,000 to 240,000 in the campaign overall",
+    "affected": "City sacked; survivors killed, captured or displaced",
+    "displaced": null,
+    "result": "Spanish and Indigenous allies captured Tenochtitlan, ending the Aztec Empire and founding New Spain.",
+    "note": "Includes warriors and civilians over the 1519 to 1521 campaign; estimates vary widely."
+  },
+  "first-battle-of-panipat-1526": {
+    "deaths": "About 20,000 or more Lodi troops, including Ibrahim Lodi",
+    "affected": "Thousands more killed in the retreat",
+    "displaced": null,
+    "result": "Babur's victory ended the Lodi Sultanate and founded the Mughal Empire in India.",
+    "note": "Figures come from contemporary chronicles and are approximate."
+  },
+  "german-peasants-war-1524": {
+    "deaths": "Up to 100,000 of about 300,000 rebels",
+    "affected": "Survivors fined and repressed",
+    "displaced": null,
+    "result": "Aristocratic armies crushed the revolt, killing tens of thousands and reinforcing princely power.",
+    "note": "Casualty estimates are uncertain; up to 100,000 is the upper figure."
+  },
+  "great-plague-lisbon-1569": {
+    "deaths": "About 50,000 to 60,000",
+    "affected": "Out of about 120,000 residents",
+    "displaced": null,
+    "result": "One of Portugal's deadliest epidemics, followed by another severe plague in 1579 to 1583.",
+    "note": "Estimates range from 50,000 to 60,000 for 1569 to 1570; about half the city's population."
+  },
+  "great-siege-of-malta-1565": {
+    "deaths": "About 25,000 to 35,000 Ottoman troops",
+    "affected": "Defenders lost a third; Malta lost a third of its people",
+    "displaced": null,
+    "result": "Knights Hospitaller held Malta, forcing the Ottomans to withdraw after nearly four months.",
+    "note": "Ottoman estimates range from 25,000 to 35,000; figures for the defenders are incomplete."
+  },
+  "gregorian-calendar-1582": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Became the world's dominant civil calendar, adopted by most countries by the 20th century."
+  },
+  "hawkins-slave-voyage-1562": {
+    "deaths": null,
+    "affected": "About 300 Africans captured and enslaved",
+    "displaced": "About 300 forcibly transported to Hispaniola",
+    "result": "Helped establish English participation in the Atlantic slave trade.",
+    "note": "Hawkins sold captives at Isabela, Puerto Plata and Monte Christi for pearls, hides and sugar.",
+    "flows": [
+      {
+        "from": [
+          8.482,
+          -13.234
+        ],
+        "to": [
+          19.79,
+          -70.69
+        ],
+        "label": "Sierra Leone to Hispaniola"
+      }
+    ]
+  },
+  "hispaniola-smallpox-1518": {
+    "deaths": "Up to a third of remaining Taínos by May 1519",
+    "affected": "Taíno population had already fallen to 26,334 by 1514",
+    "displaced": null,
+    "result": "First documented smallpox epidemic in the Americas devastated Hispaniola and helped spread disease to Mexico.",
+    "note": "Pre-contact population estimates vary widely; smallpox was one of several causes of collapse."
+  },
+  "honnoji-incident-1582": {
+    "deaths": "Not reliably recorded; Nobunaga and his son died",
+    "affected": "Oda leadership decapitated; Hideyoshi took power",
+    "displaced": null,
+    "result": "Oda Nobunaga's death opened the way for Toyotomi Hideyoshi to seize power and finish unifying Japan.",
+    "note": "Nobunaga committed seppuku; his body was never found."
+  },
+  "iberian-union-1580": {
+    "deaths": "Not reliably recorded in the brief succession war",
+    "affected": null,
+    "displaced": null,
+    "result": "Philip II became king of Portugal, uniting the Iberian crowns and overseas empires for 60 years.",
+    "note": "The union lasted until 1640 and preserved Portuguese laws and colonial administration."
+  },
+  "idah-war-1515": {
+    "deaths": "Not reliably recorded",
+    "affected": "Igala invasion force defeated; Benin's northern frontier secured",
+    "displaced": null,
+    "result": "Benin defeated the Igala, secured its northern frontier and elevated Queen Idia as first Iyoba.",
+    "note": "Fighting took place around 1515 to 1516; casualties are unrecorded."
+  },
+  "imjin-war-1592": {
+    "deaths": "About 1 million, including civilians",
+    "affected": "50,000 to 60,000 captives taken to Japan",
+    "displaced": null,
+    "result": "Japanese forces withdrew in 1598; Korea was devastated while Ming China and Joseon survived.",
+    "note": "Total includes famine and disease; combat deaths are estimated at 250,000 to 300,000."
+  },
+  "ismail-i-safavid-shah-1501": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Established Safavid rule and made Twelver Shi'ism Iran's official religion."
+  },
+  "ivan-iv-crowned-tsar-1547": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Created the Tsardom of Russia and established the tsar as its supreme ruler."
+  },
+  "levant-company-founded-1592": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Regulated English trade with the Ottoman Empire until 1825, with factories at Aleppo and Constantinople."
+  },
+  "luanda-founded-1576": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Became the administrative center of Portuguese Angola and a major port for the slave trade to Brazil."
+  },
+  "macau-settlement-1557": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Became a Portuguese trading and missionary hub and a bridge between China, Japan and Europe."
+  },
+  "magellan-elcano-circumnavigation-1519": {
+    "deaths": "About 250 of roughly 270 crew died",
+    "affected": "Only 18 men and one ship returned",
+    "displaced": null,
+    "result": "First circumnavigation of the globe proved a western sea route to Asia and revealed the scale of the Pacific.",
+    "note": "About 270 men sailed in 1519; 18 returned on the Victoria in 1522, plus three Moluccans."
+  },
+  "manila-founded-1571": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Became the capital of the Spanish East Indies and the hub of trans-Pacific trade."
+  },
+  "manila-galleon-route-1565": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "State-run trade linked Asia and the Americas until 1815, carrying goods one way and silver the other."
+  },
+  "mendana-marquesas-1595": {
+    "deaths": "About 200 Marquesans killed during the visit",
+    "affected": "Only about 100 of 378 expedition members survived to Manila",
+    "displaced": null,
+    "result": "First recorded European contact with the Marquesas; the expedition's colony failed.",
+    "note": "The 200 Marquesan deaths come from pilot Pedro Fernandes de Queirós's estimate."
+  },
+  "mendana-solomon-islands-1568": {
+    "deaths": "Not reliably recorded",
+    "affected": "Spanish-Islander clashes on Santa Isabel",
+    "displaced": null,
+    "result": "First recorded European contact with the Solomon Islands; Spain founded no lasting colony."
+  },
+  "munster-rebellion-1534": {
+    "deaths": "About 3,000 by one contemporary estimate",
+    "affected": "City starved and captured; leaders executed",
+    "displaced": null,
+    "result": "Anabaptist theocracy crushed; leaders executed and bodies hung in cages on St. Lambert's church.",
+    "note": "The 3,000 figure is a contemporary estimate; exact deaths are unknown."
+  },
+  "muscovy-company-founded-1555": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "First major English joint-stock company; opened Russian trade and survives today as a charity."
+  },
+  "ninety-five-theses-1517": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Launched the Protestant Reformation, splitting Western Christianity and challenging papal authority."
+  },
+  "ottoman-mamluk-war-1516": {
+    "deaths": "Not reliably recorded",
+    "affected": "Cairo sacked; Levant, Egypt and Hejaz absorbed",
+    "displaced": null,
+    "result": "Ottomans destroyed the Mamluk Sultanate and took Egypt, Syria and the Hejaz, becoming guardian of Mecca and Medina.",
+    "note": "Casualties were not reliably recorded; the war ended with Tuman Bay's execution in 1517."
+  },
+  "peace-of-augsburg-1555": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Legalized Lutheran-Catholic coexistence in the Holy Roman Empire and entrenched princely control over religion."
+  },
+  "portuguese-arrive-japan-1543": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Opened direct trade and cultural exchange between Japan and Europe."
+  },
+  "portuguese-conquest-goa-1510": {
+    "deaths": "About 6,800 by Albuquerque's estimate; 50 Portuguese",
+    "affected": "City sacked for four days; Muslim residents killed or fled",
+    "displaced": null,
+    "result": "Goa became the capital of Portuguese India and remained Portuguese until 1961.",
+    "note": "Albuquerque's figures for the dead are likely inflated and contested."
+  },
+  "potosi-silver-boom-1545": {
+    "deaths": "Not reliably recorded in the mines",
+    "affected": "13,000 Indigenous men conscripted each year under the mita",
+    "displaced": null,
+    "result": "Potosí became the silver engine of the Spanish Empire and one of the world's largest cities.",
+    "note": "Mine deaths were not reliably recorded; conditions for conscripted workers were brutal."
+  },
+  "roanoke-colony-1585": {
+    "deaths": "Not reliably recorded; colony's fate unknown",
+    "affected": "About 115 settlers vanished",
+    "displaced": null,
+    "result": "England's first colony in America failed; the Lost Colony remains an enduring mystery.",
+    "note": "The 1585 outpost was evacuated; the 1587 colony vanished before White returned in 1590."
+  },
+  "sack-of-kilwa-1505": {
+    "deaths": "Not reliably recorded",
+    "affected": "City sacked; sultan fled",
+    "displaced": null,
+    "result": "Portuguese sacked Kilwa and forced Swahili coast ports under tribute.",
+    "note": "Casualties were not recorded; Almeida's 500 troops stormed the town."
+  },
+  "sao-paulo-founded-1554": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Grew from a Jesuit mission into Brazil's largest city and a base for interior expansion."
+  },
+  "second-battle-of-panipat-1556": {
+    "deaths": "About 5,000 on the field, plus many killed in flight",
+    "affected": "Hemu captured and executed; Delhi and Agra recovered",
+    "displaced": null,
+    "result": "Mughal victory restored Delhi and Agra and secured Akbar's throne.",
+    "note": "The 5,000 figure is from contemporary accounts and excludes fleeing troops."
+  },
+  "shaanxi-earthquake-1556": {
+    "deaths": "About 830,000 recorded population loss",
+    "affected": "Direct quake deaths near 100,000; famine and plague followed",
+    "displaced": "Hundreds of thousands uprooted",
+    "result": "Remains the deadliest earthquake in recorded history.",
+    "note": "830,000 is the fall in imperial registers, including deaths, migration and famine."
+  },
+  "sher-shah-suri-found-sur-empire-1540": {
+    "deaths": "Not reliably recorded",
+    "affected": "Mughal army routed; Humayun fled to Sindh",
+    "displaced": null,
+    "result": "Sher Shah Suri drove out Humayun and ruled northern India until the Mughals returned in 1555 to 1556.",
+    "note": "Casualties from Chausa and Kannauj were not reliably recorded."
+  },
+  "siege-of-odawara-1590": {
+    "deaths": "Few battle deaths; Hōjō leaders forced to commit seppuku",
+    "affected": "Hōjō clan submitted; Tokugawa gained Kanto",
+    "displaced": null,
+    "result": "Hōjō surrendered, Hideyoshi completed Japan's unification and Ieyasu gained the Kanto base.",
+    "note": "The three-month siege was mostly a standoff and starvation contest."
+  },
+  "siege-of-vienna-1529": {
+    "deaths": "Not reliably recorded",
+    "affected": "About 20,000 captured in surrounding lands",
+    "displaced": null,
+    "result": "Ottoman siege failed, checking Suleiman's advance up the Danube and heartening Habsburg Europe.",
+    "note": "Siege deaths were not reliably recorded; both armies suffered sickness and desertion."
+  },
+  "spanish-armada-1588": {
+    "deaths": "About 9,000 to 12,000 Spanish and Portuguese",
+    "affected": "Survivors stranded in Scotland and Ireland, some captured",
+    "displaced": null,
+    "result": "English attacks and storms broke the Armada; the invasion of England failed and England stayed Protestant.",
+    "note": "Of 25,696 men who left Coruña, 13,399 returned; up to 24 ships were wrecked."
+  },
+  "spanish-conquest-inca-1532": {
+    "deaths": "Not reliably recorded; thousands in battles and reprisals",
+    "affected": "Atahualpa executed; Inca state dismantled",
+    "displaced": null,
+    "result": "Spanish capture of Atahualpa destroyed the Inca Empire and opened the conquest of Peru.",
+    "note": "Battlefield deaths at Cajamarca are uncertain; disease and civil war preceded the invasion."
+  },
+  "st-augustine-founded-1565": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Became the oldest continuously occupied European-founded city in the contiguous United States."
+  },
+  "st-bartholomew-massacre-1572": {
+    "deaths": "About 5,000 to 30,000 across France",
+    "affected": "Thousands more converted or fled",
+    "displaced": null,
+    "result": "Decapitated Huguenot leadership and intensified the French Wars of Religion.",
+    "note": "Estimates vary widely; moderate counts put about 3,000 dead in Paris."
+  },
+  "treaty-of-constantinople-1590": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Ottomans kept Georgia, Azerbaijan, Tabriz and Baghdad; Abbas I later recovered most of the lost lands.",
+    "note": "Ended the Ottoman-Safavid War of 1578 to 1590; no casualty totals are reliable."
+  },
+  "union-of-lublin-1569": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Created the Polish-Lithuanian Commonwealth, a major European power that lasted until 1795."
+  },
+  "union-of-utrecht-1579": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Became the constitutional foundation of the Dutch Republic, independent in 1588."
+  },
+  "vesalius-fabrica-1543": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Transformed anatomy and medicine by replacing Galenic dogma with direct human dissection."
+  },
+  "waldseemuller-map-1507": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "The name America spread across European maps and became permanent."
+  },
+  "yermak-siberia-1582": {
+    "deaths": "Not reliably recorded; Yermak died in 1585",
+    "affected": "Sibir Khanate's capital taken; Tatar resistance continued",
+    "displaced": null,
+    "result": "Opened Siberia to Russian conquest and the fur trade."
   }
 }
