@@ -504,10 +504,13 @@ export function GlobeScene({
         }
 
         const point = globe.getScreenCoords(marker.lat, marker.lng, 0.045);
+        // Position the anchor first so a war marker's flames keep burning even if its label is tucked away.
+        element.style.transform = `translate3d(${point.x.toFixed(1)}px, ${point.y.toFixed(1)}px, 0)`;
+        element.style.opacity = '1';
         const labelWidth = label.offsetWidth;
         const labelHeight = label.offsetHeight;
         if (!labelWidth || !labelHeight) {
-          element.style.opacity = '0';
+          label.style.opacity = '0';
           continue;
         }
 
@@ -573,7 +576,7 @@ export function GlobeScene({
         }
 
         if (!best) {
-          element.style.opacity = '0';
+          label.style.opacity = '0';
           continue;
         }
 
@@ -592,15 +595,14 @@ export function GlobeScene({
             };
           }
         } else if (bestScore > 0) {
-          // A compact label that cannot fit cleanly stays hidden; its 3D marker and hover tip remain.
-          element.style.opacity = '0';
+          // A compact label that cannot fit cleanly stays hidden; its 3D marker, flames and hover tip remain.
+          label.style.opacity = '0';
           continue;
         }
 
         label.style.left = `${Math.round(best.dx)}px`;
         label.style.top = `${Math.round(best.dy)}px`;
-        element.style.transform = `translate3d(${point.x.toFixed(1)}px, ${point.y.toFixed(1)}px, 0)`;
-        element.style.opacity = '1';
+        label.style.opacity = '1';
         placed.push(best.rect);
       }
     };
@@ -746,10 +748,16 @@ export function GlobeScene({
         {markers.map((marker) => {
           const parts = placeParts(marker.top.place);
           const colorStyle = { '--pin-color': `var(--cat-${marker.top.category})` } as CSSProperties;
+          const hasWar = marker.events.some((event) => event.category === 'war');
+          const fireStyle = {
+            '--fire-scale': marker.selected ? 1.3 : marker.importance === 3 ? 1.14 : 1,
+          } as CSSProperties;
           return (
             <div key={marker.key} className="globe-label-anchor" data-marker-key={marker.key}>
-              {marker.top.category === 'war' && (
-                <span className="globe-fire" aria-hidden="true">
+              {hasWar && (
+                <span className="globe-fire" style={fireStyle} aria-hidden="true">
+                  <i />
+                  <i />
                   <i />
                   <i />
                   <i />
