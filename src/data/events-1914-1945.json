@@ -448,7 +448,10 @@
       "Leon Trotsky",
       "Alexander Kerensky"
     ],
-    "source": "https://en.wikipedia.org/wiki/October_Revolution"
+    "source": "https://en.wikipedia.org/wiki/October_Revolution",
+    "facts": [
+      "The October Revolution took place in November under the Gregorian calendar: Russia still used the Julian calendar, then 13 days behind."
+    ]
   },
   {
     "id": "spanish-flu-pandemic-begins",
@@ -474,7 +477,10 @@
     "details": "The first major outbreak was recorded at Camp Funston, Fort Riley, Kansas, in March 1918; wartime troop movements carried the virus across continents. Three waves killed an estimated 17 to 50 million people, and perhaps up to 100 million, with unusual mortality among young adults.",
     "whyItMattered": "The pandemic exposed the fragility of wartime public health and left lasting lessons about disease surveillance, censorship and global preparedness.",
     "people": [],
-    "source": "https://en.wikipedia.org/wiki/Spanish_flu"
+    "source": "https://en.wikipedia.org/wiki/Spanish_flu",
+    "facts": [
+      "The 1918 flu killed an estimated 50 million people and struck down unusually many young adults, a pattern that puzzled doctors."
+    ]
   },
   {
     "id": "treaty-of-brest-litovsk",
@@ -1180,7 +1186,10 @@
     "details": "After a speculative boom, New York stocks fell sharply in late October 1929; on 29 October, known as Black Tuesday, some 16.4 million shares traded amid panic selling. The crash eroded bank and business confidence, and the ensuing Depression spread worldwide, driving unemployment to mass levels.",
     "whyItMattered": "The Crash and Depression discredited laissez-faire economics, fueled political extremism and prompted the New Deal and welfare-state reforms.",
     "people": [],
-    "source": "https://en.wikipedia.org/wiki/Wall_Street_crash_of_1929"
+    "source": "https://en.wikipedia.org/wiki/Wall_Street_crash_of_1929",
+    "facts": [
+      "Between 1929 and 1933, US industrial production fell by nearly half and unemployment reached about 25%."
+    ]
   },
   {
     "id": "dust-bowl-migration-begins",
@@ -2239,7 +2248,10 @@
       "Enrico Fermi",
       "Ernest Lawrence"
     ],
-    "source": "https://en.wikipedia.org/wiki/Manhattan_Project"
+    "source": "https://en.wikipedia.org/wiki/Manhattan_Project",
+    "facts": [
+      "The project employed more than 125,000 people at secret sites including Oak Ridge, Hanford and Los Alamos, most without knowing what the whole enterprise was for."
+    ]
   },
   {
     "id": "battle-of-stalingrad-begins",
@@ -2421,7 +2433,10 @@
       "Erwin Rommel",
       "Gerd von Rundstedt"
     ],
-    "source": "https://en.wikipedia.org/wiki/Normandy_landings"
+    "source": "https://en.wikipedia.org/wiki/Normandy_landings",
+    "facts": [
+      "D-Day was the largest seaborne invasion in history; a storm nearly forced a two-week delay."
+    ]
   },
   {
     "id": "bretton-woods-conference",
@@ -2493,7 +2508,10 @@
     "details": "On 27 January 1945, Red Army troops entered Auschwitz and Birkenau after the SS had forced most prisoners on death marches west. About 7,000 sick and exhausted survivors remained; of roughly 1.3 million people sent to the camp, 1.1 million were murdered, most of them Jews. The date is now International Holocaust Remembrance Day.",
     "whyItMattered": "Auschwitz became the central symbol of the Holocaust, and its liberation exposed Nazi crimes and gave the world a day of remembrance.",
     "people": [],
-    "source": "https://en.wikipedia.org/wiki/Auschwitz_concentration_camp"
+    "source": "https://en.wikipedia.org/wiki/Auschwitz_concentration_camp",
+    "facts": [
+      "Soviet troops entered Auschwitz-Birkenau on 27 January 1945; the date is now International Holocaust Remembrance Day."
+    ]
   },
   {
     "id": "germany-surrenders",
@@ -2548,7 +2566,10 @@
       "Charles Sweeney",
       "J. Robert Oppenheimer"
     ],
-    "source": "https://en.wikipedia.org/wiki/Atomic_bombings_of_Hiroshima_and_Nagasaki"
+    "source": "https://en.wikipedia.org/wiki/Atomic_bombings_of_Hiroshima_and_Nagasaki",
+    "facts": [
+      "The Hiroshima bomb, Little Boy, exploded about 600 metres above the city; Nagasaki’s Fat Man was the last nuclear weapon used in war."
+    ]
   },
   {
     "id": "soviet-invasion-of-manchuria",

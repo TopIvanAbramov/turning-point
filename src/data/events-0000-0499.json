@@ -1,0 +1,2013 @@
+[
+  {
+    "id": "han-china-turn-common-era-0",
+    "title": "Han China at the turn of the Common Era",
+    "category": "revolution",
+    "year": 0,
+    "endYear": 9,
+    "place": "Chang'an, China",
+    "lat": 34.32,
+    "lng": 108.84,
+    "iso3": [
+      "CHN",
+      "VNM",
+      "PRK"
+    ],
+    "importance": 3,
+    "summary": "At the turn of the Common Era, Han China is the most populous empire on earth, ruled from Chang'an through a Confucian bureaucracy.",
+    "details": "The year 0 is a timeline anchor, not a founding date: the Western Han had ruled since 202 BCE. A census in 2 CE counted 57.7 million people, and in 9 CE the regent Wang Mang would seize the throne and end the dynasty's first phase.",
+    "whyItMattered": "Han institutions, writing and Confucian governance set the template for Chinese civilisation and gave the Silk Road its eastern anchor.",
+    "people": [
+      "Emperor Ping of Han",
+      "Wang Mang"
+    ],
+    "facts": [
+      "The 2 CE census recorded 57,671,400 people, one of the earliest nationwide population counts in history.",
+      "The Han capital Chang'an was the eastern terminus of the Silk Road."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Han_dynasty"
+  },
+  {
+    "id": "polynesian-voyaging-network-0",
+    "title": "Polynesian voyaging links Tonga and Samoa at the turn of the Common Era",
+    "category": "exploration",
+    "year": 0,
+    "endYear": 499,
+    "place": "Tonga and Samoa",
+    "lat": -16.0,
+    "lng": -173.0,
+    "iso3": [
+      "TON",
+      "WSM"
+    ],
+    "importance": 2,
+    "summary": "At the turn of the Common Era, Ancestral Polynesian communities in Tonga and Samoa are linked by open-ocean voyaging.",
+    "details": "The year 0 is a timeline anchor: Tonga and Samoa had been settled by about 900 BCE, and voyaging between them and nearby islands continued through the first millennium. Eastern Polynesia, including the Marquesas and Hawaii, was not settled until around 1000 CE or later.",
+    "whyItMattered": "This West Polynesian seafaring culture later produced the double-hulled canoes and wayfinding methods that colonised the eastern Pacific.",
+    "people": [],
+    "facts": [
+      "Navigators used stars, ocean swells, wind patterns and birds to find land without instruments.",
+      "Double-hulled canoes could carry people, plants and livestock on long ocean voyages."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Polynesian_navigation"
+  },
+  {
+    "id": "roman-empire-augustus-0",
+    "title": "Roman Empire under Augustus at the turn of the Common Era",
+    "category": "revolution",
+    "year": 0,
+    "endYear": 14,
+    "place": "Rome, Italy",
+    "lat": 41.893,
+    "lng": 12.483,
+    "iso3": [
+      "ITA",
+      "EGY",
+      "FRA",
+      "ESP",
+      "GRC",
+      "TUR",
+      "SYR",
+      "TUN"
+    ],
+    "importance": 3,
+    "summary": "At the turn of the Common Era, the Roman Empire under Augustus is the Mediterranean's dominant power.",
+    "details": "The year 0 is a timeline anchor, not a founding date: Augustus had ruled since 27 BCE and would reign until 14 CE. His principate wrapped the old republic in one-man rule, while legions and client kings secured a ring of provinces from the Rhine to Egypt.",
+    "whyItMattered": "The Augustan settlement turned Rome from a conquering republic into a durable imperial system that shaped the Mediterranean for centuries.",
+    "people": [
+      "Augustus"
+    ],
+    "facts": [
+      "Augustus left a first-person account of his reign, the Res Gestae Divi Augusti, inscribed on monuments after his death.",
+      "He took the name Augustus in 27 BCE, and his reign ended with his death at Nola in 14 CE."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Roman_Empire"
+  },
+  {
+    "id": "silk-road-trade-network-0",
+    "title": "Silk Road trade network links Eurasia at the turn of the Common Era",
+    "category": "exploration",
+    "year": 0,
+    "endYear": 200,
+    "place": "Central Asia",
+    "lat": 41.0,
+    "lng": 69.0,
+    "iso3": [
+      "CHN",
+      "IND",
+      "IRN",
+      "IRQ",
+      "SYR",
+      "ITA",
+      "UZB",
+      "AFG"
+    ],
+    "importance": 3,
+    "summary": "At the turn of the Common Era, the Silk Road carries goods, faiths and technologies between Han China, Central Asia, India, Iran and Rome.",
+    "details": "The year 0 is a timeline anchor, not a founding date: the overland and maritime routes had been developing since the 2nd century BCE, when Han envoys opened contacts with Central Asia. Few traders crossed the whole route; goods changed hands at oasis cities such as Samarkand and Palmyra.",
+    "whyItMattered": "The Silk Road tied the great civilizations of Eurasia together and carried Buddhism, papermaking and eventually epidemic disease along with silk.",
+    "people": [],
+    "facts": [
+      "The name 'Silk Road' was coined by German geographer Ferdinand von Richthofen in 1877, long after the routes flourished.",
+      "Silk was only one of many goods; horses, glass, spices, furs and precious metals moved in both directions."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Silk_Road"
+  },
+  {
+    "id": "wang-mang-usurps-han-9",
+    "title": "Wang Mang seizes the Han throne and proclaims the Xin dynasty",
+    "category": "revolution",
+    "year": 9,
+    "place": "Chang'an, China",
+    "lat": 34.32,
+    "lng": 108.84,
+    "iso3": [
+      "CHN"
+    ],
+    "importance": 2,
+    "summary": "Wang Mang, a Han regent, usurps the throne and founds the short-lived Xin dynasty.",
+    "details": "A powerful Confucian official and uncle by marriage to the imperial family, Wang Mang took power as regent and then accepted the throne in 9 CE. He nationalized land, abolished slavery and issued new coinage, but floods, famine and rebellion brought his fall.",
+    "whyItMattered": "His reign ended the Western Han and his death in 23 opened the way for the Eastern Han restoration.",
+    "people": [
+      "Wang Mang"
+    ],
+    "facts": [
+      "Wang Mang tried to restore the ancient well-field system and limit private landholding.",
+      "Rebels stormed Chang'an in October 23 and killed Wang Mang, ending the Xin dynasty."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Wang_Mang"
+  },
+  {
+    "id": "teutoburg-forest-9",
+    "title": "Battle of the Teutoburg Forest",
+    "category": "war",
+    "year": 9,
+    "month": 9,
+    "place": "Kalkriese, Germany",
+    "lat": 52.408,
+    "lng": 8.129,
+    "iso3": [
+      "DEU",
+      "ITA"
+    ],
+    "importance": 3,
+    "summary": "An alliance of Germanic tribes under Arminius destroys three Roman legions under Varus.",
+    "details": "In September 9 CE, Arminius lured Publius Quinctilius Varus's marching column into forest ambushes near modern Kalkriese. Three legions were wiped out and Varus took his own life, ending Roman hopes of conquering Germany beyond the Rhine.",
+    "whyItMattered": "The defeat fixed the Rhine as Rome's frontier and became a founding memory of German resistance to Rome.",
+    "people": [
+      "Arminius",
+      "Publius Quinctilius Varus"
+    ],
+    "facts": [
+      "The lost eagles of Legions XVII, XVIII and XIX were recovered only in later campaigns, and the legion numbers were never used again.",
+      "Arminius was a Roman citizen and equestrian who had commanded auxiliary troops for Rome before turning against it."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Battle_of_the_Teutoburg_Forest"
+  },
+  {
+    "id": "kushan-empire-founded-30",
+    "title": "Kujula Kadphises founds the Kushan Empire in Bactria",
+    "category": "revolution",
+    "year": 30,
+    "endYear": 80,
+    "place": "Bactria, Afghanistan",
+    "lat": 36.7,
+    "lng": 66.9,
+    "iso3": [
+      "AFG",
+      "PAK",
+      "IND",
+      "UZB",
+      "TJK",
+      "TKM"
+    ],
+    "importance": 2,
+    "summary": "Kujula Kadphises unites Yuezhi clans and founds the Kushan Empire, which grows rich on Silk Road trade.",
+    "details": "A Yuezhi chief, Kujula consolidated power in Bactria and pressed south into Gandhara and the Kabul valley during the first century CE. His successors built an empire that stretched from Central Asia into northern India and became great patrons of Buddhism.",
+    "whyItMattered": "The Kushans made the crossroads of Central Asia and India a powerhouse of trade, coinage and Buddhist art for three centuries.",
+    "people": [
+      "Kujula Kadphises"
+    ],
+    "facts": [
+      "Kujula's coins imitated Greek royal types, a sign of the Hellenistic legacy in Bactria.",
+      "Under Kanishka I the Kushan Empire reached its height and helped carry Mahayana Buddhism to China."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Kushan_Empire"
+  },
+  {
+    "id": "roman-conquest-britain-43",
+    "title": "Claudius launches the Roman invasion of Britain",
+    "category": "war",
+    "year": 43,
+    "place": "Camulodunum, Britain",
+    "lat": 51.89,
+    "lng": 0.9,
+    "iso3": [
+      "GBR",
+      "ITA"
+    ],
+    "importance": 2,
+    "summary": "Emperor Claudius sends four legions to invade Britain, beginning nearly four centuries of Roman rule.",
+    "details": "In 43 CE Aulus Plautius led four legions and auxiliaries across the Channel and advanced to Camulodunum, capital of the Catuvellauni. Claudius joined briefly for the final push, and Britain became a Roman province; Wales and the north took decades to subdue.",
+    "whyItMattered": "The conquest opened Britain to Roman towns, roads, law and trade, and created a frontier society that shaped later British history.",
+    "people": [
+      "Claudius",
+      "Aulus Plautius",
+      "Caratacus"
+    ],
+    "facts": [
+      "The invasion force included the future emperor Vespasian, who commanded Legio II Augusta.",
+      "Camulodunum became Colchester, Britain's first Roman capital and a colonia for retired soldiers."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Roman_conquest_of_Britain"
+  },
+  {
+    "id": "periplus-erythraean-sea-50",
+    "title": "Periplus of the Erythraean Sea maps Indian Ocean trade",
+    "category": "exploration",
+    "year": 50,
+    "place": "Berenike, Egypt",
+    "lat": 23.91,
+    "lng": 35.48,
+    "iso3": [
+      "EGY",
+      "IND",
+      "ERI",
+      "YEM",
+      "SAU",
+      "OMN",
+      "PAK"
+    ],
+    "importance": 2,
+    "summary": "An anonymous Greek-speaking merchant writes a practical sailing guide to the ports of the Red Sea and Indian Ocean.",
+    "details": "The Periplus, probably written around the mid-1st century, lists routes from Berenike and Myos Hormos to Arabia, East Africa and India. It describes monsoon crossings, pepper at Muziris and the East African port of Rhapta, giving rare detail on Roman Indian Ocean commerce.",
+    "whyItMattered": "It is a key witness to the scale of Roman trade with India and Africa and to the monsoon routes that linked the Indian Ocean.",
+    "people": [],
+    "facts": [
+      "It says the open-ocean route to India was discovered by the navigator Hippalus.",
+      "The text survives through a 10th-century Byzantine manuscript."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Periplus_of_the_Erythraean_Sea"
+  },
+  {
+    "id": "boudica-revolt-60",
+    "title": "Boudica leads a revolt against Roman rule in Britain",
+    "category": "revolution",
+    "year": 60,
+    "endYear": 61,
+    "place": "Camulodunum, Britain",
+    "lat": 51.89,
+    "lng": 0.9,
+    "iso3": [
+      "GBR",
+      "ITA"
+    ],
+    "importance": 2,
+    "summary": "Queen Boudica of the Iceni raises eastern Britain in revolt, burning three Roman cities before her defeat.",
+    "details": "According to Tacitus, Boudica was flogged and her daughters raped after her husband's death, triggering a revolt in 60 or 61. Her forces destroyed Camulodunum, Londinium and Verulamium, but governor Suetonius Paulinus crushed them in a pitched battle.",
+    "whyItMattered": "The revolt exposed the fragility of the new province, yet its suppression secured Roman Britain for three centuries and made Boudica a national symbol.",
+    "people": [
+      "Boudica",
+      "Gaius Suetonius Paulinus",
+      "Prasutagus"
+    ],
+    "facts": [
+      "Around 70,000 to 80,000 Romans and Britons were reportedly killed by Boudica's followers.",
+      "Boudica died soon after her defeat, by suicide or illness; her final battle site is not certain."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Boudica"
+  },
+  {
+    "id": "year-four-emperors-69",
+    "title": "Year of the Four Emperors convulses the Roman Empire",
+    "category": "revolution",
+    "year": 69,
+    "place": "Rome, Italy",
+    "lat": 41.9,
+    "lng": 12.5,
+    "iso3": [
+      "ITA",
+      "DEU",
+      "EGY",
+      "SYR"
+    ],
+    "importance": 2,
+    "summary": "Four emperors rule in one year as civil war ends the Julio-Claudian dynasty and lifts the Flavians to power.",
+    "details": "After Nero's suicide in 68, Galba was murdered by Otho's supporters, Otho lost to Vitellius at Bedriacum, and Vespasian's Danube legions won the second battle of Bedriacum in October 69. Vitellius was killed in December, and Vespasian founded the Flavian dynasty.",
+    "whyItMattered": "It showed that emperors could be made by provincial armies, a lesson that shaped Roman politics for centuries.",
+    "people": [
+      "Galba",
+      "Otho",
+      "Vitellius",
+      "Vespasian"
+    ],
+    "facts": [
+      "Vespasian was the first Roman emperor to rise from an equestrian family rather than the senatorial elite.",
+      "The fighting produced three violent imperial deaths in a single year: Galba, Otho and Vitellius."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Year_of_the_Four_Emperors"
+  },
+  {
+    "id": "siege-jerusalem-70",
+    "title": "Roman siege of Jerusalem destroys the Second Temple",
+    "category": "war",
+    "year": 70,
+    "place": "Jerusalem, Israel",
+    "lat": 31.776,
+    "lng": 35.235,
+    "iso3": [
+      "ISR",
+      "PSE",
+      "ITA"
+    ],
+    "importance": 3,
+    "summary": "Titus captures Jerusalem after a brutal siege and destroys the Second Temple, crushing the First Jewish Revolt.",
+    "details": "Roman legions breached Jerusalem's walls in summer 70 and burned the Second Temple in the month of Av. Much of the city was demolished and its population killed, enslaved or displaced; the fall became a turning point in Jewish history, commemorated on Tisha B'Av.",
+    "whyItMattered": "The destruction ended the Temple-centred Judaism of antiquity and accelerated the rise of rabbinic Judaism and the Jewish diaspora.",
+    "people": [
+      "Titus",
+      "Simon bar Giora",
+      "John of Gischala"
+    ],
+    "facts": [
+      "Josephus says 1.1 million people died, a figure most historians reject as inflated; he also reports 97,000 captives.",
+      "Titus celebrated a triumph in Rome with Temple spoils, including the menorah shown on the Arch of Titus."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Siege_of_Jerusalem_(70_CE)"
+  },
+  {
+    "id": "pliny-natural-history-77",
+    "title": "Pliny the Elder publishes the Natural History",
+    "category": "science",
+    "year": 77,
+    "place": "Rome, Italy",
+    "lat": 41.9,
+    "lng": 12.5,
+    "iso3": [
+      "ITA"
+    ],
+    "importance": 2,
+    "summary": "Pliny the Elder completes the first ten books of his vast encyclopedia of the natural world.",
+    "details": "Published in 77 CE and dedicated to Titus, the Natural History compiles astronomy, geography, zoology, botany, medicine and mineralogy in 37 books. Pliny died two years later while investigating Vesuvius, and his nephew published the unfinished remainder.",
+    "whyItMattered": "It is the largest single work to survive from the Roman Empire and a model for later European encyclopedias.",
+    "people": [
+      "Pliny the Elder",
+      "Titus",
+      "Pliny the Younger"
+    ],
+    "facts": [
+      "Pliny claims to have gathered 20,000 facts from some 2,000 books by 100 authors.",
+      "It is the largest single work to have survived from the Roman Empire."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Natural_History_(Pliny)"
+  },
+  {
+    "id": "vesuvius-eruption-79",
+    "title": "Mount Vesuvius erupts and buries Pompeii and Herculaneum",
+    "category": "disaster",
+    "year": 79,
+    "place": "Pompeii, Italy",
+    "lat": 40.746,
+    "lng": 14.498,
+    "iso3": [
+      "ITA"
+    ],
+    "importance": 3,
+    "summary": "Vesuvius erupts catastrophically, burying Pompeii and Herculaneum under ash and pyroclastic flows.",
+    "details": "The eruption of 79 CE smothered the Bay of Naples towns of Pompeii, Herculaneum, Oplontis and Stabiae, preserving houses, food and even graffiti under metres of ash. Pliny the Younger described the eruption in letters to Tacitus, and his uncle Pliny the Elder died on the shore at Stabiae.",
+    "whyItMattered": "The buried cities are an unmatched archaeological time capsule of Roman daily life and the best-known volcanic disaster of antiquity.",
+    "people": [
+      "Pliny the Elder",
+      "Pliny the Younger"
+    ],
+    "facts": [
+      "The eruption is traditionally dated to 24 August, but some scholars argue for mid-October based on archaeological finds and a charcoal inscription.",
+      "Pliny the Younger's two letters to Tacitus are the only surviving eyewitness account of the eruption."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Eruption_of_Mount_Vesuvius_in_79_AD"
+  },
+  {
+    "id": "colosseum-inaugurated-80",
+    "title": "Titus inaugurates the Colosseum with more than 100 days of games",
+    "category": "city",
+    "year": 80,
+    "place": "Rome, Italy",
+    "lat": 41.8902,
+    "lng": 12.4922,
+    "iso3": [
+      "ITA"
+    ],
+    "importance": 2,
+    "summary": "The Flavian Amphitheatre opens with lavish games, becoming Rome's greatest arena and a lasting symbol of the empire.",
+    "details": "Built on the drained lake of Nero's Golden House, the Colosseum could hold an estimated 50,000 to 80,000 spectators. Titus inaugurated it in 80 CE with gladiatorial fights, animal hunts and mock sea battles that lasted more than 100 days.",
+    "whyItMattered": "It showcased Roman engineering and the emperor's power to entertain the masses, and remains the largest amphitheatre ever built.",
+    "people": [
+      "Titus",
+      "Vespasian"
+    ],
+    "facts": [
+      "Cassius Dio says more than 9,000 animals were killed during the inaugural games, while Eutropius gives 5,000.",
+      "Its travertine facade and concrete vaults later served as a quarry and fortress before becoming a global landmark."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Colosseum"
+  },
+  {
+    "id": "gan-ying-persian-gulf-97",
+    "title": "Chinese envoy Gan Ying reaches the Persian Gulf",
+    "category": "exploration",
+    "year": 97,
+    "place": "Persian Gulf, Iran",
+    "lat": 27.0,
+    "lng": 56.0,
+    "iso3": [
+      "IRN",
+      "CHN",
+      "IRQ"
+    ],
+    "importance": 1,
+    "summary": "Han general Ban Chao sends Gan Ying west to reach Rome, but Parthian persuasion turns him back at the Persian Gulf.",
+    "details": "Gan Ying crossed the Tarim Basin and Parthia and reached the Persian Gulf in 97 CE. He intended to sail to the Roman Empire, but was warned the voyage could take two years, so he returned with second-hand reports that shaped Chinese ideas about Daqin.",
+    "whyItMattered": "It was the furthest westward mission sent by Han China and shows how Parthia controlled the overland silk routes between the two empires.",
+    "people": [
+      "Gan Ying",
+      "Ban Chao"
+    ],
+    "facts": [
+      "Parthian officials discouraged Gan Ying, partly because they profited as middlemen in the silk trade.",
+      "His report placed Daqin, or Rome, west of the sea and described its walled towns and postal relays from hearsay."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Gan_Ying"
+  },
+  {
+    "id": "hopewell-newark-earthworks-100",
+    "title": "Hopewell builders raise the Newark Earthworks in Ohio",
+    "category": "science",
+    "year": 100,
+    "endYear": 400,
+    "place": "Newark, Ohio",
+    "lat": 40.05,
+    "lng": -82.43,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 2,
+    "summary": "Hopewell communities build vast geometric earthworks in Ohio, including an octagon aligned to the Moon's 18.6-year cycle.",
+    "details": "Built between roughly 100 BCE and 400 CE, the Newark Earthworks covered about 3,000 acres and included a Great Circle, an Octagon and connecting avenues. The Octagon tracks the northernmost and southernmost moonrises, making it one of the ancient world's most sophisticated lunar observatories.",
+    "whyItMattered": "It shows that Hopewell peoples combined monumental engineering, astronomy and ceremony on a scale unmatched in ancient North America.",
+    "people": [],
+    "facts": [
+      "Less than 10 percent of the original 3,000-acre complex survives today.",
+      "The site became part of the UNESCO-listed Hopewell Ceremonial Earthworks in 2023."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Newark_Earthworks"
+  },
+  {
+    "id": "huaca-del-sol-100",
+    "title": "Moche builders raise the Huaca del Sol in Peru",
+    "category": "science",
+    "year": 100,
+    "endYear": 450,
+    "place": "Moche, Peru",
+    "lat": -8.13,
+    "lng": -78.99,
+    "iso3": [
+      "PER"
+    ],
+    "importance": 2,
+    "summary": "Moche engineers build the Huaca del Sol, the largest adobe pyramid in the pre-Columbian Americas.",
+    "details": "Built in stages from about 100 to 450 CE, the stepped pyramid at the Moche capital used an estimated 130 million adobe bricks. It formed a ceremonial and burial complex beside the Huaca de la Luna, whose walls preserve painted murals.",
+    "whyItMattered": "It displays the Moche mastery of adobe engineering and organized labour centuries before the Inca.",
+    "people": [],
+    "facts": [
+      "Archaeologists estimate the Huaca del Sol contained more than 130 million adobe bricks.",
+      "By 450 CE it had gone through eight distinct stages of construction."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Huaca_del_Sol"
+  },
+  {
+    "id": "trajan-dacian-wars-101",
+    "title": "Trajan's Dacian Wars annex the kingdom of Decebalus",
+    "category": "war",
+    "year": 101,
+    "endYear": 106,
+    "place": "Sarmizegetusa, Romania",
+    "lat": 45.62,
+    "lng": 23.31,
+    "iso3": [
+      "ROU",
+      "ITA"
+    ],
+    "importance": 2,
+    "summary": "Rome fights two hard campaigns under Trajan, conquers Dacia and turns its gold mines into imperial revenue.",
+    "details": "Trajan's legions defeated King Decebalus in 101-102, then crossed the Danube on Apollodorus's great bridge in 105 and took Sarmizegetusa in 106. Dacia was annexed, its treasure seized, and Trajan celebrated with games and a column in Rome that still depicts the war.",
+    "whyItMattered": "The conquest gave Rome its richest new province in a century and marked the empire's greatest expansion under Trajan.",
+    "people": [
+      "Trajan",
+      "Decebalus",
+      "Apollodorus of Damascus"
+    ],
+    "facts": [
+      "Trajan's Column, completed in 113, shows 2,662 figures and 155 scenes from the wars.",
+      "The conquest brought control of Dacia's gold and silver mines, strengthening the imperial treasury."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Trajan's_Dacian_Wars"
+  },
+  {
+    "id": "cai-lun-paper-105",
+    "title": "Cai Lun standardizes papermaking in Han China",
+    "category": "science",
+    "year": 105,
+    "place": "Luoyang, China",
+    "lat": 34.62,
+    "lng": 112.45,
+    "iso3": [
+      "CHN"
+    ],
+    "importance": 3,
+    "summary": "Han official Cai Lun presents an improved papermaking process that helps paper replace bamboo and silk writing surfaces.",
+    "details": "Cai Lun is credited with making paper from tree bark, hemp waste, old rags and fishing nets, materials that were cheap and abundant. Paper spread slowly within China and later along the Silk Road, reaching the Islamic world and medieval Europe.",
+    "whyItMattered": "Cheap paper transformed record-keeping, bureaucracy and learning, and became one of China's most consequential exports.",
+    "people": [
+      "Cai Lun"
+    ],
+    "facts": [
+      "Cai's recipe used tree bark, hemp waste, old rags and fishnets, boiled and beaten into pulp.",
+      "Earlier paper fragments predate Cai Lun by centuries, so historians see him as an innovator rather than the first inventor."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Cai_Lun"
+  },
+  {
+    "id": "nabataea-annexed-106",
+    "title": "Rome annexes the Nabataean kingdom around Petra",
+    "category": "revolution",
+    "year": 106,
+    "place": "Petra, Jordan",
+    "lat": 30.3286,
+    "lng": 35.4419,
+    "iso3": [
+      "JOR",
+      "SYR",
+      "ISR",
+      "PSE",
+      "SAU",
+      "EGY",
+      "ITA"
+    ],
+    "importance": 2,
+    "summary": "Rome absorbs the Nabataean kingdom, turning the caravan state centred on Petra into the province of Arabia Petraea.",
+    "details": "The last Nabataean king, Rabbel II, died or was deposed around 106, and Rome annexed his realm, probably after a campaign led by Syria's governor Cornelius Palma. Petra continued to prosper as a provincial city, while the new province guarded the desert routes east of the Jordan.",
+    "whyItMattered": "The annexation brought the incense and spice routes of Arabia under Roman control and reshaped the empire's eastern frontier.",
+    "people": [
+      "Rabbel II",
+      "Cornelius Palma",
+      "Trajan"
+    ],
+    "facts": [
+      "Nabataean Aramaic was the kingdom's written language, while most people spoke a form of Arabic.",
+      "Petra's rock-cut Treasury, Al-Khazneh, was probably built during the reign of Aretas IV in the early 1st century CE."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Nabataean_Kingdom"
+  },
+  {
+    "id": "trajan-parthian-war-114",
+    "title": "Trajan's Parthian War briefly extends Rome to the Persian Gulf",
+    "category": "war",
+    "year": 114,
+    "endYear": 117,
+    "place": "Ctesiphon, Iraq",
+    "lat": 33.09,
+    "lng": 44.58,
+    "iso3": [
+      "IRQ",
+      "IRN",
+      "TUR",
+      "SYR",
+      "ARM",
+      "ITA"
+    ],
+    "importance": 2,
+    "summary": "Trajan invades Parthia, captures Ctesiphon and reaches the Persian Gulf before rebellion and death force a retreat.",
+    "details": "Trajan attacked the Parthian Empire in 114-115, annexed Armenia and Mesopotamia, and took the capital Ctesiphon in 116. He installed a puppet king and reached the Persian Gulf, but revolts and his death in 117 led Hadrian to abandon the conquests.",
+    "whyItMattered": "It marked the high-water mark of Roman expansion eastward and showed how hard it was to hold Mesopotamia.",
+    "people": [
+      "Trajan",
+      "Osroes I",
+      "Parthamaspates"
+    ],
+    "facts": [
+      "Trajan installed Parthamaspates as a client king in Ctesiphon after capturing the Parthian capital.",
+      "Hadrian gave up Trajan's eastern conquests and returned to a frontier policy."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Trajan's_Parthian_campaign"
+  },
+  {
+    "id": "hadrians-wall-122",
+    "title": "Hadrian's Wall is built across northern Britain",
+    "category": "science",
+    "year": 122,
+    "endYear": 128,
+    "place": "Hadrian's Wall, England",
+    "lat": 55.02,
+    "lng": -2.3,
+    "iso3": [
+      "GBR",
+      "ITA"
+    ],
+    "importance": 2,
+    "summary": "Roman legions build a 73-mile stone wall from the Tyne to the Solway, marking the empire's northern frontier.",
+    "details": "Begun in 122 CE under Hadrian, the wall ran 80 Roman miles across the island and took six years to build in its main form. Its forts, milecastles and turrets housed auxiliaries and possibly served as customs posts, while the Antonine Wall briefly replaced it further north.",
+    "whyItMattered": "It is the most elaborate frontier fortification in the Roman Empire and a vivid symbol of Hadrian's policy of consolidation.",
+    "people": [
+      "Hadrian"
+    ],
+    "facts": [
+      "The wall is 80 Roman miles long, about 73 modern miles or 117 kilometres.",
+      "Three legions, about 15,000 soldiers, did most of the construction work."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Hadrian's_Wall"
+  },
+  {
+    "id": "pantheon-completed-126",
+    "title": "Hadrian completes the Pantheon in Rome",
+    "category": "science",
+    "year": 126,
+    "place": "Rome, Italy",
+    "lat": 41.8986,
+    "lng": 12.4769,
+    "iso3": [
+      "ITA"
+    ],
+    "importance": 2,
+    "summary": "The rebuilt Pantheon is completed with the world's largest unreinforced concrete dome, still standing after nearly 2,000 years.",
+    "details": "Hadrian's Pantheon replaced an earlier temple on the same site, probably around 126 CE. Its coffered dome has a 43.3-metre span, equal to the interior height, with an open oculus at its crown; since 609 the building has served as a church.",
+    "whyItMattered": "It is the best-preserved building of ancient Rome and a masterpiece of Roman concrete engineering.",
+    "people": [
+      "Hadrian"
+    ],
+    "facts": [
+      "Its 43.3-metre dome is still the largest unreinforced concrete dome in the world.",
+      "The interior height and diameter are equal, fitting a full sphere inside the rotunda."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Pantheon,_Rome"
+  },
+  {
+    "id": "kanishka-kushan-height-127",
+    "title": "Kushan Empire reaches its height under Kanishka I",
+    "category": "revolution",
+    "year": 127,
+    "endYear": 150,
+    "place": "Peshawar, Pakistan",
+    "lat": 34.0,
+    "lng": 71.55,
+    "iso3": [
+      "PAK",
+      "IND",
+      "AFG",
+      "UZB",
+      "TJK"
+    ],
+    "importance": 2,
+    "summary": "Kanishka I rules the Kushan Empire from Peshawar, patronizing Buddhism and controlling Silk Road trade.",
+    "details": "Under Kanishka, whose reign is usually dated 127-150 CE, the Kushans ruled from Central Asia to the Gangetic plain. He made Bactrian an official language, issued gold coins with Greek, Iranian and Indian deities, and supported the Buddhist art of Gandhara.",
+    "whyItMattered": "His reign linked the Silk Road to the spread of Mahayana Buddhism into China and Central Asia.",
+    "people": [
+      "Kanishka I"
+    ],
+    "facts": [
+      "Kanishka replaced Greek with Bactrian as the language of administration around 127 CE.",
+      "His coins include some of the earliest images of the Buddha on coinage."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Kanishka"
+  },
+  {
+    "id": "bar-kokhba-revolt-132",
+    "title": "Bar Kokhba revolt challenges Roman rule in Judea",
+    "category": "revolution",
+    "year": 132,
+    "endYear": 136,
+    "place": "Jerusalem, Israel",
+    "lat": 31.78,
+    "lng": 35.23,
+    "iso3": [
+      "ISR",
+      "PSE",
+      "ITA",
+      "JOR",
+      "SYR"
+    ],
+    "importance": 3,
+    "summary": "Simon bar Kokhba leads a Jewish rebellion that creates a short-lived independent state before Rome crushes it.",
+    "details": "The revolt broke out after Hadrian began rebuilding Jerusalem as Aelia Capitolina and may have banned circumcision. Bar Kokhba's forces inflicted heavy losses on Rome for over three years, but Hadrian brought in legions from across the empire and destroyed hundreds of villages.",
+    "whyItMattered": "It was the last major Jewish revolt against Rome; Hadrian's victory depopulated Judea and reshaped the Jewish diaspora.",
+    "people": [
+      "Simon bar Kokhba",
+      "Hadrian",
+      "Rabbi Akiva",
+      "Sextus Julius Severus"
+    ],
+    "facts": [
+      "Cassius Dio says 580,000 Jews were killed and 985 villages destroyed, though the figures are debated.",
+      "Bar Kokhba's administration minted its own coins and issued land leases, treating itself as an independent state."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Bar_Kokhba_Revolt"
+  },
+  {
+    "id": "zhang-heng-seismoscope-132",
+    "title": "Zhang Heng presents the world's first seismoscope",
+    "category": "science",
+    "year": 132,
+    "place": "Luoyang, China",
+    "lat": 34.62,
+    "lng": 112.45,
+    "iso3": [
+      "CHN"
+    ],
+    "importance": 2,
+    "summary": "Han astronomer Zhang Heng unveils a bronze device that detects the direction of earthquakes hundreds of kilometres away.",
+    "details": "Zhang Heng presented his 'earthquake weathervane' to the Han court in 132 CE. According to the Book of Later Han, a ball dropped from one of eight dragon heads into a toad's mouth to show the tremor's direction, and the device once detected a quake 400 to 500 km away.",
+    "whyItMattered": "It is regarded as the earliest known seismoscope and shows the sophistication of Han mechanical and astronomical science.",
+    "people": [
+      "Zhang Heng"
+    ],
+    "facts": [
+      "The bronze urn had eight dragon heads and eight toads arranged around its base.",
+      "Han officials reportedly dismissed the device until a messenger confirmed the distant earthquake it had detected."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Zhang_Heng"
+  },
+  {
+    "id": "funan-rises-150",
+    "title": "Funan and its port Oc Eo rise on the Mekong trade route",
+    "category": "city",
+    "year": 150,
+    "place": "Oc Eo, Vietnam",
+    "lat": 10.25,
+    "lng": 105.13,
+    "iso3": [
+      "VNM",
+      "KHM",
+      "THA"
+    ],
+    "importance": 2,
+    "summary": "Funan, Southeast Asia's earliest known major kingdom, grows rich on trade between India and China through Oc Eo.",
+    "details": "Chinese accounts place Funan's founding in the 1st century CE in the Mekong Delta, and by around 150 its port of Oc Eo had become a hub for Roman, Indian and Chinese goods. Its rulers adopted Sanskrit and Hindu-Buddhist ideas, and Chinese envoys visited its court in the 3rd century.",
+    "whyItMattered": "It was the first major Indianized state in Southeast Asia and a hinge of the maritime trade linking the Indian Ocean and South China Sea.",
+    "people": [],
+    "facts": [
+      "Archaeologists have found Roman coins and Mediterranean gems at Oc Eo.",
+      "The name Funan comes from Chinese texts; what its own people called their kingdom is unknown."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Funan"
+  },
+  {
+    "id": "ptolemy-almagest-150",
+    "title": "Ptolemy completes the Almagest in Alexandria",
+    "category": "science",
+    "year": 150,
+    "place": "Alexandria, Egypt",
+    "lat": 31.2,
+    "lng": 29.92,
+    "iso3": [
+      "EGY",
+      "GRC"
+    ],
+    "importance": 3,
+    "summary": "Claudius Ptolemy completes a 13-book mathematical astronomy that defines the geocentric model for over a millennium.",
+    "details": "Written in Greek in Alexandria around 150 CE, the Almagest models the motions of the sun, moon, planets and stars using epicycles and eccentrics. Its tables and star catalogue dominated astronomy in the Byzantine, Islamic and Latin worlds until the Scientific Revolution.",
+    "whyItMattered": "It was the foundational astronomy textbook of the pre-modern world and a model of mathematical prediction.",
+    "people": [
+      "Claudius Ptolemy"
+    ],
+    "facts": [
+      "The Almagest is divided into 13 books and includes a star catalogue of more than 1,000 stars.",
+      "Its Greek title was Syntaxis Mathematica; 'Almagest' comes from the Arabic form of 'the greatest'."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Almagest"
+  },
+  {
+    "id": "antonine-plague-165",
+    "title": "Antonine Plague ravages the Roman Empire",
+    "category": "epidemic",
+    "year": 165,
+    "endYear": 180,
+    "place": "Rome, Italy",
+    "lat": 41.9,
+    "lng": 12.5,
+    "iso3": [
+      "ITA",
+      "GBR",
+      "FRA",
+      "ESP",
+      "EGY",
+      "TUR",
+      "SYR",
+      "IRQ"
+    ],
+    "importance": 3,
+    "summary": "A lethal pandemic, probably smallpox, sweeps the Roman Empire and kills an estimated 5 to 10 million people.",
+    "details": "The plague probably arrived with soldiers returning from Lucius Verus's Parthian campaign in 165 and spread along army routes and shipping lanes. The physician Galen described fever, rash and black stools; later outbreaks struck Rome again in the 180s, and the empire's population did not recover quickly.",
+    "whyItMattered": "It was one of the worst pandemics of antiquity and weakened the imperial army, economy and urban life during the Marcomannic Wars.",
+    "people": [
+      "Galen",
+      "Marcus Aurelius",
+      "Lucius Verus"
+    ],
+    "facts": [
+      "Cassius Dio says a later outbreak in 189 killed up to 2,000 people a day in Rome.",
+      "Galen's clinical description is the main medical source; many historians identify the disease as smallpox."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Antonine_Plague"
+  },
+  {
+    "id": "roman-envoy-han-court-166",
+    "title": "Roman envoys reach the Han court at Luoyang",
+    "category": "exploration",
+    "year": 166,
+    "place": "Luoyang, China",
+    "lat": 34.62,
+    "lng": 112.45,
+    "iso3": [
+      "CHN",
+      "ITA",
+      "VNM"
+    ],
+    "importance": 1,
+    "summary": "A group claiming to be sent by Rome's emperor arrives in Han China, the first recorded direct contact between the empires.",
+    "details": "According to the Book of the Later Han, envoys from 'Andun', king of Daqin, reached Emperor Huan in 166 via the southern frontier of Rinan. They brought ivory, rhinoceros horn and tortoise shell, and Chinese officials suspected they were merchants rather than a formal embassy.",
+    "whyItMattered": "It is the traditional first direct contact between Rome and China, a rare moment of connection across the Silk Road.",
+    "people": [
+      "Emperor Huan of Han",
+      "Marcus Aurelius"
+    ],
+    "facts": [
+      "The Chinese record calls the Roman emperor Andun, probably Antoninus Pius or Marcus Aurelius Antoninus.",
+      "The envoys probably came by sea via Southeast Asia, since the Parthians guarded the overland routes."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Sino-Roman_relations"
+  },
+  {
+    "id": "yellow-turban-rebellion-184",
+    "title": "Yellow Turban Rebellion breaks out across Han China",
+    "category": "revolution",
+    "year": 184,
+    "endYear": 205,
+    "place": "Central China",
+    "lat": 34.5,
+    "lng": 113.5,
+    "iso3": [
+      "CHN"
+    ],
+    "importance": 3,
+    "summary": "A Taoist peasant uprising led by Zhang Jue shakes the Han dynasty and hastens its collapse into warlord rule.",
+    "details": "Zhang Jue and his brothers founded the Way of Supreme Peace and preached that a new age was dawning. The revolt erupted in March 184 and spread across northern and central China; Han armies suppressed the main rising by 185, but remnants fought on until 205.",
+    "whyItMattered": "To fight the rebels the Han court empowered regional warlords, setting the stage for the Three Kingdoms.",
+    "people": [
+      "Zhang Jue",
+      "Emperor Ling of Han",
+      "Huangfu Song"
+    ],
+    "facts": [
+      "Rebels wore yellow headscarves as a symbol of the Earth element and the coming age of Yellow Heaven.",
+      "Warlords such as Cao Cao, Liu Bei and Sun Jian rose to prominence while helping suppress the rebellion."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Yellow_Turban_Rebellion"
+  },
+  {
+    "id": "champa-founded-192",
+    "title": "Khu Liên rebels against Han rule and founds Champa",
+    "category": "revolution",
+    "year": 192,
+    "place": "Central Vietnam",
+    "lat": 16.0,
+    "lng": 108.0,
+    "iso3": [
+      "VNM",
+      "CHN"
+    ],
+    "importance": 2,
+    "summary": "A Han official in central Vietnam revolts and founds the kingdom of Linyi, later known as Champa.",
+    "details": "Chinese records date Khu Liên's rebellion to 192 CE, when he seized Xianglin in modern central Vietnam and declared himself king. The early kingdom, called Linyi or Lâm Ấp by the Chinese, became a maritime power influenced by Indian religion and trade.",
+    "whyItMattered": "Champa became a major Hindu-influenced civilization whose ports linked China, India and the Malay world for more than 1,600 years.",
+    "people": [
+      "Khu Liên"
+    ],
+    "facts": [
+      "The Cham spoke an Austronesian language and descended from the Sa Huỳnh culture of the central Vietnamese coast.",
+      "Cham rulers built Hindu temples at My Son from around the 4th century; the site is now a UNESCO World Heritage Site."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Champa"
+  },
+  {
+    "id": "teotihuacan-largest-city-200",
+    "title": "Teotihuacan becomes the largest city in the Americas",
+    "category": "city",
+    "year": 200,
+    "endYear": 450,
+    "place": "Teotihuacan, Mexico",
+    "lat": 19.6925,
+    "lng": -98.8439,
+    "iso3": [
+      "MEX"
+    ],
+    "importance": 3,
+    "summary": "Teotihuacan grows into a metropolis of perhaps 100,000 people, dominated by the Pyramids of the Sun and Moon.",
+    "details": "At its height in the first half of the first millennium, Teotihuacan covered about 18 square kilometres and contained some 2,000 buildings, many of them multi-floor apartment compounds. Its art and influence reached Maya cities such as Tikal, and its grid plan and pyramids became models across Mesoamerica.",
+    "whyItMattered": "It was the greatest metropolis of the ancient Americas and a cultural superpower whose influence reshaped Mesoamerican religion, art and urbanism.",
+    "people": [],
+    "facts": [
+      "At its peak around 100,000 people lived in Teotihuacan, making it one of the largest cities in the world.",
+      "The city declined and was largely abandoned by about 750 CE, centuries before the Aztecs arrived."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Teotihuacan"
+  },
+  {
+    "id": "red-cliffs-208",
+    "title": "Battle of Red Cliffs halts Cao Cao's march south",
+    "category": "war",
+    "year": 208,
+    "endYear": 209,
+    "place": "Chibi, China",
+    "lat": 29.72,
+    "lng": 113.9,
+    "iso3": [
+      "CHN"
+    ],
+    "importance": 3,
+    "summary": "Allied southern warlords use fire ships to defeat Cao Cao on the Yangtze, setting up the Three Kingdoms.",
+    "details": "In the winter of 208-209, Sun Quan and Liu Bei's outnumbered forces attacked Cao Cao's fleet on the Yangtze. Fire ships destroyed the northern fleet, preventing Cao Cao from conquering south China and giving his rivals the bases that became Eastern Wu and Shu Han.",
+    "whyItMattered": "It is one of the most famous battles in Chinese history and the decisive step toward the division of China into Three Kingdoms.",
+    "people": [
+      "Cao Cao",
+      "Sun Quan",
+      "Liu Bei",
+      "Zhou Yu"
+    ],
+    "facts": [
+      "The battle's exact location is disputed, with candidates near modern Wuhan and Yueyang.",
+      "The fire-ship attack is described in the Sanguozhi and later romanticized in the novel Romance of the Three Kingdoms."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Red_Cliffs"
+  },
+  {
+    "id": "cao-pi-ends-han-220",
+    "title": "Cao Pi ends the Han dynasty and founds Cao Wei",
+    "category": "revolution",
+    "year": 220,
+    "month": 12,
+    "day": 11,
+    "place": "Central China",
+    "lat": 34.0,
+    "lng": 113.8,
+    "iso3": [
+      "CHN"
+    ],
+    "importance": 3,
+    "summary": "Cao Pi accepts Emperor Xian's abdication and proclaims himself emperor of Wei, closing four centuries of Han rule.",
+    "details": "Emperor Xian abdicated on 25 November 220 and Cao Pi took the throne on 11 December, ending the Han dynasty that had ruled since 202 BCE. Liu Bei and, later, Sun Quan claimed imperial titles too, opening the Three Kingdoms period.",
+    "whyItMattered": "It marked the formal end of one of China's greatest dynasties and the start of the Three Kingdoms era.",
+    "people": [
+      "Cao Pi",
+      "Emperor Xian of Han",
+      "Cao Cao"
+    ],
+    "facts": [
+      "Cao Pi was a poet and literary critic as well as a ruler, and his Dianlun is a landmark of Chinese literary criticism.",
+      "He moved the imperial capital from Xuchang to Luoyang after taking the throne."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Cao_Pi"
+  },
+  {
+    "id": "sasanian-empire-founded-224",
+    "title": "Ardashir I founds the Sasanian Empire in Iran",
+    "category": "revolution",
+    "year": 224,
+    "month": 4,
+    "day": 28,
+    "place": "Khuzestan, Iran",
+    "lat": 31.3,
+    "lng": 49.6,
+    "iso3": [
+      "IRN",
+      "IRQ"
+    ],
+    "importance": 3,
+    "summary": "Ardashir I defeats and kills the last Parthian king at Hormozdgan, founding the Sasanian Empire.",
+    "details": "At Hormozdgan on 28 April 224, Ardashir's cavalry destroyed the larger Parthian army and King Artabanus IV died in the fighting. The Sasanians ruled Iran for over four centuries, made Zoroastrianism a pillar of the state and became Rome's great rival.",
+    "whyItMattered": "It ended nearly five centuries of Parthian rule and launched the last great pre-Islamic Iranian empire.",
+    "people": [
+      "Ardashir I",
+      "Artabanus IV"
+    ],
+    "facts": [
+      "Ardashir came from a minor Persian dynasty in Fars and commemorated his victory in rock reliefs at Firuzabad.",
+      "Sasanian kings presented themselves as heirs of the Achaemenids and rebuilt Iran as a centralized power."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Sasanian_Empire"
+  },
+  {
+    "id": "crisis-third-century-235",
+    "title": "Crisis of the Third Century nearly breaks the Roman Empire",
+    "category": "revolution",
+    "year": 235,
+    "endYear": 284,
+    "place": "Rome, Italy",
+    "lat": 41.9,
+    "lng": 12.5,
+    "iso3": [
+      "ITA",
+      "FRA",
+      "ESP",
+      "GBR",
+      "EGY",
+      "TUR",
+      "SYR",
+      "DEU"
+    ],
+    "importance": 3,
+    "summary": "Fifty years of civil war, invasions, plague and inflation split the Roman Empire into three rival states.",
+    "details": "The crisis began in 235 when soldiers murdered Emperor Severus Alexander. At least 26 claimants fought for the throne, Germanic and Sasanian armies raided the frontiers, and by 271 the empire had split into a Gallic Empire, a Palmyrene Empire and a diminished central state.",
+    "whyItMattered": "It came close to destroying Rome and transformed the empire into the more militarized, bureaucratic state of late antiquity.",
+    "people": [
+      "Maximinus Thrax",
+      "Gallienus",
+      "Zenobia",
+      "Aurelian"
+    ],
+    "facts": [
+      "At least 26 men claimed the imperial title during the crisis.",
+      "The Plague of Cyprian, a separate epidemic from 249 to about 262, added to the empire's demographic and economic strain."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Crisis_of_the_Third_Century"
+  },
+  {
+    "id": "himiko-embassy-239",
+    "title": "Queen Himiko opens an embassy to Cao Wei China",
+    "category": "exploration",
+    "year": 239,
+    "place": "Nara, Japan",
+    "lat": 34.6,
+    "lng": 135.85,
+    "iso3": [
+      "JPN",
+      "CHN",
+      "PRK"
+    ],
+    "importance": 1,
+    "summary": "The shaman-queen Himiko sends envoys to Wei China, the first recorded diplomatic exchange between Japan and China.",
+    "details": "The Book of Wei, compiled in the 3rd century, says Himiko ruled Yamatai and in 238 or 239 sent envoys through Daifang in Korea to the Wei court. Emperor Cao Rui titled her 'Queen of Wa Friendly to Wei' and sent gifts including a gold seal and 100 bronze mirrors.",
+    "whyItMattered": "The mission produced the earliest detailed Chinese description of Japan and a model for later tribute diplomacy in East Asia.",
+    "people": [
+      "Himiko",
+      "Cao Rui"
+    ],
+    "facts": [
+      "The location of Yamatai remains disputed between Kyushu and the Kinai region.",
+      "The Wei Zhi says Himiko ruled with shamanic authority and was succeeded after her death by a young male king."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Himiko"
+  },
+  {
+    "id": "shapur-captures-valerian-260",
+    "title": "Shapur I captures Roman emperor Valerian at Edessa",
+    "category": "war",
+    "year": 260,
+    "place": "Edessa, Turkey",
+    "lat": 37.15,
+    "lng": 38.79,
+    "iso3": [
+      "TUR",
+      "IRN",
+      "IRQ",
+      "SYR",
+      "ITA"
+    ],
+    "importance": 3,
+    "summary": "Sasanian king Shapur I destroys a Roman army and takes Emperor Valerian prisoner, a humiliation without precedent.",
+    "details": "At Edessa in 260, Valerian's army was surrounded and forced to surrender, and the emperor himself became Shapur's captive. The Sasanians raided Antioch and much of the Roman East, commemorating the victory in rock reliefs at Naqsh-e Rostam and Bishapur.",
+    "whyItMattered": "It was the worst defeat of a Roman emperor by a foreign power and a high point of Sasanian power.",
+    "people": [
+      "Shapur I",
+      "Valerian"
+    ],
+    "facts": [
+      "For the first time, a Roman emperor was taken prisoner by a foreign enemy.",
+      "Shapur's rock reliefs show Valerian kneeling before the king, and Valerian's death in captivity remains uncertain."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Edessa"
+  },
+  {
+    "id": "zenobia-palmyrene-empire-270",
+    "title": "Zenobia builds a breakaway Palmyrene Empire in the Roman East",
+    "category": "revolution",
+    "year": 270,
+    "endYear": 272,
+    "place": "Palmyra, Syria",
+    "lat": 34.551,
+    "lng": 38.267,
+    "iso3": [
+      "SYR",
+      "EGY",
+      "TUR",
+      "ISR",
+      "JOR",
+      "LBN"
+    ],
+    "importance": 2,
+    "summary": "Queen Zenobia of Palmyra seizes Egypt and much of the Roman East, challenging Rome before Aurelian defeats her.",
+    "details": "After her husband Odaenathus was murdered in 267, Zenobia ruled as regent for her son Vaballathus. In 270 she invaded Egypt, and by 271 her realm stretched from central Anatolia to Upper Egypt until Emperor Aurelian defeated and captured her in 272.",
+    "whyItMattered": "Palmyra's brief empire was the most dramatic breakaway of the third-century crisis and made Zenobia a legendary female ruler.",
+    "people": [
+      "Zenobia",
+      "Vaballathus",
+      "Aurelian"
+    ],
+    "facts": [
+      "Zenobia was captured in late 272 and reportedly paraded in Aurelian's triumph in Rome.",
+      "Palmyra rebelled again in 273, and Aurelian's forces then razed the city."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Zenobia"
+  },
+  {
+    "id": "aurelian-restores-empire-274",
+    "title": "Aurelian reunites the Roman Empire and earns 'Restorer of the World'",
+    "category": "revolution",
+    "year": 274,
+    "place": "Chalons, France",
+    "lat": 48.96,
+    "lng": 4.36,
+    "iso3": [
+      "FRA",
+      "ITA",
+      "SYR",
+      "EGY"
+    ],
+    "importance": 3,
+    "summary": "Aurelian defeats the Gallic Empire at Chalons, reuniting Rome's eastern and western provinces after years of breakaway rule.",
+    "details": "After recovering the East from Zenobia in 272-273, Aurelian marched west and defeated Tetricus I at the Catalaunian Fields in 274. The Senate hailed him as Restitutor Orbis, though he was murdered in 275 before he could complete his reforms.",
+    "whyItMattered": "His victory ended the worst phase of the third-century crisis and gave the empire a brief but crucial breathing space.",
+    "people": [
+      "Aurelian",
+      "Tetricus I",
+      "Zenobia"
+    ],
+    "facts": [
+      "Aurelian began the 19-kilometre walls around Rome that still bear his name.",
+      "He abandoned the province of Dacia north of the Danube, pulling the frontier back to the river."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Aurelian"
+  },
+  {
+    "id": "diocletian-reforms-284",
+    "title": "Diocletian reforms the Roman Empire and creates the Tetrarchy",
+    "category": "revolution",
+    "year": 284,
+    "endYear": 305,
+    "place": "Nicomedia, Turkey",
+    "lat": 40.77,
+    "lng": 29.92,
+    "iso3": [
+      "TUR",
+      "ITA",
+      "GBR",
+      "FRA",
+      "ESP",
+      "EGY",
+      "SYR",
+      "DEU"
+    ],
+    "importance": 3,
+    "summary": "Diocletian ends the third-century crisis, divides the empire into four ruled regions and rebuilds its administration.",
+    "details": "Proclaimed emperor in 284, Diocletian shared power with Maximian and in 293 created the Tetrarchy, with two senior Augusti and two junior Caesars. He doubled the number of provinces, reformed taxation and the army, issued a price edict, and persecuted Christians before retiring in 305.",
+    "whyItMattered": "His reforms stabilized the empire for a generation and reshaped the Roman state into the more centralized system of late antiquity.",
+    "people": [
+      "Diocletian",
+      "Maximian",
+      "Galerius",
+      "Constantius Chlorus"
+    ],
+    "facts": [
+      "Diocletian's Edict on Maximum Prices in 301 fixed prices across the empire but was widely ignored.",
+      "He was the first Roman emperor to voluntarily retire, withdrawing to his palace at Split in 305."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Diocletian"
+  },
+  {
+    "id": "bantu-southern-africa-300",
+    "title": "Bantu-speaking farmers reach southern Africa",
+    "category": "migration",
+    "year": 300,
+    "endYear": 499,
+    "place": "KwaZulu-Natal, South Africa",
+    "lat": -29.0,
+    "lng": 30.5,
+    "iso3": [
+      "ZAF",
+      "KEN",
+      "TZA",
+      "COD",
+      "CMR",
+      "NGA",
+      "BWA",
+      "ZWE"
+    ],
+    "importance": 3,
+    "summary": "Bantu-speaking farming and ironworking communities spread to KwaZulu-Natal and the Limpopo, reshaping southern Africa.",
+    "details": "Pioneering groups reached KwaZulu-Natal by about 300 CE and the Limpopo region by about 500, bringing farming, ironworking and Bantu languages. They absorbed, displaced or traded with Khoisan-speaking foragers and herders, in a gradual migration lasting centuries.",
+    "whyItMattered": "It was the final stage of the Bantu expansion, which made Bantu languages dominant across most of sub-Saharan Africa.",
+    "people": [],
+    "facts": [
+      "Linguistic, archaeological and genetic evidence all support a massive southward migration over many centuries.",
+      "Herding had reached southern Africa several centuries before Bantu-speaking farmers did."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Bantu_expansion"
+  },
+  {
+    "id": "lakhmid-al-hira-300",
+    "title": "Lakhmid Arabs establish a court at Al-Hira",
+    "category": "city",
+    "year": 300,
+    "place": "Al-Hira, Iraq",
+    "lat": 32.03,
+    "lng": 44.4,
+    "iso3": [
+      "IRQ",
+      "IRN",
+      "SAU"
+    ],
+    "importance": 1,
+    "summary": "The Banu Lakhm found a client kingdom at Al-Hira, making the oasis a centre of Arab poetry and Sasanian frontier defence.",
+    "details": "Around 300 CE, Amr ibn Adi established the Lakhmid kingdom at Al-Hira in southern Mesopotamia as a client of the Sasanians. The city became a meeting place of Arabic, Syriac, Roman and Iranian cultures, famous for its poets and its Nestorian Christian community.",
+    "whyItMattered": "Al-Hira was a political and cultural bridge between Sasanian Iran and the Arab world on the eve of Islam.",
+    "people": [
+      "Amr ibn Adi"
+    ],
+    "facts": [
+      "The Lakhmid kings usually fought Rome's Arab allies, the Ghassanids, as proxies in the Roman-Persian wars.",
+      "Al-Hira was an unwalled oasis town of palm groves and mixed religious communities, including Christians, Jews and Arab pagans."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Lakhmid_kingdom"
+  },
+  {
+    "id": "yamato-kingship-300",
+    "title": "Yamato kingship takes shape in the Nara basin",
+    "category": "revolution",
+    "year": 300,
+    "endYear": 499,
+    "place": "Nara Basin, Japan",
+    "lat": 34.6,
+    "lng": 135.8,
+    "iso3": [
+      "JPN"
+    ],
+    "importance": 2,
+    "summary": "Powerful clans in the Nara region build keyhole tombs and forge the Yamato regime, the basis of the Japanese state.",
+    "details": "From the late 3rd century, rulers in the Nara basin built massive keyhole-shaped kofun mounds and expanded control over central Japan. By the 5th century the Yamato kings had launched campaigns in Korea and begun to adopt Chinese writing and continental culture.",
+    "whyItMattered": "Yamato kingship became the political foundation of imperial Japan and the centre of the Kofun period.",
+    "people": [],
+    "facts": [
+      "The Kofun period is named after the keyhole-shaped burial mounds built for Yamato elites.",
+      "Daisen Kofun in Sakai, attributed to Emperor Nintoku, is one of the largest tombs in the world by area."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Yamato_Kingship"
+  },
+  {
+    "id": "milvian-bridge-312",
+    "title": "Constantine defeats Maxentius at the Milvian Bridge",
+    "category": "war",
+    "year": 312,
+    "month": 10,
+    "day": 28,
+    "place": "Rome, Italy",
+    "lat": 41.935,
+    "lng": 12.469,
+    "iso3": [
+      "ITA",
+      "FRA",
+      "GBR",
+      "ESP"
+    ],
+    "importance": 3,
+    "summary": "Constantine wins Rome and the western empire at the Milvian Bridge, a victory he later linked to a Christian vision.",
+    "details": "On 28 October 312, Constantine's army defeated Maxentius's larger force at the Milvian Bridge north of Rome; Maxentius drowned in the Tiber. Christian writers soon described a vision or dream promising victory under the sign of Christ, and Constantine became patron of the church.",
+    "whyItMattered": "It made Constantine master of the West and began his alliance with Christianity, one of the most consequential in Roman history.",
+    "people": [
+      "Constantine I",
+      "Maxentius"
+    ],
+    "facts": [
+      "Maxentius's body was recovered from the Tiber and his head paraded through Rome.",
+      "Lactantius and Eusebius give different versions of Constantine's vision, written years after the battle."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Battle_of_the_Milvian_Bridge"
+  },
+  {
+    "id": "edict-milan-313",
+    "title": "Constantine and Licinius agree to tolerate Christianity",
+    "category": "revolution",
+    "year": 313,
+    "month": 2,
+    "day": 13,
+    "place": "Milan, Italy",
+    "lat": 45.464,
+    "lng": 9.19,
+    "iso3": [
+      "ITA",
+      "SRB",
+      "TUR"
+    ],
+    "importance": 3,
+    "summary": "The emperors meet at Milan and agree to allow religious freedom, ending official persecution of Christians in the East.",
+    "details": "The agreement of February 313 promised freedom of worship and the return of confiscated church property. The surviving text is a letter Licinius sent to eastern governors from Nicomedia later that year, so the 'Edict' was less a formal law than a policy pact between the two emperors.",
+    "whyItMattered": "It marked the Roman state's turn from persecuting Christianity to favouring it, though toleration had already been proclaimed at Serdica in 311.",
+    "people": [
+      "Constantine I",
+      "Licinius"
+    ],
+    "facts": [
+      "It did not make Christianity the state religion; that came under Theodosius I in 380.",
+      "The agreement followed Constantine's victory over Maxentius and Licinius's alliance with him against Maximinus."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Edict_of_Milan"
+  },
+  {
+    "id": "gupta-empire-founded-320",
+    "title": "Chandragupta I founds the Gupta Empire in northern India",
+    "category": "revolution",
+    "year": 320,
+    "month": 2,
+    "day": 26,
+    "place": "Pataliputra, India",
+    "lat": 25.61,
+    "lng": 85.14,
+    "iso3": [
+      "IND",
+      "PAK",
+      "BGD"
+    ],
+    "importance": 3,
+    "summary": "Chandragupta I takes the title Maharajadhiraja, founding the Gupta dynasty that came to define India's classical golden age.",
+    "details": "Chandragupta built his power from Magadha and sealed an alliance with the Licchavis by marrying Kumaradevi. His son Samudragupta expanded the empire across northern India, and later Gupta kings presided over major advances in Sanskrit literature, art, mathematics and astronomy.",
+    "whyItMattered": "The Gupta era, dated from 320, is remembered as a classic age of Indian civilization, though its golden age label is now debated.",
+    "people": [
+      "Chandragupta I",
+      "Kumaradevi",
+      "Samudragupta"
+    ],
+    "facts": [
+      "The Gupta era used in inscriptions begins on 26 February 320 CE.",
+      "Samudragupta's Allahabad Pillar inscription lists his conquests across northern and southern India."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Gupta_Empire"
+  },
+  {
+    "id": "council-nicaea-325",
+    "title": "Constantine convenes the First Council of Nicaea",
+    "category": "revolution",
+    "year": 325,
+    "place": "Nicaea, Turkey",
+    "lat": 40.43,
+    "lng": 29.72,
+    "iso3": [
+      "TUR",
+      "ITA",
+      "EGY",
+      "GRC",
+      "SYR",
+      "ISR",
+      "LBN"
+    ],
+    "importance": 3,
+    "summary": "The first ecumenical council defines the Nicene Creed, condemning Arianism and setting a common date for Easter.",
+    "details": "Bishops met at Nicaea from May to July 325 to settle the dispute sparked by Arius, who taught that the Son was created by the Father. The council affirmed the Son was 'of one substance' with the Father and aligned the church with Constantine's imperial patronage.",
+    "whyItMattered": "The Nicene Creed became the doctrinal baseline for most Christian churches and a model for later ecumenical councils.",
+    "people": [
+      "Constantine I",
+      "Arius",
+      "Athanasius",
+      "Hosius of Corduba"
+    ],
+    "facts": [
+      "Tradition puts attendance at 318 bishops, though the exact number is uncertain.",
+      "The creed's key term homoousios, meaning 'of one substance', was a Greek philosophical term that proved deeply divisive."
+    ],
+    "source": "https://en.wikipedia.org/wiki/First_Council_of_Nicaea"
+  },
+  {
+    "id": "aksum-christianity-330",
+    "title": "King Ezana makes Christianity the faith of Aksum",
+    "category": "revolution",
+    "year": 330,
+    "place": "Aksum, Ethiopia",
+    "lat": 14.131,
+    "lng": 38.718,
+    "iso3": [
+      "ETH",
+      "ERI",
+      "YEM",
+      "SDN"
+    ],
+    "importance": 2,
+    "summary": "King Ezana adopts Christianity, making Aksum one of the earliest states in the world with a Christian ruler.",
+    "details": "Around the 320s to 330s, Ezana converted after his tutor Frumentius, later bishop of Aksum, returned from Alexandria. Ezana's inscriptions and coins shift from pagan symbols to the cross, and Aksum became closely tied to the Coptic Church of Egypt.",
+    "whyItMattered": "Aksum's conversion rooted Christianity in the Horn of Africa and linked the kingdom to the wider Christian Roman world.",
+    "people": [
+      "Ezana of Aksum",
+      "Frumentius"
+    ],
+    "facts": [
+      "Some of Ezana's later coins carry the cross, among the earliest Christian symbols on coinage.",
+      "The Greek historian Rufinus says Frumentius converted the royal court and was made bishop by Athanasius of Alexandria."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Kingdom_of_Aksum"
+  },
+  {
+    "id": "constantinople-founded-330",
+    "title": "Constantine dedicates Constantinople as his new capital",
+    "category": "city",
+    "year": 330,
+    "month": 5,
+    "day": 11,
+    "place": "Istanbul, Turkey",
+    "lat": 41.008,
+    "lng": 28.978,
+    "iso3": [
+      "TUR",
+      "GRC",
+      "ITA",
+      "BGR"
+    ],
+    "importance": 3,
+    "summary": "Constantine dedicates a new capital on the site of Byzantium, shifting the Roman Empire's centre eastward.",
+    "details": "After defeating Licinius, Constantine chose Byzantium for its position between Europe and Asia and began rebuilding in 324. The city was dedicated on 11 May 330 with Christian and pagan ceremonies and grew into the richest city in Europe.",
+    "whyItMattered": "It anchored the Eastern Roman Empire for 1,100 years, until the Ottoman conquest of 1453, and shaped Orthodox Christianity.",
+    "people": [
+      "Constantine I"
+    ],
+    "facts": [
+      "Constantine called the city New Rome, but it was soon named Constantinople after him.",
+      "The city was built with seven hills, a forum, a hippodrome and a palace, echoing Rome."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Constantinople"
+  },
+  {
+    "id": "aksum-sacks-meroe-350",
+    "title": "Aksumite forces sack Meroe, ending the Kushite kingdom",
+    "category": "war",
+    "year": 350,
+    "place": "Meroe, Sudan",
+    "lat": 16.94,
+    "lng": 33.75,
+    "iso3": [
+      "SDN",
+      "ETH",
+      "ERI"
+    ],
+    "importance": 2,
+    "summary": "Aksum's King Ezana campaigns up the Nile and destroys Meroe, capital of the long-lived Kushite kingdom.",
+    "details": "An inscription of Ezana found at Meroe records his campaigns against the Kushites and Noba, and the city was destroyed around 350 CE. The Kushite kingdom collapsed, though Aksum did not hold the region for long and smaller Nubian kingdoms soon emerged.",
+    "whyItMattered": "It ended one of Africa's oldest states and confirmed Aksum as the dominant power of the Red Sea and upper Nile.",
+    "people": [
+      "Ezana of Aksum"
+    ],
+    "facts": [
+      "Meroe's rulers and queens were buried in steeply angled pyramids on the east bank of the Nile.",
+      "The Meroitic script used by the Kushites is still only partly deciphered."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Mero%C3%AB"
+  },
+  {
+    "id": "mavia-revolt-375",
+    "title": "Arab queen Mavia defeats Rome and wins a truce",
+    "category": "war",
+    "year": 375,
+    "endYear": 378,
+    "place": "Southern Syria",
+    "lat": 32.5,
+    "lng": 36.5,
+    "iso3": [
+      "SYR",
+      "JOR",
+      "ISR",
+      "LBN"
+    ],
+    "importance": 1,
+    "summary": "Mavia, queen of the Tanukhid Arabs, rebels against Roman rule and forces Valens to negotiate on her terms.",
+    "details": "After her husband died in 375, Mavia led her cavalry into Phoenicia and Palestine and repeatedly defeated Roman forces. The truce she won included the appointment of the monk Moses as bishop for her people, and her horsemen later fought for Rome against the Goths.",
+    "whyItMattered": "She secured autonomy and religious concessions from a Roman emperor and is remembered as the most powerful Arab woman after Zenobia.",
+    "people": [
+      "Mawiyya",
+      "Valens",
+      "Moses"
+    ],
+    "facts": [
+      "Mavia demanded that the orthodox monk Moses be consecrated bishop over her people.",
+      "Sources call her the most powerful woman in the late antique Arab world after Zenobia."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Mawiyya"
+  },
+  {
+    "id": "goths-cross-danube-376",
+    "title": "Goths cross the Danube into Roman territory",
+    "category": "migration",
+    "year": 376,
+    "place": "Durostorum, Bulgaria",
+    "lat": 44.12,
+    "lng": 27.26,
+    "iso3": [
+      "BGR",
+      "ROU",
+      "UKR",
+      "TUR"
+    ],
+    "importance": 3,
+    "summary": "Tens of thousands of Goths flee Hunnic pressure and cross the Danube, seeking asylum inside the Roman Empire.",
+    "details": "In 376 the Tervingi under Fritigern and Alavivus asked Emperor Valens for refuge from the Huns and were ferried across the Danube. Roman officials failed to feed them, and their revolt turned a managed migration into the Gothic War, whose decisive battle came at Adrianople in 378.",
+    "whyItMattered": "It opened the Gothic crisis that destroyed a Roman army at Adrianople and is often taken as the start of the fall of the Western Empire.",
+    "people": [
+      "Fritigern",
+      "Alavivus",
+      "Valens"
+    ],
+    "facts": [
+      "One modern estimate puts the migrants at around 90,000 people; the ancient writer Eunapius gives 200,000.",
+      "Roman mismanagement and famine drove the Goths to revolt within a year of crossing."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Visigoths"
+  },
+  {
+    "id": "tikal-teotihuacan-378",
+    "title": "Teotihuacan-backed force seizes Tikal in the Maya lowlands",
+    "category": "revolution",
+    "year": 378,
+    "month": 1,
+    "place": "Tikal, Guatemala",
+    "lat": 17.222,
+    "lng": -89.623,
+    "iso3": [
+      "GTM",
+      "MEX"
+    ],
+    "importance": 2,
+    "summary": "Siyaj K'ak', a warlord linked to Teotihuacan, takes Tikal and installs a new dynasty, transforming Maya politics.",
+    "details": "Tikal's king Chak Tok Ich'aak died as Siyaj K'ak' arrived from the west in January 378, probably backed by the great city of Teotihuacan. Within a year the young Yax Nuun Ahiin I was enthroned, and Teotihuacan-style art and politics spread across the Maya lowlands.",
+    "whyItMattered": "It marks the deepest known intervention by Teotihuacan in Maya politics and helped make Tikal the dominant Maya city of the Classic period.",
+    "people": [
+      "Siyaj K'ak'",
+      "Yax Nuun Ahiin I",
+      "Chak Tok Ich'aak"
+    ],
+    "facts": [
+      "The takeover is recorded on Tikal Stela 31 and in glyphs at El Peru, giving an unusually precise date for a Maya political event.",
+      "Yax Nuun Ahiin I, installed in 379, was probably a son of Teotihuacan's ruler Spearthrower Owl."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Tikal"
+  },
+  {
+    "id": "adrianople-378",
+    "title": "Goths destroy a Roman army at Adrianople",
+    "category": "war",
+    "year": 378,
+    "month": 8,
+    "day": 9,
+    "place": "Edirne, Turkey",
+    "lat": 41.677,
+    "lng": 26.556,
+    "iso3": [
+      "TUR",
+      "BGR",
+      "ITA",
+      "GRC"
+    ],
+    "importance": 3,
+    "summary": "Gothic rebels rout the Eastern Roman army and kill Emperor Valens, shocking the Roman world.",
+    "details": "On 9 August 378, Valens attacked the Gothic wagon camp before western reinforcements arrived. Gothic cavalry broke the Roman lines, perhaps two-thirds of the eastern field army died, and Valens was killed; his body was never found.",
+    "whyItMattered": "It was the worst Roman defeat since Cannae and forced Rome to settle the Goths inside the empire, a step toward the fall of the West.",
+    "people": [
+      "Valens",
+      "Fritigern"
+    ],
+    "facts": [
+      "The emperor Valens's body was never recovered from the battlefield.",
+      "The Gothic victory forced Theodosius I to make peace and settle the Goths as federates in 382."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Adrianople"
+  },
+  {
+    "id": "gwanggaeto-expands-goguryeo-391",
+    "title": "Gwanggaeto the Great expands Goguryeo across Korea and Manchuria",
+    "category": "war",
+    "year": 391,
+    "endYear": 412,
+    "place": "Gungnae, China",
+    "lat": 41.145,
+    "lng": 126.215,
+    "iso3": [
+      "CHN",
+      "PRK",
+      "KOR",
+      "JPN"
+    ],
+    "importance": 2,
+    "summary": "King Gwanggaeto the Great turns Goguryeo into the dominant power of the Korean Peninsula and Manchuria.",
+    "details": "Reigning from 391 to 412, Gwanggaeto defeated Baekje, helped Silla expel Baekje and Wa forces, and took the Liaodong peninsula from the Xianbei. His son Jangsu erected a giant stele in 414 celebrating his conquests, a key source for early Korean history.",
+    "whyItMattered": "His reign marked Goguryeo's zenith and shaped the balance of power among Korea's Three Kingdoms.",
+    "people": [
+      "Gwanggaeto the Great",
+      "Jangsu of Goguryeo"
+    ],
+    "facts": [
+      "The Gwanggaeto Stele, erected in 414, is called the largest engraved stele in the world and carries nearly 1,800 Chinese characters.",
+      "In 396 Gwanggaeto captured Wiryeseong, the capital of Baekje, and forced its king to become a tributary."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Gwanggaeto_the_Great"
+  },
+  {
+    "id": "kutai-inscriptions-400",
+    "title": "Kutai inscriptions mark the birth of writing in Indonesia",
+    "category": "science",
+    "year": 400,
+    "place": "Muara Kaman, Indonesia",
+    "lat": -0.25,
+    "lng": 116.8,
+    "iso3": [
+      "IDN"
+    ],
+    "importance": 1,
+    "summary": "King Mulavarman sets up seven Sanskrit-inscribed stone pillars at Kutai, the oldest known writing in Indonesia.",
+    "details": "The yupa pillars, dated by their Pallava script to about the second half of the 4th century, record land and cattle gifts to Brahmin priests. They show an Indian-influenced kingdom on the Mahakam River in East Kalimantan and mark the arrival of writing and Indic religions in the archipelago.",
+    "whyItMattered": "They are the earliest written records of an Indonesian state and show how Indian Ocean trade carried Indian script and religion to Borneo.",
+    "people": [
+      "Mulavarman"
+    ],
+    "facts": [
+      "The inscriptions are in Sanskrit and Pallava script and record gifts of cattle and land to Brahmins.",
+      "Kutai is one of the earliest known kingdoms in Indonesian history."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Kutai"
+  },
+  {
+    "id": "anglo-saxon-settlement-410",
+    "title": "Angles, Saxons and Jutes settle in Britain",
+    "category": "migration",
+    "year": 410,
+    "endYear": 499,
+    "place": "Eastern Britain",
+    "lat": 52.2,
+    "lng": 1.0,
+    "iso3": [
+      "GBR",
+      "DEU",
+      "NLD",
+      "DNK"
+    ],
+    "importance": 3,
+    "summary": "Germanic migrants from across the North Sea settle in Britain, laying the foundations of Anglo-Saxon England.",
+    "details": "With Roman rule collapsing, Angles, Saxons, Jutes and other peoples crossed the North Sea in growing numbers. By the later 5th century they had founded kingdoms in eastern and southern Britain, mingling with and displacing British communities; historians still debate the scale of migration.",
+    "whyItMattered": "The settlement replaced Roman Britain with a patchwork of Anglo-Saxon kingdoms and made Old English the ancestor of modern English.",
+    "people": [],
+    "facts": [
+      "The traditional story of Hengist and Horsa, invited as mercenaries in 449, comes from Bede and is treated as legend by most historians.",
+      "Old English has very little vocabulary from British Celtic, suggesting a large and rapid shift to Germanic speech in much of England."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Anglo-Saxon_settlement_of_Britain"
+  },
+  {
+    "id": "alaric-sacks-rome-410",
+    "title": "Visigoths under Alaric sack Rome",
+    "category": "war",
+    "year": 410,
+    "month": 8,
+    "day": 24,
+    "place": "Rome, Italy",
+    "lat": 41.9,
+    "lng": 12.5,
+    "iso3": [
+      "ITA",
+      "BGR",
+      "GRC",
+      "ROU"
+    ],
+    "importance": 3,
+    "summary": "Alaric's Visigoths storm Rome, the first foreign enemy to take the city in almost 800 years.",
+    "details": "On 24 August 410, Visigothic troops entered Rome and plundered it for three days. The city was no longer the western capital, but the fall of the eternal city shocked the Roman world; Alaric died soon after, and his successors led the Visigoths to southern Gaul.",
+    "whyItMattered": "The sack became the defining symbol of the Western Empire's decline and prompted Augustine to write The City of God.",
+    "people": [
+      "Alaric I",
+      "Honorius",
+      "Augustine of Hippo"
+    ],
+    "facts": [
+      "Rome had not been taken by a foreign enemy since the Gauls in 390 BCE, almost 800 years earlier.",
+      "Alaric's Visigoths were Arian Christians; after the sack they moved south and Alaric died at Cosenza in 410."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Sack_of_Rome_(410)"
+  },
+  {
+    "id": "goguryeo-capital-pyongyang-427",
+    "title": "Goguryeo moves its capital to Pyongyang",
+    "category": "city",
+    "year": 427,
+    "place": "Pyongyang, North Korea",
+    "lat": 39.02,
+    "lng": 125.75,
+    "iso3": [
+      "PRK",
+      "CHN",
+      "KOR"
+    ],
+    "importance": 2,
+    "summary": "King Jangsu shifts the Goguryeo court from Gungnae to Pyongyang, strengthening control of the Korean Peninsula.",
+    "details": "In 427 Jangsu moved the capital to Pyongyang, a city Goguryeo had held since taking the Han commandery of Lelang in 313. Pyongyang remained the capital until Goguryeo fell in 668, and the move marked the kingdom's shift from a Manchurian power toward the peninsula.",
+    "whyItMattered": "It made Pyongyang a royal capital for more than two centuries and confirmed Goguryeo as the leading power in the region.",
+    "people": [
+      "Jangsu of Goguryeo"
+    ],
+    "facts": [
+      "Goguryeo had controlled Pyongyang since 313, when it conquered the Han commandery of Lelang.",
+      "The move came as Goguryeo reached its greatest territorial extent under King Jangsu."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Goguryeo"
+  },
+  {
+    "id": "nalanda-founded-427",
+    "title": "Kumaragupta I founds the Nalanda Mahavihara",
+    "category": "science",
+    "year": 427,
+    "place": "Nalanda, India",
+    "lat": 25.136,
+    "lng": 85.444,
+    "iso3": [
+      "IND"
+    ],
+    "importance": 2,
+    "summary": "Gupta emperor Kumaragupta I establishes Nalanda, which becomes one of Asia's greatest monastic universities.",
+    "details": "Nalanda was founded around 427 CE in Magadha and grew into a residential centre for Buddhist and secular learning, drawing monks and pilgrims from across Asia. The Chinese traveller Xuanzang studied there in the 7th century, when it was at the height of its fame.",
+    "whyItMattered": "For centuries Nalanda was a hub of scholarship, translation and international exchange, linking India, China, Tibet and Southeast Asia.",
+    "people": [
+      "Kumaragupta I",
+      "Xuanzang"
+    ],
+    "facts": [
+      "The site's brick monasteries and temples were excavated in the 19th and 20th centuries and became a UNESCO World Heritage Site in 2016.",
+      "Nalanda's ruins cover a large campus with dormitories, lecture halls and temples built over several centuries."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Nalanda_mahavihara"
+  },
+  {
+    "id": "vandals-invade-africa-429",
+    "title": "Vandals cross into Africa and seize Carthage",
+    "category": "migration",
+    "year": 429,
+    "endYear": 439,
+    "place": "Carthage, Tunisia",
+    "lat": 36.853,
+    "lng": 10.323,
+    "iso3": [
+      "TUN",
+      "DZA",
+      "ESP",
+      "MAR"
+    ],
+    "importance": 3,
+    "summary": "Gaiseric leads the Vandals and Alans across the Strait of Gibraltar and builds a kingdom that takes Carthage.",
+    "details": "In 429 an estimated 80,000 Vandals and Alans crossed from Spain into North Africa and advanced east, defeating Roman forces. In 439 they seized Carthage, the West's richest city and its main grain supplier, and made it the capital of a powerful Vandal kingdom.",
+    "whyItMattered": "The loss of Africa stripped the Western Empire of its financial backbone and left it unable to defend Italy effectively.",
+    "people": [
+      "Gaiseric",
+      "Valentinian III"
+    ],
+    "facts": [
+      "The Vandals entered Africa from southern Spain and never conquered the whole province, but seized its richest coastal regions.",
+      "The Vandal Kingdom lasted until 534, when Byzantine general Belisarius reconquered North Africa."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Vandal_Kingdom"
+  },
+  {
+    "id": "attila-catalaunian-plains-451",
+    "title": "Roman and Visigothic coalition checks Attila at the Catalaunian Plains",
+    "category": "war",
+    "year": 451,
+    "month": 6,
+    "day": 20,
+    "place": "Chalons, France",
+    "lat": 48.96,
+    "lng": 4.36,
+    "iso3": [
+      "FRA",
+      "ITA",
+      "ESP",
+      "HUN",
+      "DEU"
+    ],
+    "importance": 3,
+    "summary": "Aetius and Theodoric I halt Attila's invasion of Gaul in a bloody battle, though the Huns withdraw in order.",
+    "details": "On 20 June 451, Flavius Aetius and Visigothic king Theodoric I halted Attila's march through Gaul; Theodoric was killed in the fighting. Attila withdrew, though the battle was not decisive, and he invaded Italy the following year.",
+    "whyItMattered": "The battle saved Gaul from Hunnic domination and became a symbol of the last coordinated Roman-led defence of the West.",
+    "people": [
+      "Attila",
+      "Flavius Aetius",
+      "Theodoric I"
+    ],
+    "facts": [
+      "The Visigothic king Theodoric I was killed in the battle.",
+      "Jordanes claims 165,000 died, a figure most historians reject as wildly inflated."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Battle_of_the_Catalaunian_Plains"
+  },
+  {
+    "id": "vandals-sack-rome-455",
+    "title": "Vandals sack Rome for two weeks",
+    "category": "war",
+    "year": 455,
+    "month": 6,
+    "day": 2,
+    "place": "Rome, Italy",
+    "lat": 41.9,
+    "lng": 12.5,
+    "iso3": [
+      "ITA",
+      "TUN",
+      "DZA"
+    ],
+    "importance": 2,
+    "summary": "Gaiseric's Vandals enter Rome and loot it for two weeks, a second shock to the imperial city in 45 years.",
+    "details": "After Emperor Petronius Maximus broke a marriage treaty with the Vandals, Gaiseric sailed from Carthage and entered Rome on 2 June 455. Pope Leo I persuaded him to spare those who did not resist and avoid burning the city, but the Vandals looted for two weeks and carried off captives.",
+    "whyItMattered": "The sack showed that the Western Empire could no longer protect Rome even from a sea-borne raid and deepened its political collapse.",
+    "people": [
+      "Gaiseric",
+      "Petronius Maximus",
+      "Leo I"
+    ],
+    "facts": [
+      "Petronius Maximus was lynched by a Roman mob as he tried to flee the city.",
+      "The Vandals took the empress Eudoxia and her daughters captive, along with much of the city's remaining treasure."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Sack_of_Rome_(455)"
+  },
+  {
+    "id": "fall-western-roman-empire-476",
+    "title": "Odoacer deposes Romulus Augustulus, ending the Western Roman Empire",
+    "category": "revolution",
+    "year": 476,
+    "month": 9,
+    "day": 4,
+    "place": "Ravenna, Italy",
+    "lat": 44.418,
+    "lng": 12.203,
+    "iso3": [
+      "ITA",
+      "DEU",
+      "TUR"
+    ],
+    "importance": 3,
+    "summary": "Odoacer forces the boy emperor Romulus Augustulus to abdicate, ending Roman imperial rule in the West.",
+    "details": "On 4 September 476, Odoacer's troops entered Ravenna and compelled Romulus Augustulus to abdicate before the Senate. Odoacer ruled Italy as king under nominal authority of the eastern emperor Zeno, while the deposed Julius Nepos remained recognized in Dalmatia until 480.",
+    "whyItMattered": "Later historians made 476 the conventional end of the Western Roman Empire and a dividing line between antiquity and the Middle Ages.",
+    "people": [
+      "Odoacer",
+      "Romulus Augustulus",
+      "Zeno",
+      "Julius Nepos"
+    ],
+    "facts": [
+      "Odoacer did not claim the imperial title; he ruled Italy as a king under nominal eastern suzerainty.",
+      "Julius Nepos, the deposed western emperor, remained recognized in Dalmatia until his death in 480."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Deposition_of_Romulus_Augustus"
+  },
+  {
+    "id": "sigiriya-built-477",
+    "title": "Kashyapa I builds the rock palace and gardens of Sigiriya",
+    "category": "city",
+    "year": 477,
+    "endYear": 495,
+    "place": "Sigiriya, Sri Lanka",
+    "lat": 7.957,
+    "lng": 80.76,
+    "iso3": [
+      "LKA"
+    ],
+    "importance": 2,
+    "summary": "King Kashyapa I turns a 180-metre granite outcrop into a fortress-capital with frescoes, lion gate and water gardens.",
+    "details": "After seizing the throne from his father, Kashyapa made Sigiriya his capital, building a palace on the rock summit and terraced gardens at its base. After his brother Moggallana defeated him in 495, the site was abandoned and became a Buddhist monastery.",
+    "whyItMattered": "Sigiriya is one of Asia's best-preserved examples of ancient urban planning and a UNESCO World Heritage Site.",
+    "people": [
+      "Kashyapa I",
+      "Moggallana"
+    ],
+    "facts": [
+      "The Mirror Wall was polished white plaster that reflected the king; visitors later covered it with verses as early as the 8th century.",
+      "Sigiriya's water gardens are among the oldest landscaped gardens in the world."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Sigiriya"
+  },
+  {
+    "id": "clovis-king-franks-481",
+    "title": "Clovis I becomes king of the Salian Franks",
+    "category": "revolution",
+    "year": 481,
+    "place": "Tournai, Belgium",
+    "lat": 50.61,
+    "lng": 3.39,
+    "iso3": [
+      "BEL",
+      "FRA",
+      "DEU"
+    ],
+    "importance": 2,
+    "summary": "The teenage Clovis inherits a small Frankish kingdom that he will expand into the core of medieval France.",
+    "details": "Clovis succeeded his father Childeric I in 481 and defeated the last Roman ruler of northern Gaul at Soissons in 486. He later converted to Nicene Christianity, unlike most Germanic kings who were Arian, and united the Franks into a single Merovingian kingdom.",
+    "whyItMattered": "Clovis founded the Merovingian dynasty and his conversion helped make Francia the leading Catholic kingdom of the early Middle Ages.",
+    "people": [
+      "Clovis I",
+      "Childeric I",
+      "Saint Remigius"
+    ],
+    "facts": [
+      "Clovis was baptized at Reims, traditionally in 496, though the date is debated.",
+      "His Merovingian dynasty ruled the Franks until 751."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Clovis_I"
+  },
+  {
+    "id": "peroz-defeated-hephthalites-484",
+    "title": "Hephthalites kill Sasanian king Peroz I near Herat",
+    "category": "war",
+    "year": 484,
+    "place": "Herat, Afghanistan",
+    "lat": 34.35,
+    "lng": 62.2,
+    "iso3": [
+      "AFG",
+      "IRN",
+      "TKM"
+    ],
+    "importance": 2,
+    "summary": "Sasanian king Peroz I dies in a third disastrous war against the Hephthalites, plunging Iran into crisis.",
+    "details": "Peroz had already been captured twice by the Hephthalites and forced to pay tribute. His third campaign ended in disaster near Herat in 484, and the Hephthalites occupied much of Khorasan. Already weakened by a seven-year famine, Iran fell into revolts and a succession crisis.",
+    "whyItMattered": "It ended Sasanian dominance in the east for a generation and exposed Iran to steppe powers that also threatened Rome's eastern frontier.",
+    "people": [
+      "Peroz I"
+    ],
+    "facts": [
+      "Peroz was defeated and captured by the Hephthalites twice before his death in 484.",
+      "A seven-year famine struck Iran during Peroz's reign, adding to the suffering of his wars."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Peroz_I"
+  },
+  {
+    "id": "theodoric-ostrogothic-italy-493",
+    "title": "Theodoric the Great founds the Ostrogothic Kingdom in Italy",
+    "category": "revolution",
+    "year": 493,
+    "month": 3,
+    "day": 15,
+    "place": "Ravenna, Italy",
+    "lat": 44.418,
+    "lng": 12.203,
+    "iso3": [
+      "ITA",
+      "HRV",
+      "SRB",
+      "FRA"
+    ],
+    "importance": 2,
+    "summary": "Theodoric defeats and kills Odoacer, becoming ruler of Italy and founding the Ostrogothic Kingdom.",
+    "details": "After a three-year war, Theodoric entered Ravenna in March 493 and killed Odoacer at a banquet, ruling Italy as a nominal representative of the eastern emperor. His 33-year reign preserved Roman administration and launched a major building program in Ravenna.",
+    "whyItMattered": "Theodoric's reign gave Italy stability and cultural revival after the fall of the Western Empire, and his kingdom lasted until 553.",
+    "people": [
+      "Theodoric the Great",
+      "Odoacer",
+      "Zeno"
+    ],
+    "facts": [
+      "Theodoric kept Roman law and administration and ruled from Ravenna for 33 years.",
+      "He was an Arian Christian ruling a largely Catholic Roman population, and his building projects included Sant'Apollinare Nuovo."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Theodoric_the_Great"
+  },
+  {
+    "id": "aryabhata-aryabhatiya-499",
+    "title": "Aryabhata composes the Aryabhatiya at age 23",
+    "category": "science",
+    "year": 499,
+    "place": "Pataliputra, India",
+    "lat": 25.61,
+    "lng": 85.14,
+    "iso3": [
+      "IND"
+    ],
+    "importance": 3,
+    "summary": "Aryabhata writes a 121-verse Sanskrit masterpiece that reshapes Indian mathematics and astronomy.",
+    "details": "The Aryabhatiya covers arithmetic, algebra, trigonometry, planetary motion and eclipses. Aryabhata argued that the Earth rotates on its axis and that the Moon shines by reflected sunlight, and gave pi as roughly 3.1416; his text became a foundation of Indian astronomy.",
+    "whyItMattered": "It is one of the most influential scientific works of ancient India and shaped later Islamic and European mathematics and astronomy.",
+    "people": [
+      "Aryabhata"
+    ],
+    "facts": [
+      "Aryabhata did not use a symbol for zero; his place-value system treated zero implicitly.",
+      "The Aryabhatiya gives pi as 62,832 divided by 20,000, or 3.1416."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Aryabhata"
+  }
+]

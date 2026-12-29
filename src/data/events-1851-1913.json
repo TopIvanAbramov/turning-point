@@ -20,7 +20,10 @@
       "Hong Xiuquan",
       "Zeng Guofan"
     ],
-    "source": "https://en.wikipedia.org/wiki/Taiping_Rebellion"
+    "source": "https://en.wikipedia.org/wiki/Taiping_Rebellion",
+    "facts": [
+      "Taiping leader Hong Xiuquan claimed to be the younger brother of Jesus Christ; the rebellion was the deadliest civil war of the 19th century."
+    ]
   },
   {
     "id": "great-exhibition",
@@ -357,7 +360,10 @@
       "Ulysses S. Grant",
       "Robert E. Lee"
     ],
-    "source": "https://en.wikipedia.org/wiki/American_Civil_War"
+    "source": "https://en.wikipedia.org/wiki/American_Civil_War",
+    "facts": [
+      "More than 600,000 soldiers died, the highest toll of any war in US history, and the war ended slavery across the country."
+    ]
   },
   {
     "id": "homestead-act",
@@ -561,7 +567,10 @@
       "Tokugawa Yoshinobu",
       "Saigō Takamori"
     ],
-    "source": "https://en.wikipedia.org/wiki/Meiji_Restoration"
+    "source": "https://en.wikipedia.org/wiki/Meiji_Restoration",
+    "facts": [
+      "The Meiji Emperor was a teenager when the restoration began; the imperial capital moved from Kyoto to Tokyo in 1868."
+    ]
   },
   {
     "id": "goldman-sachs-founded",
@@ -1367,7 +1376,10 @@
     "people": [
       "Fusajiro Yamauchi"
     ],
-    "source": "https://en.wikipedia.org/wiki/Nintendo"
+    "source": "https://en.wikipedia.org/wiki/Nintendo",
+    "facts": [
+      "Nintendo began by making hand-painted hanafuda playing cards and did not release its first video game until the 1970s."
+    ]
   },
   {
     "id": "brazil-republic",
@@ -2007,7 +2019,10 @@
       "Orville Wright",
       "Wilbur Wright"
     ],
-    "source": "https://en.wikipedia.org/wiki/Wright_brothers"
+    "source": "https://en.wikipedia.org/wiki/Wright_brothers",
+    "facts": [
+      "The first flight lasted 12 seconds and covered 37 metres, less than the wingspan of a modern Boeing 747."
+    ]
   },
   {
     "id": "herero-nama-genocide",
@@ -2522,7 +2537,10 @@
       "Edward Smith",
       "John Jacob Astor IV"
     ],
-    "source": "https://en.wikipedia.org/wiki/Sinking_of_the_Titanic"
+    "source": "https://en.wikipedia.org/wiki/Sinking_of_the_Titanic",
+    "facts": [
+      "The ship carried lifeboats for only about half of the 2,200 people aboard; the nearby liner Californian was criticised for not responding."
+    ]
   },
   {
     "id": "balkan-wars",

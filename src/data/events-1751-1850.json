@@ -105,7 +105,10 @@
       "William Pitt",
       "Louis XV"
     ],
-    "source": "https://en.wikipedia.org/wiki/Seven_Years%27_War"
+    "source": "https://en.wikipedia.org/wiki/Seven_Years%27_War",
+    "facts": [
+      "Fighting spread across Europe, North America, the Caribbean, West Africa, India and the Philippines, leading some historians to call it the first true world war."
+    ]
   },
   {
     "id": "battle-of-plassey",
@@ -412,7 +415,10 @@
       "Benjamin Franklin",
       "Charles Cornwallis"
     ],
-    "source": "https://en.wikipedia.org/wiki/American_Revolutionary_War"
+    "source": "https://en.wikipedia.org/wiki/American_Revolutionary_War",
+    "facts": [
+      "France, Spain and the Dutch Republic eventually joined the war against Britain, turning a colonial rebellion into a global conflict."
+    ]
   },
   {
     "id": "san-francisco-founded",
@@ -462,7 +468,10 @@
       "Benjamin Franklin",
       "George III"
     ],
-    "source": "https://en.wikipedia.org/wiki/United_States_Declaration_of_Independence"
+    "source": "https://en.wikipedia.org/wiki/United_States_Declaration_of_Independence",
+    "facts": [
+      "Congress voted for independence on 2 July 1776 and adopted the declaration two days later; most delegates signed the engrossed copy on 2 August."
+    ]
   },
   {
     "id": "battle-of-saratoga-1777",
@@ -719,7 +728,10 @@
       "Marquis de Lafayette",
       "Emmanuel Joseph Sieyès"
     ],
-    "source": "https://en.wikipedia.org/wiki/French_Revolution"
+    "source": "https://en.wikipedia.org/wiki/French_Revolution",
+    "facts": [
+      "The Bastille held only seven prisoners when it was stormed on 14 July 1789, but its fall became the revolution’s defining symbol."
+    ]
   },
   {
     "id": "washington-dc-founded",
@@ -770,7 +782,10 @@
       "Jean-Jacques Dessalines",
       "Henri Christophe"
     ],
-    "source": "https://en.wikipedia.org/wiki/Haitian_Revolution"
+    "source": "https://en.wikipedia.org/wiki/Haitian_Revolution",
+    "facts": [
+      "It was the only successful large-scale slave revolt in modern history and led to the first Black republic, declared in 1804."
+    ]
   },
   {
     "id": "french-revolutionary-wars",
@@ -1183,7 +1198,10 @@
       "Pierre-Charles Villeneuve",
       "Cuthbert Collingwood"
     ],
-    "source": "https://en.wikipedia.org/wiki/Battle_of_Trafalgar"
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Trafalgar",
+    "facts": [
+      "Nelson’s flagship HMS Victory is still preserved in Portsmouth, and the battle ended Napoleon’s plans for a naval invasion of Britain."
+    ]
   },
   {
     "id": "britain-captures-cape-colony",
@@ -1483,7 +1501,10 @@
       "Duke of Wellington",
       "Gebhard Leberecht von Blücher"
     ],
-    "source": "https://en.wikipedia.org/wiki/Battle_of_Waterloo"
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Waterloo",
+    "facts": [
+      "The battle ended 23 years of almost continuous war between revolutionary and Napoleonic France and shifting European coalitions."
+    ]
   },
   {
     "id": "argentina-independence-1816",
@@ -1763,7 +1784,10 @@
       "George Stephenson",
       "Edward Pease"
     ],
-    "source": "https://en.wikipedia.org/wiki/Stockton_and_Darlington_Railway"
+    "source": "https://en.wikipedia.org/wiki/Stockton_and_Darlington_Railway",
+    "facts": [
+      "It was the first public railway to use steam locomotives and carry passengers as well as freight; at the opening, a horseman on a parallel track could not keep up with Locomotion No. 1."
+    ]
   },
   {
     "id": "niepce-first-photograph-1826",

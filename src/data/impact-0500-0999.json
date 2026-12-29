@@ -1,0 +1,581 @@
+{
+  "battle-vouille-507": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": null,
+    "result": "Frankish victory killed Alaric II and brought Aquitaine under Clovis, making the Franks the leading power in Gaul.",
+    "note": "Casualties were not recorded; the battle's exact date and site are uncertain."
+  },
+  "nika-riots-532": {
+    "deaths": "About 30,000",
+    "affected": null,
+    "displaced": null,
+    "result": "Justinian crushed the revolt, executed Hypatius and rebuilt Constantinople, including Hagia Sophia.",
+    "note": "Procopius gives the figure; many died in the crush in the Hippodrome."
+  },
+  "volcanic-winter-536": {
+    "deaths": "Millions (estimated)",
+    "affected": "Crops failed across the Northern Hemisphere",
+    "displaced": null,
+    "result": "Cooling lasted over a decade, bringing famine and helping set the stage for the Plague of Justinian.",
+    "note": "No reliable global death count exists for the famine."
+  },
+  "hagia-sophia-completed-537": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "It became the spiritual heart of Byzantine Christianity and later served as a mosque after the Ottoman conquest.",
+    "note": null
+  },
+  "plague-justinian-541": {
+    "deaths": "25 to 50 million",
+    "affected": "Millions more infected",
+    "displaced": null,
+    "result": "The first plague pandemic weakened Byzantium, disrupted Mediterranean trade and helped reshape the post-Roman West.",
+    "note": "Estimates vary widely; some historians argue the toll and long-term impact were much smaller."
+  },
+  "teotihuacan-collapse-550": {
+    "deaths": "Not reliably recorded",
+    "affected": "Population fell sharply from a peak of 100,000 or more",
+    "displaced": null,
+    "result": "Teotihuacan lost its role as Mesoamerica's dominant metropolis and was largely abandoned by 750.",
+    "note": "Burning of elite compounds suggests internal revolt; the causes remain debated."
+  },
+  "lombard-invasion-568": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": "Not reliably recorded",
+    "result": "The Lombards founded a kingdom in Italy that lasted until Charlemagne conquered it in 774.",
+    "note": "Population displacement was widespread but not reliably counted.",
+    "flows": [
+      {
+        "from": [47.5, 19.0],
+        "to": [45.185, 9.158],
+        "label": "Pannonia to northern Italy"
+      }
+    ]
+  },
+  "sui-reunifies-china-589": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": null,
+    "result": "The Sui ended nearly three centuries of division and created a unified Chinese state that built the Grand Canal.",
+    "note": "Casualties of the conquest of Chen are not reliably recorded."
+  },
+  "tiwanaku-apogee-600": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Tiwanaku's ceremonial city and regional state dominated the southern Lake Titicaca basin until about 1000.",
+    "note": null
+  },
+  "wari-empire-600": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Wari became the first great expansionist empire of the Andes and a major predecessor of the Inca state.",
+    "note": null
+  },
+  "madagascar-settled-600": {
+    "deaths": null,
+    "affected": "Austronesian and Bantu settlers formed the island's population",
+    "displaced": null,
+    "result": "The migrations created the Malagasy-speaking population and linked Madagascar to Indian Ocean trade.",
+    "note": "Dates are approximate; Austronesian and Bantu arrivals overlapped.",
+    "flows": [
+      {
+        "from": [-3.5, 114.5],
+        "to": [-18.9, 47.5],
+        "label": "South Borneo to Madagascar (Austronesian)"
+      },
+      {
+        "from": [-6.0, 39.0],
+        "to": [-18.9, 47.5],
+        "label": "East Africa to Madagascar (Bantu)"
+      }
+    ]
+  },
+  "byzantine-sasanian-war-602": {
+    "deaths": "Up to 400,000 (both sides)",
+    "affected": null,
+    "displaced": null,
+    "result": "Byzantium recovered its territory, but both empires emerged exhausted and fell to the Arab conquests.",
+    "note": "Rough estimate from Farrokh; ancient casualty figures are unreliable."
+  },
+  "muhammad-preaching-610": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Muhammad's preaching in Mecca founded the Islamic community and set the stage for the Hijra and the Arab conquests.",
+    "note": null
+  },
+  "tang-dynasty-founded-618": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": null,
+    "result": "The Tang ruled China for nearly three centuries and became a model of cosmopolitan culture and imperial power.",
+    "note": "Casualties in the Sui collapse are not reliably recorded."
+  },
+  "tibetan-empire-founded-618": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Tibet became a major Central Asian power, adopted Buddhism and developed a lasting script and literary culture.",
+    "note": null
+  },
+  "hijra-622": {
+    "deaths": null,
+    "affected": "Muhammad and his Meccan followers",
+    "displaced": "Muhammad and his followers left Mecca",
+    "result": "The Hijra created the first Islamic polity in Medina and became year one of the Islamic calendar.",
+    "note": null,
+    "flows": [
+      {
+        "from": [21.4225, 39.8262],
+        "to": [24.4672, 39.6111],
+        "label": "Mecca to Medina"
+      }
+    ]
+  },
+  "siege-constantinople-626": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": null,
+    "result": "The Byzantines held the capital, breaking the Avar-Persian siege and enabling Heraclius's counteroffensive.",
+    "note": "Casualties on both sides are not reliably recorded."
+  },
+  "xuanzang-journey-629": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "His translations and travelogue reshaped Chinese Buddhism and preserved knowledge of medieval India and Central Asia.",
+    "note": null
+  },
+  "ridda-wars-632": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": null,
+    "result": "Abu Bakr reunited Arabia under the Rashidun Caliphate and freed its armies for the conquests of Syria and Iraq.",
+    "note": "Medieval accounts give large but unreliable casualty figures."
+  },
+  "battle-yarmouk-636": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": null,
+    "result": "The Byzantines lost Syria; Muslim armies went on to take Palestine and Egypt.",
+    "note": "Medieval sources claim tens of thousands of Byzantine dead, almost certainly exaggerated."
+  },
+  "battle-qadisiyyah-636": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": null,
+    "result": "Sasanian power in Mesopotamia collapsed, and the Arabs took Ctesiphon in 637.",
+    "note": "Both sides reportedly suffered heavy losses, but no reliable count survives."
+  },
+  "arab-conquest-egypt-639": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": null,
+    "result": "Egypt became a caliphal province and its grain and revenue became central to the Islamic empire.",
+    "note": "Casualties were not reliably recorded; resistance and surrender varied by region."
+  },
+  "battle-vatapi-642": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": null,
+    "result": "The Pallavas occupied Vatapi until about 654 and became the leading power in the Deccan.",
+    "note": "Pulakeshin II is presumed killed; no reliable casualty count survives."
+  },
+  "taika-reforms-645": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": null,
+    "result": "The reforms strengthened imperial authority and began Japan's shift to a centralized state modeled on Tang China.",
+    "note": "Deaths in the Isshi Incident coup were few but not precisely recorded."
+  },
+  "first-fitna-656": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": null,
+    "result": "Muawiya won and founded the Umayyad Caliphate; the conflict entrenched the split between Sunni and Shia Muslims.",
+    "note": "The battles killed thousands, but no reliable overall count exists."
+  },
+  "umayyad-caliphate-661": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "The Umayyads built a hereditary empire from Damascus that stretched from Iberia to the Indus.",
+    "note": null
+  },
+  "silla-unifies-korea-668": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": null,
+    "result": "Silla expelled Tang forces by 676 and ruled most of Korea as Unified Silla until 935.",
+    "note": "War deaths in the Silla-Tang conflicts are not reliably recorded."
+  },
+  "battle-karbala-680": {
+    "deaths": "72 to 145 (Husayn's party)",
+    "affected": null,
+    "displaced": null,
+    "result": "Husayn's martyrdom became central to Shi'a identity and is commemorated every year on Ashura.",
+    "note": "Husayn's force is usually given as about 72; Umayyad losses are also reported."
+  },
+  "srivijaya-emerges-683": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Srivijaya became the dominant maritime power of the Strait of Malacca and a major Buddhist centre of trade and learning.",
+    "note": null
+  },
+  "wu-zetian-emperor-690": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "She ruled as China's only woman emperor until a coup restored the Tang in 705.",
+    "note": null
+  },
+  "dome-of-the-rock-691": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "It became one of Jerusalem's most recognizable landmarks and an enduring model of early Islamic architecture.",
+    "note": null
+  },
+  "aksum-decline-700": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Aksum shrank and lost its trade empire; the Zagwe dynasty later replaced it as the region's leading Christian power.",
+    "note": null
+  },
+  "battle-guadalete-711": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": null,
+    "result": "Visigothic rule collapsed and most of Iberia came under Muslim rule within a few years.",
+    "note": "Roderic's fate and the casualty toll are uncertain; the battle's site is unidentified."
+  },
+  "arab-conquest-sindh-711": {
+    "deaths": "22,000 to 42,000",
+    "affected": null,
+    "displaced": null,
+    "result": "Sindh became the first South Asian province under Islamic rule and a base for Arab trade and scholarship.",
+    "note": "Medieval figures; probably exaggerated and may include civilians."
+  },
+  "second-siege-constantinople-717": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": null,
+    "result": "The Arab withdrawal ended Umayyad hopes of taking Constantinople and secured the Byzantine Empire.",
+    "note": "Medieval claims of 150,000 to 300,000 Arab dead are grossly exaggerated."
+  },
+  "byzantine-iconoclasm-726": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "The iconoclast controversy divided Byzantium and the West until icons were finally restored in 843.",
+    "note": null
+  },
+  "battle-tours-732": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": null,
+    "result": "The Umayyad army withdrew from northern Gaul, and Charles Martel's prestige strengthened Carolingian rule.",
+    "note": "Medieval chroniclers claimed enormous Umayyad losses, but no reliable count exists."
+  },
+  "abbasid-revolution-747": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": null,
+    "result": "The Abbasids overthrew the Umayyads and ruled the Islamic world from Iraq until the Mongol sack of Baghdad in 1258.",
+    "note": "Casualties during the revolution were heavy but not reliably recorded."
+  },
+  "battle-zab-750": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": null,
+    "result": "The Umayyad Caliphate ended; Marwan II fled and was killed, and the Abbasids took power.",
+    "note": "Many Umayyad soldiers drowned when the bridge was destroyed; no reliable count exists."
+  },
+  "battle-talas-751": {
+    "deaths": "20,000 to 30,000 (Tang side)",
+    "affected": null,
+    "displaced": null,
+    "result": "Tang expansion into Transoxiana was checked, while Abbasid and Tibetan influence grew in Central Asia.",
+    "note": "Chinese figures; Arab sources claim up to 50,000 Tang dead, likely inflated."
+  },
+  "papermaking-samarkand-751": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Papermaking spread across the Islamic world, making books and scholarship far cheaper and more abundant.",
+    "note": null
+  },
+  "an-lushan-rebellion-755": {
+    "deaths": "13 to 36 million",
+    "affected": null,
+    "displaced": null,
+    "result": "The Tang survived but lost central authority; autonomous military governors dominated China until the dynasty fell in 907.",
+    "note": "Widely disputed; the high figure includes famine and displacement and may reflect census collapse."
+  },
+  "emirate-cordoba-756": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "The Umayyad emirate became an independent Islamic state and a centre of learning; it declared a caliphate in 929.",
+    "note": null
+  },
+  "baghdad-founded-762": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Baghdad became the Abbasid capital and one of the world's largest cities, a hub of trade, translation and scholarship.",
+    "note": null
+  },
+  "lindisfarne-793": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": null,
+    "result": "The raid became a symbol of the Viking Age, which brought decades of raids, invasion and settlement to the British Isles.",
+    "note": "Monks were killed or enslaved, but no reliable death toll survives."
+  },
+  "heian-kyo-founded-794": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Heian-kyo, later Kyoto, remained Japan's imperial capital until 1869 and the heart of Heian court culture.",
+    "note": null
+  },
+  "charlemagne-crowned-800": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Charlemagne's imperial title bound the Frankish crown to the papacy and inaugurated the Western imperial tradition.",
+    "note": null
+  },
+  "maya-classic-collapse-800": {
+    "deaths": "Not reliably recorded",
+    "affected": "Southern lowland cities abandoned",
+    "displaced": null,
+    "result": "Maya civilization shifted north to the Yucatan, where Chichen Itza and other centres flourished.",
+    "note": "Drought, warfare, deforestation and political breakdown are leading explanations."
+  },
+  "khmer-empire-802": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "The Khmer Empire dominated mainland Southeast Asia until 1431 and built the monumental city of Angkor.",
+    "note": null
+  },
+  "al-khwarizmi-algebra-820": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Al-Khwarizmi's works made algebra a distinct discipline and gave the world the word algorithm.",
+    "note": null
+  },
+  "borobudur-completed-825": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Borobudur became the supreme monument of Javanese Buddhism and remains the world's largest Buddhist temple.",
+    "note": null
+  },
+  "uyghur-khaganate-collapse-840": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": "Not reliably recorded",
+    "result": "Uyghur power on the steppe ended; survivors founded kingdoms in Gansu and Qocho, and the Kyrgyz held the Orkhon Valley.",
+    "note": "Many Uyghurs were killed or displaced, but no reliable count survives."
+  },
+  "treaty-verdun-843": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "The Frankish Empire was split into West, Middle and East Francia, laying the basis for France and Germany.",
+    "note": null
+  },
+  "anti-buddhist-persecution-845": {
+    "deaths": null,
+    "affected": "260,500 monks and nuns defrocked",
+    "displaced": null,
+    "result": "Buddhism never regained its Tang-era wealth, and foreign religions in China went into decline.",
+    "note": null
+  },
+  "igbo-ukwu-bronzes-850": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Igbo-Ukwu shows that sophisticated bronze casting and long-distance trade flourished in West Africa long before European contact.",
+    "note": null
+  },
+  "pueblo-bonito-850": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Pueblo Bonito became the ceremonial heart of the Chacoan world, a centre of trade, storage and ritual for the Ancestral Puebloans.",
+    "note": null
+  },
+  "rus-raid-constantinople-860": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": null,
+    "result": "The Rus' withdrew after plundering the suburbs; the raid exposed Constantinople's vulnerability and opened Rus'-Byzantine diplomacy.",
+    "note": "Casualties and the reason for the Rus' withdrawal are not reliably recorded."
+  },
+  "christianization-bulgaria-864": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Bulgaria became a Christian state aligned with Constantinople and later a centre of Slavic letters.",
+    "note": null
+  },
+  "diamond-sutra-868": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "It is the earliest complete dated printed book known and a landmark in the history of printing and publishing.",
+    "note": null
+  },
+  "sanriku-earthquake-869": {
+    "deaths": "About 1,000",
+    "affected": null,
+    "displaced": null,
+    "result": "The disaster became a key reference point for scientists studying the region's repeating megathrust earthquakes and tsunamis.",
+    "note": "Court chronicle figure; the true toll is uncertain."
+  },
+  "indrapura-founded-875": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Indrapura served as Champa's capital until about 982 and was a centre of Mahayana Buddhist art and learning.",
+    "note": null
+  },
+  "battle-edington-878": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": null,
+    "result": "Alfred preserved Wessex and forced Guthrum to settle in East Anglia, creating the Danelaw.",
+    "note": "Medieval chroniclers did not give reliable casualty figures."
+  },
+  "oleg-kiev-882": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": null,
+    "result": "Kyiv became the capital of a Rus' state controlling the Dnieper trade route to Constantinople.",
+    "note": "The Primary Chronicle's dates for early Rus' are debated."
+  },
+  "yasodharapura-founded-889": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Yasodharapura became Angkor, the capital of the Khmer Empire for most of its history.",
+    "note": null
+  },
+  "tang-dynasty-ends-907": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": null,
+    "result": "China fragmented into the Five Dynasties and Ten Kingdoms until the Song reunified most of it in 960.",
+    "note": "Casualties of the warlord wars are not reliably recorded."
+  },
+  "fatimid-caliphate-909": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "The Fatimids built a rival Ismaili caliphate that conquered Egypt in 969 and founded Cairo.",
+    "note": null
+  },
+  "treaty-saint-clair-911": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Rollo's settlement created the Duchy of Normandy, whose rulers became dukes, kings and conquerors.",
+    "note": null
+  },
+  "goryeo-founded-918": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": null,
+    "result": "Goryeo reunified Korea by 936 and ruled until 1392, giving the country its modern name.",
+    "note": "Wang Geon's coup involved little fighting, but casualties are not recorded."
+  },
+  "hawaii-settled-940": {
+    "deaths": null,
+    "affected": "Polynesian voyagers and their descendants",
+    "displaced": null,
+    "result": "Polynesian settlement created Hawaiian language, culture and chiefdoms, isolated until European contact in 1778.",
+    "note": "Radiocarbon and model-based estimates place arrival between about 940 and 1130.",
+    "flows": [
+      {
+        "from": [-9.0, -139.5],
+        "to": [20.8, -156.3],
+        "label": "Marquesas to Hawaii (probable)"
+      }
+    ]
+  },
+  "song-dynasty-founded-960": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": null,
+    "result": "The Song reunified most of China by 979 and presided over a commercial and technological revolution until 1279.",
+    "note": "Casualties of the Song conquests are not reliably recorded."
+  },
+  "holy-roman-empire-962": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "The Holy Roman Empire lasted until 1806 and shaped central European politics for more than eight centuries.",
+    "note": null
+  },
+  "christianization-poland-966": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Poland joined Latin Christendom, and the baptism is traditionally treated as the founding moment of the Polish state.",
+    "note": null
+  },
+  "dai-co-viet-founded-968": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": null,
+    "result": "Dinh Bo Linh ended the Anarchy of the 12 Warlords and founded a Vietnamese state that endured under later dynasties.",
+    "note": "Casualties of the wars of unification are not reliably recorded."
+  },
+  "cairo-founded-969": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Cairo became the Fatimid capital, later the centre of the Ayyubid and Mamluk empires, and remains the largest city in the Arab world.",
+    "note": null
+  },
+  "rajaraja-chola-985": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": null,
+    "result": "Rajaraja I made Chola the leading power of southern India and the Indian Ocean and built the Brihadisvara Temple.",
+    "note": "Casualties of his conquests are not reliably recorded."
+  },
+  "hugh-capet-987": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Hugh founded the Capetian dynasty, which ruled France continuously until 1792 and again from 1814 to 1848.",
+    "note": null
+  },
+  "christianization-kievan-rus-988": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": null,
+    "result": "Kievan Rus' entered the Byzantine Orthodox world, and Christianity became central to Russian and Ukrainian culture.",
+    "note": "Pagan resistance continued for decades; deaths are not reliably recorded."
+  },
+  "ghana-seizes-awdaghust-990": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": null,
+    "result": "Ghana tightened its control of the western trans-Saharan gold and salt trade, strengthening its power in the Sahel.",
+    "note": "The capture is dated to around 990; casualties are not reliably recorded."
+  }
+}

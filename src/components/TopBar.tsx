@@ -103,7 +103,7 @@ export function TopBar({
         </svg>
         <span className="brand__text">
           <span className="brand__name">Turning Point</span>
-          <span className="brand__tagline">World history atlas, 1600 to now</span>
+          <span className="brand__tagline">World history atlas, year 0 to 2026</span>
         </span>
       </a>
 

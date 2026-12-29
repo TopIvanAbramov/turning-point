@@ -1595,6 +1595,43 @@ button {
   color: var(--color-ink);
 }
 
+.event-fun-facts {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+  padding-top: var(--space-sm);
+  border-top: var(--rule-hair) solid var(--color-rule);
+}
+
+.event-fun-facts ul {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.event-fun-facts li {
+  position: relative;
+  max-width: 60ch;
+  padding-left: var(--space-md);
+  font-size: var(--text-sm);
+  line-height: 1.55;
+  color: var(--color-ink-2);
+}
+
+.event-fun-facts li::before {
+  content: "";
+  position: absolute;
+  top: 0.66em;
+  left: 0;
+  width: 6px;
+  height: 2px;
+  border-radius: var(--radius-tiny);
+  background: var(--event-color);
+}
+
 .event-facts {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));

@@ -1,0 +1,2087 @@
+[
+  {
+    "id": "battle-vouille-507",
+    "title": "Franks defeat Visigoths at Vouillé",
+    "category": "war",
+    "year": 507,
+    "place": "Vouillé, France",
+    "lat": 46.317,
+    "lng": 0.183,
+    "iso3": [
+      "FRA"
+    ],
+    "importance": 3,
+    "summary": "Clovis I's Franks defeat the Visigothic army of Alaric II, killing the king and opening Aquitaine to Frankish conquest.",
+    "details": "Fought near Vouillé in spring 507, the battle shattered Visigothic power north of the Pyrenees. Clovis took Aquitaine and Toulouse, and Byzantine Emperor Anastasius later made him an honorary consul, strengthening Frankish legitimacy in Gaul.",
+    "whyItMattered": "The victory made the Franks the leading power in western Europe and is often treated as a founding moment of French history.",
+    "people": [
+      "Clovis I",
+      "Alaric II"
+    ],
+    "facts": [
+      "Later Frankish accounts say Clovis personally killed Alaric II in the melee.",
+      "Byzantine Emperor Anastasius made Clovis an honorary consul after the victory."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Vouill%C3%A9"
+  },
+  {
+    "id": "nika-riots-532",
+    "title": "Nika riots engulf Constantinople",
+    "category": "revolution",
+    "year": 532,
+    "month": 1,
+    "place": "Constantinople, Turkey",
+    "lat": 41.008,
+    "lng": 28.978,
+    "iso3": [
+      "TUR"
+    ],
+    "importance": 2,
+    "summary": "A week of rioting by Constantinople's chariot factions nearly topples Justinian I and leaves much of the capital in ashes.",
+    "details": "The Blues and Greens united against corrupt officials and high taxes, proclaiming Hypatius as rival emperor in the Hippodrome. Justinian, urged on by Theodora, sent Belisarius and Mundus to massacre the crowd; about 30,000 died, and the emperor rebuilt Hagia Sophia.",
+    "whyItMattered": "The revolt forced Justinian to consolidate power and gave him the political space to launch his great building program and legal reforms.",
+    "people": [
+      "Justinian I",
+      "Theodora",
+      "Hypatius",
+      "Belisarius"
+    ],
+    "facts": [
+      "Procopius put the death toll at about 30,000, though many were trampled in the panic rather than killed by soldiers.",
+      "The slogan Nika means conquer, the cry used by the chariot factions during the riots."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Nika_riots"
+  },
+  {
+    "id": "volcanic-winter-536",
+    "title": "Volcanic winter darkens the skies of 536",
+    "category": "disaster",
+    "year": 536,
+    "place": "Northern Hemisphere",
+    "lat": 45,
+    "lng": 0,
+    "iso3": [
+      "ITA",
+      "CHN",
+      "MEX"
+    ],
+    "importance": 3,
+    "summary": "A massive volcanic eruption, or series of eruptions, dims the sun for months and triggers crop failures across the Northern Hemisphere.",
+    "details": "Procopius wrote that the sun shone without brightness, and tree rings show 536 as one of the coldest summers in the last 1,500 years. Another eruption in 541 or 542 deepened the cooling; famine and the Plague of Justinian followed.",
+    "whyItMattered": "It shows how distant volcanic eruptions can destabilize empires and may have helped set the stage for the first plague pandemic.",
+    "people": [
+      "Procopius",
+      "Cassiodorus"
+    ],
+    "facts": [
+      "Cassiodorus wrote that no shadows were visible at noon and that the seasons seemed jumbled together.",
+      "Scientists estimate summer temperatures in 536 fell by 1.5 to 2.5 C, beginning the coldest decade in 2,300 years."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Volcanic_winter_of_536"
+  },
+  {
+    "id": "hagia-sophia-completed-537",
+    "title": "Hagia Sophia is completed in Constantinople",
+    "category": "science",
+    "year": 537,
+    "place": "Constantinople, Turkey",
+    "lat": 41.008,
+    "lng": 28.978,
+    "iso3": [
+      "TUR"
+    ],
+    "importance": 3,
+    "summary": "Justinian I's rebuilt cathedral is completed in Constantinople in just five years, becoming the largest church in the world.",
+    "details": "After the Nika riots burned the previous church, Justinian commissioned Isidore of Miletus and Anthemius of Tralles to build a new basilica. Its dome collapsed after an earthquake in 558 but was rebuilt by 562; the church remained the centrepiece of Byzantine Christianity for centuries.",
+    "whyItMattered": "It demonstrated the engineering ambition of Justinian's empire and set a benchmark for monumental architecture in the medieval world.",
+    "people": [
+      "Justinian I",
+      "Isidore of Miletus",
+      "Anthemius of Tralles"
+    ],
+    "facts": [
+      "The original dome collapsed in an earthquake in 558 and was rebuilt by 562.",
+      "Hagia Sophia served as a church for more than 900 years before becoming a mosque after the Ottoman conquest of 1453."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Hagia_Sophia"
+  },
+  {
+    "id": "plague-justinian-541",
+    "title": "Plague of Justinian reaches the Mediterranean",
+    "category": "epidemic",
+    "year": 541,
+    "endYear": 549,
+    "place": "Constantinople, Turkey",
+    "lat": 41.008,
+    "lng": 28.978,
+    "iso3": [
+      "TUR",
+      "EGY",
+      "ITA",
+      "FRA",
+      "TUN"
+    ],
+    "importance": 3,
+    "summary": "Bubonic plague erupts in the Byzantine Empire and spreads around the Mediterranean, killing a large share of the population.",
+    "details": "The disease, caused by Yersinia pestis, arrived through Egypt in 541 and reached Constantinople by 542. Procopius described mass graves and a capital in crisis; Justinian himself fell ill and recovered. Recurring outbreaks continued for two centuries.",
+    "whyItMattered": "The first plague pandemic weakened Byzantium, disrupted Mediterranean economies and marked the end of antiquity in the eastern Mediterranean.",
+    "people": [
+      "Justinian I",
+      "Procopius"
+    ],
+    "facts": [
+      "Ancient DNA from plague victims confirmed that the Justinianic plague was caused by Yersinia pestis, the same bacterium as the Black Death.",
+      "Procopius claimed the plague killed 10,000 people a day in Constantinople, a figure most historians treat with caution."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Plague_of_Justinian"
+  },
+  {
+    "id": "teotihuacan-collapse-550",
+    "title": "Teotihuacan collapses after burning of elite compounds",
+    "category": "city",
+    "year": 550,
+    "endYear": 750,
+    "place": "Teotihuacan, Mexico",
+    "lat": 19.692,
+    "lng": -98.844,
+    "iso3": [
+      "MEX"
+    ],
+    "importance": 2,
+    "summary": "Around 550, Teotihuacan's ruling compounds burn and its population begins a long decline that ends in abandonment by 750.",
+    "details": "The city had been the largest in the pre-Columbian Americas, with perhaps 100,000 to 200,000 residents at its peak. Excavations show that burning was concentrated in elite palaces and temples, suggesting internal revolt rather than foreign invasion, though the cause remains disputed.",
+    "whyItMattered": "The fall of Mesoamerica's first great metropolis fragmented political power and opened space for rival city-states such as Xochicalco and later Tula.",
+    "people": [],
+    "facts": [
+      "At its height Teotihuacan covered about 20 square kilometers and contained roughly 2,000 apartment compounds.",
+      "The Aztecs gave the abandoned city its later name, Teotihuacan, meaning birthplace of the gods."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Teotihuacan"
+  },
+  {
+    "id": "lombard-invasion-568",
+    "title": "Lombards invade Italy",
+    "category": "migration",
+    "year": 568,
+    "endYear": 572,
+    "place": "Pavia, Italy",
+    "lat": 45.185,
+    "lng": 9.158,
+    "iso3": [
+      "ITA",
+      "HUN",
+      "SVN",
+      "SRB"
+    ],
+    "importance": 2,
+    "summary": "Led by King Alboin, the Lombards cross the Alps from Pannonia and carve out a kingdom in northern and central Italy.",
+    "details": "The Lombards settled a land still recovering from the Gothic Wars and plague. They took Milan in 569 and Pavia in 572, and their kingdom lasted until Charlemagne captured Pavia and deposed Desiderius in 774.",
+    "whyItMattered": "The invasion ended Byzantium's hope of holding all of Italy and permanently divided the peninsula into Lombard, Byzantine and papal spheres.",
+    "people": [
+      "Alboin"
+    ],
+    "facts": [
+      "The Lombards were originally a Germanic people who had moved through the Danube region before entering Italy.",
+      "Their name survives in Lombardy, the northern Italian region where they settled most densely."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Kingdom_of_the_Lombards"
+  },
+  {
+    "id": "sui-reunifies-china-589",
+    "title": "Sui dynasty reunifies China",
+    "category": "war",
+    "year": 589,
+    "place": "Nanjing, China",
+    "lat": 32.06,
+    "lng": 118.797,
+    "iso3": [
+      "CHN"
+    ],
+    "importance": 3,
+    "summary": "Sui armies conquer the Chen dynasty in the south, ending nearly three centuries of division between northern and southern China.",
+    "details": "Emperor Wen of Sui had already seized the northern throne in 581 and built a strong central bureaucracy. His son Yang Guang led the campaign that captured Jiankang, the Chen capital, in 589; the Sui then launched ambitious canals, granaries and military campaigns.",
+    "whyItMattered": "Reunification created the political framework later inherited by the Tang and Song, and the Grand Canal tied north and south together economically.",
+    "people": [
+      "Emperor Wen of Sui",
+      "Yang Guang",
+      "Chen Shubao"
+    ],
+    "facts": [
+      "The Sui campaign against Chen began in late 588 and ended with the capture of Jiankang in early 589.",
+      "The Grand Canal, completed under Emperor Yang, linked the Yellow and Yangtze river systems and remained vital for centuries."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Sui_dynasty"
+  },
+  {
+    "id": "tiwanaku-apogee-600",
+    "title": "Tiwanaku reaches its imperial peak",
+    "category": "city",
+    "year": 600,
+    "place": "Tiwanaku, Bolivia",
+    "lat": -16.555,
+    "lng": -68.673,
+    "iso3": [
+      "BOL"
+    ],
+    "importance": 2,
+    "summary": "By about 600 the Andean ceremonial city of Tiwanaku had grown into the centre of a powerful state reaching southern Peru, northern Chile and Argentina.",
+    "details": "Near Lake Titicaca, Tiwanaku combined monumental stone architecture with raised-field agriculture and llama caravans. Its rulers built the Akapana pyramid, the Kalasasaya enclosure and the Gateway of the Sun, while its population exceeded 10,000 at its height.",
+    "whyItMattered": "Tiwanaku was one of the great pre-Inca Andean civilizations, shaping later Aymara identity and the sacred geography of Lake Titicaca.",
+    "people": [],
+    "facts": [
+      "The Gateway of the Sun was carved from a single block of andesite and is covered with carvings of a staff-bearing deity and winged attendants.",
+      "Tiwanaku's raised fields used canals to store heat and water, helping farmers survive the cold Altiplano climate."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Tiwanaku"
+  },
+  {
+    "id": "wari-empire-600",
+    "title": "Huari becomes the capital of the Wari Empire",
+    "category": "city",
+    "year": 600,
+    "place": "Huari, Peru",
+    "lat": -13.16,
+    "lng": -74.22,
+    "iso3": [
+      "PER"
+    ],
+    "importance": 2,
+    "summary": "Around 600 CE the city of Huari in Peru's Ayacucho Basin becomes the capital of the Wari Empire, which comes to dominate much of highland and coastal Peru.",
+    "details": "Wari rulers built a network of planned provincial centres, roads and terraced fields, spreading a distinctive ceramic and architectural style from Cusco to the northern coast. Its relationship with Tiwanaku to the south was mostly peaceful, with both empires meeting at Moquegua; Wari declined around 1000.",
+    "whyItMattered": "Wari was the first great expansionist empire of the Andes and a major predecessor of the Inca state.",
+    "people": [],
+    "facts": [
+      "The Wari built Pikillacta, a large planned administrative centre near Cusco.",
+      "The earliest known quipus, Andean knotted-cord records, are attributed to the Wari."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Wari_Empire"
+  },
+  {
+    "id": "madagascar-settled-600",
+    "title": "Austronesians settle Madagascar",
+    "category": "migration",
+    "year": 600,
+    "place": "Madagascar",
+    "lat": -18.9,
+    "lng": 47.5,
+    "iso3": [
+      "MDG",
+      "IDN",
+      "MOZ"
+    ],
+    "importance": 2,
+    "summary": "Austronesian voyagers from Borneo and Bantu-speaking settlers from East Africa reach Madagascar, beginning the island's human settlement.",
+    "details": "Malagasy, the island's language, belongs to the Austronesian family and is closest to the Barito languages of southern Borneo. Bantu migrants arrived around the same period, and by about 600 settlers were clearing forests and growing taro in the central highlands.",
+    "whyItMattered": "The settlement created one of the world's most distinctive hybrid societies and linked Southeast Asia to the East African coast across the Indian Ocean.",
+    "people": [],
+    "facts": [
+      "Malagasy shares many roots with Ma'anyan and other Barito languages spoken in southern Borneo.",
+      "A 2003 to 2004 expedition sailed a replica Borobudur-style outrigger canoe from Indonesia to Madagascar and Ghana."
+    ],
+    "source": "https://en.wikipedia.org/wiki/History_of_Madagascar"
+  },
+  {
+    "id": "byzantine-sasanian-war-602",
+    "title": "Byzantines and Sasanians fight the last great war of antiquity",
+    "category": "war",
+    "year": 602,
+    "endYear": 628,
+    "place": "Constantinople, Turkey",
+    "lat": 41.008,
+    "lng": 28.978,
+    "iso3": [
+      "TUR",
+      "IRN",
+      "EGY",
+      "SYR",
+      "IRQ"
+    ],
+    "importance": 3,
+    "summary": "Rome's eastern and Persian empires lock in a 26-year war that exhausts both and ends with the Byzantines recovering their lost lands.",
+    "details": "After Phocas overthrew Emperor Maurice in 602, Khosrow II of Persia invaded, taking Syria, Egypt and much of Anatolia. Heraclius counterattacked through the Caucasus, while Avars and Persians besieged Constantinople in 626. The Byzantines won, but both empires emerged too weak to resist the Arab conquests.",
+    "whyItMattered": "The war left the two superpowers of late antiquity bankrupt and vulnerable, creating the power vacuum that the early Islamic conquests rapidly filled.",
+    "people": [
+      "Heraclius",
+      "Khosrow II",
+      "Phocas"
+    ],
+    "facts": [
+      "Heraclius restored the True Cross to Jerusalem in 630 after recovering it from the Persians.",
+      "The war is often called the last great war of antiquity because it reshaped the Mediterranean and Near East before the rise of Islam."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Byzantine%E2%80%93Sasanian_War_of_602%E2%80%93628"
+  },
+  {
+    "id": "muhammad-preaching-610",
+    "title": "Muhammad begins preaching Islam in Mecca",
+    "category": "revolution",
+    "year": 610,
+    "place": "Mecca, Saudi Arabia",
+    "lat": 21.423,
+    "lng": 39.826,
+    "iso3": [
+      "SAU"
+    ],
+    "importance": 3,
+    "summary": "According to Islamic tradition, Muhammad receives his first revelation in a cave near Mecca and begins calling people to worship one God.",
+    "details": "The Meccan merchant, then about 40, was meditating in the Cave of Hira when he received the first verses of the Quran through the angel Gabriel. His wife Khadija and a small circle of followers became the first Muslims, while Mecca's leading clans initially opposed his message.",
+    "whyItMattered": "Muhammad's preaching set in motion a religious and political movement that within a century united Arabia and created a vast new empire.",
+    "people": [
+      "Muhammad",
+      "Khadija"
+    ],
+    "facts": [
+      "The first revelation is traditionally placed in the month of Ramadan, though the exact Gregorian year is an approximation.",
+      "Muhammad's wife Khadija, a wealthy merchant, became his first believer and supported the early community."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Muhammad"
+  },
+  {
+    "id": "tang-dynasty-founded-618",
+    "title": "Li Yuan founds the Tang dynasty",
+    "category": "revolution",
+    "year": 618,
+    "place": "Chang'an, China",
+    "lat": 34.342,
+    "lng": 108.94,
+    "iso3": [
+      "CHN"
+    ],
+    "importance": 3,
+    "summary": "Li Yuan, a Sui nobleman, takes the throne as Emperor Gaozu and founds the Tang dynasty, which rules China for nearly three centuries.",
+    "details": "As Sui authority collapsed under rebellion and costly wars in Korea, Li Yuan and his son Li Shimin seized Chang'an and forced the last Sui emperor to abdicate. The Tang went on to conquer the eastern steppe and Central Asian oases, making Chang'an the largest and most cosmopolitan city in the world.",
+    "whyItMattered": "The Tang became a model of Chinese political and cultural achievement, and its influence shaped Korea, Japan, Vietnam and the Silk Road.",
+    "people": [
+      "Emperor Gaozu of Tang",
+      "Emperor Taizong of Tang",
+      "Emperor Yang of Sui"
+    ],
+    "facts": [
+      "Li Yuan was a cousin of the Sui imperial family and had served as a Sui governor before rebelling.",
+      "Chang'an, the Tang capital, was laid out on a vast grid and had a population estimated at over one million at its height."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Tang_dynasty"
+  },
+  {
+    "id": "tibetan-empire-founded-618",
+    "title": "Songtsen Gampo founds the Tibetan Empire",
+    "category": "revolution",
+    "year": 618,
+    "place": "Lhasa, Tibet",
+    "lat": 29.652,
+    "lng": 91.172,
+    "iso3": [
+      "CHN"
+    ],
+    "importance": 2,
+    "summary": "Songtsen Gampo unifies the Yarlung Valley and surrounding plateau, founding the Tibetan Empire that dominates Central Asia for two centuries.",
+    "details": "Songtsen Gampo moved the capital to Lhasa and built a centralized army and administration that could challenge Tang China. He married Princess Wencheng of the Tang in 641 and is traditionally credited with introducing Buddhism and a writing system to Tibet.",
+    "whyItMattered": "The empire made Tibet a major Asian power, spread Buddhism across the plateau and left a lasting script and literary culture.",
+    "people": [
+      "Songtsen Gampo"
+    ],
+    "facts": [
+      "The Tibetan script is traditionally attributed to the reign of Songtsen Gampo and was based on Indian models.",
+      "The Tibetan Empire later captured the Tang capital Chang'an briefly in 763, during the An Lushan rebellion's aftermath."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Tibetan_Empire"
+  },
+  {
+    "id": "hijra-622",
+    "title": "Muhammad and his followers emigrate to Medina",
+    "category": "migration",
+    "year": 622,
+    "place": "Medina, Saudi Arabia",
+    "lat": 24.467,
+    "lng": 39.611,
+    "iso3": [
+      "SAU"
+    ],
+    "importance": 3,
+    "summary": "Muhammad and his followers leave Mecca for Medina, an event known as the Hijra that marks the start of the Islamic calendar.",
+    "details": "Facing growing hostility in Mecca, Muhammad sent his followers north in small groups and followed with Abu Bakr. In Medina he brokered a constitution that bound the city's tribes and Jewish communities into a single polity under his arbitration.",
+    "whyItMattered": "The Hijra transformed Muhammad from a preacher into a political and military leader, creating the first Islamic state and the epoch of the Islamic calendar.",
+    "people": [
+      "Muhammad",
+      "Abu Bakr"
+    ],
+    "facts": [
+      "Caliph Umar designated the year of the Hijra as year one of the Islamic calendar in 638.",
+      "The Quba Mosque, founded on Muhammad's arrival, is regarded as the first mosque in Islamic history."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Hijrah"
+  },
+  {
+    "id": "siege-constantinople-626",
+    "title": "Avars and Persians besiege Constantinople",
+    "category": "war",
+    "year": 626,
+    "month": 6,
+    "place": "Constantinople, Turkey",
+    "lat": 41.008,
+    "lng": 28.978,
+    "iso3": [
+      "TUR",
+      "IRN",
+      "HUN"
+    ],
+    "importance": 3,
+    "summary": "A combined Avar, Slavic and Sasanian offensive tries to take Constantinople while Emperor Heraclius campaigns far to the east.",
+    "details": "The Avars assaulted the Theodosian Walls while Persian forces held the Asian shore, but the defenders, led by Patriarch Sergius and Patrician Bonus, held out. On 7 August 626 a Persian raft fleet was destroyed in the Bosphorus, and the besiegers withdrew; Heraclius's brother Theodore then defeated a Persian army in Anatolia.",
+    "whyItMattered": "The failure saved the Byzantine Empire from collapse and allowed Heraclius to go on the offensive, culminating in victory over Persia.",
+    "people": [
+      "Heraclius",
+      "Sergius I of Constantinople",
+      "Bonus"
+    ],
+    "facts": [
+      "The defenders were badly outnumbered, but the city's sea walls and fleet prevented the Avars and Persians from linking up.",
+      "The victory was later credited to the Virgin Mary, who was said to have protected the city."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Siege_of_Constantinople_(626)"
+  },
+  {
+    "id": "xuanzang-journey-629",
+    "title": "Xuanzang sets out for India",
+    "category": "exploration",
+    "year": 629,
+    "endYear": 645,
+    "place": "Nalanda, India",
+    "lat": 25.137,
+    "lng": 85.444,
+    "iso3": [
+      "CHN",
+      "IND",
+      "PAK",
+      "UZB"
+    ],
+    "importance": 2,
+    "summary": "The Chinese Buddhist monk Xuanzang travels illegally to India, studies at Nalanda and returns with hundreds of sacred texts.",
+    "details": "Xuanzang crossed Central Asia, visited the holy sites of Buddhism and spent years studying at Nalanda, one of the world's great monastic universities. He returned to Chang'an in 645 with 657 Sanskrit texts and led a translation bureau that reshaped Chinese Buddhism.",
+    "whyItMattered": "His travelogue, the Records of the Western Regions, remains a key source on seventh-century India and Central Asia and inspired the classic novel Journey to the West.",
+    "people": [
+      "Xuanzang",
+      "Emperor Taizong of Tang"
+    ],
+    "facts": [
+      "Xuanzang left China in 629 and returned in 645 after a journey of about 16 years.",
+      "He brought back 657 Sanskrit texts and supervised the translation of some 1,330 fascicles into Chinese."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Xuanzang"
+  },
+  {
+    "id": "ridda-wars-632",
+    "title": "Ridda Wars reunite Arabia under Abu Bakr",
+    "category": "war",
+    "year": 632,
+    "endYear": 633,
+    "place": "Yamama, Saudi Arabia",
+    "lat": 24.1,
+    "lng": 47,
+    "iso3": [
+      "SAU",
+      "YEM",
+      "OMN"
+    ],
+    "importance": 3,
+    "summary": "The first caliph, Abu Bakr, defeats rebel tribes and rival prophets across Arabia, restoring a single Muslim polity before the great conquests.",
+    "details": "After Muhammad's death in 632, many tribes withheld allegiance or followed new prophets such as Musaylima and Tulayha. Abu Bakr dispatched Khalid ibn al-Walid and other commanders, defeating the rebels at Buzakha and Yamama by 633 and reuniting Arabia under Medina.",
+    "whyItMattered": "The Ridda Wars secured the Rashidun Caliphate's home front and gave it the united army that invaded Syria, Iraq and Egypt.",
+    "people": [
+      "Abu Bakr",
+      "Khalid ibn al-Walid",
+      "Musaylima"
+    ],
+    "facts": [
+      "The word ridda means apostasy, though many rebel tribes had also rejected Abu Bakr's authority or withheld taxes.",
+      "Musaylima, the most dangerous rival prophet, was killed at the Battle of Yamama in 633."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Ridda_Wars"
+  },
+  {
+    "id": "battle-yarmouk-636",
+    "title": "Battle of the Yarmuk",
+    "category": "war",
+    "year": 636,
+    "month": 8,
+    "place": "Yarmouk River, Syria",
+    "lat": 32.814,
+    "lng": 35.955,
+    "iso3": [
+      "SYR",
+      "JOR",
+      "TUR"
+    ],
+    "importance": 3,
+    "summary": "Muslim forces under Khalid ibn al-Walid rout a larger Byzantine army near the Yarmouk River, ending Byzantine rule in Syria.",
+    "details": "The battle lasted six days in August 636 and was fought near the present-day Syria-Jordan border. Khalid's mobile guard and the Byzantine army's cramped position on the plateau helped turn the fighting into a rout; Emperor Heraclius soon abandoned Syria.",
+    "whyItMattered": "The victory opened Palestine and Egypt to Muslim armies and is counted among the most decisive battles in history.",
+    "people": [
+      "Khalid ibn al-Walid",
+      "Abu Ubayda ibn al-Jarrah",
+      "Vahan"
+    ],
+    "facts": [
+      "Modern estimates put each army at roughly 15,000 to 40,000 men, while medieval sources give far larger and conflicting numbers.",
+      "Khalid ibn al-Walid's mobile guard is credited with the decisive cavalry counterattack."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Battle_of_the_Yarmuk"
+  },
+  {
+    "id": "battle-qadisiyyah-636",
+    "title": "Battle of al-Qadisiyyah",
+    "category": "war",
+    "year": 636,
+    "month": 11,
+    "place": "Al-Qadisiyyah, Iraq",
+    "lat": 31.583,
+    "lng": 44.5,
+    "iso3": [
+      "IRQ",
+      "IRN"
+    ],
+    "importance": 3,
+    "summary": "Arab Muslim forces defeat the Sasanian Persian army at al-Qadisiyyah, opening Mesopotamia to the Rashidun Caliphate.",
+    "details": "Sa'd ibn Abi Waqqas led the Arab army against a Persian host commanded by Rostam Farrokhzad, with fighting lasting several days in November 636. Rostam was killed, the Persian lines broke and the Arabs soon moved on Ctesiphon, the Sasanian capital, which fell in 637.",
+    "whyItMattered": "The battle shattered Sasanian military power west of the Zagros and prepared the way for the Islamic conquest of Iran.",
+    "people": [
+      "Sa'd ibn Abi Waqqas",
+      "Rostam Farrokhzad"
+    ],
+    "facts": [
+      "The battle is dated to 16-19 November 636 and ended with Rostam Farrokhzad's death.",
+      "Sasanian war elephants unsettled the Arab cavalry, but the Persian army's command collapsed when Rostam was killed."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Battle_of_al-Qadisiyyah"
+  },
+  {
+    "id": "arab-conquest-egypt-639",
+    "title": "Muslims conquer Byzantine Egypt",
+    "category": "war",
+    "year": 639,
+    "endYear": 642,
+    "place": "Alexandria, Egypt",
+    "lat": 31.2,
+    "lng": 29.919,
+    "iso3": [
+      "EGY",
+      "TUR"
+    ],
+    "importance": 3,
+    "summary": "Amr ibn al-As leads a Rashidun army into Egypt, taking Alexandria and ending seven centuries of Greco-Roman rule.",
+    "details": "The campaign began in December 639 and ended with the fall of Alexandria in 641 to 642. Amr founded Fustat near Babylon Fortress, and Egypt's grain and tax revenues became a pillar of the caliphate; a Byzantine attempt to retake the province in 645 to 646 failed.",
+    "whyItMattered": "The conquest turned Egypt from a Christian Byzantine province into the economic heartland of the Islamic world.",
+    "people": [
+      "Amr ibn al-As",
+      "Umar",
+      "Heraclius"
+    ],
+    "facts": [
+      "Amr ibn al-As founded Fustat, the settlement that later grew into Cairo.",
+      "Alexandria surrendered in 641, though Byzantine forces briefly retook parts of Egypt in 645 to 646."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Arab_conquest_of_Egypt"
+  },
+  {
+    "id": "battle-vatapi-642",
+    "title": "Pallavas capture Vatapi",
+    "category": "war",
+    "year": 642,
+    "place": "Badami, India",
+    "lat": 15.922,
+    "lng": 75.677,
+    "iso3": [
+      "IND"
+    ],
+    "importance": 2,
+    "summary": "Pallava king Narasimhavarman I storms the Chalukya capital of Vatapi, killing or fatally wounding Pulakeshin II.",
+    "details": "The victory avenged an earlier Chalukya invasion of the Pallava kingdom. Narasimhavarman took the title Vatapikonda, conqueror of Vatapi, and occupied the Chalukya capital for about a decade, while Pallava influence reached as far as Sri Lanka.",
+    "whyItMattered": "It shifted the balance of power in the Deccan and marks the high point of Pallava imperial power before the Chalukyas recovered.",
+    "people": [
+      "Narasimhavarman I",
+      "Pulakeshin II"
+    ],
+    "facts": [
+      "Narasimhavarman I commemorated the victory by taking the title Vatapikonda.",
+      "The Pallavas occupied Vatapi until about 654, when the Chalukyas began to recover under Vikramaditya I."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Vatapi"
+  },
+  {
+    "id": "taika-reforms-645",
+    "title": "Taika Reforms centralize Japan",
+    "category": "revolution",
+    "year": 645,
+    "place": "Asuka, Japan",
+    "lat": 34.47,
+    "lng": 135.82,
+    "iso3": [
+      "JPN"
+    ],
+    "importance": 2,
+    "summary": "A court coup removes the dominant Soga clan and launches the Taika Reforms, remaking Japan on Chinese imperial models.",
+    "details": "In the Isshi Incident, Prince Naka no Ōe and Nakatomi no Kamatari killed Soga no Iruka and installed Emperor Kōtoku. The reform edicts of 646 nationalized land, established provinces and counties, and proclaimed the emperor as the sovereign ruler rather than a clan chief.",
+    "whyItMattered": "The reforms began Japan's transformation from a loose clan confederation into a centralized bureaucratic state and opened the way to the ritsuryō system.",
+    "people": [
+      "Emperor Kōtoku",
+      "Naka no Ōe",
+      "Nakatomi no Kamatari"
+    ],
+    "facts": [
+      "The reform edicts reorganized Japan into 66 provinces and 592 counties with appointed governors.",
+      "The Taika era gave Japan its first formal era name, or nengō, in 645."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Taika_Reform"
+  },
+  {
+    "id": "first-fitna-656",
+    "title": "First Fitna divides the Muslim community",
+    "category": "war",
+    "year": 656,
+    "endYear": 661,
+    "place": "Kufa, Iraq",
+    "lat": 32.033,
+    "lng": 44.4,
+    "iso3": [
+      "IRQ",
+      "SAU",
+      "SYR",
+      "EGY"
+    ],
+    "importance": 3,
+    "summary": "A civil war among Muslims pits Caliph Ali against Aisha and then Muawiya, ending with Ali's assassination and Umayyad rule.",
+    "details": "The conflict began with the Battle of the Camel near Basra in December 656 and continued through the inconclusive Battle of Siffin in 657. Kharijite dissenters turned against Ali, and he was assassinated in Kufa in 661 while Muawiya became caliph.",
+    "whyItMattered": "The First Fitna fixed the split between those who accepted Muawiya's caliphate and those who held that Ali and his descendants were the rightful leaders.",
+    "people": [
+      "Ali",
+      "Muawiya I",
+      "Aisha",
+      "Amr ibn al-As"
+    ],
+    "facts": [
+      "The Battle of the Camel was named for the camel on which Aisha rallied her troops.",
+      "The Kharijites emerged from Ali's army after they rejected arbitration with Muawiya at Siffin."
+    ],
+    "source": "https://en.wikipedia.org/wiki/First_Fitna"
+  },
+  {
+    "id": "umayyad-caliphate-661",
+    "title": "Muawiya founds the Umayyad Caliphate",
+    "category": "revolution",
+    "year": 661,
+    "place": "Damascus, Syria",
+    "lat": 33.514,
+    "lng": 36.277,
+    "iso3": [
+      "SYR",
+      "IRQ",
+      "EGY",
+      "ESP",
+      "IRN",
+      "TUN",
+      "PAK",
+      "MAR"
+    ],
+    "importance": 3,
+    "summary": "Muawiya I becomes caliph and establishes the Umayyad dynasty in Damascus, turning the caliphate into a hereditary empire.",
+    "details": "After Ali's death, Muawiya secured allegiance as caliph and made Damascus his capital. Under the Umayyads, Arab armies pushed west across North Africa into Iberia and east to the Indus, creating an empire larger than Rome at its peak.",
+    "whyItMattered": "The Umayyads created the institutions of the Islamic empire, from coinage and postal roads to the Dome of the Rock, and set the model for later caliphates.",
+    "people": [
+      "Muawiya I",
+      "Abd al-Malik"
+    ],
+    "facts": [
+      "Muawiya moved the capital from Medina to Damascus and relied on Syrian Arab tribal armies.",
+      "Caliph Abd al-Malik made Arabic the language of administration and issued the first regular Islamic coinage in the 690s."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Umayyad_Caliphate"
+  },
+  {
+    "id": "silla-unifies-korea-668",
+    "title": "Silla unifies the Korean peninsula",
+    "category": "war",
+    "year": 668,
+    "endYear": 676,
+    "place": "Gyeongju, South Korea",
+    "lat": 35.856,
+    "lng": 129.225,
+    "iso3": [
+      "KOR",
+      "PRK",
+      "CHN"
+    ],
+    "importance": 2,
+    "summary": "Silla, allied with Tang China, conquers Baekje and Goguryeo, then drives Tang forces out to rule most of Korea as Unified Silla.",
+    "details": "The Silla-Tang alliance destroyed Baekje in 660 and Goguryeo in 668. When Tang tried to absorb the peninsula, Silla fought a decade-long war and by 676 controlled the area south of the Taedong River, with Gyeongju as its capital.",
+    "whyItMattered": "Unified Silla gave Korea its first single indigenous state and fostered a golden age of Buddhist art, scholarship and trade.",
+    "people": [
+      "King Munmu",
+      "Kim Yu-sin"
+    ],
+    "facts": [
+      "Silla's victory over Tang forces in the 670s ended Chinese direct rule in most of the peninsula.",
+      "Unified Silla lasted until 935 and is remembered for monuments such as the Bulguksa temple and Seokguram grotto."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Silla"
+  },
+  {
+    "id": "battle-karbala-680",
+    "title": "Battle of Karbala",
+    "category": "war",
+    "year": 680,
+    "month": 10,
+    "day": 10,
+    "place": "Karbala, Iraq",
+    "lat": 32.616,
+    "lng": 44.024,
+    "iso3": [
+      "IRQ"
+    ],
+    "importance": 3,
+    "summary": "Umayyad forces kill Husayn ibn Ali and his small band at Karbala, an event that becomes the defining martyrdom of Shi'a Islam.",
+    "details": "Husayn, the grandson of Muhammad, refused to pledge allegiance to Caliph Yazid I and set out from Mecca toward Kufa, whose residents had invited him. Intercepted near Karbala, his party of about 72 men was surrounded and killed on 10 October 680; Husayn's head was taken to Damascus.",
+    "whyItMattered": "Karbala gave Shi'a Muslims a central narrative of sacrifice and injustice, commemorated every year on Ashura, and deepened the split with Sunni Islam.",
+    "people": [
+      "Husayn ibn Ali",
+      "Yazid I",
+      "Umar ibn Sa'd"
+    ],
+    "facts": [
+      "Husayn's party was intercepted and camped at Karbala on 2 October 680 before the final battle eight days later.",
+      "The annual Ashura procession reenacts the events of Karbala and is one of the largest religious gatherings in the world."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Karbala"
+  },
+  {
+    "id": "srivijaya-emerges-683",
+    "title": "Srivijaya emerges as a maritime power",
+    "category": "exploration",
+    "year": 683,
+    "place": "Palembang, Indonesia",
+    "lat": -2.976,
+    "lng": 104.775,
+    "iso3": [
+      "IDN",
+      "MYS",
+      "SGP"
+    ],
+    "importance": 3,
+    "summary": "A stone inscription from Palembang records the sacred journey of Dapunta Hyang and marks the rise of the Srivijaya maritime empire.",
+    "details": "The Kedukan Bukit inscription, dated to 683, describes Dapunta Hyang Sri Jayanasa's siddhayatra, or sacred journey, with a large force from Minanga Tamwan. From Palembang, Srivijaya controlled the Strait of Malacca and became a hub for Buddhist learning and trade between India and China.",
+    "whyItMattered": "For centuries Srivijaya dominated the sea route linking the Indian Ocean and South China Sea, making maritime Southeast Asia a centre of trade and Buddhism.",
+    "people": [
+      "Dapunta Hyang Sri Jayanasa"
+    ],
+    "facts": [
+      "The Kedukan Bukit inscription, dated 1 May 683, is the oldest surviving specimen of the Malay language.",
+      "The Chinese monk Yijing visited Srivijaya in 671 and praised it as a centre of Buddhist scholarship."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Srivijaya"
+  },
+  {
+    "id": "wu-zetian-emperor-690",
+    "title": "Wu Zetian proclaims the Zhou dynasty",
+    "category": "revolution",
+    "year": 690,
+    "month": 10,
+    "day": 16,
+    "place": "Luoyang, China",
+    "lat": 34.62,
+    "lng": 112.454,
+    "iso3": [
+      "CHN"
+    ],
+    "importance": 2,
+    "summary": "Wu Zetian takes the throne as emperor and proclaims a new Zhou dynasty, becoming the only woman to rule China in her own right.",
+    "details": "Wu had dominated the Tang court as empress and regent for decades before forcing her son to abdicate. Her reign promoted Buddhism, reformed the examination system and moved the capital to Luoyang, but a palace coup restored the Tang in 705.",
+    "whyItMattered": "Wu Zetian proved that a woman could rule China as sovereign and left a lasting mark on Tang politics, religion and bureaucracy.",
+    "people": [
+      "Wu Zetian"
+    ],
+    "facts": [
+      "Wu Zetian ruled as emperor from 690 until a palace coup in February 705.",
+      "She was born in 624 and died in December 705, only months after losing the throne."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Wu_Zetian"
+  },
+  {
+    "id": "dome-of-the-rock-691",
+    "title": "Dome of the Rock is completed in Jerusalem",
+    "category": "science",
+    "year": 691,
+    "endYear": 692,
+    "place": "Jerusalem, Israel",
+    "lat": 31.778,
+    "lng": 35.235,
+    "iso3": [
+      "ISR",
+      "PSE",
+      "JOR"
+    ],
+    "importance": 2,
+    "summary": "Caliph Abd al-Malik completes the octagonal Dome of the Rock on the Temple Mount, one of the earliest masterpieces of Islamic architecture.",
+    "details": "Built during the Second Fitna, the shrine covers the Foundation Stone, sacred to Jews as the site of the Temple and to Muslims as the place from which Muhammad's Night Journey began. Its plan and mosaics drew on Byzantine models, and its interior carries some of the earliest monumental inscriptions proclaiming Islam and Muhammad.",
+    "whyItMattered": "The Dome of the Rock asserted Umayyad power in Jerusalem and set a model for Islamic architecture, mosaic decoration and calligraphy.",
+    "people": [
+      "Abd al-Malik"
+    ],
+    "facts": [
+      "It is widely described as the world's oldest surviving work of Islamic architecture.",
+      "The dome is about 20 meters in diameter and stands over an octagonal arcade of 24 piers and columns."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Dome_of_the_Rock"
+  },
+  {
+    "id": "aksum-decline-700",
+    "title": "Aksum's Red Sea trade empire declines",
+    "category": "city",
+    "year": 700,
+    "place": "Aksum, Ethiopia",
+    "lat": 14.121,
+    "lng": 38.721,
+    "iso3": [
+      "ETH",
+      "ERI"
+    ],
+    "importance": 2,
+    "summary": "By around 700 Aksum's coinage had ceased and its Red Sea trading empire was shrinking under Persian and Muslim pressure.",
+    "details": "Aksum had been one of the ancient world's great trading powers, minting its own gold, silver and bronze coins and adopting Christianity in the fourth century. The Persian conquest of Yemen and the rise of Muslim control over Red Sea routes cut its trade, while Beja nomads pressed in from the north and the city of Aksum shrank.",
+    "whyItMattered": "The decline shifted power in the Horn of Africa away from Aksum toward the Zagwe dynasty and the later Ethiopian Empire.",
+    "people": [],
+    "facts": [
+      "Aksum was one of the first African states to mint its own coins, but minting stopped in the seventh century.",
+      "Local tradition says Queen Gudit sacked Aksum around 960, though historians debate whether she existed."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Kingdom_of_Aksum"
+  },
+  {
+    "id": "battle-guadalete-711",
+    "title": "Battle of Guadalete opens Iberia to Muslim conquest",
+    "category": "war",
+    "year": 711,
+    "month": 7,
+    "place": "Guadalete River, Spain",
+    "lat": 36.7,
+    "lng": -5.8,
+    "iso3": [
+      "ESP",
+      "MAR"
+    ],
+    "importance": 3,
+    "summary": "An Umayyad army led by Tariq ibn Ziyad defeats the Visigothic king Roderic in southern Spain, beginning the Muslim conquest of Iberia.",
+    "details": "Tariq crossed from Ceuta in April 711 and met Roderic's army in July at an unidentified site near the Guadalete River. Roderic was killed or disappeared, Visigothic resistance collapsed, and by 718 most of the peninsula was under Muslim rule as al-Andalus.",
+    "whyItMattered": "The battle ended Visigothic rule and began nearly eight centuries of Muslim presence in Iberia, which produced one of medieval Europe's most sophisticated civilizations.",
+    "people": [
+      "Tariq ibn Ziyad",
+      "Roderic"
+    ],
+    "facts": [
+      "The Rock of Gibraltar is named Jebel Tariq, after Tariq ibn Ziyad.",
+      "The battle's exact location is unknown, and some sources place it a year later, in 712."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Guadalete"
+  },
+  {
+    "id": "arab-conquest-sindh-711",
+    "title": "Muhammad ibn Qasim conquers Sindh",
+    "category": "war",
+    "year": 711,
+    "endYear": 713,
+    "place": "Aror, Pakistan",
+    "lat": 27.66,
+    "lng": 68.83,
+    "iso3": [
+      "PAK",
+      "IND",
+      "IRQ"
+    ],
+    "importance": 2,
+    "summary": "An Umayyad army under the young commander Muhammad ibn al-Qasim defeats Raja Dahir and annexes Sindh as a caliphal province.",
+    "details": "Sent by the governor al-Hajjaj ibn Yusuf, Muhammad ibn al-Qasim captured Debal in 711 and defeated Dahir near Aror in 712. The conquest made the lower Indus Valley the first region of South Asia to come under Islamic rule, and Sindh became a base for Arab trade and scholarship.",
+    "whyItMattered": "Sindh became the first Islamic province in South Asia, beginning a long history of Muslim states in the subcontinent.",
+    "people": [
+      "Muhammad ibn al-Qasim",
+      "Raja Dahir",
+      "al-Hajjaj ibn Yusuf"
+    ],
+    "facts": [
+      "Muhammad ibn al-Qasim was only about 17 when he was appointed to command the Sindh expedition.",
+      "The Chachnama, a later Persian chronicle, is the main source for the conquest and the career of Raja Dahir."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Arab_conquest_of_Sindh"
+  },
+  {
+    "id": "second-siege-constantinople-717",
+    "title": "Arabs besiege Constantinople for a second time",
+    "category": "war",
+    "year": 717,
+    "endYear": 718,
+    "month": 8,
+    "place": "Constantinople, Turkey",
+    "lat": 41.008,
+    "lng": 28.978,
+    "iso3": [
+      "TUR",
+      "SYR",
+      "BGR"
+    ],
+    "importance": 3,
+    "summary": "Umayyad forces under Maslama ibn Abd al-Malik besiege Constantinople for nearly a year, but Greek fire, winter and Bulgar attacks break the campaign.",
+    "details": "The Arab army crossed into Thrace in summer 717 and blockaded the city from land, while its fleet tried to close the Bosphorus. Byzantine ships armed with Greek fire destroyed part of the fleet, the severe winter starved the besiegers, and Bulgar troops under Tervel attacked their rear. The Arabs withdrew on 15 August 718.",
+    "whyItMattered": "The failure ended Umayyad hopes of conquering Constantinople and helped secure the Byzantine Empire for another seven centuries.",
+    "people": [
+      "Maslama ibn Abd al-Malik",
+      "Leo III the Isaurian",
+      "Tervel of Bulgaria"
+    ],
+    "facts": [
+      "Greek fire, a flammable liquid sprayed from Byzantine ships, was one of the war's decisive weapons.",
+      "The siege lasted from August 717-15 August 718 and ended with heavy Arab losses at sea and on land."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Siege_of_Constantinople_(717%E2%80%93718)"
+  },
+  {
+    "id": "byzantine-iconoclasm-726",
+    "title": "Leo III launches Byzantine iconoclasm",
+    "category": "revolution",
+    "year": 726,
+    "endYear": 787,
+    "place": "Constantinople, Turkey",
+    "lat": 41.008,
+    "lng": 28.978,
+    "iso3": [
+      "TUR",
+      "ITA",
+      "GRC"
+    ],
+    "importance": 2,
+    "summary": "Emperor Leo III begins opposing the veneration of religious icons, setting off a century-long struggle inside the Byzantine Church and Empire.",
+    "details": "Around 726 Leo reportedly ordered the removal of Christ's image from the Chalke Gate, and in 730 he issued an edict against icons. His son Constantine V convened the Council of Hieria in 754 to condemn image veneration, while monks and popes resisted; Empress Irene restored icons at the Second Council of Nicaea in 787.",
+    "whyItMattered": "The controversy widened the rift between Rome and Constantinople and shaped Byzantine art, theology and imperial authority for generations.",
+    "people": [
+      "Leo III the Isaurian",
+      "Constantine V",
+      "Irene of Athens"
+    ],
+    "facts": [
+      "The first iconoclast period lasted from 730 to 787, and a second period ran from 814 to 843.",
+      "The Council of Hieria in 754 condemned icon veneration, but it was rejected by the pope and later overturned by the Second Council of Nicaea."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Byzantine_iconoclasm"
+  },
+  {
+    "id": "battle-tours-732",
+    "title": "Charles Martel defeats the Umayyads at Tours",
+    "category": "war",
+    "year": 732,
+    "month": 10,
+    "place": "Tours, France",
+    "lat": 47.394,
+    "lng": 0.685,
+    "iso3": [
+      "FRA",
+      "ESP"
+    ],
+    "importance": 3,
+    "summary": "Frankish mayor Charles Martel defeats an Umayyad raiding army between Tours and Poitiers, killing its commander Abd al-Rahman al-Ghafiqi.",
+    "details": "The Umayyads had raided deep into Aquitaine and defeated Duke Odo before turning toward Tours. Charles Martel's Frankish infantry held firm against repeated cavalry charges, and the death of al-Ghafiqi broke the Umayyad attack. The battle's date and casualty figures are disputed, but Frankish power in Gaul was confirmed.",
+    "whyItMattered": "The victory helped make the Carolingians the dominant dynasty in Francia and later became a symbol of Christian resistance in European memory.",
+    "people": [
+      "Charles Martel",
+      "Abd al-Rahman al-Ghafiqi"
+    ],
+    "facts": [
+      "Most scholars date the battle to October 732, though some argue for 733.",
+      "The Frankish army apparently fought without heavy cavalry, relying on disciplined infantry in a defensive formation."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Tours"
+  },
+  {
+    "id": "abbasid-revolution-747",
+    "title": "Abbasid Revolution begins in Khorasan",
+    "category": "revolution",
+    "year": 747,
+    "endYear": 750,
+    "place": "Merv, Turkmenistan",
+    "lat": 37.663,
+    "lng": 61.831,
+    "iso3": [
+      "TKM",
+      "IRN",
+      "IRQ",
+      "SAU"
+    ],
+    "importance": 3,
+    "summary": "Abu Muslim raises the black banners of the Abbasid family in Khorasan, launching a revolution that overthrows the Umayyad Caliphate.",
+    "details": "Discontent with Umayyad rule, especially among non-Arab converts and Khorasani Arabs, gave the Abbasids a broad base. Abu Muslim's forces swept west from Merv, and in 749 Abu al-Abbas al-Saffah was proclaimed caliph in Kufa; the last Umayyad caliph, Marwan II, was defeated at the Zab in January 750.",
+    "whyItMattered": "The Abbasid Revolution shifted the caliphate's centre from Syria to Iraq and inaugurated the Abbasid golden age of Baghdad, translation and trade.",
+    "people": [
+      "Abu Muslim",
+      "Abu al-Abbas al-Saffah",
+      "Marwan II"
+    ],
+    "facts": [
+      "The movement was known as the Men of the Black Raiment, after its black banners.",
+      "The revolution began in June 747, and the first Abbasid caliph was proclaimed in Kufa in 749."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Abbasid_Revolution"
+  },
+  {
+    "id": "battle-zab-750",
+    "title": "Battle of the Zab ends Umayyad rule",
+    "category": "war",
+    "year": 750,
+    "month": 1,
+    "day": 25,
+    "place": "Great Zab River, Iraq",
+    "lat": 36,
+    "lng": 43.4,
+    "iso3": [
+      "IRQ",
+      "SYR"
+    ],
+    "importance": 3,
+    "summary": "Abbasid forces defeat Caliph Marwan II on the Great Zab River, ending the Umayyad Caliphate and securing the Abbasid Revolution.",
+    "details": "Marwan II's larger Syrian army was split by tribal rivalries and suffered heavily when it tried to cross the river. Marwan fled to Egypt, where he was killed later in 750, while the Abbasids hunted down most of the Umayyad family; one survivor, Abd al-Rahman I, reached Iberia and founded a rival emirate.",
+    "whyItMattered": "The battle sealed the change of dynasty and led to the founding of Baghdad and the Abbasid caliphate that ruled until 1258.",
+    "people": [
+      "Marwan II",
+      "Abd Allah ibn Ali",
+      "Abu al-Abbas al-Saffah"
+    ],
+    "facts": [
+      "The battle was fought on 25 January 750 near the Great Zab River in modern Iraq.",
+      "Marwan II reportedly ordered the pontoon bridge destroyed as he fled, trapping many of his own soldiers on the Abbasid side."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Battle_of_the_Zab"
+  },
+  {
+    "id": "battle-talas-751",
+    "title": "Battle of Talas",
+    "category": "war",
+    "year": 751,
+    "month": 7,
+    "place": "Talas, Kazakhstan",
+    "lat": 42.517,
+    "lng": 72.233,
+    "iso3": [
+      "KAZ",
+      "KGZ",
+      "CHN",
+      "IRQ"
+    ],
+    "importance": 3,
+    "summary": "Abbasid and Tibetan forces defeat a Tang Chinese army at the Talas River after Karluk Turks switch sides, checking Tang expansion in Central Asia.",
+    "details": "The battle followed a dispute over the Fergana and Shash regions. Tang general Gao Xianzhi advanced deep into Abbasid territory, but his Karluk allies defected during the fighting and attacked him from behind. The Abbasids did not pursue eastward, and Tang influence in Transoxiana receded.",
+    "whyItMattered": "Talas marked the limit of Tang westward expansion and confirmed Abbasid ascendancy in Central Asia, shaping the region's Islamic future.",
+    "people": [
+      "Gao Xianzhi",
+      "Ziyad ibn Salih",
+      "Abu Muslim"
+    ],
+    "facts": [
+      "The battle is traditionally dated to July 751, though some sources spread the campaign from May to September.",
+      "The defection of the Karluk Turks, nominally Tang allies, turned the battle against Gao Xianzhi."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Talas"
+  },
+  {
+    "id": "papermaking-samarkand-751",
+    "title": "Papermaking takes root in Samarkand",
+    "category": "science",
+    "year": 751,
+    "place": "Samarkand, Uzbekistan",
+    "lat": 39.627,
+    "lng": 66.975,
+    "iso3": [
+      "UZB",
+      "IRQ",
+      "EGY",
+      "ITA"
+    ],
+    "importance": 3,
+    "summary": "By the mid-eighth century Samarkand is famed for fine paper, a craft that then spreads across the Islamic world toward Europe.",
+    "details": "Papermaking had reached Central Asia from China earlier, and Sogdian Samarkand became its great western centre. A later Persian tradition claims that Chinese papermakers captured at the Battle of Talas in 751 introduced the craft, but modern scholars doubt that story; paper was already known in the region before 751.",
+    "whyItMattered": "Cheap, abundant paper replaced parchment and papyrus across the Islamic world, enabling the medieval boom in books, libraries and scholarship.",
+    "people": [],
+    "facts": [
+      "The Persian historian al-Tha'alibi wrote that Chinese prisoners taken at Talas brought papermaking to Samarkand, a story many modern scholars consider unlikely.",
+      "Baghdad had a paper mill by 793, and paper reached Egypt by about 900 and Christian Spain by the twelfth century."
+    ],
+    "source": "https://en.wikipedia.org/wiki/History_of_paper"
+  },
+  {
+    "id": "an-lushan-rebellion-755",
+    "title": "An Lushan Rebellion breaks out in Tang China",
+    "category": "revolution",
+    "year": 755,
+    "endYear": 763,
+    "month": 12,
+    "day": 16,
+    "place": "Beijing, China",
+    "lat": 39.904,
+    "lng": 116.407,
+    "iso3": [
+      "CHN"
+    ],
+    "importance": 3,
+    "summary": "General An Lushan rebels against Emperor Xuanzong, plunging Tang China into a devastating eight-year civil war that permanently weakens the dynasty.",
+    "details": "An Lushan, a trusted frontier commander of mixed Sogdian and Turkic background, marched south from Fanyang in December 755. Rebels captured Luoyang and in July 756 took Chang'an, forcing Xuanzong to flee and abdicate; An was killed by his son in 757, but the revolt dragged on until 763.",
+    "whyItMattered": "The rebellion ended the Tang golden age, depopulated northern China and created autonomous military governors whose power eroded the dynasty until its fall in 907.",
+    "people": [
+      "An Lushan",
+      "Emperor Xuanzong of Tang",
+      "Yang Guifei",
+      "Emperor Suzong of Tang"
+    ],
+    "facts": [
+      "Chang'an, the Tang capital, fell to the rebels in July 756, and Emperor Xuanzong fled to Sichuan.",
+      "An Lushan was murdered by his own son, An Qingxu, in January 757."
+    ],
+    "source": "https://en.wikipedia.org/wiki/An_Lushan_rebellion"
+  },
+  {
+    "id": "emirate-cordoba-756",
+    "title": "Abd al-Rahman I founds the Emirate of Córdoba",
+    "category": "revolution",
+    "year": 756,
+    "place": "Córdoba, Spain",
+    "lat": 37.888,
+    "lng": -4.779,
+    "iso3": [
+      "ESP",
+      "SYR"
+    ],
+    "importance": 2,
+    "summary": "An Umayyad prince who escaped the Abbasid purge establishes an independent emirate in al-Andalus, breaking the caliphate's political unity.",
+    "details": "Abd al-Rahman I fled Syria after his family was massacred by the Abbasids, crossed North Africa and landed in Spain in 755. He defeated the local governor in 756 and made Córdoba his capital, beginning nearly three centuries of Umayyad rule in Iberia.",
+    "whyItMattered": "The emirate turned Córdoba into one of Europe's largest and most learned cities and preserved a distinctive Islamic civilization in the western Mediterranean.",
+    "people": [
+      "Abd al-Rahman I"
+    ],
+    "facts": [
+      "Abd al-Rahman I made Córdoba his capital and began the Great Mosque of Córdoba in 784.",
+      "In 929, Abd al-Rahman III upgraded the emirate into the independent Caliphate of Córdoba."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Emirate_of_C%C3%B3rdoba"
+  },
+  {
+    "id": "baghdad-founded-762",
+    "title": "Al-Mansur founds Baghdad",
+    "category": "city",
+    "year": 762,
+    "month": 7,
+    "day": 30,
+    "place": "Baghdad, Iraq",
+    "lat": 33.315,
+    "lng": 44.366,
+    "iso3": [
+      "IRQ"
+    ],
+    "importance": 3,
+    "summary": "Caliph al-Mansur lays out Baghdad as the round capital of the Abbasid Caliphate, and it quickly becomes one of the world's largest cities.",
+    "details": "Founded on 30 July 762 on the Tigris, the city was formally named Madinat al-Salam, City of Peace. Its Round City enclosed the caliph's palace and mosque, while merchants, scholars and craftsmen settled around it; by the ninth century Baghdad was a global hub of trade and learning.",
+    "whyItMattered": "Baghdad became the heart of the Abbasid golden age, home to the House of Wisdom and a cosmopolitan culture that linked Greek, Persian, Indian and Arab learning.",
+    "people": [
+      "Al-Mansur"
+    ],
+    "facts": [
+      "The original city was built as a circular walled complex with the caliph's palace and Great Mosque at its centre.",
+      "Baghdad remained the seat of the Abbasid caliphs until the Mongol sack of 1258."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Baghdad"
+  },
+  {
+    "id": "lindisfarne-793",
+    "title": "Vikings sack the monastery at Lindisfarne",
+    "category": "war",
+    "year": 793,
+    "month": 6,
+    "day": 8,
+    "place": "Lindisfarne, England",
+    "lat": 55.669,
+    "lng": -1.801,
+    "iso3": [
+      "GBR",
+      "NOR",
+      "DNK"
+    ],
+    "importance": 3,
+    "summary": "Norse raiders attack the wealthy island monastery of Lindisfarne, killing or enslaving monks and shocking Christian Europe.",
+    "details": "The raid struck the Northumbrian monastery on 8 June 793, plundering its treasures and desecrating its church. Alcuin of York, then at Charlemagne's court, wrote that such terror had never before been seen in Britain; the attack is often taken as the opening of the Viking Age.",
+    "whyItMattered": "Lindisfarne became the emblem of Viking raids, which soon grew into invasions, settlement and the creation of the Danelaw in England.",
+    "people": [
+      "Alcuin"
+    ],
+    "facts": [
+      "The monastery had been founded in 634 by the Irish monk Aidan and was one of Northumbria's holiest sites.",
+      "The Lindisfarne Gospels, an illuminated manuscript made there around 700, is one of the great treasures of Insular art."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Sack_of_Lindisfarne"
+  },
+  {
+    "id": "heian-kyo-founded-794",
+    "title": "Emperor Kanmu founds Heian-kyō",
+    "category": "city",
+    "year": 794,
+    "place": "Kyoto, Japan",
+    "lat": 35.012,
+    "lng": 135.768,
+    "iso3": [
+      "JPN"
+    ],
+    "importance": 2,
+    "summary": "Emperor Kanmu moves the Japanese capital to Heian-kyō, a planned grid city modeled on Tang Chang'an that becomes Kyoto.",
+    "details": "Kanmu abandoned the short-lived capital at Nagaoka-kyō in 794 and built Heian-kyō on a plain surrounded by mountains. The city was laid out on a rectangular grid with the imperial palace at the northern centre, and it remained the seat of the imperial court for most of the next millennium.",
+    "whyItMattered": "Heian-kyō was the stage for the Heian period's aristocratic culture, from The Tale of Genji to the refined court poetry and art of Kyoto.",
+    "people": [
+      "Emperor Kanmu"
+    ],
+    "facts": [
+      "The planned city measured about 4.5 kilometers east to west and 5.2 kilometers north to south.",
+      "Heian-kyō remained Japan's imperial capital until the court moved to Tokyo in 1869."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Heian-ky%C5%8D"
+  },
+  {
+    "id": "charlemagne-crowned-800",
+    "title": "Charlemagne is crowned emperor in Rome",
+    "category": "revolution",
+    "year": 800,
+    "month": 12,
+    "day": 25,
+    "place": "Rome, Italy",
+    "lat": 41.903,
+    "lng": 12.496,
+    "iso3": [
+      "ITA",
+      "FRA",
+      "DEU"
+    ],
+    "importance": 3,
+    "summary": "Pope Leo III crowns Charlemagne emperor on Christmas Day, reviving the imperial title in the West for the first time in over 300 years.",
+    "details": "Charlemagne had come to Rome to restore Leo III after his enemies attacked him. In Old St. Peter's Basilica the pope placed the imperial crown on his head amid acclamations; the Byzantine Empire, which had its own emperor, objected, and the papacy and Carolingians spent years negotiating recognition.",
+    "whyItMattered": "The coronation bound the Frankish monarchy to the papacy, created the template for the Holy Roman Empire and made Charlemagne a founding figure of medieval Europe.",
+    "people": [
+      "Charlemagne",
+      "Leo III"
+    ],
+    "facts": [
+      "Charlemagne's biographer Einhard claimed the king would not have entered the church had he known the pope's intention to crown him.",
+      "The Byzantine Empire eventually recognized Charlemagne's imperial title in 812, though not as Roman emperor."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Charlemagne"
+  },
+  {
+    "id": "maya-classic-collapse-800",
+    "title": "Classic Maya collapse depopulates the southern lowlands",
+    "category": "disaster",
+    "year": 800,
+    "endYear": 900,
+    "place": "Petén, Guatemala",
+    "lat": 17.222,
+    "lng": -89.624,
+    "iso3": [
+      "GTM",
+      "MEX",
+      "BLZ",
+      "HND"
+    ],
+    "importance": 3,
+    "summary": "Over the ninth century the great Maya cities of the southern lowlands decline and are abandoned, ending the Classic Maya period.",
+    "details": "Palenque, Copán, Tikal and Calakmul stopped erecting dated monuments as drought, warfare, deforestation and political breakdown undermined their authority. The Maya did not disappear: population and power shifted north to the Yucatán, where Chichén Itzá and other cities flourished.",
+    "whyItMattered": "The collapse remains the classic case of a complex civilization adapting, or failing to adapt, to climate stress and political fragmentation.",
+    "people": [],
+    "facts": [
+      "Dated Maya monuments fell from about 40 a year around 750 to ten by 800 and zero by 900.",
+      "The population of the Copán Valley fell from an estimated 28,000 to 15,000 by 900 and below 1,000 by 1200."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Classic_Maya_collapse"
+  },
+  {
+    "id": "khmer-empire-802",
+    "title": "Jayavarman II founds the Khmer Empire",
+    "category": "revolution",
+    "year": 802,
+    "place": "Phnom Kulen, Cambodia",
+    "lat": 13.583,
+    "lng": 104.117,
+    "iso3": [
+      "KHM"
+    ],
+    "importance": 3,
+    "summary": "Jayavarman II has himself consecrated universal monarch on Phnom Kulen, an act later taken as the founding of the Khmer Empire.",
+    "details": "Jayavarman returned from exile or captivity abroad and unified several competing Khmer principalities. His consecration as chakravartin around 802 established the devaraja, or god-king, cult and a capital at Mahendraparvata; his successors moved south and laid the foundations of Angkor.",
+    "whyItMattered": "The Khmer Empire dominated mainland Southeast Asia for four centuries and produced Angkor, the world's largest pre-industrial urban complex.",
+    "people": [
+      "Jayavarman II"
+    ],
+    "facts": [
+      "The main source for the event is the Sdok Kok Thom inscription, a lengthy stone record of a priestly family that served the Khmer kings.",
+      "Jayavarman II's capital at Mahendraparvata on Phnom Kulen was rediscovered by archaeologists using airborne laser scanning in 2012 and 2013."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Khmer_Empire"
+  },
+  {
+    "id": "al-khwarizmi-algebra-820",
+    "title": "Al-Khwarizmi composes his treatise on algebra",
+    "category": "science",
+    "year": 820,
+    "place": "Baghdad, Iraq",
+    "lat": 33.315,
+    "lng": 44.366,
+    "iso3": [
+      "IRQ",
+      "UZB"
+    ],
+    "importance": 3,
+    "summary": "Working in Baghdad, al-Khwarizmi writes the treatise that gives algebra its name and helps transmit Indian numerals to the Islamic world.",
+    "details": "Al-Jabr, written between 813 and 833, systematically solved linear and quadratic equations using geometric demonstrations and practical examples from inheritance, surveying and trade. His arithmetic text on Indian numerals was translated into Latin centuries later, introducing the decimal system to Europe.",
+    "whyItMattered": "Al-Khwarizmi's work made algebra a distinct discipline, and his name, Latinized as Algoritmi, gave us the word algorithm.",
+    "people": [
+      "Al-Khwarizmi",
+      "Al-Ma'mun"
+    ],
+    "facts": [
+      "The word algebra comes from al-jabr in the title of his book, meaning completion or restoration.",
+      "Al-Khwarizmi worked at the House of Wisdom in Baghdad under Caliph al-Ma'mun."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Al-Khwarizmi"
+  },
+  {
+    "id": "borobudur-completed-825",
+    "title": "Borobudur is completed in Central Java",
+    "category": "science",
+    "year": 825,
+    "place": "Magelang, Indonesia",
+    "lat": -7.608,
+    "lng": 110.204,
+    "iso3": [
+      "IDN"
+    ],
+    "importance": 3,
+    "summary": "Around 825 the Sailendra dynasty completes Borobudur, the world's largest Buddhist temple and a monumental stone mandala in Central Java.",
+    "details": "Built from gray andesite blocks, Borobudur rises in nine stacked platforms, six square and three circular, crowned by a central dome. Pilgrims ascend through galleries carved with 2,672 relief panels that tell Buddhist stories before reaching 72 perforated stupas, each containing a Buddha statue.",
+    "whyItMattered": "Borobudur is the supreme monument of Indonesian Buddhist art and shows how Indian Buddhism was transformed by Javanese kingship and craftsmanship.",
+    "people": [
+      "Sailendra dynasty"
+    ],
+    "facts": [
+      "Borobudur has 2,672 relief panels and originally 504 Buddha statues.",
+      "The temple was abandoned for centuries and later restored with help from UNESCO in the 1970s and 1980s."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Borobudur"
+  },
+  {
+    "id": "uyghur-khaganate-collapse-840",
+    "title": "Yenisei Kyrgyz destroy the Uyghur Khaganate",
+    "category": "revolution",
+    "year": 840,
+    "place": "Ordu-Baliq, Mongolia",
+    "lat": 47.43,
+    "lng": 102.66,
+    "iso3": [
+      "MNG",
+      "KGZ",
+      "CHN"
+    ],
+    "importance": 2,
+    "summary": "A Yenisei Kyrgyz invasion sacks the Uyghur capital of Ordu-Baliq and ends the Uyghur Khaganate after famine, intrigue and civil war.",
+    "details": "Founded in 744, the Uyghur Khaganate had dominated the eastern steppe and adopted Manichaeism as its state religion. A harsh winter, famine and epidemic in 839 weakened the state, and in 840 the Kyrgyz, invited by a rival minister, took Ordu-Baliq; the Uyghurs fled south and founded new kingdoms in Gansu and Qocho.",
+    "whyItMattered": "The collapse ended Uyghur dominance of the steppe, opened the way for the Kyrgyz and later steppe powers, and created the Uyghur communities of Gansu and Turpan.",
+    "people": [
+      "Qasar Qaghan",
+      "Kulug Bagha"
+    ],
+    "facts": [
+      "The Uyghur Khaganate adopted Manichaeism in 762 under Bögü Qaghan, making it the state religion of a steppe empire.",
+      "The Yenisei Kyrgyz attacked with about 80,000 horsemen and razed Ordu-Baliq to the ground."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Uyghur_Khaganate"
+  },
+  {
+    "id": "treaty-verdun-843",
+    "title": "Treaty of Verdun partitions the Carolingian Empire",
+    "category": "war",
+    "year": 843,
+    "month": 8,
+    "day": 10,
+    "place": "Verdun, France",
+    "lat": 49.16,
+    "lng": 5.383,
+    "iso3": [
+      "FRA",
+      "DEU",
+      "ITA",
+      "BEL",
+      "NLD",
+      "LUX"
+    ],
+    "importance": 3,
+    "summary": "Charlemagne's three grandsons divide the Frankish Empire at Verdun, ending their civil war and shaping the map of medieval Europe.",
+    "details": "After the death of Louis the Pious, his sons Lothair I, Louis the German and Charles the Bald fought for control. The treaty of 10 August 843 gave Charles West Francia, Louis East Francia and Lothair the middle kingdom from the North Sea to Italy, plus a nominal imperial title.",
+    "whyItMattered": "West and East Francia became the cores of France and Germany, while Lotharingia became a long-running prize contested by both.",
+    "people": [
+      "Lothair I",
+      "Charles the Bald",
+      "Louis the German"
+    ],
+    "facts": [
+      "Verdun was the first of four Carolingian partition treaties, followed by Prüm in 855, Meerssen in 870 and Ribemont in 880.",
+      "Middle Francia, Lothair's inheritance, was the short-lived kingdom that gave its name to Lotharingia and Lorraine."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Treaty_of_Verdun"
+  },
+  {
+    "id": "anti-buddhist-persecution-845",
+    "title": "Emperor Wuzong persecutes Buddhism in China",
+    "category": "revolution",
+    "year": 845,
+    "place": "Chang'an, China",
+    "lat": 34.342,
+    "lng": 108.94,
+    "iso3": [
+      "CHN"
+    ],
+    "importance": 2,
+    "summary": "Tang Emperor Wuzong launches the Huichang persecution, closing thousands of Buddhist monasteries and defrocking hundreds of thousands of monks and nuns.",
+    "details": "Wuzong, a devout Daoist, blamed Buddhism for draining the state's wealth and manpower. His edicts of 844 and 845 confiscated temple lands, melted sacred bronze and gold objects, and returned monks and nuns to lay life; persecution ended with his death in 846, but Chinese Buddhism never regained its earlier wealth.",
+    "whyItMattered": "The persecution broke the economic and political power of Buddhist monasteries in China and ended the Tang court's openness to foreign religions.",
+    "people": [
+      "Emperor Wuzong of Tang"
+    ],
+    "facts": [
+      "An imperial edict of 845 claimed more than 4,600 monasteries and 40,000 shrines were destroyed.",
+      "Some 260,500 monks and nuns were returned to lay life and made taxpaying households."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Huichang_persecution_of_Buddhism"
+  },
+  {
+    "id": "igbo-ukwu-bronzes-850",
+    "title": "Igbo-Ukwu bronzes are cast in southern Nigeria",
+    "category": "science",
+    "year": 850,
+    "place": "Igbo-Ukwu, Nigeria",
+    "lat": 6.017,
+    "lng": 7.017,
+    "iso3": [
+      "NGA"
+    ],
+    "importance": 2,
+    "summary": "In the ninth century, Igbo-Ukwu metalworkers produce elaborate lost-wax bronzes and thousands of glass and carnelian beads in southern Nigeria.",
+    "details": "Excavated by Thurstan Shaw in 1959 and 1964, Igbo-Ukwu yielded more than 700 copper, bronze and iron objects, including ritual vessels, pendants and a bronze water pot encased in a simulated rope mesh. Isotope analysis shows most of the copper came from local mines, while beads reached the site through long-distance trade.",
+    "whyItMattered": "Igbo-Ukwu overturned colonial assumptions that sophisticated bronze casting in Africa must have come from outside and showed a rich precolonial Igbo artistic tradition.",
+    "people": [
+      "Thurstan Shaw"
+    ],
+    "facts": [
+      "The site produced more than 165,000 glass and carnelian beads, an extraordinary concentration for West African archaeology.",
+      "Some glass beads were made from plant-ash glass originating in Mesopotamia or Iran, showing trade links across the Sahara and Nile valley."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Archaeology_of_Igbo-Ukwu"
+  },
+  {
+    "id": "pueblo-bonito-850",
+    "title": "Pueblo Bonito rises at Chaco Canyon",
+    "category": "city",
+    "year": 850,
+    "place": "Chaco Canyon, New Mexico",
+    "lat": 36.061,
+    "lng": -107.962,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 1,
+    "summary": "Around 850 Ancestral Puebloans begin building Pueblo Bonito in Chaco Canyon, the largest great house of the Chacoan world.",
+    "details": "Construction began around 850 and continued for three centuries, producing a D-shaped complex of about 800 rooms, many four or five stories high, with dozens of kivas and two great kivas. Pueblo Bonito served as a ceremonial, storage and burial centre for a regional trading network that drew turquoise, shells and even cacao from Mesoamerica.",
+    "whyItMattered": "Chaco Canyon was the political and ritual heart of the Ancestral Puebloan world, and Pueblo Bonito remains its most celebrated monument.",
+    "people": [],
+    "facts": [
+      "Traces of cacao from at least 1,200 miles away were found in jars at Pueblo Bonito, showing Mesoamerican trade links.",
+      "The site was abandoned by about 1150, and a rock fall in 1941 destroyed part of its rear wall."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Pueblo_Bonito"
+  },
+  {
+    "id": "rus-raid-constantinople-860",
+    "title": "Rus' fleet attacks Constantinople",
+    "category": "war",
+    "year": 860,
+    "month": 6,
+    "day": 18,
+    "place": "Constantinople, Turkey",
+    "lat": 41.008,
+    "lng": 28.978,
+    "iso3": [
+      "TUR",
+      "UKR",
+      "RUS",
+      "SWE"
+    ],
+    "importance": 3,
+    "summary": "A fleet of Rus' raiders sails into the Bosphorus and pillages the suburbs of Constantinople, taking the Byzantine capital by surprise.",
+    "details": "The raid began at sunset on 18 June 860 and lasted into August. With Emperor Michael III and the Byzantine field army away fighting the Arabs, the Rus' burned and looted the city's outskirts; Patriarch Photius credited the Virgin Mary with saving the capital, and the attack led to the first serious Rus'-Byzantine diplomatic contacts.",
+    "whyItMattered": "The raid forced Constantinople to deal with the Rus' as a major power and helped set the stage for later Rus' attacks, treaties and conversion to Christianity.",
+    "people": [
+      "Askold and Dir",
+      "Photius I of Constantinople",
+      "Michael III"
+    ],
+    "facts": [
+      "The raid involved a fleet of about 200 Rus' vessels, according to Byzantine sources.",
+      "Patriarch Photius's sermons on the attack contain the earliest mention of the name Rus' in a Greek source."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Siege_of_Constantinople_(860)"
+  },
+  {
+    "id": "christianization-bulgaria-864",
+    "title": "Boris I converts Bulgaria to Christianity",
+    "category": "revolution",
+    "year": 864,
+    "place": "Pliska, Bulgaria",
+    "lat": 43.367,
+    "lng": 27.117,
+    "iso3": [
+      "BGR",
+      "TUR",
+      "GRC"
+    ],
+    "importance": 2,
+    "summary": "Khan Boris I of Bulgaria is baptized with his court in 864, aligning his state with the Christian Byzantine world.",
+    "details": "After a Byzantine invasion and a year of crop failure and earthquakes, Boris agreed to peace and accepted baptism in late autumn 864, taking the Christian name Michael. Bulgaria obtained an autonomous archbishopric in 870, and the arrival of Cyril and Methodius's disciples after 886 made the country a centre of Slavonic literacy.",
+    "whyItMattered": "Christianization brought Bulgaria into the Byzantine cultural sphere and helped create the Slavic alphabet and literary tradition that spread across Eastern Europe.",
+    "people": [
+      "Boris I"
+    ],
+    "facts": [
+      "Boris took the baptismal name Michael, probably in honour of the reigning Byzantine emperor Michael III.",
+      "The Cyrillic script was developed in Bulgaria in the late ninth century by disciples of Cyril and Methodius."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Christianization_of_Bulgaria"
+  },
+  {
+    "id": "diamond-sutra-868",
+    "title": "Diamond Sutra is printed in Tang China",
+    "category": "science",
+    "year": 868,
+    "month": 5,
+    "day": 11,
+    "place": "Dunhuang, China",
+    "lat": 40.142,
+    "lng": 94.662,
+    "iso3": [
+      "CHN",
+      "GBR"
+    ],
+    "importance": 3,
+    "summary": "A woodblock-printed Diamond Sutra scroll bears the date 11 May 868, making it the earliest complete dated printed book known.",
+    "details": "The scroll was commissioned by Wang Jie on behalf of his parents and sealed in the Mogao Caves at Dunhuang, where it was discovered in 1900 and sold to Aurel Stein in 1907. Now in the British Library, it is about five meters long and bears a colophon dedicating it to universal free distribution.",
+    "whyItMattered": "The Diamond Sutra is the earliest dated evidence of woodblock printing and a landmark in the history of the book and mass communication.",
+    "people": [
+      "Wang Jie",
+      "Aurel Stein"
+    ],
+    "facts": [
+      "The scroll's colophon says it was made for universal free distribution by Wang Jie on behalf of his parents.",
+      "It was found among the Dunhuang manuscripts in 1900 and is now held by the British Library."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Diamond_Sutra"
+  },
+  {
+    "id": "sanriku-earthquake-869",
+    "title": "Jōgan earthquake and tsunami strike Sanriku",
+    "category": "disaster",
+    "year": 869,
+    "month": 7,
+    "place": "Sendai Plain, Japan",
+    "lat": 38.3,
+    "lng": 141,
+    "iso3": [
+      "JPN"
+    ],
+    "importance": 2,
+    "summary": "A huge offshore earthquake and tsunami devastate the Sendai plain in 869, flooding fields and drowning about 1,000 people according to court records.",
+    "details": "The Jōgan earthquake, named after the era in which it occurred, is estimated at magnitude 8.6 or higher. The tsunami surged far inland across the Sendai plain, and the court chronicle Nihon Sandai Jitsuroku recorded drowned corpses and ruined fields; sediment deposits from the event helped scientists trace the region's earthquake history.",
+    "whyItMattered": "The 869 disaster is a key benchmark for understanding the repeating megathrust earthquakes that produced the 2011 Tohoku earthquake and tsunami.",
+    "people": [],
+    "facts": [
+      "The earthquake is estimated at magnitude 8.6 and struck off the coast of what is now Miyagi Prefecture.",
+      "Layers of sand left by the 869 tsunami helped researchers identify earlier and later tsunami deposits along the Sendai plain."
+    ],
+    "source": "https://en.wikipedia.org/wiki/869_J%C5%8Dgan_earthquake"
+  },
+  {
+    "id": "indrapura-founded-875",
+    "title": "Indravarman II founds Indrapura in Champa",
+    "category": "city",
+    "year": 875,
+    "place": "Dong Duong, Vietnam",
+    "lat": 15.667,
+    "lng": 108.383,
+    "iso3": [
+      "VNM"
+    ],
+    "importance": 1,
+    "summary": "Cham king Indravarman II builds the capital Indrapura and a great Mahayana Buddhist monastery at Dong Duong in central Vietnam.",
+    "details": "Indravarman II, founder of the Bhrgu dynasty, made Indrapura the centre of a Buddhist kingdom that traded spices, silk and forest goods with China, India, Java and the Abbasid world. The city remained Champa's capital until about 982, after which the political centre shifted toward Vijaya.",
+    "whyItMattered": "Indrapura shows the Buddhist, Indian-influenced civilization of Champa at its height and its role in the maritime trade linking East and Southeast Asia.",
+    "people": [
+      "Indravarman II"
+    ],
+    "facts": [
+      "Indrapura's name means City of Indra, after the Hindu god of storms and war.",
+      "The Dong Duong monastery was one of the largest Buddhist complexes in Southeast Asia; its ruins were badly damaged by bombing in 1969."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Indrapura_(Champa)"
+  },
+  {
+    "id": "battle-edington-878",
+    "title": "Alfred the Great defeats the Great Heathen Army",
+    "category": "war",
+    "year": 878,
+    "month": 5,
+    "place": "Edington, England",
+    "lat": 51.267,
+    "lng": -2.1,
+    "iso3": [
+      "GBR",
+      "DNK"
+    ],
+    "importance": 3,
+    "summary": "King Alfred of Wessex defeats Guthrum's Viking army at Edington, saving Wessex and paving the way for the Danelaw settlement.",
+    "details": "After Guthrum surprised Alfred at Chippenham in early 878, the king rallied forces from Somerset and Wiltshire and met the Danes at Edington in May. Alfred won, besieged Guthrum's survivors and forced terms that included Guthrum's baptism and withdrawal to East Anglia, formalized later by the Treaty of Alfred and Guthrum.",
+    "whyItMattered": "Edington preserved the last independent Anglo-Saxon kingdom and began the reconquest of England that Alfred's descendants completed in the tenth century.",
+    "people": [
+      "Alfred the Great",
+      "Guthrum"
+    ],
+    "facts": [
+      "Before the battle, Alfred was forced into hiding in the marshes of Athelney in Somerset.",
+      "Guthrum was baptized as a Christian under the name Aethelstan after the battle."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Edington"
+  },
+  {
+    "id": "oleg-kiev-882",
+    "title": "Oleg unites Novgorod and Kyiv",
+    "category": "revolution",
+    "year": 882,
+    "place": "Kyiv, Ukraine",
+    "lat": 50.45,
+    "lng": 30.523,
+    "iso3": [
+      "UKR",
+      "RUS",
+      "SWE"
+    ],
+    "importance": 3,
+    "summary": "According to the Primary Chronicle, Prince Oleg captures Kyiv, kills Askold and Dir, and makes the city the capital of Kievan Rus'.",
+    "details": "Oleg, a Varangian ruler from Novgorod, sailed south along the Dnieper and took Kyiv by stratagem in 882. By moving the capital from Novgorod to Kyiv he controlled the trade route from the Baltic to Constantinople, and he later campaigned against Byzantium and signed a trade treaty with it in 911.",
+    "whyItMattered": "Kievan Rus' became the first great East Slavic state, and Oleg's capital on the Dnieper linked Scandinavia, the steppe and the Byzantine world.",
+    "people": [
+      "Oleg the Wise",
+      "Askold",
+      "Dir"
+    ],
+    "facts": [
+      "The Primary Chronicle says Oleg hid his soldiers in boats, pretended to be a merchant and had Askold and Dir come to him before killing them.",
+      "Oleg's 911 treaty with Byzantium gave Rus' merchants trading rights in Constantinople."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Oleg_of_Novgorod"
+  },
+  {
+    "id": "yasodharapura-founded-889",
+    "title": "Yasovarman I founds Yasodharapura",
+    "category": "city",
+    "year": 889,
+    "place": "Angkor, Cambodia",
+    "lat": 13.412,
+    "lng": 103.867,
+    "iso3": [
+      "KHM"
+    ],
+    "importance": 2,
+    "summary": "King Yasovarman I establishes Yasodharapura, the first capital of the Angkor region, centered on the hill temple of Phnom Bakheng.",
+    "details": "Yasovarman moved his court from Hariharalaya to a site north of the Tonle Sap, where he built a capital of wooden palaces and a temple-mountain symbolizing Mount Meru. He also ordered the East Baray, a vast reservoir measuring about 7.1 by 1.7 kilometers, to store water for the growing city.",
+    "whyItMattered": "Yasodharapura became Angkor, the political and religious heart of the Khmer Empire for most of its history.",
+    "people": [
+      "Yasovarman I"
+    ],
+    "facts": [
+      "Phnom Bakheng, the temple at the centre of the city, was built on a natural hill about 60 meters high.",
+      "The East Baray, or Yashodharatataka, was one of the largest pre-industrial water reservoirs in the world."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Ya%C5%9Bodharapura"
+  },
+  {
+    "id": "tang-dynasty-ends-907",
+    "title": "Zhu Wen ends the Tang dynasty",
+    "category": "revolution",
+    "year": 907,
+    "place": "Luoyang, China",
+    "lat": 34.62,
+    "lng": 112.454,
+    "iso3": [
+      "CHN"
+    ],
+    "importance": 3,
+    "summary": "Warlord Zhu Wen forces the last Tang emperor to abdicate and founds the Later Liang, ending a dynasty that had ruled for 289 years.",
+    "details": "The Tang had been hollowed out by the Huang Chao rebellion, regional warlords and court eunuchs. Zhu Wen, a former rebel who became a Tang general, controlled the court and moved the emperor to Luoyang before taking the throne in 907; his new Later Liang was just one of several competing states in the Five Dynasties and Ten Kingdoms period.",
+    "whyItMattered": "The fall of the Tang ended China's cosmopolitan medieval golden age and began half a century of division that the Song eventually ended.",
+    "people": [
+      "Zhu Wen",
+      "Emperor Ai of Tang"
+    ],
+    "facts": [
+      "Zhu Wen was originally a follower of the rebel Huang Chao before surrendering to the Tang and rising as a warlord.",
+      "The Tang dynasty ruled from 618 to 907, and Emperor Ai was killed by Zhu Wen's order in 908."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Tang_dynasty"
+  },
+  {
+    "id": "fatimid-caliphate-909",
+    "title": "Fatimids proclaim a rival caliphate in Ifriqiya",
+    "category": "revolution",
+    "year": 909,
+    "place": "Raqqada, Tunisia",
+    "lat": 35.6,
+    "lng": 10.1,
+    "iso3": [
+      "TUN",
+      "DZA",
+      "EGY",
+      "MAR"
+    ],
+    "importance": 3,
+    "summary": "Abd Allah al-Mahdi Billah is proclaimed caliph in Ifriqiya, founding the Ismaili Shi'a Fatimid Caliphate that will conquer Egypt and build Cairo.",
+    "details": "The Fatimid movement was built by Ismaili missionaries, especially Abu Abdallah al-Shi'i, who mobilised Kutama Berbers to overthrow the Aghlabids. Al-Mahdi Billah, who had been hiding in Sijilmasa, was brought to Raqqada and proclaimed caliph in 909; the Fatimids later founded Mahdia, conquered Egypt in 969 and made Cairo their capital.",
+    "whyItMattered": "The Fatimids created a rival caliphate that challenged Abbasid authority, controlled the western Mediterranean and North Africa, and left Cairo and al-Azhar as lasting monuments.",
+    "people": [
+      "Abd Allah al-Mahdi Billah",
+      "Abu Abdallah al-Shi'i"
+    ],
+    "facts": [
+      "The Fatimids were Ismaili Shi'a Muslims and claimed descent from Fatima, the daughter of Muhammad.",
+      "The Fatimids founded al-Azhar Mosque in Cairo in 970, which later became one of the world's oldest universities."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Fatimid_Caliphate"
+  },
+  {
+    "id": "treaty-saint-clair-911",
+    "title": "Rollo receives Normandy in the Treaty of Saint-Clair-sur-Epte",
+    "category": "war",
+    "year": 911,
+    "place": "Saint-Clair-sur-Epte, France",
+    "lat": 49.2,
+    "lng": 1.68,
+    "iso3": [
+      "FRA",
+      "NOR",
+      "DNK"
+    ],
+    "importance": 3,
+    "summary": "King Charles the Simple grants the Viking leader Rollo land around Rouen in exchange for baptism and defence of the Seine against other raiders.",
+    "details": "After Rollo's siege of Chartres failed in 911, Charles the Simple negotiated with him. The treaty, probably agreed in autumn 911 and recorded only by later writers, gave Rollo a coastal territory that became the Duchy of Normandy; his Norse followers settled, intermarried with the local population and adopted Christianity and French speech.",
+    "whyItMattered": "Normandy became a powerful French duchy whose Norman descendants conquered England in 1066 and established kingdoms in southern Italy and Sicily.",
+    "people": [
+      "Rollo",
+      "Charles the Simple"
+    ],
+    "facts": [
+      "The treaty was probably verbal, and its terms are known mainly from the historian Dudo of Saint-Quentin, writing a century later.",
+      "According to Dudo's probably exaggerated account, Rollo refused to kiss Charles's foot and had one of his warriors do it instead."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Treaty_of_Saint-Clair-sur-Epte"
+  },
+  {
+    "id": "goryeo-founded-918",
+    "title": "Wang Geon founds the Goryeo dynasty",
+    "category": "revolution",
+    "year": 918,
+    "place": "Kaesong, North Korea",
+    "lat": 37.967,
+    "lng": 126.55,
+    "iso3": [
+      "PRK",
+      "KOR"
+    ],
+    "importance": 3,
+    "summary": "General Wang Geon overthrows the erratic ruler Gung Ye and founds Goryeo, the Korean dynasty that gives the country its modern name.",
+    "details": "Wang Geon had risen as a commander under Gung Ye, the self-proclaimed king of Taebong. In 918 his fellow generals deposed Gung Ye and crowned Wang Geon as Taejo; he moved the capital to Kaesong in 919, welcomed refugees from the collapsing Later Baekje state and reunified the peninsula by 936.",
+    "whyItMattered": "Goryeo ruled Korea for 474 years, created a lasting civil service and Buddhist culture, and gave Korea its name to the outside world.",
+    "people": [
+      "Taejo of Goryeo",
+      "Gung Ye"
+    ],
+    "facts": [
+      "Goryeo was founded in 918 and lasted until 1392, making it one of the longest-ruling dynasties in Korean history.",
+      "King Gwangjong introduced China-style civil service examinations in 958 to strengthen royal authority against the nobility."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Goryeo"
+  },
+  {
+    "id": "hawaii-settled-940",
+    "title": "Polynesians settle the Hawaiian Islands",
+    "category": "migration",
+    "year": 940,
+    "place": "Hawaiian Islands, USA",
+    "lat": 20.8,
+    "lng": -156.3,
+    "iso3": [
+      "USA",
+      "PYF"
+    ],
+    "importance": 2,
+    "summary": "Polynesian voyagers reach and settle the Hawaiian Islands, probably between about 940 and 1130, in one of history's greatest Pacific migrations.",
+    "details": "Using double-hulled sailing canoes and wayfinding by stars, swells and birds, voyagers from central eastern Polynesia found the isolated Hawaiian chain. Settlers brought taro, sweet potato, pigs, dogs and chickens, and over centuries developed the ahupua'a land system and a society of competing chiefdoms.",
+    "whyItMattered": "The settlement of Hawaii was the northernmost and one of the most remote achievements of Polynesian expansion, creating a distinctive culture that lasted in isolation until 1778.",
+    "people": [],
+    "facts": [
+      "Recent radiocarbon and environmental modelling places the first arrival around 940 to 1130, later than older estimates.",
+      "Hawaiian is a Polynesian language closely related to Tahitian, Marquesan and Samoan."
+    ],
+    "source": "https://en.wikipedia.org/wiki/History_of_Hawaii"
+  },
+  {
+    "id": "song-dynasty-founded-960",
+    "title": "Zhao Kuangyin founds the Song dynasty",
+    "category": "revolution",
+    "year": 960,
+    "place": "Kaifeng, China",
+    "lat": 34.797,
+    "lng": 114.308,
+    "iso3": [
+      "CHN"
+    ],
+    "importance": 3,
+    "summary": "General Zhao Kuangyin takes the throne as Emperor Taizu and founds the Song dynasty, reunifying most of China after decades of division.",
+    "details": "Zhao Kuangyin was a commander of the Later Zhou army when his troops proclaimed him emperor at Chenqiao in 960. He established his capital at Kaifeng and, with his successors, conquered the remaining Ten Kingdoms by 979; the Song then governed a commercialized, urbanized society marked by printing, paper money and a strong civil service.",
+    "whyItMattered": "The Song presided over an economic and technological revolution, including paper money, the magnetic compass and movable type, before losing northern China to the Jurchen in 1127.",
+    "people": [
+      "Emperor Taizu of Song"
+    ],
+    "facts": [
+      "The Song was the first government in world history to issue true paper money and the first Chinese government to maintain a permanent standing navy.",
+      "The dynasty was divided into the Northern Song, with its capital at Kaifeng, and the Southern Song, based at Hangzhou after 1127."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Song_dynasty"
+  },
+  {
+    "id": "holy-roman-empire-962",
+    "title": "Otto I is crowned Holy Roman Emperor",
+    "category": "revolution",
+    "year": 962,
+    "month": 2,
+    "day": 2,
+    "place": "Rome, Italy",
+    "lat": 41.903,
+    "lng": 12.496,
+    "iso3": [
+      "ITA",
+      "DEU",
+      "AUT",
+      "CZE",
+      "BEL",
+      "NLD"
+    ],
+    "importance": 3,
+    "summary": "Pope John XII crowns Otto I emperor in Rome, an event traditionally taken as the founding of the Holy Roman Empire.",
+    "details": "Otto, already king of Germany and king of Italy, came to Rome to protect Pope John XII from his enemies. On 2 February 962 he was crowned emperor, binding the German monarchy to the imperial title and the papacy; the empire he inaugurated lasted until Francis II abdicated in 1806.",
+    "whyItMattered": "The Holy Roman Empire shaped the politics of central Europe for 844 years and gave German rulers a claim to universal Christian monarchy.",
+    "people": [
+      "Otto I",
+      "John XII"
+    ],
+    "facts": [
+      "Some historians trace the empire back to Charlemagne's coronation in 800, while others date its foundation to Otto's coronation in 962.",
+      "Voltaire later joked that the Holy Roman Empire was neither holy, nor Roman, nor an empire."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Holy_Roman_Empire"
+  },
+  {
+    "id": "christianization-poland-966",
+    "title": "Mieszko I baptizes Poland",
+    "category": "revolution",
+    "year": 966,
+    "month": 4,
+    "day": 14,
+    "place": "Poznań, Poland",
+    "lat": 52.406,
+    "lng": 16.925,
+    "iso3": [
+      "POL",
+      "CZE"
+    ],
+    "importance": 2,
+    "summary": "Duke Mieszko I of the Polans accepts Christianity, an event traditionally dated to Holy Saturday 966 and treated as the baptism of Poland.",
+    "details": "Mieszko's conversion followed his marriage to Dobrawa, a Christian princess of Bohemia, and brought his realm into Latin Christendom. A bishopric was established at Poznań in 968, and though paganism persisted for generations, the baptismal act anchored Poland's place in Western Christendom and its claim to statehood.",
+    "whyItMattered": "The baptism of Mieszko I is conventionally regarded as the founding moment of the Polish state and of Polish Christianity.",
+    "people": [
+      "Mieszko I",
+      "Dobrawa of Bohemia"
+    ],
+    "facts": [
+      "The exact site of Mieszko's baptism is disputed; Poznań, Gniezno and Ostrów Lednicki are the leading candidates.",
+      "Poland celebrated the 1,000th anniversary of the baptism in 1966, a milestone in the rivalry between church and communist state."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Christianization_of_Poland"
+  },
+  {
+    "id": "dai-co-viet-founded-968",
+    "title": "Dinh Bo Linh founds Dai Co Viet",
+    "category": "revolution",
+    "year": 968,
+    "place": "Hoa Lu, Vietnam",
+    "lat": 20.25,
+    "lng": 105.95,
+    "iso3": [
+      "VNM"
+    ],
+    "importance": 2,
+    "summary": "After defeating the twelve warlords, Dinh Bo Linh unifies Vietnam and proclaims the state of Dai Co Viet with its capital at Hoa Lu.",
+    "details": "The collapse of the Ngo dynasty in 965 had left Vietnam divided among a dozen local lords. Dinh Bo Linh, a landowner from Hoa Lu, defeated them by 968, took the title Dinh Tien Hoang and built a fortified capital among limestone peaks; the Dinh dynasty lasted only until 980, but the state endured.",
+    "whyItMattered": "Dai Co Viet was the first lasting independent Vietnamese state after centuries of Chinese rule and the ancestor of the later Dai Viet empire.",
+    "people": [
+      "Dinh Bo Linh"
+    ],
+    "facts": [
+      "The realm was called Dai Co Viet until 1054, when King Ly Nhat Ton shortened the name to Dai Viet.",
+      "Hoa Lu remained the capital until the Ly dynasty moved it to Thang Long, modern Hanoi, in 1010."
+    ],
+    "source": "https://en.wikipedia.org/wiki/%C4%90%E1%BA%A1i_Vi%E1%BB%87t"
+  },
+  {
+    "id": "cairo-founded-969",
+    "title": "Fatimids conquer Egypt and found Cairo",
+    "category": "city",
+    "year": 969,
+    "place": "Cairo, Egypt",
+    "lat": 30.044,
+    "lng": 31.236,
+    "iso3": [
+      "EGY",
+      "TUN"
+    ],
+    "importance": 3,
+    "summary": "Fatimid general Jawhar al-Siqilli conquers Egypt and lays out a new capital, Cairo, which becomes the seat of the Fatimid Caliphate.",
+    "details": "The Fatimids moved east from Ifriqiya under Caliph al-Mu'izz li-Din Allah and took Egypt from its Ikhshidid rulers in 969. Jawhar founded a walled city northeast of Fustat, named al-Qahirah, the Victorious, and built the al-Azhar Mosque; the caliph moved there in 973.",
+    "whyItMattered": "Cairo became the great capital of the Fatimid Caliphate and later of the Ayyubid and Mamluk empires, and remains the largest city in the Arab world.",
+    "people": [
+      "Jawhar al-Siqilli",
+      "Al-Mu'izz li-Din Allah"
+    ],
+    "facts": [
+      "The name Cairo comes from al-Qahirah, meaning the Vanquisher or the Victorious.",
+      "Al-Azhar Mosque was founded in Cairo in 970 and later became one of the world's oldest universities."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Cairo"
+  },
+  {
+    "id": "rajaraja-chola-985",
+    "title": "Rajaraja I becomes Chola emperor",
+    "category": "revolution",
+    "year": 985,
+    "month": 7,
+    "day": 18,
+    "place": "Thanjavur, India",
+    "lat": 10.787,
+    "lng": 79.138,
+    "iso3": [
+      "IND",
+      "LKA",
+      "MDV"
+    ],
+    "importance": 2,
+    "summary": "Rajaraja I ascends the Chola throne and launches the conquests that make Chola the dominant power of southern India and the Indian Ocean.",
+    "details": "Rajaraja, who had already proven himself as a general, came to the throne in 985 and spent his reign conquering the Pandya and Chera countries, northern Sri Lanka and the Maldives. He built the Brihadisvara Temple at Thanjavur, a masterpiece of Tamil architecture, and his son Rajendra I carried Chola power to Srivijaya.",
+    "whyItMattered": "Rajaraja I founded the Chola imperial age, whose naval power and temple culture shaped South India and maritime Southeast Asia.",
+    "people": [
+      "Rajaraja I",
+      "Rajendra I"
+    ],
+    "facts": [
+      "Rajaraja I reigned from 985 to 1014 and was succeeded by his son Rajendra I.",
+      "The Brihadisvara Temple at Thanjavur, which he commissioned, was completed around 1010 and is a UNESCO World Heritage Site."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Rajaraja_I"
+  },
+  {
+    "id": "hugh-capet-987",
+    "title": "Hugh Capet is elected king of the Franks",
+    "category": "revolution",
+    "year": 987,
+    "month": 6,
+    "day": 1,
+    "place": "Noyon, France",
+    "lat": 49.581,
+    "lng": 3,
+    "iso3": [
+      "FRA"
+    ],
+    "importance": 2,
+    "summary": "Nobles and bishops elect Hugh Capet king after the death of Louis V, ending the Carolingian line in West Francia and founding the Capetian dynasty.",
+    "details": "Hugh Capet, duke of the Franks, was chosen at Noyon on 1 June 987 and crowned there and later at Paris. His royal authority was weak and his territory modest, but he outmaneuvered rival Charles of Lower Lorraine and ensured that his son Robert was crowned as co-king before Hugh's death in 996.",
+    "whyItMattered": "Hugh's descendants ruled France continuously until 1792 and again from 1814 to 1848, making the Capetian dynasty one of the most durable in European history.",
+    "people": [
+      "Hugh Capet",
+      "Adalberon of Reims"
+    ],
+    "facts": [
+      "The Capetian dynasty ruled France in the senior line until 1328 and through cadet branches such as the Valois and Bourbons until 1848.",
+      "Hugh Capet was elected rather than inheriting the throne, a reminder that early medieval kingship remained partly elective."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Hugh_Capet"
+  },
+  {
+    "id": "christianization-kievan-rus-988",
+    "title": "Vladimir the Great baptizes Kievan Rus'",
+    "category": "revolution",
+    "year": 988,
+    "place": "Kyiv, Ukraine",
+    "lat": 50.45,
+    "lng": 30.523,
+    "iso3": [
+      "UKR",
+      "RUS",
+      "BLR",
+      "TUR"
+    ],
+    "importance": 3,
+    "summary": "Grand Prince Vladimir of Kyiv accepts Byzantine Orthodox Christianity and orders the mass baptism of his people, transforming Kievan Rus'.",
+    "details": "Vladimir agreed to help Byzantine Emperor Basil II against a rebellion on condition of marrying Basil's sister Anna. He captured Chersonesus in Crimea, was baptized, married Anna and returned to Kyiv, where in 988 he destroyed the pagan idols and had the population baptized in the Dnieper.",
+    "whyItMattered": "The conversion tied Rus' to the Byzantine cultural and religious world, shaping Russian and Ukrainian identity, art, law and writing for a thousand years.",
+    "people": [
+      "Vladimir the Great",
+      "Anna Porphyrogenita",
+      "Basil II"
+    ],
+    "facts": [
+      "Vladimir's forces captured Chersonesus in Crimea before he returned to Kyiv with his Byzantine bride.",
+      "The Church of the Tithes, built to commemorate the conversion, was the first stone church in Kievan Rus'."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Christianization_of_Kievan_Rus%27"
+  },
+  {
+    "id": "ghana-seizes-awdaghust-990",
+    "title": "Ghana Empire seizes Awdaghust",
+    "category": "war",
+    "year": 990,
+    "place": "Aoudaghost, Mauritania",
+    "lat": 17.417,
+    "lng": -10.417,
+    "iso3": [
+      "MRT",
+      "MLI"
+    ],
+    "importance": 2,
+    "summary": "Around 990 the Ghana Empire conquers the oasis town of Awdaghust, tightening its grip on the western trans-Saharan gold and salt trade.",
+    "details": "Awdaghust was a Sanhaja Berber trading town at the southern end of a Saharan caravan route and a market for gold, copper and salt. Ghana's takeover brought the town under the king of Ghana's authority; in the eleventh century al-Bakri described it as a flourishing town, and the Almoravids captured it in 1054.",
+    "whyItMattered": "Ghana's control of Awdaghust shows how a West African empire grew rich and powerful by taxing the desert trade in gold and salt.",
+    "people": [],
+    "facts": [
+      "Awdaghust was a Berber oasis town and the residence of a Sanhaja king before Ghana took it over.",
+      "The Almoravids seized Awdaghust in 1054, ending Ghana's control of the western trade route."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Ghana_Empire"
+  }
+]

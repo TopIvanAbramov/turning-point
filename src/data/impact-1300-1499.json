@@ -1,0 +1,652 @@
+{
+  "ahmedabad-founded-1411": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Becomes the capital of the Gujarat Sultanate and grows into a major textile and trade city, today among India's largest.",
+    "note": "Founded 26 February 1411 and named after Sultan Ahmad Shah I."
+  },
+  "alhambra-decree-1492": {
+    "deaths": null,
+    "affected": "Over 200,000 had already converted; 40,000 to 100,000 were expelled",
+    "displaced": "Between 40,000 and 100,000 Jews forced into exile",
+    "result": "Creates the Sephardic diaspora and ends open Jewish life in Spain until the 19th century.",
+    "note": "Estimates of Spain's Jewish population and the number expelled vary widely.",
+    "flows": [
+      {
+        "from": [
+          39.8628,
+          -4.0273
+        ],
+        "to": [
+          38.7223,
+          -9.1393
+        ],
+        "label": "Toledo to Lisbon"
+      },
+      {
+        "from": [
+          39.8628,
+          -4.0273
+        ],
+        "to": [
+          34.0331,
+          -5.0003
+        ],
+        "label": "Toledo to Fez"
+      },
+      {
+        "from": [
+          37.3891,
+          -5.9845
+        ],
+        "to": [
+          40.6401,
+          22.9444
+        ],
+        "label": "Seville to Salonica"
+      },
+      {
+        "from": [
+          41.3874,
+          2.1686
+        ],
+        "to": [
+          40.8518,
+          14.2681
+        ],
+        "label": "Barcelona to Naples"
+      }
+    ]
+  },
+  "amda-seyon-campaign-1332": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": null,
+    "result": "Ethiopian victory expands the Christian kingdom, makes Ifat tributary and confirms Solomonid power in the Horn of Africa.",
+    "note": "The royal chronicle gives large prisoner and casualty figures, but no independent estimate exists."
+  },
+  "angkor-sacked-1431": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": "Court and much of the population moved south toward Longvek",
+    "result": "Ends Angkor as the Khmer capital and moves the centre of Cambodian power south toward Longvek and Phnom Penh.",
+    "note": "The sack and abandonment spread over years; chronicle dates and figures are uncertain."
+  },
+  "ashikaga-shogunate-1336": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Establishes the Muromachi shogunate, which rules Japan from Kyoto until 1573 and collapses into the Sengoku wars.",
+    "note": "Founded 1336; dissolved 1573."
+  },
+  "askia-muhammad-1493": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Founds the Askia dynasty, which makes Songhai the largest empire in West African history and boosts Timbuktu's scholarship.",
+    "note": "Reigned 1493 to 1528; died in 1538."
+  },
+  "ayutthaya-founded-1351": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Grows into Siam's capital and one of Asia's great trading cities, the foundation of the modern Thai state until 1767.",
+    "note": "Traditional founding date 1351 under King Uthong."
+  },
+  "aztec-triple-alliance-1428": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Founding of the Aztec Empire, which expands across Mesoamerica through tribute and conquest until 1521.",
+    "note": "Formed from the victory over Azcapotzalco in the war of 1427 to 1428."
+  },
+  "bahmani-kingdom-1347": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Founds the first independent Muslim kingdom of the Deccan, which patronises Persianate culture and rivals Vijayanagara until about 1490.",
+    "note": "Fragmented into five Deccan sultanates around 1490."
+  },
+  "barquq-burji-1382": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Establishes the Circassian Burji dynasty, which rules Egypt and Syria from Cairo until the Ottoman conquest of 1517.",
+    "note": "Barquq ruled 1382 to 1389 and again 1390 to 1399."
+  },
+  "battle-agincourt-1415": {
+    "deaths": "About 6,000 French killed; a few hundred English",
+    "affected": null,
+    "displaced": null,
+    "result": "English victory leads to the Treaty of Troyes, making Henry V heir to France and nearly uniting the crowns.",
+    "note": "French dead were mostly nobles and men-at-arms; prisoner executions added to the toll."
+  },
+  "battle-ankara-1402": {
+    "deaths": "About 40,000 to 90,000 killed on both sides (estimates)",
+    "affected": null,
+    "displaced": null,
+    "result": "Timurid victory captures Bayezid I and throws the Ottoman state into a decade-long civil war, delaying Ottoman expansion.",
+    "note": "Sources give Ottoman dead of 40,000 to 50,000 and Timurid dead of 15,000 to 40,000."
+  },
+  "battle-golden-spurs-1302": {
+    "deaths": "About 1,000 to 1,800 killed",
+    "affected": null,
+    "displaced": null,
+    "result": "Flemish victory halts French annexation of Flanders and becomes a lasting symbol of Flemish resistance.",
+    "note": "Medieval chronicles inflate the numbers; modern estimates put French dead at 1,000 to 1,500."
+  },
+  "battle-grunwald-1410": {
+    "deaths": "About 8,000 to 16,000 killed (estimates vary)",
+    "affected": null,
+    "displaced": null,
+    "result": "Polish-Lithuanian victory shatters Teutonic military prestige and shifts the Baltic balance of power.",
+    "note": "A contemporary note said 8,000 dead on both sides; later accounts give higher figures."
+  },
+  "battle-kosovo-1389": {
+    "deaths": "Very heavy on both sides; not reliably recorded",
+    "affected": null,
+    "displaced": null,
+    "result": "Ottoman victory turns Serbia into a vassal state and opens the Balkans to Ottoman expansion.",
+    "note": "Both armies were mauled and both rulers died; medieval chronicle numbers are unreliable."
+  },
+  "battle-nicopolis-1396": {
+    "deaths": "Heavy on both sides; thousands of crusaders killed or captured",
+    "affected": null,
+    "displaced": null,
+    "result": "Ottoman victory destroys the crusader army, ends the Second Bulgarian Empire and leaves the Balkans open to Ottoman rule.",
+    "note": "Reportedly 14,000 knights were captured, though that figure is uncertain."
+  },
+  "battle-varna-1444": {
+    "deaths": "Up to 51,000 crusaders killed or captured (one estimate)",
+    "affected": null,
+    "displaced": null,
+    "result": "Ottoman victory kills the Hungarian king and ends the Varna Crusade, leaving the Balkans open to conquest.",
+    "note": "Ottoman dead were up to 7,000; older estimates of crusader losses vary widely."
+  },
+  "bengal-sultanate-1352": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Establishes an independent Bengal Sultanate that becomes a rich hub of trade and Indo-Islamic culture until 1576.",
+    "note": "Ilyas Shah's 1353 war with Delhi ended in tribute but left Bengal independent."
+  },
+  "black-death-1347": {
+    "deaths": "25 to 50 million in Europe; millions more in Asia and Africa",
+    "affected": "Most communities in affected regions were struck",
+    "displaced": "Millions fled to the countryside or other towns",
+    "result": "Killed a third to half of Europe's people and raised wages, weakening serfdom.",
+    "note": "An estimated 30 to 60 percent of Europeans died; some scholars also blame human fleas and lice, not only rats."
+  },
+  "cabot-voyage-1497": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Gives England a claim to North America and publicises the rich Newfoundland fisheries.",
+    "note": "Cabot disappeared on a second voyage in 1498 or 1499."
+  },
+  "cahokia-abandoned-1400": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Its abandonment ended the largest urban settlement in pre-Columbian North America, though its mounds survive as a UNESCO site.",
+    "note": "Decline began in the 13th century; the site was largely abandoned by 1400."
+  },
+  "ceuta-1415": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": null,
+    "result": "Portuguese victory gives Portugal its first overseas stronghold and launches its Atlantic and African empire.",
+    "note": "The assault was quick; chronicles give few reliable casualty figures for either side."
+  },
+  "cham-war-1471": {
+    "deaths": "Up to 60,000 killed and 40,000 executed (Vietnamese chronicles)",
+    "affected": null,
+    "displaced": "About 30,000 Cham captured and deported north",
+    "result": "Dai Viet's victory ends Champa as a significant kingdom, annexes its northern lands and opens southward expansion.",
+    "note": "Figures come from Vietnamese court histories and are widely considered inflated."
+  },
+  "columbus-voyage-1492": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Opens the Atlantic world to European conquest, colonisation and the exchange of crops, animals and diseases.",
+    "note": "Columbus made four voyages and died in 1506 still insisting he had reached Asia."
+  },
+  "council-constance-1414": {
+    "deaths": "At least two executed: Jan Hus and Jerome of Prague",
+    "affected": null,
+    "displaced": null,
+    "result": "Ends the Western Schism with Martin V, but Hus's execution sparks the Hussite Wars in Bohemia.",
+    "note": "Hus was burned on 6 July 1415; Jerome of Prague followed in 1416."
+  },
+  "council-florence-1439": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Proclaims union of the Greek and Latin churches, but Orthodox resistance makes it a dead letter after 1453.",
+    "note": "Union decree signed on 6 July 1439; the council ended in 1445."
+  },
+  "daulatabad-transfer-1327": {
+    "deaths": "Thousands died of hunger and exhaustion on the marches",
+    "affected": null,
+    "displaced": "Tens of thousands of Delhi residents forced to move south",
+    "result": "Forced transfer fails and is reversed in 1335, after heavy loss of life on both marches.",
+    "note": "Contemporary chroniclers say Delhi was emptied; historians doubt the full extent.",
+    "flows": [
+      {
+        "from": [
+          28.6139,
+          77.209
+        ],
+        "to": [
+          19.943,
+          75.213
+        ],
+        "label": "Delhi to Daulatabad"
+      }
+    ]
+  },
+  "demak-founded-1475": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Establishes the first Muslim state on Java and accelerates the spread of Islam and the decline of Majapahit.",
+    "note": "Raden Patah is traditionally dated to 1475; some accounts give 1478."
+  },
+  "dias-cape-1488": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Opens the Cape sea route that Vasco da Gama followed to India in 1498.",
+    "note": "Dias rounded the cape in February 1488; the exact day is not certain."
+  },
+  "diogo-cao-congo-1482": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Opens Portuguese contact with the Kingdom of Kongo and sets the stage for its Christianisation and entry into the Atlantic slave trade.",
+    "note": "First voyage began in 1482; second voyage 1484 to 1486."
+  },
+  "fall-constantinople-1453": {
+    "deaths": "About 4,000 Byzantine civilians killed; 30,000 enslaved",
+    "affected": null,
+    "displaced": "About 30,000 civilians enslaved or sold after the capture",
+    "result": "Ottoman conquest ends the Byzantine Empire and makes Constantinople the capital of an expanding Ottoman state.",
+    "note": "Defenders also died in the final assault; sack casualties are unevenly recorded."
+  },
+  "fall-granada-1492": {
+    "deaths": "About 100,000 dead or enslaved in Granada, including civilians",
+    "affected": null,
+    "displaced": null,
+    "result": "Granada falls to Castile and Aragon, completing the Reconquista and ending Muslim rule in Iberia.",
+    "note": "Estimate by Henry Kamen; other casualty figures for the ten-year war are scarce."
+  },
+  "forbidden-city-1421": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Becomes the imperial seat for 24 Ming and Qing emperors and remains Beijing's symbolic centre as the Palace Museum.",
+    "note": "Built 1406 to 1420; the court moved from Nanjing in 1421."
+  },
+  "golden-bull-1356": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Gives the Holy Roman Empire a fixed electoral system and weakens papal claims over its kings.",
+    "note": "It remained the Empire's constitutional basis until 1806."
+  },
+  "great-famine-1315": {
+    "deaths": "About 10 to 25 percent of people in many cities and towns",
+    "affected": "Wide parts of northern Europe went hungry for years",
+    "displaced": null,
+    "result": null,
+    "note": "Tolls varied widely, and Europe's population did not recover until about 1322."
+  },
+  "great-stand-ugra-1480": {
+    "deaths": "Minimal; only skirmishes were fought",
+    "affected": null,
+    "displaced": null,
+    "result": "Muscovy stops paying tribute and ends Tatar overlordship, strengthening Ivan III's centralised Russian state.",
+    "note": "A bloodless standoff rather than a battle, though later Russian tradition glorified it."
+  },
+  "great-zimbabwe-1350": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Remains the greatest stone-built capital of precolonial southern Africa and a national symbol; the country took its name in 1980.",
+    "note": "Flourished mainly in the 14th century; abandoned in the 16th or 17th century."
+  },
+  "gutenberg-press-1450": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Launches the European printing revolution, which multiplied books and spread literacy, humanism and religious dissent.",
+    "note": "Gutenberg's press was working in Mainz by about 1450; the 42-line Bible followed around 1455."
+  },
+  "hangul-1446": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Gives Korea a simple, scientifically designed alphabet that becomes the country's dominant script and a core national symbol.",
+    "note": "Created 1443 to 1444; published in 1446."
+  },
+  "hongdong-earthquake-1303": {
+    "deaths": "About 170,000 to 270,000 (historical figures)",
+    "affected": null,
+    "displaced": null,
+    "result": "Devastates towns across the Shanxi basin, making it one of the deadliest earthquakes in recorded history.",
+    "note": "Death tolls come from Yuan-era records and inscriptions; modern scholars treat them as rough estimates."
+  },
+  "hundred-years-war-1337": {
+    "deaths": "About 185,000 combat deaths; up to 556,000 military deaths (estimate)",
+    "affected": null,
+    "displaced": null,
+    "result": "French victory drives England from almost all of France and strengthens the Valois monarchy.",
+    "note": "Figures come from Pitirim Sorokin's estimates; medieval totals are highly uncertain."
+  },
+  "hussite-wars-1419": {
+    "deaths": "Not reliably recorded; heavy in Bohemia over 15 years",
+    "affected": null,
+    "displaced": null,
+    "result": "Hussite armies repel five crusades, but internal war ends with the moderate Compact of Basel in 1436.",
+    "note": "Both crusaders and Hussite factions suffered severe losses; no reliable totals survive."
+  },
+  "ibn-battuta-travels-1325": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Produces the Rihla, a cornerstone source on 14th-century Afro-Eurasia, and reveals how connected the Islamic world was.",
+    "note": "Travelled 1325 to 1354; he dictated the Rihla after returning to Morocco."
+  },
+  "inca-conquer-chimu-1470": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": null,
+    "result": "Inca victory absorbs Chimor and makes the Inca Empire the dominant power of the Andes until the Spanish conquest.",
+    "note": "Inca and Spanish chronicles describe a long war but give no reliable casualty figures."
+  },
+  "italian-wars-1494": {
+    "deaths": "Heavy but not reliably recorded for the first phase",
+    "affected": null,
+    "displaced": null,
+    "result": "French invasion triggers the Italian Wars and ends Italy's balance of power, making the peninsula a battleground.",
+    "note": "Deaths across the whole 1494 to 1559 conflict are estimated in the millions; early figures are unclear."
+  },
+  "jingnan-campaign-1399": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": null,
+    "result": "Yongle wins the throne, and Ming China enters a more expansionist era.",
+    "note": "Many officials and palace residents died in the 1402 sack of Nanjing, including the Jianwen Emperor's family."
+  },
+  "joseon-founded-1392": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Replaces Goryeo with a Confucian dynasty that rules Korea for 505 years and makes Seoul its capital.",
+    "note": "Joseon ruled 1392 to 1897."
+  },
+  "kenmu-restoration-1333": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Ends the Kamakura shogunate, but the restoration collapses by 1336 and Ashikaga Takauji takes power.",
+    "note": "Fighting between the Northern and Southern Courts continued until 1392."
+  },
+  "kilwa-golden-age-1331": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Becomes the dominant Swahili trading city, channelling Zimbabwean gold and ivory into Indian Ocean commerce.",
+    "note": "Peak generally dated to the early to mid-14th century; Ibn Battuta visited in 1331."
+  },
+  "kongo-baptism-1491": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Begins Kongo's engagement with Catholicism; the king soon reverted, but his son Afonso I later made Christianity the kingdom's religion.",
+    "note": "Baptism traditionally dated 3 May 1491; Joao I died in 1509."
+  },
+  "lam-son-uprising-1418": {
+    "deaths": "Not reliably recorded; ten years of war killed many on both sides",
+    "affected": null,
+    "displaced": null,
+    "result": "Vietnamese victory ends Ming occupation and establishes the Later Le dynasty, which rules until 1789.",
+    "note": "Ming and Vietnamese chronicles record heavy losses but no reliable totals."
+  },
+  "lan-xang-founded-1353": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Unites the Lao principalities and becomes the basis of Laos's national identity until it splits into three kingdoms in 1707.",
+    "note": "Conventionally founded in 1353; capital at Luang Prabang until 1560."
+  },
+  "lodi-dynasty-1451": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Becomes the last Delhi Sultanate dynasty and is overthrown by Babur at Panipat in 1526, clearing the way for the Mughal Empire.",
+    "note": "Ruled 1451 to 1526."
+  },
+  "malacca-founded-1400": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Becomes the leading entrepot of maritime Southeast Asia and the heart of the Malay Islamic sultanate until Portugal takes it in 1511.",
+    "note": "Founding is conventionally dated to about 1400; earlier dates have been proposed."
+  },
+  "mansa-musa-hajj-1324": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Shows Mali's wealth to the wider Islamic world, strengthens Timbuktu's scholarly standing and deepens trans-Saharan ties.",
+    "note": "Hajj traditionally dated 1324 to 1325."
+  },
+  "mayapan-fall-1441": {
+    "deaths": "Not reliably recorded; most of the Cocom lineage was killed",
+    "affected": null,
+    "displaced": null,
+    "result": "Sacks and abandons Mayapan, ending centralised Cocom rule and splitting Yucatan into warring provinces.",
+    "note": "The 1441 revolt is known from Maya oral histories recorded after the conquest and archaeology."
+  },
+  "medici-bank-1397": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Became Europe's largest bank, financed the Medici rise in Florence and helped spread double-entry accounting.",
+    "note": "Founded 1397; wound down after the Medici were expelled from Florence in 1494."
+  },
+  "ming-conquest-dai-ngu-1406": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": null,
+    "result": "Ming China annexes Dai Viet for twenty years and removes the Ho dynasty, but occupation provokes the Lam Son revolt.",
+    "note": "The conquest included mass killings and deportations; chronicles give no reliable total."
+  },
+  "ming-dynasty-founded-1368": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": null,
+    "result": "Ends the Yuan dynasty, restores Han Chinese rule and establishes the Ming, which rules until 1644.",
+    "note": "Civil war deaths are unknown; the Ming came to power during a severe 14th-century population decline."
+  },
+  "onin-war-1467": {
+    "deaths": "Not reliably recorded; heavy civilian and samurai losses",
+    "affected": null,
+    "displaced": null,
+    "result": "Ends without a clear winner, destroying Ashikaga authority and beginning Japan's century-long Sengoku period.",
+    "note": "Kyoto's devastation is better documented than the death toll."
+  },
+  "orhan-bursa-1326": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Becomes the first major Ottoman capital and a launchpad for expansion across Anatolia and the Balkans.",
+    "note": "Captured in 1326 after a long blockade begun under Osman I."
+  },
+  "pachacuti-1438": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Turns Cusco into the capital of the Inca Empire, which expands along the Andes until the Spanish conquest of 1533.",
+    "note": "Traditional chronology dates his reign to 1438 to 1471; some scholars argue for earlier dates."
+  },
+  "peasants-revolt-1381": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": null,
+    "result": "Rebellion is crushed and its charters revoked, but the poll tax is abandoned and serfdom keeps eroding.",
+    "note": "Chroniclers' figures vary; hundreds were executed after the revolt collapsed."
+  },
+  "polynesian-settle-nz-1320": {
+    "deaths": null,
+    "affected": null,
+    "displaced": "Settlers spread across both main islands",
+    "result": "Gives rise to Maori society and culture, which developed in isolation until European contact in the 17th century.",
+    "note": "Main settlement period estimated at about 1320 to 1350; some studies suggest slightly earlier arrivals.",
+    "flows": [
+      {
+        "from": [
+          -16.8,
+          -151.4
+        ],
+        "to": [
+          -38,
+          176
+        ],
+        "label": "Society Islands to North Island"
+      },
+      {
+        "from": [
+          -9,
+          -139.5
+        ],
+        "to": [
+          -43.5,
+          172
+        ],
+        "label": "Marquesas to South Island"
+      }
+    ]
+  },
+  "rapa-nui-moai-1400": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Leaves the iconic moai and ahu platforms as Rapa Nui's defining monuments and a lasting test of Polynesian engineering.",
+    "note": "Carved between about 1250 and 1500; the entry date marks the 15th-century peak."
+  },
+  "red-turban-rebellions-1351": {
+    "deaths": "Not reliably recorded; 14th-century China lost millions to war and plague",
+    "affected": null,
+    "displaced": null,
+    "result": "Ends Mongol rule in China, topples the Yuan dynasty and clears the way for the Ming in 1368.",
+    "note": "Yuan census figures are unreliable and the fall may reflect both deaths and flight."
+  },
+  "sack-delhi-1398": {
+    "deaths": "About 100,000 civilians killed (common estimate)",
+    "affected": null,
+    "displaced": null,
+    "result": "Timur's victory and sack cripple the Delhi Sultanate and hasten the Tughluq dynasty's collapse in 1413.",
+    "note": "The figure comes from medieval chronicles and is debated; about 100,000 captives were also massacred."
+  },
+  "siege-orleans-1429": {
+    "deaths": "About 6,000 killed in the siege (one estimate)",
+    "affected": null,
+    "displaced": null,
+    "result": "French victory ends England's best chance to take France and begins the recovery that wins the Hundred Years' War.",
+    "note": "Estimate from 19th-century French historians: over 4,000 English and Burgundian, about 2,000 French."
+  },
+  "songhai-timbuktu-1469": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": null,
+    "result": "Songhai takes the Niger bend's great trading cities, becoming the largest empire in West African history.",
+    "note": "Timbuktu submitted in 1469 rather than being stormed; Djenne surrendered after a siege."
+  },
+  "spanish-inquisition-1478": {
+    "deaths": "About 3,000 to 5,000 executed over nearly three centuries",
+    "affected": "About 150,000 people prosecuted for various offences",
+    "displaced": null,
+    "result": "Becomes a royal instrument of religious uniformity, paving the way for the 1492 expulsion of unconverted Jews.",
+    "note": "Older Protestant historiography claimed far higher tolls; modern scholarship puts the prosecuted at about 150,000."
+  },
+  "templo-mayor-1487": {
+    "deaths": "Reported 80,400 sacrificial victims over four days",
+    "affected": null,
+    "displaced": null,
+    "result": "Marks the culmination of Aztec temple building and imperial ritual on the eve of the Spanish conquest.",
+    "note": "From post-conquest chronicles; scholars consider the figure vastly inflated and estimates vary widely."
+  },
+  "tenochtitlan-founded-1325": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Grows into the Aztec capital and the largest city in the pre-Columbian Americas, whose ruins lie beneath Mexico City.",
+    "note": "Traditional founding date 1325; the exact date is uncertain and some accounts give 1345."
+  },
+  "timur-samarkand-1370": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Founds the Timurid Empire from Samarkand, which dominates Central Asia and Iran for the next century.",
+    "note": "Timur died in 1405; his empire was divided among his descendants."
+  },
+  "treaty-tordesillas-1494": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Splits the newly claimed world between Spain and Portugal and gives Portugal its claim to Brazil.",
+    "note": "Signed 7 June 1494; confirmed by Pope Julius II in 1506."
+  },
+  "tughlaq-dynasty-1320": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Founds the Tughluq dynasty, which peaks under Muhammad bin Tughluq and collapses after Timur's 1398 invasion.",
+    "note": "Ruled 1320 to 1413."
+  },
+  "tumu-crisis-1449": {
+    "deaths": "Not reliably recorded; most of the Ming army was destroyed",
+    "affected": null,
+    "displaced": null,
+    "result": "Oirat victory captures the Ming emperor and forces Beijing to reorganise its defences, but the dynasty survives.",
+    "note": "The Ming force may have numbered up to 500,000 on paper; casualty figures are unreliable."
+  },
+  "vasco-da-gama-1498": {
+    "deaths": "About 115 of the 170 crew died on the first voyage",
+    "affected": null,
+    "displaced": null,
+    "result": "Opens the Cape route from Europe to India and begins Portugal's Asian spice empire.",
+    "note": "About 55 men returned in 1499; two ships reached Portugal."
+  },
+  "vijayanagara-founded-1336": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Becomes the capital of a Hindu empire that dominates southern India until its defeat at Talikota in 1565; its ruins survive at Hampi.",
+    "note": "Founded 1336; sacked in 1565."
+  },
+  "wars-of-the-roses-1455": {
+    "deaths": "About 105,000 killed in combat (one modern estimate)",
+    "affected": null,
+    "displaced": null,
+    "result": "Tudor victory ends the Plantagenet wars, unites Lancaster and York by marriage and strengthens the English monarchy.",
+    "note": "Clodfelter's estimate; many battle tolls, including Towton's, are disputed."
+  },
+  "western-schism-1378": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Divides the papacy between Rome and Avignon for nearly 40 years until the Council of Constance restores a single pope.",
+    "note": "Resolved in 1417; the popes then remained in Rome."
+  },
+  "zheng-he-voyages-1405": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Projects Ming power across the Indian Ocean and remains the high point of Chinese seafaring before the 15th-century turn inward.",
+    "note": "Seven voyages between 1405 and 1433; the last set out under the Xuande Emperor."
+  }
+}

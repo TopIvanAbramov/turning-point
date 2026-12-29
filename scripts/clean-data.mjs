@@ -196,6 +196,13 @@ for (const file of files) {
         fileChanged = true;
       }
     }
+    if (Array.isArray(row.facts)) {
+      const facts = row.facts.map((fact) => (typeof fact === 'string' ? cleanCopy(fact) : fact));
+      if (JSON.stringify(facts) !== JSON.stringify(row.facts)) {
+        row.facts = facts;
+        fileChanged = true;
+      }
+    }
   }
 
   if (fileChanged) {

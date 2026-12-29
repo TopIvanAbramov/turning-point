@@ -14,15 +14,25 @@ interface TimelineProps {
 }
 
 const TICKS: { year: number; compactHidden?: boolean }[] = [
+  { year: 0 },
+  { year: 400 },
+  { year: 800 },
+  { year: 1200 },
   { year: 1600 },
-  { year: 1700 },
-  { year: 1800 },
-  { year: 1900 },
-  { year: 2000, compactHidden: true },
   { year: 2026 },
 ];
 
-const STACK_ORDER = ['war', 'revolution', 'disaster', 'epidemic', 'migration', 'exploration', 'science'];
+const STACK_ORDER = [
+  'war',
+  'revolution',
+  'disaster',
+  'epidemic',
+  'migration',
+  'exploration',
+  'science',
+  'company',
+  'city',
+];
 
 export function Timeline({
   year,
@@ -93,7 +103,7 @@ export function Timeline({
         </div>
         <p className="timeline__note" aria-live="off">
           {isPlaying
-            ? 'Stepping through years with recorded events.'
+            ? 'Stepping through years when events begin or end.'
             : 'Drag the bar to travel through time.'}
         </p>
         <button

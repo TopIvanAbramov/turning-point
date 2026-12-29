@@ -1,0 +1,2188 @@
+[
+  {
+    "id": "norse-reach-vinland-1000",
+    "title": "Norse explorers reach Vinland",
+    "category": "exploration",
+    "year": 1000,
+    "place": "L'Anse aux Meadows, Canada",
+    "lat": 51.596,
+    "lng": -55.533,
+    "iso3": [
+      "CAN"
+    ],
+    "importance": 3,
+    "summary": "Around 1000, Norse explorers led by Leif Erikson sail west and establish a short-lived camp at L'Anse aux Meadows in Newfoundland.",
+    "details": "Norse explorers led by Leif Erikson, son of Erik the Red, reached Vinland around 1000, according to Icelandic sagas. At L'Anse aux Meadows in Newfoundland, archaeologists found eight sod buildings and evidence of iron working from a camp occupied briefly in the early 11th century.",
+    "whyItMattered": "It is the earliest securely documented European landing in the Americas, five centuries before Columbus.",
+    "people": [
+      "Leif Erikson"
+    ],
+    "facts": [
+      "Tree-ring dating of wood felled in 1021 confirms Norse activity at L'Anse aux Meadows, the only undisputed pre-Columbian European site in the Americas outside Greenland.",
+      "More than 800 Norse artifacts were found, including a spindle whorl and needle that suggest women lived at the camp."
+    ],
+    "source": "https://en.wikipedia.org/wiki/L%27Anse_aux_Meadows"
+  },
+  {
+    "id": "tula-toltec-capital-1000",
+    "title": "Tula flourishes as the Toltec capital",
+    "category": "city",
+    "year": 1000,
+    "place": "Tula, Mexico",
+    "lat": 20.063,
+    "lng": -99.338,
+    "iso3": [
+      "MEX"
+    ],
+    "importance": 2,
+    "summary": "Between about 900 and 1150, Tula was the capital of the Toltec state and the largest urban center in central Mexico.",
+    "details": "Tula rose after Teotihuacan's fall and covered about 14 square km, with perhaps 60,000 residents in the city and more in its hinterland. Its Pyramid of Quetzalcoatl and obsidian workshops anchored a regional state, which collapsed around 1150.",
+    "whyItMattered": "Tula gave later Aztecs their golden-age myth of Tollan and shaped Mesoamerican ideas of legitimate kingship.",
+    "people": [],
+    "facts": [
+      "The Pyramid of Quetzalcoatl was topped by four basalt warrior columns about 4 meters tall, now famous as the Atlantes.",
+      "Tula fell around 1150, but Aztec rulers later claimed descent from its Toltec kings and revered Tollan as a lost paradise."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Tula_(Mesoamerican_site)"
+  },
+  {
+    "id": "brihadisvara-temple-1010",
+    "title": "Rajaraja I completes Brihadisvara Temple",
+    "category": "city",
+    "year": 1010,
+    "place": "Thanjavur, India",
+    "lat": 10.7828,
+    "lng": 79.1318,
+    "iso3": [
+      "IND"
+    ],
+    "importance": 2,
+    "summary": "Chola emperor Rajaraja I completes the Brihadisvara Temple at Thanjavur, a granite masterpiece and symbol of his empire's power.",
+    "details": "Rajaraja I built the Brihadisvara Temple between 1003 and 1010 as a monument to Shiva and Chola power. Its 13-storey granite vimana dominates Thanjavur, and UNESCO includes the temple among the Great Living Chola Temples.",
+    "whyItMattered": "It marks the height of Chola imperial architecture and helped make Thanjavur a political and religious capital.",
+    "people": [
+      "Rajaraja I"
+    ],
+    "facts": [
+      "The 13-storey vimana is capped by an 80-ton granite block, and a monolithic Nandi bull in the courtyard weighs about 25 tons.",
+      "Its upper corridor carries 81 of the 108 dance poses from the Natya Shastra, an early record of classical Indian dance."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Brihadisvara_Temple"
+  },
+  {
+    "id": "battle-of-kleidion-1014",
+    "title": "Basil II routs Bulgaria at Kleidion",
+    "category": "war",
+    "year": 1014,
+    "month": 7,
+    "day": 29,
+    "place": "Klyuch, Bulgaria",
+    "lat": 41.3625,
+    "lng": 23.0175,
+    "iso3": [
+      "BGR",
+      "GRC",
+      "TUR"
+    ],
+    "importance": 2,
+    "summary": "Byzantine emperor Basil II defeats Tsar Samuel at Kleidion and blinds thousands of Bulgarian prisoners, earning the name Bulgar-Slayer.",
+    "details": "On 29 July 1014, Basil II's army broke Samuel's defensive line in the Struma valley. Byzantine sources say 15,000 Bulgarians were captured and 99 of every 100 blinded; Samuel died months later, and Basil annexed Bulgaria by 1018.",
+    "whyItMattered": "The victory ended the First Bulgarian Empire as a rival and made the Balkans the center of Basil II's restored Byzantine power.",
+    "people": [
+      "Basil II",
+      "Samuel of Bulgaria"
+    ],
+    "facts": [
+      "Byzantine chroniclers disagree on the prisoner count, giving 15,000, 14,000, or 8,000; all agree that most were blinded.",
+      "Samuel reportedly suffered a heart attack and died on 6 October 1014 after seeing his blinded soldiers return home."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Kleidion"
+  },
+  {
+    "id": "song-paper-money-1024",
+    "title": "Song China issues first government paper money",
+    "category": "science",
+    "year": 1024,
+    "place": "Chengdu, China",
+    "lat": 30.657,
+    "lng": 104.066,
+    "iso3": [
+      "CHN"
+    ],
+    "importance": 2,
+    "summary": "The Song government issues standardized jiaozi notes in Chengdu, creating the world's first state-backed paper currency.",
+    "details": "Chengdu merchants had issued jiaozi receipts for deposited coins since the early 11th century. After several firms failed, the Song state created the Jiaozi wu in 1023 and issued standardized government notes in 1024, with fixed denominations and anti-counterfeiting seals.",
+    "whyItMattered": "It pioneered state-issued paper money, a financial technology later adopted across Asia and the wider world.",
+    "people": [],
+    "facts": [
+      "The earliest jiaozi were private merchant receipts; the state took over after several issuers went bankrupt.",
+      "Notes were stamped with multiple seals to deter forgery and usually issued in biannual series, but overissue later caused inflation."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Jiaozi_(currency)"
+  },
+  {
+    "id": "avicenna-canon-medicine-1025",
+    "title": "Avicenna completes the Canon of Medicine",
+    "category": "science",
+    "year": 1025,
+    "place": "Hamadan, Iran",
+    "lat": 34.799,
+    "lng": 48.515,
+    "iso3": [
+      "IRN",
+      "UZB"
+    ],
+    "importance": 2,
+    "summary": "Ibn Sina (Avicenna) finishes The Canon of Medicine, a five-book medical encyclopedia that becomes a standard text for centuries.",
+    "details": "Ibn Sina completed the Canon in 1025, synthesizing Greco-Roman, Persian, Indian, and Chinese medicine into five books on anatomy, drugs, and disease. Translated into Latin in 12th-century Toledo, it shaped medical teaching in European universities into the early modern era.",
+    "whyItMattered": "It preserved and systematized ancient and Islamic medicine, keeping it central to both Islamic and European learning for over 600 years.",
+    "people": [
+      "Ibn Sina"
+    ],
+    "facts": [
+      "The Canon is divided into five books covering physiology, materia medica, diseases, and treatments, and it systematized Galenic humoral medicine.",
+      "Translated into Latin in 12th-century Toledo, the Canon was still used as a standard medical text in Europe into the 18th century."
+    ],
+    "source": "https://en.wikipedia.org/wiki/The_Canon_of_Medicine"
+  },
+  {
+    "id": "chola-invasion-srivijaya-1025",
+    "title": "Rajendra I's Chola fleet raids Srivijaya",
+    "category": "war",
+    "year": 1025,
+    "endYear": 1026,
+    "place": "Kedah, Malaysia",
+    "lat": 5.68,
+    "lng": 100.37,
+    "iso3": [
+      "MYS",
+      "IDN",
+      "IND"
+    ],
+    "importance": 2,
+    "summary": "Chola emperor Rajendra I launches an unprecedented naval raid across the Bay of Bengal, sacking Srivijayan ports and capturing its king.",
+    "details": "In 1025-1026, Rajendra I's fleet sailed via the Sunda Strait and struck Palembang, Kedah, and other Srivijayan ports. The raids captured King Sangrama Vijayatunggavarman and plundered his palace, breaking Srivijaya's maritime monopoly even though Chola control did not last.",
+    "whyItMattered": "It was a rare overseas expedition by an Indian power and shifted the balance of maritime trade in Southeast Asia.",
+    "people": [
+      "Rajendra I",
+      "Sangrama Vijayatunggavarman"
+    ],
+    "facts": [
+      "The Chola fleet approached through the Sunda Strait, catching Srivijaya's navy, which was watching the Malacca Strait, off guard.",
+      "The Thanjavur inscription records the capture of the king and a jeweled war gate; Chola raids weakened Srivijaya but left no lasting occupation."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Chola_invasion_of_Srivijaya"
+  },
+  {
+    "id": "somnath-sacked-1026",
+    "title": "Mahmud of Ghazni sacks Somnath",
+    "category": "war",
+    "year": 1026,
+    "place": "Somnath, India",
+    "lat": 20.888,
+    "lng": 70.397,
+    "iso3": [
+      "IND",
+      "AFG"
+    ],
+    "importance": 2,
+    "summary": "Mahmud of Ghazni raids the wealthy Somnath temple in Gujarat, plundering its treasure and desecrating its Shiva lingam.",
+    "details": "In 1026, Mahmud of Ghazni marched across the Thar desert and attacked Somnath, one of Shiva's holiest shrines. His troops looted the temple and broke its jyotirlinga; the raid became a lasting symbol of iconoclasm in India and of later Hindu resistance and rebuilding.",
+    "whyItMattered": "It became one of the most famous raids of Mahmud's campaigns and a durable symbol in Indian and Islamic memory.",
+    "people": [
+      "Mahmud of Ghazni"
+    ],
+    "facts": [
+      "Persian sources say Mahmud's troops plundered 20 million dinars, including the temple's and city's gold, and carried it to Ghazni.",
+      "The claim that 50,000 devotees died is a later, formulaic figure that historian Romila Thapar urges readers to treat with caution."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Somnath_Temple"
+  },
+  {
+    "id": "seljuk-turkic-migration-1037",
+    "title": "Seljuk Turks sweep into Iran and Anatolia",
+    "category": "migration",
+    "year": 1037,
+    "endYear": 1071,
+    "place": "Khorasan, Iran",
+    "lat": 35.5,
+    "lng": 58.5,
+    "iso3": [
+      "IRN",
+      "TKM",
+      "TUR",
+      "AZE",
+      "UZB"
+    ],
+    "importance": 3,
+    "summary": "From the 1030s, Oghuz Turkic groups under Seljuk leadership migrate from Central Asia into Iran and, after 1071, Anatolia.",
+    "details": "Oghuz Turks moved south from the steppes beyond the Aral Sea, converting to Sunni Islam and entering Khorasan by the 1030s. Under Tughril and Alp Arslan they built the Seljuk Empire, and after Manzikert in 1071 Turkmen groups settled across Anatolia.",
+    "whyItMattered": "The migration permanently altered Anatolia's language, religion, and demography and created the Turkic base of later Ottoman power.",
+    "people": [
+      "Tughril",
+      "Alp Arslan"
+    ],
+    "facts": [
+      "The Seljuks defeated the Ghaznavids at Dandanaqan in 1040 and entered Baghdad as protectors of the Abbasid caliph in 1055.",
+      "By 1080, roughly 78,000 square km of Anatolia had passed under Seljuk control, opening the peninsula to Turkmen settlement."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Seljuk_Empire"
+  },
+  {
+    "id": "bi-sheng-movable-type-1040",
+    "title": "Bi Sheng invents movable type in China",
+    "category": "science",
+    "year": 1040,
+    "place": "Northern Song China",
+    "lat": 34.8,
+    "lng": 114.3,
+    "iso3": [
+      "CHN"
+    ],
+    "importance": 3,
+    "summary": "Around 1040, Song artisan Bi Sheng creates the first known movable type, using thousands of fired clay characters to print text.",
+    "details": "Between 1039 and 1048, Bi Sheng carved Chinese characters in sticky clay, baked them hard, and set them on an iron plate coated with pine resin, wax, and paper ash. His method is known from Shen Kuo's Dream Pool Essays (1088); woodblock printing remained dominant in China for centuries.",
+    "whyItMattered": "It was the first movable-type printing system anywhere, roughly four centuries before Gutenberg's press in Europe.",
+    "people": [
+      "Bi Sheng",
+      "Shen Kuo"
+    ],
+    "facts": [
+      "Bi Sheng also tried wooden movable type but abandoned it for fired clay because wood grain and ink made impressions uneven.",
+      "Shen Kuo reported that common characters needed 20 or more copies each, stored in wooden cases labeled by rhyme group."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Bi_Sheng"
+  },
+  {
+    "id": "anawrahta-pagan-empire-1044",
+    "title": "Anawrahta founds the Pagan Empire",
+    "category": "revolution",
+    "year": 1044,
+    "place": "Bagan, Myanmar",
+    "lat": 21.1717,
+    "lng": 94.8585,
+    "iso3": [
+      "MMR"
+    ],
+    "importance": 2,
+    "summary": "Anawrahta seizes the Pagan throne in 1044 and unites the Irrawaddy valley, laying the foundation of the Pagan Empire.",
+    "details": "Anawrahta overthrew King Sokkate in 1044 and made Pagan the center of the first state to unify the Irrawaddy valley. He promoted Theravada Buddhism, built irrigation weirs that expanded rice farming, and founded a dynasty that dominated Burma until the 13th century.",
+    "whyItMattered": "His reign marks the beginning of historically documented Burmese history and the spread of Theravada Buddhism across mainland Southeast Asia.",
+    "people": [
+      "Anawrahta"
+    ],
+    "facts": [
+      "Anawrahta's accession in 1044 is the first Burmese royal date confirmed by both chronicles and surviving stone inscriptions.",
+      "He built weirs in the dry zone around Pagan, turning it into Upper Burma's main rice granary and economic base."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Anawrahta"
+  },
+  {
+    "id": "great-schism-1054",
+    "title": "Great Schism divides Latin and Orthodox churches",
+    "category": "revolution",
+    "year": 1054,
+    "month": 7,
+    "day": 16,
+    "place": "Istanbul, Turkey",
+    "lat": 41.0082,
+    "lng": 28.9784,
+    "iso3": [
+      "TUR",
+      "ITA"
+    ],
+    "importance": 3,
+    "summary": "Papal legates and Patriarch Michael I exchange excommunications in 1054, beginning the permanent split of Christianity's eastern and western churches.",
+    "details": "On 16 July 1054, Cardinal Humbert of Silva Candida excommunicated Patriarch Michael I Cerularius in Hagia Sophia, and the patriarch anathematized the legates. Disputes over papal primacy, the filioque, and unleavened bread combined with political rivalry; the split hardened after 1204.",
+    "whyItMattered": "It created the enduring division between Roman Catholicism and Eastern Orthodoxy, shaping Europe's religious and political map.",
+    "people": [
+      "Michael I Cerularius",
+      "Humbert of Silva Candida",
+      "Leo IX"
+    ],
+    "facts": [
+      "The papal legates acted after Pope Leo IX had died, casting doubt on their authority, and their excommunications targeted individuals rather than whole churches.",
+      "The schism only became definitive after Western crusaders sacked Constantinople in 1204; the 1054 anathemas were nullified only in 1965."
+    ],
+    "source": "https://en.wikipedia.org/wiki/East%E2%80%93West_Schism"
+  },
+  {
+    "id": "norman-conquest-1066",
+    "title": "Norman Conquest of England",
+    "category": "war",
+    "year": 1066,
+    "month": 10,
+    "day": 14,
+    "place": "Hastings, England",
+    "lat": 50.911,
+    "lng": 0.485,
+    "iso3": [
+      "GBR",
+      "FRA"
+    ],
+    "importance": 3,
+    "summary": "William of Normandy defeats and kills King Harold at Hastings, transforming England's ruling class, language, and institutions.",
+    "details": "Duke William of Normandy invaded England in September 1066 and defeated King Harold Godwinson at Hastings on 14 October. He was crowned on Christmas Day; Norman lords replaced the English elite, built castles across the kingdom, and ordered the Domesday Book in 1086.",
+    "whyItMattered": "It ended Anglo-Saxon rule, tied England to continental Europe, and reshaped its feudal system, language, and monarchy.",
+    "people": [
+      "William the Conqueror",
+      "Harold Godwinson"
+    ],
+    "facts": [
+      "The Domesday Book, completed in 1086, surveyed landholdings across much of England and parts of Wales for tax and feudal obligations.",
+      "Some Anglo-Saxon nobles fled to the Byzantine Empire; a fleet of 235 ships carried exiles in the 1070s, and Englishmen became prominent in the Varangian Guard."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Norman_Conquest"
+  },
+  {
+    "id": "wang-anshi-new-policies-1069",
+    "title": "Wang Anshi launches sweeping New Policies",
+    "category": "revolution",
+    "year": 1069,
+    "place": "Kaifeng, China",
+    "lat": 34.797,
+    "lng": 114.308,
+    "iso3": [
+      "CHN"
+    ],
+    "importance": 2,
+    "summary": "Reformer Wang Anshi begins the New Policies, using state loans, market boards, and militia reform to strengthen Song finances and defense.",
+    "details": "Emperor Shenzong promoted Wang Anshi to vice chancellor in 1069, and he launched reforms including the Green Sprouts loans, state market-exchange bureaus, land registration, and local militias. Conservative opposition led by Sima Guang reversed many measures after 1085.",
+    "whyItMattered": "The New Policies sparked a defining factional debate over state economic intervention in Song China, with arguments that resonated for centuries.",
+    "people": [
+      "Wang Anshi",
+      "Emperor Shenzong of Song",
+      "Sima Guang"
+    ],
+    "facts": [
+      "The Green Sprouts program lent grain to farmers for planting, but charged 20 to 30 percent annual interest, drawing charges of exploitation.",
+      "A metropolitan market exchange bureau in Kaifeng and 21 branch offices bought and sold goods to stabilize prices, though after 1085 they became profit-seeking."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Wang_Anshi"
+  },
+  {
+    "id": "marrakesh-founded-1070",
+    "title": "Almoravids found Marrakesh",
+    "category": "city",
+    "year": 1070,
+    "place": "Marrakesh, Morocco",
+    "lat": 31.63,
+    "lng": -8.0089,
+    "iso3": [
+      "MAR"
+    ],
+    "importance": 2,
+    "summary": "Around 1070 the Almoravids establish Marrakesh, which becomes a great Saharan trading capital and later an imperial city of Morocco.",
+    "details": "The Almoravid leader Abu Bakr ibn Umar founded Marrakesh around 1070 as a desert-edge base. Its red sandstone walls, built by Ali ibn Yusuf in 1122-23, gave it the nickname the Red City; the Almohads captured it in 1147 and added the Kutubiyya Mosque.",
+    "whyItMattered": "Marrakesh anchored trans-Saharan trade, linked Morocco to al-Andalus, and remained a center of Moroccan power and culture.",
+    "people": [
+      "Abu Bakr ibn Umar",
+      "Ali ibn Yusuf"
+    ],
+    "facts": [
+      "The Almoravid walls were rebuilt by Ali ibn Yusuf in 1122-23; the Almohads captured the city in 1147 and made it their capital.",
+      "Marrakesh's name may come from the Berber phrase 'land of God' or 'country of the sons of Kush', though its origin is debated."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Marrakesh"
+  },
+  {
+    "id": "battle-of-manzikert-1071",
+    "title": "Seljuks crush Byzantines at Manzikert",
+    "category": "war",
+    "year": 1071,
+    "month": 8,
+    "day": 26,
+    "place": "Malazgirt, Turkey",
+    "lat": 39.146,
+    "lng": 42.535,
+    "iso3": [
+      "TUR",
+      "IRN"
+    ],
+    "importance": 3,
+    "summary": "Seljuk sultan Alp Arslan defeats and captures Byzantine emperor Romanos IV, opening Anatolia to Turkish settlement.",
+    "details": "On 26 August 1071, Alp Arslan defeated Romanos IV Diogenes near Manzikert and took the emperor prisoner. Byzantine infighting and the loss of eastern armies left Anatolia exposed; Turks had gained about 78,000 square km by 1080, and three decades of internal strife followed before Alexios I restored stability.",
+    "whyItMattered": "It shattered Byzantine military dominance in eastern Anatolia and set the stage for the Turkic and later Ottoman transformation of the region.",
+    "people": [
+      "Alp Arslan",
+      "Romanos IV Diogenes"
+    ],
+    "facts": [
+      "Romanos IV was the first Roman emperor captured alive by an enemy since Valerian in the 3rd century.",
+      "Alp Arslan treated Romanos honorably and released him, but Byzantine rivals deposed the emperor while he was still a prisoner."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Manzikert"
+  },
+  {
+    "id": "toledo-falls-to-castile-1085",
+    "title": "Toledo falls to Castile",
+    "category": "war",
+    "year": 1085,
+    "month": 5,
+    "day": 25,
+    "place": "Toledo, Spain",
+    "lat": 39.8628,
+    "lng": -4.0273,
+    "iso3": [
+      "ESP"
+    ],
+    "importance": 2,
+    "summary": "Alfonso VI of León-Castile captures Toledo, the old Visigothic capital, in a major advance of the Reconquista.",
+    "details": "On 25 May 1085, Alfonso VI took Toledo after its taifa surrendered under pressure. The city's Muslim, Jewish, and Mozarab communities and its libraries made it a hub for translators who carried Arabic science and philosophy into Latin Europe.",
+    "whyItMattered": "It gave Christian Spain its former Visigothic capital and created a cultural bridge that helped revive European learning.",
+    "people": [
+      "Alfonso VI of León and Castile"
+    ],
+    "facts": [
+      "Toledo preserved separate legal codes (fueros) for its Mozarab, Muslim, Jewish, and Christian communities after the conquest.",
+      "Its translation school rendered Arabic and Hebrew works into Castilian and Latin, helping transmit algebra, astronomy, and medicine to Europe."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Toledo,_Spain"
+  },
+  {
+    "id": "university-of-bologna-1088",
+    "title": "Teaching begins at Bologna, first university",
+    "category": "science",
+    "year": 1088,
+    "place": "Bologna, Italy",
+    "lat": 44.4949,
+    "lng": 11.3426,
+    "iso3": [
+      "ITA"
+    ],
+    "importance": 2,
+    "summary": "Around 1088, masters begin teaching Roman law at Bologna, where organized students create the model for the Western university.",
+    "details": "Around 1088, teachers began lecturing on Justinian's recovered Roman law at Bologna. Foreign students formed mutual-aid guilds called universitates, hired and paid professors, and won legal protections; the university became Europe's leading school of canon and civil law.",
+    "whyItMattered": "Bologna is widely regarded as the oldest continuously operating university and the birthplace of the student-controlled university model.",
+    "people": [
+      "Irnerius"
+    ],
+    "facts": [
+      "Students organized into 'nations' by homeland and elected representatives who hired, fired, and set the pay of their professors.",
+      "Bettisia Gozzadini earned a law degree at Bologna in 1237 and taught there from 1239, among the first women known to teach at a university."
+    ],
+    "source": "https://en.wikipedia.org/wiki/University_of_Bologna"
+  },
+  {
+    "id": "first-crusade-jerusalem-1099",
+    "title": "First Crusade captures Jerusalem",
+    "category": "war",
+    "year": 1099,
+    "month": 7,
+    "day": 15,
+    "place": "Jerusalem",
+    "lat": 31.7683,
+    "lng": 35.2137,
+    "iso3": [
+      "ISR",
+      "PSE",
+      "FRA",
+      "ITA"
+    ],
+    "importance": 3,
+    "summary": "Crusaders storm Jerusalem on 15 July 1099 and massacre thousands of its Muslim and Jewish inhabitants, creating a Latin kingdom.",
+    "details": "Pope Urban II's call at Clermont in 1095 sent thousands of knights east; after a grueling march and the siege of Antioch, 12,000 to 14,000 reached Jerusalem. They took the city on 15 July 1099 and killed thousands, then chose Godfrey of Bouillon as defender of the Holy Sepulchre.",
+    "whyItMattered": "It established the Crusader states and made Jerusalem a focal point of holy war for centuries.",
+    "people": [
+      "Urban II",
+      "Godfrey of Bouillon",
+      "Raymond IV of Toulouse"
+    ],
+    "facts": [
+      "Modern estimates put the dead at 3,000 to 10,000, out of a city population of about 30,000; contemporary claims of 70,000 or more are unrealistic.",
+      "Godfrey refused the title of king, taking instead Advocatus Sancti Sepulchri, 'Advocate of the Holy Sepulchre'."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Siege_of_Jerusalem_(1099)"
+  },
+  {
+    "id": "cahokia-peak-1100",
+    "title": "Cahokia becomes North America's largest city",
+    "category": "city",
+    "year": 1100,
+    "place": "Cahokia, Illinois, USA",
+    "lat": 38.655,
+    "lng": -90.062,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 3,
+    "summary": "Around 1100, Cahokia in the Mississippi valley reaches its peak with 15,000 to 20,000 people and about 120 earthen mounds.",
+    "details": "Cahokia, a Mississippian center across the river from modern St. Louis, covered about 6 square miles at its apex around 1100. Its Monks Mound rises 100 feet above a 50-acre plaza; the city declined in the 13th century and was largely abandoned by 1350.",
+    "whyItMattered": "It was the largest and most complex pre-Columbian urban center north of Mexico, showing that cities and monumental engineering flourished in ancient North America.",
+    "people": [],
+    "facts": [
+      "Monks Mound covers 14 acres and rises about 100 feet, making it the largest earthen structure north of Mexico.",
+      "Builders moved an estimated 55 million cubic feet of earth in woven baskets, and 120 mounds once covered the site; about 80 survive."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Cahokia"
+  },
+  {
+    "id": "chaco-canyon-apogee-1100",
+    "title": "Chaco Canyon reaches its architectural peak",
+    "category": "city",
+    "year": 1100,
+    "place": "Chaco Canyon, New Mexico, USA",
+    "lat": 36.06,
+    "lng": -107.96,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 2,
+    "summary": "Around 1100, Chaco Canyon's Ancestral Puebloan great houses and road network make it the ceremonial center of the Southwest.",
+    "details": "Chaco Canyon was the ceremonial and trade hub of Ancestral Puebloans in the 11th and early 12th centuries. Pueblo Bonito had at least 650 rooms and parts stood four stories high; a severe drought from 1130 helped break up the Chacoan system, which was abandoned by the late 12th century.",
+    "whyItMattered": "It shows the scale of pre-Columbian Pueblo engineering, astronomy, and regional trade before European contact.",
+    "people": [],
+    "facts": [
+      "Pueblo Bonito covered nearly 2 acres and contained at least 650 rooms, with parts of the complex standing four stories high.",
+      "Most roof beams in Chaco's great houses were cut between 1033 and 1092; timber had to be hauled more than 50 miles from mountain ranges."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Chaco_Culture_National_Historical_Park"
+  },
+  {
+    "id": "great-zimbabwe-stone-city-1100",
+    "title": "Great Zimbabwe rises as a stone-built capital",
+    "category": "city",
+    "year": 1100,
+    "place": "Great Zimbabwe, Zimbabwe",
+    "lat": -20.267,
+    "lng": 30.933,
+    "iso3": [
+      "ZWE"
+    ],
+    "importance": 3,
+    "summary": "From around 1100, ancestral Shona build the dry-stone city of Great Zimbabwe, which grows into a wealthy gold-trading capital.",
+    "details": "Settlement began around 1000 and major stone construction from the 11th century. By the 13th century Great Zimbabwe was the capital of a kingdom controlling gold and ivory trade; its Great Enclosure has mortarless walls up to 11 m high and probably housed royalty.",
+    "whyItMattered": "It is the largest ancient stone city in sub-Saharan Africa and a powerful symbol of precolonial Zimbabwean statecraft.",
+    "people": [],
+    "facts": [
+      "The Great Enclosure's dry-stone walls rise about 11 meters without mortar; the complex was built over the 13th and 14th centuries.",
+      "Eight carved soapstone Zimbabwe Birds were found at the site and became a national emblem of Zimbabwe."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Great_Zimbabwe"
+  },
+  {
+    "id": "ife-classical-period-1100",
+    "title": "Ife enters its classical age as a Yoruba sacred capital",
+    "category": "city",
+    "year": 1100,
+    "place": "Ife, Nigeria",
+    "lat": 7.49,
+    "lng": 4.55,
+    "iso3": [
+      "NGA"
+    ],
+    "importance": 1,
+    "summary": "From the 12th century, Ife flourishes as the sacred capital of the Yoruba and a center of naturalistic bronze and terracotta art.",
+    "details": "By the 12th century Ife was the capital of a regional Yoruba empire and seat of the Ooni, a sacred king. Its artists produced naturalistic copper-alloy heads and terracotta sculptures between about 1200 and 1400, among the most celebrated works of African art.",
+    "whyItMattered": "Ife is the spiritual homeland of Yoruba civilization, and its art influenced courts and artists across West Africa.",
+    "people": [
+      "Oduduwa"
+    ],
+    "facts": [
+      "Ife's naturalistic copper-alloy and terracotta sculptures date mainly to 1200-1400, including a life-size mask linked to King Obalufon II.",
+      "Yoruba tradition calls Ife the city of 401 deities and regards the Ooni as a sacred king descended from Oduduwa."
+    ],
+    "source": "https://en.wikipedia.org/wiki/If%E1%BA%B9%CC%80"
+  },
+  {
+    "id": "kilwa-swahili-trading-port-1100",
+    "title": "Kilwa becomes a Swahili gold-trading power",
+    "category": "city",
+    "year": 1100,
+    "place": "Kilwa Kisiwani, Tanzania",
+    "lat": -8.933,
+    "lng": 39.517,
+    "iso3": [
+      "TZA"
+    ],
+    "importance": 2,
+    "summary": "From about 1100, Kilwa Kisiwani mints coins and grows rich controlling the Indian Ocean gold trade from Sofala.",
+    "details": "Kilwa, on an island off modern Tanzania, minted its own coins from about 1100 and grew wealthy on gold from Sofala, ivory, and Asian trade. Its coral-stone Great Mosque was begun in the 12th century, and the city held over 10,000 people at its height.",
+    "whyItMattered": "It was the leading city of the medieval Swahili coast and shows how African, Persian, and Indian Ocean networks created cosmopolitan urban culture.",
+    "people": [],
+    "facts": [
+      "Kilwa minted coins for roughly 500 years, from about 1100 to 1600, and its coins have been found as far inland as Great Zimbabwe.",
+      "A 2023 DNA study found that many medieval Kilwa residents had mainly African maternal ancestry and largely Persian paternal ancestry."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Kilwa_Kisiwani"
+  },
+  {
+    "id": "angkor-wat-built-1113",
+    "title": "Khmer kings build Angkor Wat",
+    "category": "city",
+    "year": 1113,
+    "endYear": 1150,
+    "place": "Angkor, Cambodia",
+    "lat": 13.4125,
+    "lng": 103.8667,
+    "iso3": [
+      "KHM"
+    ],
+    "importance": 3,
+    "summary": "King Suryavarman II raises Angkor Wat between 1113 and 1150, the world's largest religious complex and a monument to Khmer power.",
+    "details": "Suryavarman II commissioned Angkor Wat as a Hindu temple to Vishnu, probably as his mausoleum. Covering 162.6 hectares within a moat, it later became a Buddhist temple and remained in use, helping preserve it when the Khmer capital moved south.",
+    "whyItMattered": "It is the supreme achievement of Khmer architecture and the most visible legacy of the medieval Khmer Empire.",
+    "people": [
+      "Suryavarman II"
+    ],
+    "facts": [
+      "Angkor Wat covers 162.6 hectares and is recognized as the largest religious structure in the world.",
+      "Originally dedicated to Vishnu, it was gradually transformed into a Buddhist temple from the late 13th century and appears on Cambodia's flag."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Angkor_Wat"
+  },
+  {
+    "id": "magnetic-compass-navigation-1117",
+    "title": "Chinese mariners steer by magnetic compass",
+    "category": "science",
+    "year": 1117,
+    "place": "Guangzhou, China",
+    "lat": 23.1291,
+    "lng": 113.2644,
+    "iso3": [
+      "CHN"
+    ],
+    "importance": 2,
+    "summary": "Zhu Yu's Pingzhou Ketan, written around 1117, describes Chinese ship pilots steering by the south-pointing needle in dark weather.",
+    "details": "Zhu Yu's Pingzhou Ketan, written around 1117, says pilots used the south-pointing needle when neither sun nor stars were visible. Earlier Song texts described magnetic direction finders on land; by about 1190 the navigational compass had reached Europe, and Islamic mariners adopted it in the 13th century.",
+    "whyItMattered": "The marine compass made reliable long-distance navigation possible in cloudy weather, transforming trade and exploration.",
+    "people": [
+      "Zhu Yu"
+    ],
+    "facts": [
+      "The Wujing Zongyao (1040-44) described a magnetic direction finder for land travel, but Zhu Yu's text is the earliest clear record of use at sea.",
+      "The first recorded European mention of a navigational compass dates to about 1190, and Islamic mariners adopted it in the 13th century."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Compass"
+  },
+  {
+    "id": "jingkang-incident-1127",
+    "title": "Jin captures Kaifeng and ends Northern Song",
+    "category": "war",
+    "year": 1127,
+    "month": 1,
+    "day": 9,
+    "place": "Kaifeng, China",
+    "lat": 34.797,
+    "lng": 114.308,
+    "iso3": [
+      "CHN"
+    ],
+    "importance": 3,
+    "summary": "Jurchen Jin forces sack Kaifeng on 9 January 1127 and seize two Song emperors, ending the Northern Song dynasty.",
+    "details": "After a winter siege, Jin troops entered Kaifeng and captured retired Emperor Huizong, Emperor Qinzong, and much of the court. The Northern Song collapsed; Zhao Gou escaped south, was proclaimed Emperor Gaozong, and established the Southern Song court at Lin'an (Hangzhou).",
+    "whyItMattered": "It forced China's Song court south of the Huai River and began a century of Jin-Song rivalry, reshaping East Asian politics.",
+    "people": [
+      "Emperor Huizong of Song",
+      "Emperor Qinzong of Song",
+      "Emperor Gaozong of Song"
+    ],
+    "facts": [
+      "The Jin marched more than 14,000 captives north, including imperial relatives, artisans, and scholars; many died on the way.",
+      "The Song reestablished itself at Lin'an, modern Hangzhou, where it ruled as the Southern Song until the Mongol conquest in 1279."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Jingkang_incident"
+  },
+  {
+    "id": "knights-templar-troyes-1129",
+    "title": "Council of Troyes recognizes the Knights Templar",
+    "category": "company",
+    "year": 1129,
+    "place": "Troyes, France",
+    "lat": 48.296,
+    "lng": 4.075,
+    "iso3": [
+      "FRA",
+      "ISR",
+      "PSE"
+    ],
+    "importance": 2,
+    "summary": "At the Council of Troyes in 1129, the Catholic Church formally endorses the Knights Templar, a new order of warrior-monks.",
+    "details": "Hugh de Payens and about nine companions founded the order around 1119 to protect pilgrims in the Holy Land. Bernard of Clairvaux championed them at Troyes, and the Templars soon built a network of commanderies and an early banking system using letters of credit.",
+    "whyItMattered": "The Templars pioneered a Europe-wide financial network and became one of the most powerful institutions of the Crusader era.",
+    "people": [
+      "Hugh de Payens",
+      "Bernard of Clairvaux"
+    ],
+    "facts": [
+      "The order began with about nine knights and grew to roughly 1,000 commanderies, with noncombatant members making up as much as 90 percent of its strength.",
+      "By 1150 the Templars issued letters of credit so pilgrims could deposit valuables in Europe and collect them in the Holy Land."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Knights_Templar"
+  },
+  {
+    "id": "fire-lance-siege-dean-1132",
+    "title": "Song troops deploy fire lances at De'an",
+    "category": "science",
+    "year": 1132,
+    "place": "Anlu, China",
+    "lat": 31.26,
+    "lng": 113.69,
+    "iso3": [
+      "CHN"
+    ],
+    "importance": 1,
+    "summary": "At the siege of De'an in 1132, Song defenders use gunpowder-filled bamboo fire lances, the first recorded combat use of such weapons.",
+    "details": "During the Jin-Song wars, Song garrisons at De'an lashed bamboo tubes filled with gunpowder to spears and ignited them to burn enemy attackers. By the late 13th century, metal-barreled fire lances had evolved into hand cannons, ancestors of modern firearms.",
+    "whyItMattered": "It marks the first documented use of gunpowder weapons in battle, beginning the long transformation of warfare by firearms.",
+    "people": [],
+    "facts": [
+      "The earliest evidence of a fire lance dates to about 950, but its first recorded wartime use was at De'an in 1132.",
+      "In 1259 a pellet wad was recorded in a fire lance, the first known bullet; by 1233 Jin troops used fire lances to rout a Mongol camp."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Fire_lance"
+  },
+  {
+    "id": "aleppo-earthquake-1138",
+    "title": "Aleppo earthquake devastates northern Syria",
+    "category": "disaster",
+    "year": 1138,
+    "month": 10,
+    "day": 11,
+    "place": "Aleppo, Syria",
+    "lat": 36.2021,
+    "lng": 37.1343,
+    "iso3": [
+      "SYR",
+      "TUR"
+    ],
+    "importance": 1,
+    "summary": "A powerful earthquake on 11 October 1138 wrecks Aleppo and nearby fortresses, killing 600 guards at the citadel of Harem.",
+    "details": "The 11 October 1138 quake struck northern Syria after foreshocks that had warned many Aleppans to flee. It destroyed the citadel at Harem and damaged Aleppo; a 15th-century claim of 230,000 deaths is now thought to combine this quake with others in 1137 and 1139.",
+    "whyItMattered": "It is one of the most famous medieval Middle Eastern earthquakes and shows how seismic risk shaped the region's cities and politics.",
+    "people": [
+      "Ibn al-Qalanisi"
+    ],
+    "facts": [
+      "A contemporary Damascus chronicler, Ibn al-Qalanisi, dated the main shock to 11 October 1138 and recorded aftershocks into early November.",
+      "The 230,000 death figure comes from a 15th-century writer and probably conflates the 1138 event with earthquakes in 1137 and 1139."
+    ],
+    "source": "https://en.wikipedia.org/wiki/1138_Aleppo_earthquake"
+  },
+  {
+    "id": "saint-denis-gothic-choir-1144",
+    "title": "Abbot Suger dedicates the first Gothic choir",
+    "category": "science",
+    "year": 1144,
+    "month": 6,
+    "day": 11,
+    "place": "Saint-Denis, France",
+    "lat": 48.9356,
+    "lng": 2.3589,
+    "iso3": [
+      "FRA"
+    ],
+    "importance": 2,
+    "summary": "Abbot Suger's rebuilt choir at Saint-Denis is dedicated on 11 June 1144, widely considered the first fully Gothic building.",
+    "details": "Suger rebuilt the royal abbey's east end between 1140 and 1144, combining pointed arches, rib vaults, and large stained-glass windows to fill the choir with light. The design spread across northern France and became the basis of Gothic architecture across Europe.",
+    "whyItMattered": "Saint-Denis launched the Gothic style, transforming European church building and the visual culture of medieval Christianity.",
+    "people": [
+      "Abbot Suger"
+    ],
+    "facts": [
+      "Suger's choir was built in just four years, 1140-1144, and has five radiating chapels linked to the ambulatory.",
+      "Gothic architecture spread from Saint-Denis through royal and ecclesiastical networks to England, Germany, Spain, and Italy."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Basilica_of_Saint-Denis"
+  },
+  {
+    "id": "almohads-capture-marrakesh-1147",
+    "title": "Almohads capture Marrakesh and found a caliphate",
+    "category": "revolution",
+    "year": 1147,
+    "place": "Marrakesh, Morocco",
+    "lat": 31.63,
+    "lng": -8,
+    "iso3": [
+      "MAR",
+      "ESP",
+      "DZA",
+      "TUN"
+    ],
+    "importance": 2,
+    "summary": "Abd al-Mu'min's Almohad movement takes Marrakesh in 1147, ending Almoravid rule and building a new Berber empire.",
+    "details": "Ibn Tumart's Almohad movement, preaching divine unity and strict reform, spread among the Masmuda Berbers of the High Atlas. His successor Abd al-Mu'min captured Marrakesh in 1147, ended Almoravid rule, and built an empire stretching from Morocco to al-Andalus by 1172.",
+    "whyItMattered": "The Almohads reshaped North Africa and Islamic Spain for a century, until their defeat at Las Navas de Tolosa in 1212.",
+    "people": [
+      "Ibn Tumart",
+      "Abd al-Mu'min"
+    ],
+    "facts": [
+      "The name Almohad comes from al-Muwahhidun, 'those who affirm divine unity', the movement's doctrine of tawhid.",
+      "At its height the Almohad Caliphate ruled Morocco, much of Algeria and Tunisia, and al-Andalus, with Seville as its main Spanish center."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Almohad_Caliphate"
+  },
+  {
+    "id": "moscow-first-chronicle-1147",
+    "title": "Moscow first appears in the chronicles",
+    "category": "city",
+    "year": 1147,
+    "place": "Moscow, Russia",
+    "lat": 55.7558,
+    "lng": 37.6173,
+    "iso3": [
+      "RUS"
+    ],
+    "importance": 2,
+    "summary": "Moscow is first mentioned in 1147 as a princely meeting place, beginning its rise from a small fort to a great capital.",
+    "details": "Moscow first appears in chronicles in 1147 as the meeting place of Prince Yuri Dolgorukiy and Sviatoslav Olgovich. A wooden fortress rose in the 1150s; the town was sacked by Mongols in 1237-38 but later became the core of the Grand Principality of Moscow.",
+    "whyItMattered": "From this modest outpost grew the Grand Principality of Moscow, which eventually unified the Russian lands and became the seat of the tsars.",
+    "people": [
+      "Yuri Dolgorukiy"
+    ],
+    "facts": [
+      "The first Kremlin walls were wood; limestone walls were built in 1366-68 and the present brick walls in 1495.",
+      "Moscow's first chronicle mention records a meeting between Yuri Dolgorukiy and Sviatoslav Olgovich, not a founding ceremony."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Moscow"
+  },
+  {
+    "id": "university-of-paris-1150",
+    "title": "University of Paris takes shape at Notre-Dame",
+    "category": "science",
+    "year": 1150,
+    "place": "Paris, France",
+    "lat": 48.8566,
+    "lng": 2.3522,
+    "iso3": [
+      "FRA"
+    ],
+    "importance": 2,
+    "summary": "Around 1150, the cathedral school of Notre-Dame becomes the corporation that grows into the University of Paris, medieval Europe's leading university.",
+    "details": "Emerging around 1150 as a student-teacher corporation attached to Notre-Dame, the University of Paris was chartered by Philip II in 1200 and recognized by Pope Innocent III in 1215. Its four faculties of arts, medicine, law, and theology became a model for later universities.",
+    "whyItMattered": "Paris became medieval Europe's premier center of theology and philosophy, teaching Aquinas and Bonaventure, and its structure shaped later universities.",
+    "people": [
+      "Philip II of France",
+      "Thomas Aquinas",
+      "Bonaventure"
+    ],
+    "facts": [
+      "The Faculty of Arts was the largest and lowest-ranked faculty; students had to graduate there before entering law, medicine, or theology.",
+      "The College of Sorbonne, founded around 1257 by Robert de Sorbon, gave the university its famous nickname."
+    ],
+    "source": "https://en.wikipedia.org/wiki/University_of_Paris"
+  },
+  {
+    "id": "benjamin-tudela-journey-1165",
+    "title": "Benjamin of Tudela records his Mediterranean travels",
+    "category": "exploration",
+    "year": 1165,
+    "endYear": 1173,
+    "place": "Tudela, Spain",
+    "lat": 42.061,
+    "lng": -1.606,
+    "iso3": [
+      "ESP",
+      "FRA",
+      "ITA",
+      "GRC",
+      "TUR",
+      "IRQ",
+      "EGY",
+      "ISR"
+    ],
+    "importance": 2,
+    "summary": "Jewish traveler Benjamin of Tudela leaves Navarre around 1165 and spends eight years recording communities from Rome to Baghdad.",
+    "details": "Benjamin left Tudela around 1165, traveling through Italy, Constantinople, Syria, Palestine, Mesopotamia, Persia, Egypt, and North Africa before returning in 1173. His Hebrew itinerary described Jewish communities, populations, occupations, and holy sites, and is a key source for medieval geography.",
+    "whyItMattered": "It is one of the richest medieval travel accounts, illuminating the connected Jewish world and daily life across three continents.",
+    "people": [
+      "Benjamin of Tudela"
+    ],
+    "facts": [
+      "Benjamin's descriptions of western Asia preceded Marco Polo by about a century and were translated from Hebrew into Latin and many European languages.",
+      "He described Baghdad with enthusiasm and recorded Jewish community sizes and leaders in towns across Europe, Asia, and Africa."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Benjamin_of_Tudela"
+  },
+  {
+    "id": "saladin-overthrows-fatimids-1171",
+    "title": "Saladin ends Fatimid rule in Egypt",
+    "category": "revolution",
+    "year": 1171,
+    "month": 9,
+    "place": "Cairo, Egypt",
+    "lat": 30.0444,
+    "lng": 31.2357,
+    "iso3": [
+      "EGY",
+      "SYR"
+    ],
+    "importance": 3,
+    "summary": "Saladin abolishes the Fatimid caliphate in September 1171, restores Abbasid allegiance, and founds the Ayyubid dynasty.",
+    "details": "Saladin, Egypt's vizier, had the Friday sermon proclaimed for the Abbasid caliph in Cairo on 18 September 1171, ending Shi'a Fatimid rule. He took Damascus in 1174 and Aleppo in 1183, uniting Egypt and Syria and founding the Ayyubid dynasty.",
+    "whyItMattered": "It shifted Egypt back to Sunni Islam, created the state that opposed the Crusaders, and made Saladin the leading Muslim power in the Near East.",
+    "people": [
+      "Saladin",
+      "al-Adid"
+    ],
+    "facts": [
+      "The Fatimid caliph al-Adid died on 13 September 1171, and five days later the Abbasid khutba was proclaimed in Cairo and Fustat.",
+      "Saladin went on to take Damascus in 1174 and Aleppo in 1183, uniting Egypt and Syria under Ayyubid rule."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Saladin"
+  },
+  {
+    "id": "lalibela-rock-churches-1181",
+    "title": "Lalibela's rock-hewn churches are carved",
+    "category": "city",
+    "year": 1181,
+    "endYear": 1221,
+    "place": "Lalibela, Ethiopia",
+    "lat": 12.031,
+    "lng": 39.041,
+    "iso3": [
+      "ETH"
+    ],
+    "importance": 2,
+    "summary": "Zagwe tradition credits King Gebre Meskel Lalibela with commissioning 11 churches cut from living rock as a new Jerusalem in Ethiopia.",
+    "details": "Ethiopian tradition dates the 11 monolithic churches to Lalibela's reign (c. 1181-1221); masons carved them from volcanic rock in four groups, including the celebrated Bete Giyorgis. UNESCO calls the site a masterpiece of rock-cut architecture, and it remains a major pilgrimage center.",
+    "whyItMattered": "It is Ethiopia's greatest medieval architectural achievement and a living religious center that asserted the country's Christian identity.",
+    "people": [
+      "Gebre Meskel Lalibela"
+    ],
+    "facts": [
+      "UNESCO identifies 11 churches in four groups, all carved from living rock; Bete Giyorgis is considered the finest and best preserved.",
+      "Local tradition says carving took 24 years, though archaeologists believe the churches evolved over several phases, some possibly before Lalibela's reign."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Lalibela"
+  },
+  {
+    "id": "yowa-famine-1181",
+    "title": "Yōwa famine devastates Japan",
+    "category": "epidemic",
+    "year": 1181,
+    "endYear": 1182,
+    "place": "Kyoto, Japan",
+    "lat": 35.0116,
+    "lng": 135.7681,
+    "iso3": [
+      "JPN"
+    ],
+    "importance": 1,
+    "summary": "Drought, floods, and war disruption cause the Yōwa famine in Japan; an estimated 42,300 people die in Kyoto alone by 1182.",
+    "details": "Poor harvests and extreme weather struck central and western Japan from 1180, while the Genpei War blocked supplies to Kyoto. Famine peaked in 1181-1182 and epidemic followed; a contemporary tally counted 42,300 dead in Kyoto, and the war paused for two years.",
+    "whyItMattered": "It shows how war and climate shocks combined to devastate medieval cities and briefly halted Japan's decisive civil war.",
+    "people": [],
+    "facts": [
+      "The dead in Kyoto numbered 42,300, overwhelming temples and leaving corpses unburied, according to a contemporary account.",
+      "The famine forced a two-year pause in the Genpei War from mid-1181, delaying the conflict that produced the Kamakura shogunate."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Y%C5%8Dwa_famine"
+  },
+  {
+    "id": "kamakura-shogunate-1185",
+    "title": "Minamoto no Yoritomo founds Kamakura shogunate",
+    "category": "revolution",
+    "year": 1185,
+    "place": "Kamakura, Japan",
+    "lat": 35.319,
+    "lng": 139.546,
+    "iso3": [
+      "JPN"
+    ],
+    "importance": 3,
+    "summary": "After defeating the Taira in 1185, Minamoto no Yoritomo establishes military government at Kamakura, beginning samurai rule in Japan.",
+    "details": "After victory at Dan-no-ura in 1185, Yoritomo appointed shugo (military governors) and jitō (land stewards) across Japan. He received the title shogun in 1192; the Kamakura shogunate ruled through samurai and Hōjō regents until 1333, repelling Mongol invasions in 1274 and 1281.",
+    "whyItMattered": "It began the Kamakura period and seven centuries of warrior-led government, making the samurai the central political force in Japan.",
+    "people": [
+      "Minamoto no Yoritomo"
+    ],
+    "facts": [
+      "Historians debate whether the shogunate began in 1185, when Yoritomo created the shugo and jitō, or 1192, when he was named shogun; Japanese textbooks often avoid a single year.",
+      "The Hōjō clan, Yoritomo's wife's family, held real power as shikken (regents) from 1203 until the shogunate fell in 1333."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Kamakura_shogunate"
+  },
+  {
+    "id": "hattin-jerusalem-1187",
+    "title": "Saladin wins at Hattin and retakes Jerusalem",
+    "category": "war",
+    "year": 1187,
+    "month": 7,
+    "day": 4,
+    "place": "Horns of Hattin, Israel",
+    "lat": 32.8036,
+    "lng": 35.4444,
+    "iso3": [
+      "ISR",
+      "PSE",
+      "EGY",
+      "SYR",
+      "GBR",
+      "FRA"
+    ],
+    "importance": 3,
+    "summary": "Saladin destroys the Crusader army at Hattin on 4 July 1187, then captures Jerusalem on 2 October, prompting the Third Crusade.",
+    "details": "Saladin trapped the Crusader army near Tiberias on 4 July 1187, capturing King Guy and the relic of the True Cross. Jerusalem surrendered on 2 October; within months Saladin held most of the kingdom, and Europe launched the Third Crusade to recover the city.",
+    "whyItMattered": "It reversed the achievements of the First Crusade and set up the famous confrontation between Saladin and Richard the Lionheart.",
+    "people": [
+      "Saladin",
+      "Guy of Lusignan",
+      "Raynald of Châtillon"
+    ],
+    "facts": [
+      "Saladin executed Raynald of Châtillon, who had broken a truce by raiding a Muslim caravan, but spared King Guy, saying 'kings do not kill kings'.",
+      "About 200 captured Templar and Hospitaller knights were executed, and the True Cross was sent to Damascus."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Hattin"
+  },
+  {
+    "id": "zhu-xi-four-books-1190",
+    "title": "Zhu Xi's Four Books commentaries become canonical",
+    "category": "science",
+    "year": 1190,
+    "place": "Fujian, China",
+    "lat": 26,
+    "lng": 118,
+    "iso3": [
+      "CHN"
+    ],
+    "importance": 2,
+    "summary": "Around 1190, Zhu Xi completes commentaries on the Four Books, creating the core curriculum of later Chinese education.",
+    "details": "Zhu Xi (1130-1200) selected the Analects, Mencius, Great Learning, and Doctrine of the Mean and wrote commentaries on them. His synthesis of li (principle) and qi (vital stuff) became state orthodoxy from 1313 and shaped education in China, Korea, Japan, and Vietnam.",
+    "whyItMattered": "Zhu Xi's Neo-Confucianism dominated East Asian thought and civil-service examinations for nearly six centuries.",
+    "people": [
+      "Zhu Xi"
+    ],
+    "facts": [
+      "From 1313 to 1905, Zhu Xi's commentaries on the Four Books formed the basis of China's imperial civil-service examinations.",
+      "His system paired li, the underlying principle of all things, with qi, the vital material force that gives things form."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Zhu_Xi"
+  },
+  {
+    "id": "egypt-famine-1199",
+    "title": "Low Nile floods bring famine and pestilence to Egypt",
+    "category": "epidemic",
+    "year": 1199,
+    "endYear": 1202,
+    "place": "Cairo, Egypt",
+    "lat": 30.0444,
+    "lng": 31.2357,
+    "iso3": [
+      "EGY"
+    ],
+    "importance": 2,
+    "summary": "Repeatedly low Nile floods from 1199 to 1202 cause crop failure, famine, and pestilence in Ayyubid Egypt.",
+    "details": "The Nile failed to rise enough between 1199 and 1202, cutting harvests and sending food prices soaring. Famine and disease followed; an estimated 100,000 people died, though Sultan al-Adil's relief measures and reforms helped Egypt recover quickly.",
+    "whyItMattered": "It exposes the dependency of medieval Egypt on the Nile flood and shows how a single climate shock could bring a state near collapse.",
+    "people": [
+      "Al-Adil I"
+    ],
+    "facts": [
+      "Nile floods were unusually low for several years from 1199 to 1202, causing drought, crop failures, and famine.",
+      "Sultan al-Adil sent soldiers to work the land and reformed coinage and taxes, helping restore stability and food supply."
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_famines"
+  },
+  {
+    "id": "cusco-founded-1200",
+    "title": "Cusco emerges as an Inca highland capital",
+    "category": "city",
+    "year": 1200,
+    "place": "Cusco, Peru",
+    "lat": -13.5169,
+    "lng": -71.9786,
+    "iso3": [
+      "PER"
+    ],
+    "importance": 2,
+    "summary": "Around 1200, Inca tradition places the founding of Cusco by Manco Capac; the city later becomes the capital of the Inca Empire.",
+    "details": "The Killke culture occupied the Cusco basin from roughly 900 to 1200 and began Sacsayhuamán around 1100. Inca tradition credits Manco Capac with founding Cusco around 1200; it remained a modest kingdom until Pachacuti's conquests after 1438.",
+    "whyItMattered": "Cusco became the political and sacred center of the Inca Empire, the largest state in pre-Columbian South America.",
+    "people": [
+      "Manco Capac",
+      "Pachacuti"
+    ],
+    "facts": [
+      "Killke builders began Sacsayhuamán around 1100, before Inca expansion transformed the site into a monumental fortress-temple.",
+      "Cusco remained the Inca capital until Spanish forces captured it in 1533 and refounded the city in 1534."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Cusco"
+  },
+  {
+    "id": "great-mosque-djenne-1200",
+    "title": "Great Mosque of Djenné rises in the Sahel",
+    "category": "city",
+    "year": 1200,
+    "place": "Djenné, Mali",
+    "lat": 13.905,
+    "lng": -4.555,
+    "iso3": [
+      "MLI"
+    ],
+    "importance": 2,
+    "summary": "Around 1200, Djenné's ruler turns his palace site into a great adobe mosque that becomes a hub of West African Islamic learning.",
+    "details": "The Tarikh al-Sudan says Sultan Kunburu converted around 1200 and built the first mosque on the site of his palace. The present building dates to a 1907 reconstruction, but preserves the Sudano-Sahelian style; it is the world's largest adobe brick building.",
+    "whyItMattered": "It symbolizes the wealth and scholarship of the medieval Mali empire and the distinctive mud-brick architecture of the Sahel.",
+    "people": [
+      "Sultan Kunburu"
+    ],
+    "facts": [
+      "The current mosque dates to 1907, when it was rebuilt on the site of the original; the first mosque there was founded around 1200.",
+      "Every year residents replaster the mosque by hand, using palm-wood toron beams left protruding from the walls as scaffolding."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Great_Mosque_of_Djenn%C3%A9"
+  },
+  {
+    "id": "nahua-migration-valley-mexico-1200",
+    "title": "Nahua peoples enter the Valley of Mexico",
+    "category": "migration",
+    "year": 1200,
+    "place": "Valley of Mexico, Mexico",
+    "lat": 19.4326,
+    "lng": -99.1332,
+    "iso3": [
+      "MEX"
+    ],
+    "importance": 2,
+    "summary": "After the Toltec collapse around 1200, Nahua-speaking peoples including the Mexica migrate into the Valley of Mexico.",
+    "details": "After the decline of the Toltecs around 1200, various Nahua-speaking groups moved into the Valley of Mexico, possibly from Aztlan, whose location is unknown. The Mexica served local lords, were pushed onto marginal land, and founded Tenochtitlan on an island in Lake Texcoco in 1325.",
+    "whyItMattered": "This migration brought the Mexica, founders of the Aztec Empire, into the valley where they built one of the Americas' great civilizations.",
+    "people": [],
+    "facts": [
+      "The Mexica's legendary homeland, Aztlan, has never been located; the migration is known from pictorial manuscripts and oral tradition.",
+      "The Mexica founded Tenochtitlan in 1325, and a dissident group founded Tlatelolco in 1337."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Mexica"
+  },
+  {
+    "id": "rapa-nui-settled-1200",
+    "title": "Polynesians settle Rapa Nui",
+    "category": "migration",
+    "year": 1200,
+    "place": "Rapa Nui, Chile",
+    "lat": -27.12,
+    "lng": -109.35,
+    "iso3": [
+      "CHL"
+    ],
+    "importance": 2,
+    "summary": "Around 1200, Polynesian voyagers reach Rapa Nui (Easter Island), beginning the isolated society that carved the moai.",
+    "details": "Radiocarbon dating of early layers at Anakena and elsewhere now supports colonization around 1200, overturning earlier claims of much earlier settlement. The settlers developed the moai tradition, carving 887 statues, nearly all from Rano Raraku tuff.",
+    "whyItMattered": "Rapa Nui is the clearest case of Polynesians settling a remote island and building monumental art in near-total isolation.",
+    "people": [
+      "Hotu Matu'a"
+    ],
+    "facts": [
+      "The island has 887 inventoried moai; 95 percent were carved from compressed volcanic ash at Rano Raraku.",
+      "Sweet potato, called kumara, became a staple crop, part of the long debate over Polynesian contact with South America."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Easter_Island"
+  },
+  {
+    "id": "fibonacci-liber-abaci-1202",
+    "title": "Fibonacci publishes Liber Abaci",
+    "category": "science",
+    "year": 1202,
+    "place": "Pisa, Italy",
+    "lat": 43.7228,
+    "lng": 10.4017,
+    "iso3": [
+      "ITA"
+    ],
+    "importance": 2,
+    "summary": "Leonardo of Pisa, later called Fibonacci, publishes Liber Abaci, bringing Hindu-Arabic numerals and calculation methods to Europe.",
+    "details": "Leonardo of Pisa published Liber Abaci in 1202, explaining place-value arithmetic with Hindu-Arabic numerals to Latin readers. Aimed at merchants and mathematicians, it included currency conversion, commercial problems, and the rabbit puzzle that gave the Fibonacci sequence its name.",
+    "whyItMattered": "It helped replace Roman numerals and the abacus with efficient written arithmetic, laying a foundation for modern European mathematics and finance.",
+    "people": [
+      "Fibonacci"
+    ],
+    "facts": [
+      "The book's rabbit-breeding puzzle produced the sequence 1, 1, 2, 3, 5, 8 and so on, later named the Fibonacci sequence.",
+      "No copy of the 1202 first edition is known; a revised version dedicated to Michael Scot appeared in 1228."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Liber_Abaci"
+  },
+  {
+    "id": "fourth-crusade-sacks-constantinople-1204",
+    "title": "Fourth Crusade sacks Constantinople",
+    "category": "war",
+    "year": 1204,
+    "month": 4,
+    "day": 12,
+    "place": "Istanbul, Turkey",
+    "lat": 41.0082,
+    "lng": 28.9784,
+    "iso3": [
+      "TUR",
+      "ITA",
+      "FRA",
+      "DEU"
+    ],
+    "importance": 3,
+    "summary": "Crusaders divert to Constantinople, storm it on 12 April 1204, and sack the Christian capital for three days.",
+    "details": "Doge Enrico Dandolo and Western crusaders diverted the Fourth Crusade to Constantinople, ostensibly to restore a deposed prince. On 12 April 1204 they stormed the city and looted it for three days; the Byzantine Empire split into successor states and did not retake Constantinople until 1261.",
+    "whyItMattered": "The sack ended Byzantium's status as a great power, deepened the East-West schism, and exposed the Crusades' worldly motives.",
+    "people": [
+      "Enrico Dandolo",
+      "Boniface of Montferrat",
+      "Alexios IV Angelos"
+    ],
+    "facts": [
+      "Before Constantinople, the crusaders sacked Zara, a Catholic city, in November 1202 despite Pope Innocent III's prohibition.",
+      "The Latin Empire founded after the sack lasted until 1261, when Michael VIII Palaiologos recaptured Constantinople for the Byzantines."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Fourth_Crusade"
+  },
+  {
+    "id": "genghis-khan-proclaimed-1206",
+    "title": "Genghis Khan unites the Mongol tribes",
+    "category": "revolution",
+    "year": 1206,
+    "place": "Onon River, Mongolia",
+    "lat": 48.85,
+    "lng": 108.9,
+    "iso3": [
+      "MNG"
+    ],
+    "importance": 3,
+    "summary": "At a kurultai by the Onon River in 1206, Temüjin is proclaimed Genghis Khan, ruler of a united Mongol nation.",
+    "details": "At an assembly by the Onon River in 1206, Temüjin took the title Genghis Khan and reorganized the steppe peoples into a disciplined state. His decimal army and imperial guard launched conquests that created the largest contiguous land empire in history.",
+    "whyItMattered": "It created the Mongol Empire, whose conquests reshaped Eurasia from China to Eastern Europe within a few decades.",
+    "people": [
+      "Genghis Khan"
+    ],
+    "facts": [
+      "At the 1206 kurultai, Genghis expanded his imperial guard from 1,150 to 10,000 men, binding former rivals directly to him.",
+      "He died in August 1227 while campaigning against the Western Xia; his death was kept secret until their capital fell."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Genghis_Khan"
+  },
+  {
+    "id": "delhi-sultanate-founded-1206",
+    "title": "Delhi Sultanate founded after Ghurid collapse",
+    "category": "revolution",
+    "year": 1206,
+    "month": 6,
+    "place": "Delhi, India",
+    "lat": 28.6139,
+    "lng": 77.209,
+    "iso3": [
+      "IND",
+      "PAK",
+      "BGD",
+      "AFG"
+    ],
+    "importance": 3,
+    "summary": "Qutb ud-Din Aibak establishes the Delhi Sultanate in 1206, beginning more than three centuries of Turkic and Afghan Muslim rule in India.",
+    "details": "After Muhammad of Ghor's assassination in 1206, his Mamluk general Qutb ud-Din Aibak became independent ruler of Delhi. The sultanate lasted until 1526 under five dynasties and transformed northern India's politics, religion, and architecture.",
+    "whyItMattered": "It created the first lasting Muslim state centered on Delhi and reshaped the subcontinent's political and cultural landscape.",
+    "people": [
+      "Qutb ud-Din Aibak",
+      "Muhammad of Ghor"
+    ],
+    "facts": [
+      "The sultanate was ruled in turn by the Mamluk, Khalji, Tughlaq, Sayyid, and Lodi dynasties before Babur's victory at Panipat in 1526.",
+      "The Qutb Minar complex was begun under Muhammad of Ghor by 1199 and continued by Aibak and Iltutmish, his successor."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Delhi_Sultanate"
+  },
+  {
+    "id": "mongol-conquest-jin-1211",
+    "title": "Mongols conquer the Jin dynasty",
+    "category": "war",
+    "year": 1211,
+    "endYear": 1234,
+    "place": "Zhongdu, China",
+    "lat": 39.9042,
+    "lng": 116.4074,
+    "iso3": [
+      "CHN",
+      "MNG"
+    ],
+    "importance": 2,
+    "summary": "Over 23 years from 1211 to 1234, Mongol armies destroy the Jurchen Jin dynasty and conquer northern China.",
+    "details": "Genghis Khan invaded Jin territory in 1211; Zhongdu (Beijing) fell on 1 June 1215, and after his death Ögedei's generals took Kaifeng and Caizhou. Emperor Aizong killed himself as Caizhou fell in February 1234, ending the Jin dynasty.",
+    "whyItMattered": "The conquest gave the Mongols northern China's wealth and soldiers, and exposed the Southern Song to eventual invasion.",
+    "people": [
+      "Genghis Khan",
+      "Ögedei Khan",
+      "Emperor Aizong of Jin"
+    ],
+    "facts": [
+      "The Jin had already moved their capital south from Zhongdu to Kaifeng before Zhongdu fell in 1215.",
+      "The Jin used fire arrows against the Mongols during the defense of Kaifeng in 1232, and the Mongols later adopted the weapon."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Mongol_conquest_of_the_Jin_dynasty"
+  },
+  {
+    "id": "london-fire-1212",
+    "title": "Great Fire of 1212 destroys London Bridge",
+    "category": "disaster",
+    "year": 1212,
+    "month": 7,
+    "day": 10,
+    "place": "London, England",
+    "lat": 51.5074,
+    "lng": -0.1278,
+    "iso3": [
+      "GBR"
+    ],
+    "importance": 1,
+    "summary": "A fire starting in Southwark on 10 July 1212 sweeps across London Bridge, leaving it partly ruined for years.",
+    "details": "The fire broke out in Southwark on 10 July 1212, destroyed St Mary Overie church, and spread across the newly rebuilt stone London Bridge. Later accounts claim thousands died on the bridge, but no reliable casualty figure survives.",
+    "whyItMattered": "It was one of medieval London's most destructive fires and shows the hazards of a crowded city built largely of timber.",
+    "people": [
+      "John Stow"
+    ],
+    "facts": [
+      "John Stow's 1598 chronicle claimed 3,000 people died on London Bridge, a figure repeated for centuries but questioned by modern historians.",
+      "The stone bridge itself survived, but damage left it only partly usable for years."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Early_fires_of_London"
+  },
+  {
+    "id": "las-navas-de-tolosa-1212",
+    "title": "Battle of Las Navas de Tolosa",
+    "category": "war",
+    "year": 1212,
+    "month": 7,
+    "day": 16,
+    "place": "Jaén, Spain",
+    "lat": 38.34,
+    "lng": -3.54,
+    "iso3": [
+      "ESP",
+      "MAR"
+    ],
+    "importance": 3,
+    "summary": "On 16 July 1212, a Christian coalition routs the Almohad caliph's army, breaking Almohad power in Spain.",
+    "details": "Alfonso VIII of Castile, Peter II of Aragon, and Sancho VII of Navarre defeated Caliph al-Nasir's Almohad army at Las Navas de Tolosa. The victory shattered Almohad authority in Iberia; Cordoba fell to Castile in 1236 and Seville in 1248.",
+    "whyItMattered": "It was the decisive turning point of the Reconquista, opening southern Spain to Christian conquest.",
+    "people": [
+      "Alfonso VIII of Castile",
+      "Peter II of Aragon",
+      "Sancho VII of Navarre",
+      "Muhammad al-Nasir"
+    ],
+    "facts": [
+      "Modern estimates put Almohad dead near 20,000 and Christian losses around 2,000, far below medieval chroniclers' claims.",
+      "Sancho VII of Navarre's knights broke through the caliph's guard to reach his tent; al-Nasir escaped and died a year later."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Las_Navas_de_Tolosa"
+  },
+  {
+    "id": "magna-carta-1215",
+    "title": "King John seals Magna Carta at Runnymede",
+    "category": "revolution",
+    "year": 1215,
+    "month": 6,
+    "day": 15,
+    "place": "Runnymede, England",
+    "lat": 51.44,
+    "lng": -0.56,
+    "iso3": [
+      "GBR"
+    ],
+    "importance": 3,
+    "summary": "King John seals Magna Carta on 15 June 1215, accepting limits on royal power and promising justice under law.",
+    "details": "Rebellious barons forced John to seal Magna Carta at Runnymede. The charter protected church rights and baronial privileges, promised no arbitrary imprisonment, and set up a council of 25 barons; annulled by the Pope, it was reissued after John's death and confirmed in 1297.",
+    "whyItMattered": "Though a feudal bargain, Magna Carta became a durable symbol of rule of law and inspired later constitutional documents, including the US Constitution.",
+    "people": [
+      "John, King of England",
+      "Stephen Langton"
+    ],
+    "facts": [
+      "Four original 1215 exemplifications survive: two in the British Library, one at Lincoln Castle, and one at Salisbury Cathedral.",
+      "Only three clauses of the original 1215 charter survive in the 1297 version still in force; the famous 63-clause numbering was devised in 1759."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Magna_Carta"
+  },
+  {
+    "id": "mongol-conquest-khwarezm-1219",
+    "title": "Genghis Khan destroys the Khwarazmian Empire",
+    "category": "war",
+    "year": 1219,
+    "endYear": 1221,
+    "place": "Otrar, Kazakhstan",
+    "lat": 42.85,
+    "lng": 68.3,
+    "iso3": [
+      "KAZ",
+      "UZB",
+      "TKM",
+      "IRN",
+      "AFG",
+      "TJK"
+    ],
+    "importance": 3,
+    "summary": "From 1219 to 1221, Genghis Khan overruns the Khwarazmian Empire, sacking Bukhara, Samarkand, Merv, and Urgench.",
+    "details": "After the governor of Otrar massacred a Mongol caravan in 1218, Genghis Khan invaded Khwarazmia. His armies took Bukhara and Samarkand in 1220, then destroyed Merv, Nishapur, and Urgench; the campaign killed millions and opened the way for Mongol rule over Persia and Central Asia.",
+    "whyItMattered": "It was one of the bloodiest conquests in history and established Mongol power from Central Asia to the borders of the Islamic heartland.",
+    "people": [
+      "Genghis Khan",
+      "Muhammad II of Khwarazm",
+      "Tolui"
+    ],
+    "facts": [
+      "The war began after the Khwarazmian governor of Otrar seized a Mongol trade caravan and executed its merchants as spies in 1218.",
+      "At Gurganj, the Mongols broke dams and flooded the city before executing survivors, one of the war's bloodiest sacks."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Mongol_invasion_of_the_Khwarazmian_Empire"
+  },
+  {
+    "id": "teutonic-knights-prussia-1230",
+    "title": "Teutonic Knights build a monastic state in Prussia",
+    "category": "company",
+    "year": 1230,
+    "place": "Chełmno Land, Poland",
+    "lat": 53.35,
+    "lng": 18.43,
+    "iso3": [
+      "POL",
+      "DEU",
+      "RUS",
+      "LTU",
+      "ISR",
+      "PSE"
+    ],
+    "importance": 2,
+    "summary": "Invited to fight the Old Prussians, the Teutonic Knights enter Prussia in 1230 and build an independent monastic state.",
+    "details": "Invited by Konrad I of Masovia and backed by Emperor Frederick II's Golden Bull of Rimini (1226), the Teutonic Knights arrived in Prussia in 1230. They conquered and Christianized the Old Prussians and created a monastic state along the Baltic coast that lasted until 1525.",
+    "whyItMattered": "It was one of the most successful warrior-monk states, reshaping the Baltic region through conquest, colonization, and trade.",
+    "people": [
+      "Hermann von Salza",
+      "Konrad I of Masovia"
+    ],
+    "facts": [
+      "The order began as a hospital fraternity at Acre around 1190 and became a military order in 1198.",
+      "The Teutonic Order still exists as a Catholic religious order; it has been purely religious since 1810."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Teutonic_Order"
+  },
+  {
+    "id": "sundiata-founds-mali-1235",
+    "title": "Sundiata defeats Sosso and founds Mali Empire",
+    "category": "revolution",
+    "year": 1235,
+    "place": "Kirina, Mali",
+    "lat": 12.3063,
+    "lng": -8.1516,
+    "iso3": [
+      "MLI",
+      "GIN",
+      "SEN",
+      "GMB"
+    ],
+    "importance": 3,
+    "summary": "Around 1235, Sundiata Keita defeats the Sosso king at Kirina and creates the Mali Empire, West Africa's great gold power.",
+    "details": "Around 1235, Sundiata Keita and allied Mandinka chiefs defeated Soumaoro Kanté of Sosso at Kirina in present-day Mali. Sundiata took the title Mansa and founded the Mali Empire, whose gold wealth made it a major power; his great-nephew was Mansa Musa.",
+    "whyItMattered": "Mali became the greatest empire of the western Sahel, controlling trans-Saharan trade and spreading Maliki Islam and Mande culture.",
+    "people": [
+      "Sundiata Keita",
+      "Soumaoro Kanté"
+    ],
+    "facts": [
+      "The Battle of Kirina is known chiefly from the Epic of Sundiata, a living oral tradition performed by Mande griots.",
+      "Sundiata's capital was Niani, near the modern Mali-Guinea border; his great-nephew Mansa Musa later made Mali famous across the Mediterranean world."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Sundiata_Keita"
+  },
+  {
+    "id": "sukhothai-kingdom-founded-1238",
+    "title": "Thai leaders found the Sukhothai Kingdom",
+    "category": "revolution",
+    "year": 1238,
+    "place": "Sukhothai, Thailand",
+    "lat": 17.007,
+    "lng": 99.823,
+    "iso3": [
+      "THA"
+    ],
+    "importance": 2,
+    "summary": "In 1238, Si Inthrathit leads a revolt against Khmer-linked Lavo rule and founds Sukhothai, remembered as the first Thai kingdom.",
+    "details": "Local Thai leader Pho Khun Bang Klang Hao threw off Lavo-Khmer authority and took the regnal name Si Inthrathit in 1238. Sukhothai expanded under Ramkhamhaeng (1279-1298) and promoted Theravada Buddhism; its ruins are now a UNESCO World Heritage Site.",
+    "whyItMattered": "Sukhothai is traditionally seen as the first Thai kingdom and a founding era of Thai script, Buddhism, and political identity.",
+    "people": [
+      "Si Inthrathit",
+      "Ramkhamhaeng"
+    ],
+    "facts": [
+      "Sukhothai is traditionally called the first Thai kingdom, though historians now stress that Tai-speaking states existed earlier.",
+      "In 1283, the Sukhothai script was likely invented under Ramkhamhaeng; the Ram Khamhaeng Inscription is its earliest evidence."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Sukhothai_Kingdom"
+  },
+  {
+    "id": "mongols-sack-kiev-1240",
+    "title": "Mongols sack Kiev",
+    "category": "war",
+    "year": 1240,
+    "month": 12,
+    "day": 6,
+    "place": "Kyiv, Ukraine",
+    "lat": 50.4501,
+    "lng": 30.5234,
+    "iso3": [
+      "UKR",
+      "RUS",
+      "MNG"
+    ],
+    "importance": 3,
+    "summary": "Batu Khan's Mongol army storms Kyiv on 6 December 1240, burning the city and killing most of its inhabitants.",
+    "details": "After a short siege, Mongol forces under Batu Khan and Subutai breached Kyiv's walls on 6 December 1240. The city was burned and most of its people killed; the fall removed the last major Rus barrier to Mongol invasions of Poland and Hungary.",
+    "whyItMattered": "It ended Kyiv's role as the center of Rus civilization and opened Eastern Europe to Mongol conquest.",
+    "people": [
+      "Batu Khan",
+      "Subutai",
+      "Möngke Khan"
+    ],
+    "facts": [
+      "A common estimate holds that about 48,000 of Kyiv's 50,000 inhabitants died and only 2,000 survived, though the figures are uncertain.",
+      "Refugees crowded into the Church of the Tithes, whose balcony collapsed under their weight during the final assault."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Siege_of_Kiev_(1240)"
+  },
+  {
+    "id": "hanseatic-alliance-1241",
+    "title": "Lübeck and Hamburg forge the Hanseatic alliance",
+    "category": "company",
+    "year": 1241,
+    "place": "Lübeck, Germany",
+    "lat": 53.8655,
+    "lng": 10.6866,
+    "iso3": [
+      "DEU",
+      "NLD",
+      "BEL",
+      "GBR",
+      "NOR",
+      "RUS",
+      "POL",
+      "SWE"
+    ],
+    "importance": 2,
+    "summary": "Lübeck and Hamburg form a mutual defense and trade pact in 1241, the seed of the Hanseatic League.",
+    "details": "In 1241 Lübeck and Hamburg agreed to cooperate against piracy and protect their trade routes. Their alliance became the core of a loose network of nearly 200 towns and trading posts, or Kontors, from London and Bruges to Bergen and Novgorod.",
+    "whyItMattered": "The Hanseatic League dominated northern European trade for centuries and pioneered durable institutions of merchant cooperation.",
+    "people": [],
+    "facts": [
+      "The league was never formally founded; the name Hanse first appears in a document in 1267.",
+      "At its height it linked nearly 200 settlements and ran Kontors in London (the Steelyard), Bruges, Bergen, and Novgorod."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Hanseatic_League"
+  },
+  {
+    "id": "battle-of-mohi-1241",
+    "title": "Mongols rout Hungary at the Battle of Mohi",
+    "category": "war",
+    "year": 1241,
+    "month": 4,
+    "day": 11,
+    "place": "Muhi, Hungary",
+    "lat": 47.9778,
+    "lng": 20.9131,
+    "iso3": [
+      "HUN",
+      "MNG"
+    ],
+    "importance": 2,
+    "summary": "On 11 April 1241, Batu Khan and Subutai destroy King Béla IV's Hungarian army at Mohi, opening the Danube plain to Mongol raids.",
+    "details": "The Mongols surrounded Béla IV's wagon camp beside the Sajó River on 11 April 1241 and left a deliberate escape gap, slaughtering fleeing troops. Hungary lost perhaps 10,000 soldiers; the ensuing occupation and famine killed an estimated 15 to 25 percent of its population.",
+    "whyItMattered": "It was the worst defeat in medieval Hungarian history and showed that no European army could meet the Mongols in open battle.",
+    "people": [
+      "Batu Khan",
+      "Subutai",
+      "Béla IV of Hungary"
+    ],
+    "facts": [
+      "The Mongols may have used Chinese-style gunpowder weapons and stone-throwing engines against the Hungarian camp, though evidence is debated.",
+      "After the victory, the Mongols devastated the Great Hungarian Plain; they withdrew in 1242 after news of Ögedei Khan's death."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Mohi"
+  },
+  {
+    "id": "mamluks-seize-egypt-1250",
+    "title": "Mamluks seize power in Egypt",
+    "category": "revolution",
+    "year": 1250,
+    "month": 5,
+    "day": 2,
+    "place": "Cairo, Egypt",
+    "lat": 30.0444,
+    "lng": 31.2357,
+    "iso3": [
+      "EGY",
+      "SYR",
+      "FRA"
+    ],
+    "importance": 3,
+    "summary": "Mamluk officers overthrow the Ayyubids in 1250 after defeating Louis IX's crusade, founding a sultanate that rules Egypt until 1517.",
+    "details": "After defeating Louis IX's crusaders at Fariskur in April 1250, Mamluk emirs murdered Sultan Turanshah on 2 May. Shajar al-Durr briefly ruled as sultan before marrying Aybak; their successors established the Mamluk Sultanate, which halted the Mongols at Ain Jalut in 1260.",
+    "whyItMattered": "It created the military regime that saved Egypt and Syria from the Mongols and became the leading Sunni power in the eastern Mediterranean.",
+    "people": [
+      "Shajar al-Durr",
+      "Aybak",
+      "Turanshah",
+      "Louis IX of France"
+    ],
+    "facts": [
+      "Shajar al-Durr, a former slave, became Egypt's first female sultan for about three months in 1250.",
+      "Mamluk sultans ruled from Cairo until the Ottoman conquest in 1517; they were freed slave-soldiers trained as a military caste."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Mamluk_Sultanate"
+  },
+  {
+    "id": "tripitaka-koreana-completed-1251",
+    "title": "Goryeo completes the Tripitaka Koreana",
+    "category": "science",
+    "year": 1251,
+    "place": "Haeinsa, South Korea",
+    "lat": 35.8,
+    "lng": 128.1,
+    "iso3": [
+      "KOR"
+    ],
+    "importance": 2,
+    "summary": "Goryeo completes 81,352 carved woodblocks for the Tripitaka Koreana, the oldest intact version of the Chinese Buddhist canon.",
+    "details": "After Mongol invaders burned the first canon in 1232, Goryeo's court ordered a replacement on Ganghwa Island. Carvers produced 81,352 woodblocks in the 13th century, completing the project in 1251; the blocks were moved to Haeinsa temple in 1398.",
+    "whyItMattered": "It preserved one of the world's most complete Buddhist canons and remains a masterpiece of woodblock carving and archival storage.",
+    "people": [
+      "Gojong of Goryeo",
+      "Ch'oe U"
+    ],
+    "facts": [
+      "The blocks contain 52,330,152 Chinese characters, weigh about 280 tons, and if stacked would nearly match the height of Mount Paektu.",
+      "UNESCO added the Tripitaka Koreana and its Haeinsa depositories to the Memory of the World register in 2007."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Tripitaka_Koreana"
+  },
+  {
+    "id": "samalas-eruption-1257",
+    "title": "Mount Samalas erupts in Indonesia",
+    "category": "disaster",
+    "year": 1257,
+    "place": "Lombok, Indonesia",
+    "lat": -8.42,
+    "lng": 116.47,
+    "iso3": [
+      "IDN"
+    ],
+    "importance": 3,
+    "summary": "Samalas volcano on Lombok erupts in 1257 in a colossal VEI 7 blast, destroying a kingdom's capital and cooling the global climate.",
+    "details": "The 1257 eruption of Samalas, on Lombok, was one of the largest of the Holocene. Pyroclastic flows buried much of Lombok and reached Sumbawa, destroying the capital Pamatan; sulfate aerosols chilled the atmosphere and contributed to crop failures and famine in Europe and Asia.",
+    "whyItMattered": "It is one of the largest eruptions of the last millennium and a key example of how a tropical volcano can trigger global climate shocks.",
+    "people": [],
+    "facts": [
+      "Ice cores from both hemispheres contain a sulfate spike from 1257, proving the eruption's global reach.",
+      "The eruption left the Segara Anak caldera on Mount Rinjani and may have helped trigger the Little Ice Age."
+    ],
+    "source": "https://en.wikipedia.org/wiki/1257_Samalas_eruption"
+  },
+  {
+    "id": "sack-of-baghdad-1258",
+    "title": "Mongols sack Baghdad and end the Abbasid caliphate",
+    "category": "war",
+    "year": 1258,
+    "month": 2,
+    "day": 10,
+    "place": "Baghdad, Iraq",
+    "lat": 33.3152,
+    "lng": 44.3661,
+    "iso3": [
+      "IRQ",
+      "IRN",
+      "MNG",
+      "CHN",
+      "ARM",
+      "GEO"
+    ],
+    "importance": 3,
+    "summary": "Hulagu Khan's army takes Baghdad on 10 February 1258 and sacks the Abbasid capital for days, killing hundreds of thousands.",
+    "details": "Hulagu Khan besieged Baghdad in January 1258; Caliph al-Musta'sim surrendered on 10 February and the Mongols plundered the city for days. The Abbasid caliphate lost political power, though the Mamluks later installed a figurehead caliph in Cairo.",
+    "whyItMattered": "It ended the Abbasid caliphate's 500-year political role and became a symbol of the Mongol destruction of Islamic civilization.",
+    "people": [
+      "Hulagu Khan",
+      "al-Musta'sim"
+    ],
+    "facts": [
+      "To avoid spilling royal blood, the Mongols wrapped Caliph al-Musta'sim in a carpet and trampled him to death with horses.",
+      "The story that the Tigris ran black with ink comes from a 16th-century writer; historian Michal Biran notes that large libraries reopened within two years."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Siege_of_Baghdad"
+  },
+  {
+    "id": "battle-of-ain-jalut-1260",
+    "title": "Mamluks defeat Mongols at Ain Jalut",
+    "category": "war",
+    "year": 1260,
+    "month": 9,
+    "day": 3,
+    "place": "Jezreel Valley, Israel",
+    "lat": 32.55,
+    "lng": 35.35,
+    "iso3": [
+      "ISR",
+      "PSE",
+      "EGY",
+      "SYR",
+      "MNG"
+    ],
+    "importance": 3,
+    "summary": "On 3 September 1260, Mamluks under Qutuz and Baibars defeat a Mongol army at Ain Jalut, checking their advance into Egypt.",
+    "details": "Mamluk sultan Qutuz and commander Baibars used a feigned retreat to draw Kitbuqa's Mongol force into an ambush in Galilee. The victory secured Mamluk control of Syria and Palestine, and Baibars soon seized power in Cairo.",
+    "whyItMattered": "It stopped the Mongol advance toward Egypt and became a landmark victory for the Mamluks and Sunni Islam.",
+    "people": [
+      "Qutuz",
+      "Baibars",
+      "Kitbuqa"
+    ],
+    "facts": [
+      "The Mamluks feigned retreat, luring Kitbuqa's cavalry into highlands where Qutuz's hidden troops surrounded them.",
+      "Qutuz was assassinated soon after the battle; Baibars took the throne in October 1260 and became one of Egypt's greatest sultans."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Ain_Jalut"
+  },
+  {
+    "id": "summa-theologiae-1265",
+    "title": "Thomas Aquinas begins the Summa Theologiae",
+    "category": "science",
+    "year": 1265,
+    "endYear": 1274,
+    "place": "Rome, Italy",
+    "lat": 41.9028,
+    "lng": 12.4964,
+    "iso3": [
+      "ITA",
+      "FRA"
+    ],
+    "importance": 2,
+    "summary": "Thomas Aquinas begins the Summa Theologiae around 1265, a vast synthesis of Christian theology and Aristotelian philosophy.",
+    "details": "Aquinas started the Summa while teaching in Rome, intending a structured guide for theology students that reconciled Aristotle with Christian doctrine. He stopped writing in 1273 and died in 1274, leaving the third part unfinished; the work became a foundation of Catholic scholasticism.",
+    "whyItMattered": "It became one of the most influential works of medieval philosophy and made Aquinas a towering authority in Catholic thought.",
+    "people": [
+      "Thomas Aquinas",
+      "Aristotle"
+    ],
+    "facts": [
+      "The Summa contains 614 questions and 3,125 articles in three parts, and Aquinas stopped at Question 90 of Part III.",
+      "Aquinas cites Aristotle more than any other non-scriptural authority, calling him simply 'the Philosopher'."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Summa_Theologica"
+  },
+  {
+    "id": "simon-de-montfort-parliament-1265",
+    "title": "Simon de Montfort summons knights and burgesses",
+    "category": "revolution",
+    "year": 1265,
+    "month": 1,
+    "day": 20,
+    "place": "London, England",
+    "lat": 51.4995,
+    "lng": -0.1246,
+    "iso3": [
+      "GBR"
+    ],
+    "importance": 2,
+    "summary": "On 20 January 1265, Simon de Montfort's parliament meets with elected knights and town burgesses, a milestone for the English Commons.",
+    "details": "After defeating Henry III at Lewes in 1264, Montfort summoned a parliament including two knights from each shire and two burgesses from many towns. The innovation was later cited as a precedent for the House of Commons, though Montfort's regime collapsed when he was killed at Evesham in August 1265.",
+    "whyItMattered": "It widened parliamentary representation beyond the nobility and church, shaping the future English Parliament and its Commons.",
+    "people": [
+      "Simon de Montfort",
+      "Henry III of England"
+    ],
+    "facts": [
+      "Montfort's parliament is often seen as a forerunner of the House of Commons, though it was a packed assembly held during civil war.",
+      "Montfort's wife Eleanor was Henry III's sister, and his victory at Lewes made him England's de facto ruler for just over a year."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Simon_de_Montfort,_6th_Earl_of_Leicester"
+  },
+  {
+    "id": "kublai-khan-builds-dadu-1267",
+    "title": "Kublai Khan begins building Dadu (Beijing)",
+    "category": "city",
+    "year": 1267,
+    "place": "Beijing, China",
+    "lat": 39.9042,
+    "lng": 116.4074,
+    "iso3": [
+      "CHN",
+      "MNG"
+    ],
+    "importance": 2,
+    "summary": "In 1267 Kublai Khan begins building Dadu, a planned new capital that becomes modern Beijing under the Yuan dynasty.",
+    "details": "Kublai Khan ordered construction of Dadu near modern Beijing in 1267, with Liu Bingzhong as chief planner and Muslim and Chinese engineers among the designers. Completed by 1293 and also called Khanbaliq, it served as the winter capital of the Mongol Yuan dynasty.",
+    "whyItMattered": "Dadu became the seat of Mongol rule over China, and its layout underlies the later Ming and modern city of Beijing.",
+    "people": [
+      "Kublai Khan",
+      "Liu Bingzhong"
+    ],
+    "facts": [
+      "Kublai proclaimed Dadu his capital in 1272, though construction was not fully completed until 1293.",
+      "The Ming founder's army took Dadu in 1368 and razed the Yuan palaces; the Ming later rebuilt Beijing on the same site."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Dadu_(Beijing)"
+  },
+  {
+    "id": "marco-polo-journey-1271",
+    "title": "Marco Polo sets out for Kublai Khan's China",
+    "category": "exploration",
+    "year": 1271,
+    "endYear": 1295,
+    "place": "Venice, Italy",
+    "lat": 45.4408,
+    "lng": 12.3155,
+    "iso3": [
+      "ITA",
+      "ISR",
+      "PSE",
+      "IRN",
+      "CHN",
+      "MNG"
+    ],
+    "importance": 3,
+    "summary": "In 1271 Marco Polo leaves Venice with his father and uncle, beginning a 24-year journey through Mongol Asia and Yuan China.",
+    "details": "Marco Polo, aged 17, set out with his father Niccolò and uncle Maffeo in 1271. He spent 17 years in Kublai Khan's lands and returned to Venice in 1295; captured by Genoese sailors soon after, he dictated The Travels of Marco Polo to Rustichello da Pisa.",
+    "whyItMattered": "His book gave Europeans their most detailed picture of Mongol China and Central Asia, shaping the Age of Exploration.",
+    "people": [
+      "Marco Polo",
+      "Niccolò Polo",
+      "Maffeo Polo",
+      "Kublai Khan"
+    ],
+    "facts": [
+      "Marco was 17 when the Polos left Venice and spent 17 years in Kublai Khan's territories before the 24-year journey ended.",
+      "He dictated his Travels to Rustichello da Pisa while imprisoned in Genoa; the book is also known as Il Milione."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Marco_Polo"
+  },
+  {
+    "id": "mongol-invasions-japan-1274",
+    "title": "Kublai Khan's fleets are wrecked invading Japan",
+    "category": "war",
+    "year": 1274,
+    "endYear": 1281,
+    "place": "Hakata Bay, Japan",
+    "lat": 33.6,
+    "lng": 130.4,
+    "iso3": [
+      "JPN",
+      "CHN",
+      "KOR",
+      "MNG"
+    ],
+    "importance": 3,
+    "summary": "Kublai Khan launches two massive invasions of Japan in 1274 and 1281; both fail, the second when a typhoon destroys his fleet.",
+    "details": "Yuan and Goryeo forces landed in Kyushu in 1274 but withdrew after heavy fighting. After Japan executed Kublai's envoys, a far larger armada attacked in 1281; a typhoon wrecked much of it, and Japanese forces destroyed the stranded survivors.",
+    "whyItMattered": "The failed invasions saved Japan from Mongol rule and gave rise to the kamikaze, or 'divine wind', a powerful national myth.",
+    "people": [
+      "Kublai Khan",
+      "Hōjō Tokimune"
+    ],
+    "facts": [
+      "After 1274, Japan built a two-meter-high stone wall at Hakata Bay and other landing sites, helping repel the 1281 landings.",
+      "The typhoons that wrecked the fleets gave rise to the term kamikaze, later used for Japanese suicide pilots in World War II."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Mongol_invasions_of_Japan"
+  },
+  {
+    "id": "battle-of-yamen-1279",
+    "title": "Battle of Yamen ends the Song dynasty",
+    "category": "war",
+    "year": 1279,
+    "month": 3,
+    "day": 19,
+    "place": "Yamen, China",
+    "lat": 22.27,
+    "lng": 113.08,
+    "iso3": [
+      "CHN",
+      "MNG"
+    ],
+    "importance": 3,
+    "summary": "On 19 March 1279, Yuan forces annihilate the last Southern Song fleet at Yamen, completing the Mongol conquest of China.",
+    "details": "The Yuan general Zhang Hongfan blockaded a chain of about 1,000 Song ships at Yamen, cut off fresh water, and attacked on 19 March 1279. Prime Minister Lu Xiufu jumped into the sea with the boy emperor Zhao Bing; the Song dynasty ended, and Kublai Khan ruled all China.",
+    "whyItMattered": "It ended the Song dynasty and made the Mongol Yuan the first non-Han dynasty to rule all of China.",
+    "people": [
+      "Zhang Hongfan",
+      "Lu Xiufu",
+      "Zhao Bing",
+      "Kublai Khan"
+    ],
+    "facts": [
+      "The Song had chained their ships together and painted them with fire-resistant mud, but the Yuan blockade forced them to drink seawater.",
+      "With Zhao Bing's death, the Yuan dynasty under Kublai Khan controlled all of China for the first time."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Yamen"
+  },
+  {
+    "id": "maori-settle-new-zealand-1280",
+    "title": "Polynesians settle New Zealand",
+    "category": "migration",
+    "year": 1280,
+    "place": "Northland, New Zealand",
+    "lat": -35.7,
+    "lng": 174.3,
+    "iso3": [
+      "NZL"
+    ],
+    "importance": 3,
+    "summary": "Around the late 13th century, Polynesian voyagers reach Aotearoa (New Zealand) and begin the settlement that becomes Māori society.",
+    "details": "Ocean-going Polynesian canoes reached Aotearoa around the late 13th century. Rat-gnawed seeds point to arrival near 1280, a 2022 study suggests 1250-1275, and the main settlement wave probably came in the 14th century after Mount Tarawera's c.1314 eruption.",
+    "whyItMattered": "It was the last major landmass settled by Polynesians, and the settlers developed the distinct Māori culture in long isolation.",
+    "people": [],
+    "facts": [
+      "Pacific rat bones and rat-gnawed seeds point to human arrival around 1280, while a 2022 radiocarbon study argued for 1250-1275.",
+      "No archaeological site is confidently dated before the c.1314 Mount Tarawera eruption, and the main settlement wave likely came in the 14th century."
+    ],
+    "source": "https://en.wikipedia.org/wiki/M%C4%81ori_people"
+  },
+  {
+    "id": "sicilian-vespers-1282",
+    "title": "Sicilian Vespers expels the French from Sicily",
+    "category": "revolution",
+    "year": 1282,
+    "month": 3,
+    "day": 30,
+    "place": "Palermo, Italy",
+    "lat": 38.1157,
+    "lng": 13.3615,
+    "iso3": [
+      "ITA",
+      "FRA",
+      "ESP"
+    ],
+    "importance": 2,
+    "summary": "On 30 March 1282, Sicilians rise against Charles I of Anjou's French regime, killing or expelling thousands of French residents.",
+    "details": "The revolt began at Easter Monday vespers outside Palermo's Church of the Holy Spirit and spread across Sicily within weeks. About 13,000 French men and women were killed or expelled; Sicily offered its crown to Peter III of Aragon, leading to the long War of the Sicilian Vespers.",
+    "whyItMattered": "It ended Angevin plans to dominate the Mediterranean and split Sicily from Naples, tying the island to Aragon for centuries.",
+    "people": [
+      "Peter III of Aragon",
+      "Charles I of Anjou"
+    ],
+    "facts": [
+      "The uprising began at the Church of the Holy Spirit just outside Palermo on Easter Monday, 30 March 1282.",
+      "Sicily offered its crown to Peter III of Aragon, husband of the last Hohenstaufen heir Constance, and the war lasted until 1302."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Sicilian_Vespers"
+  },
+  {
+    "id": "rabban-bar-sauma-europe-1287",
+    "title": "Rabban Bar Sauma reaches Europe as Mongol envoy",
+    "category": "exploration",
+    "year": 1287,
+    "endYear": 1288,
+    "place": "Rome, Italy",
+    "lat": 41.9028,
+    "lng": 12.4964,
+    "iso3": [
+      "ITA",
+      "FRA",
+      "GBR",
+      "TUR",
+      "IRQ",
+      "IRN",
+      "CHN"
+    ],
+    "importance": 2,
+    "summary": "Uyghur monk Rabban Bar Sauma travels from Mongol Iraq to Europe in 1287-1288 to seek an alliance against the Mamluks.",
+    "details": "Arghun, ruler of the Mongol Ilkhanate, sent the Beijing-born Church of the East monk Bar Sauma to Europe in 1287. He met Philip IV in Paris, Edward I probably in Bordeaux, and Pope Nicholas IV in Rome, but the talks produced no military alliance.",
+    "whyItMattered": "His journey reveals the diplomatic and cultural links between Mongol Asia and medieval Europe, and offers a rare view of the West from a China-based traveler.",
+    "people": [
+      "Rabban Bar Sauma",
+      "Arghun",
+      "Edward I of England",
+      "Philip IV of France"
+    ],
+    "facts": [
+      "Bar Sauma witnessed and recorded the eruption of Mount Etna on 18 June 1287 and a naval battle in the Bay of Sorrento days later.",
+      "He spoke Chinese, Turkic, and Persian but no European languages; Europeans communicated with him in Persian."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Rabban_Bar_Sauma"
+  },
+  {
+    "id": "st-lucia-flood-1287",
+    "title": "St. Lucia's flood devastates the Low Countries",
+    "category": "disaster",
+    "year": 1287,
+    "month": 12,
+    "place": "Frisia, Netherlands",
+    "lat": 53.2,
+    "lng": 5.8,
+    "iso3": [
+      "NLD",
+      "DEU",
+      "GBR"
+    ],
+    "importance": 2,
+    "summary": "A North Sea storm surge on 13-14 December 1287 breaks dikes and floods Holland, Friesland, and northern Germany, killing tens of thousands.",
+    "details": "A storm tide on 13-14 December 1287 overwhelmed dikes across the Low Countries and East Frisia. Chronicles say 50,000 to 80,000 people died, 30 villages in East Frisia were wiped out, and the flood helped end the Friso-Hollandic Wars.",
+    "whyItMattered": "It permanently changed the coastline and settlement of the Netherlands and northern Germany and is one of history's deadliest floods.",
+    "people": [],
+    "facts": [
+      "Chronicles report 50,000 dead and 30 villages destroyed in East Frisia; broader estimates range up to 80,000.",
+      "The flood created the Dollart inlet, destroyed much of Griend, and turned Harlingen into a major seaport."
+    ],
+    "source": "https://en.wikipedia.org/wiki/St._Lucia%27s_flood"
+  },
+  {
+    "id": "battle-of-bach-dang-1288",
+    "title": "Vietnam repels the Mongols at Bach Dang",
+    "category": "war",
+    "year": 1288,
+    "month": 4,
+    "day": 9,
+    "place": "Bạch Đằng River, Vietnam",
+    "lat": 20.937,
+    "lng": 106.629,
+    "iso3": [
+      "VNM",
+      "CHN",
+      "MNG"
+    ],
+    "importance": 2,
+    "summary": "On 9 April 1288, Trần Hưng Đạo destroys the Yuan fleet at Bạch Đằng, ending Kublai Khan's third invasion of Dai Viet.",
+    "details": "Trần Hưng Đạo planted iron-tipped stakes in the Bạch Đằng riverbed and lured the Yuan fleet upstream at high tide. When the tide fell, the ships were impaled and Vietnamese junks attacked; the victory forced Kublai Khan to abandon his invasion of Dai Viet.",
+    "whyItMattered": "It preserved Vietnamese independence against the world's greatest military power and became a celebrated symbol of Vietnamese resistance.",
+    "people": [
+      "Trần Hưng Đạo",
+      "Kublai Khan",
+      "Omar"
+    ],
+    "facts": [
+      "Vietnamese forces captured about 400 Yuan warships and Admiral Omar, who was later killed when his return ship was deliberately sunk.",
+      "A similar stake-trap victory at Bạch Đằng in 938 had ended Chinese rule; the 1288 battle became equally famous in Vietnam."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Battle_of_B%E1%BA%A1ch_%C4%90%E1%BA%B1ng_(1288)"
+  },
+  {
+    "id": "edict-of-expulsion-1290",
+    "title": "Edward I expels the Jews from England",
+    "category": "migration",
+    "year": 1290,
+    "month": 7,
+    "day": 18,
+    "place": "London, England",
+    "lat": 51.5074,
+    "lng": -0.1278,
+    "iso3": [
+      "GBR",
+      "FRA"
+    ],
+    "importance": 2,
+    "summary": "On 18 July 1290, Edward I orders all Jews to leave England by 1 November, the first permanent national expulsion in medieval Europe.",
+    "details": "Edward I issued the Edict of Expulsion on 18 July 1290, ordering England's Jews to leave by 1 November. They could take movable property but forfeited homes, synagogues, cemeteries, and debts; many crossed to France and other lands, and the ban lasted until 1656.",
+    "whyItMattered": "It set a precedent for later expulsions, including Spain's 1492 edict, and left England without an officially tolerated Jewish community for over 350 years.",
+    "people": [
+      "Edward I of England"
+    ],
+    "facts": [
+      "The edict was issued on 18 July 1290, widely thought to be Tisha B'Av, a Jewish day of mourning for the destruction of Jerusalem.",
+      "The Jewish community numbered perhaps only 2,000 after decades of heavy taxation and emigration; some expelled Jews died in shipwrecks or piracy."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Edict_of_Expulsion"
+  },
+  {
+    "id": "siege-of-acre-1291",
+    "title": "Fall of Acre ends the Crusader states",
+    "category": "war",
+    "year": 1291,
+    "month": 5,
+    "day": 18,
+    "place": "Acre, Israel",
+    "lat": 32.928,
+    "lng": 35.082,
+    "iso3": [
+      "ISR",
+      "PSE",
+      "EGY"
+    ],
+    "importance": 2,
+    "summary": "Mamluk sultan al-Ashraf Khalil captures Acre on 18 May 1291, ending the Crusaders' last major stronghold in the Holy Land.",
+    "details": "Mamluk forces besieged Acre from 4 April 1291 and broke through on 18 May, killing or enslaving much of its Latin population. The city's Templar fortress held out for ten more days; with Acre lost, the remaining Crusader outposts quickly surrendered.",
+    "whyItMattered": "It marked the end of two centuries of Crusader states and of Latin Christian attempts to hold territory in the Levant.",
+    "people": [
+      "al-Ashraf Khalil",
+      "Guillaume de Beaujeu"
+    ],
+    "facts": [
+      "Acre's Templar fortress held out for ten more days after the city fell, until Mamluk mines brought down the tower.",
+      "Among the Mamluk siege engines were two huge catapults called 'The Victorious' and 'The Furious'."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Siege_of_Acre_(1291)"
+  },
+  {
+    "id": "swiss-confederation-1291",
+    "title": "Three forest cantons form the Swiss Confederacy",
+    "category": "revolution",
+    "year": 1291,
+    "month": 8,
+    "place": "Schwyz, Switzerland",
+    "lat": 47.0207,
+    "lng": 8.6533,
+    "iso3": [
+      "CHE",
+      "AUT"
+    ],
+    "importance": 3,
+    "summary": "In early August 1291, Uri, Schwyz, and Unterwalden seal a defensive alliance that becomes the foundation of Switzerland.",
+    "details": "After Rudolf I of Habsburg died in July 1291, Uri, Schwyz, and Unterwalden renewed their alliance in a Latin charter dated early August. The Federal Charter became the founding document of the Old Swiss Confederacy, which expanded over centuries and won de facto independence in 1499.",
+    "whyItMattered": "It is the founding pact of Switzerland, a rare medieval republic that grew into a lasting federal state.",
+    "people": [
+      "Rudolf I of Habsburg"
+    ],
+    "facts": [
+      "The charter is in Latin and confirms an earlier, lost or unwritten pact; it contains no mention of William Tell, a later legend.",
+      "Switzerland's 1 August national day, based on the charter, was made an official federal holiday only in 1994."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Federal_Charter_of_1291"
+  },
+  {
+    "id": "majapahit-founded-1293",
+    "title": "Raden Wijaya founds Majapahit",
+    "category": "revolution",
+    "year": 1293,
+    "month": 11,
+    "day": 10,
+    "place": "Trowulan, Indonesia",
+    "lat": -7.558,
+    "lng": 112.383,
+    "iso3": [
+      "IDN",
+      "CHN",
+      "MNG"
+    ],
+    "importance": 3,
+    "summary": "In 1293 Raden Wijaya uses a Yuan expedition to defeat a rival, then expels the Mongols and founds the Majapahit Empire.",
+    "details": "Raden Wijaya allied with a Yuan fleet sent to punish Java, using it to defeat Jayakatwang of Kediri; he then turned on the Mongols and drove them out. Crowned on 10 November 1293, he founded Majapahit, which dominated the archipelago under Hayam Wuruk and Gajah Mada.",
+    "whyItMattered": "Majapahit became the greatest Javanese empire and a foundational reference for Indonesian identity and political unity.",
+    "people": [
+      "Raden Wijaya",
+      "Kublai Khan",
+      "Gajah Mada",
+      "Hayam Wuruk"
+    ],
+    "facts": [
+      "The name Majapahit comes from a bitter maja fruit growing at the site where Raden Wijaya built his first settlement.",
+      "The Nagarakretagama (1365) claims 98 tributaries from Sumatra to New Guinea, though historians debate how much real control Majapahit exercised."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Majapahit"
+  },
+  {
+    "id": "ottoman-principality-founded-1299",
+    "title": "Osman I founds the Ottoman principality",
+    "category": "revolution",
+    "year": 1299,
+    "place": "Söğüt, Turkey",
+    "lat": 40.016,
+    "lng": 30.183,
+    "iso3": [
+      "TUR"
+    ],
+    "importance": 3,
+    "summary": "Around 1299, Osman I establishes a frontier principality in northwestern Anatolia that grows into the Ottoman Empire.",
+    "details": "According to later Ottoman tradition, Osman I declared independence from Seljuk overlordship in 1299 and built a beylik around Söğüt. After defeating the Byzantines at Bapheus in 1302 and taking Bursa in 1326, his successors expanded across the Balkans and Anatolia.",
+    "whyItMattered": "The small frontier state founded by Osman grew into an empire that lasted over 600 years and shaped the modern Middle East and Balkans.",
+    "people": [
+      "Osman I",
+      "Orhan"
+    ],
+    "facts": [
+      "The Ottoman dynasty ruled, with one interruption, until the sultanate was abolished on 1 November 1922.",
+      "Osman's capital was Söğüt; Bursa became the capital after its capture in 1326, followed by Edirne in the 1360s and Constantinople in 1453."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Ottoman_Empire"
+  }
+]

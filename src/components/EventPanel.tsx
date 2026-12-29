@@ -155,6 +155,7 @@ export function EventPanel({
               const result = impactResult(event);
               const note = impactNote(event);
               const resultLabel = impactResultLabel(event);
+              const facts = Array.isArray(event.facts) ? event.facts.filter(Boolean) : [];
               return (
                 <li
                   key={event.id}
@@ -233,6 +234,16 @@ export function EventPanel({
                         <span className="event-details__label">Why it mattered</span>
                         <p>{event.whyItMattered}</p>
                       </div>
+                      {facts.length > 0 && (
+                        <div className="event-fun-facts">
+                          <span className="event-details__label">Interesting facts</span>
+                          <ul>
+                            {facts.map((fact, index) => (
+                              <li key={index}>{fact}</li>
+                            ))}
+                          </ul>
+                        </div>
+                      )}
                       <dl className="event-facts">
                         <div>
                           <dt>When</dt>
@@ -272,8 +283,8 @@ export function EventPanel({
           <div className="panel-empty">
             <h2>No turning point recorded for {year}</h2>
             <p>
-              The record is sparse before 1850. Press play to step through the years that do have
-              entries, or jump to a neighbouring one.
+              The record is sparse in places, especially before 1600. Press play to step through
+              the years that do have entries, or jump to a neighbouring one.
             </p>
             <div className="panel-empty__actions">
               {nearestYears.before !== undefined && (

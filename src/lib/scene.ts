@@ -111,12 +111,16 @@ export function buildDecadeBuckets(events: HistoricalEvent[]): DecadeBucket[] {
   return buckets;
 }
 
-export interface Coverage {
+export interface ChangeYears {
   all: Uint8Array;
   byCategory: Record<CategoryId, Uint8Array>;
 }
 
-export function buildCoverage(events: HistoricalEvent[]): Coverage {
+/**
+ * Years in which the active record changes: an event begins, or it ends and drops out the next year.
+ * Playback steps through these years so long-running events do not force a stop on every single year.
+ */
+export function buildChangeYears(events: HistoricalEvent[]): ChangeYears {
   const length = MAX_YEAR - MIN_YEAR + 1;
   const all = new Uint8Array(length);
   const byCategory = Object.fromEntries(
@@ -124,29 +128,31 @@ export function buildCoverage(events: HistoricalEvent[]): Coverage {
   ) as Record<CategoryId, Uint8Array>;
   for (const event of events) {
     const start = Math.max(MIN_YEAR, event.year);
-    const end = Math.min(MAX_YEAR, eventEndYear(event));
-    for (let year = start; year <= end; year += 1) {
-      all[year - MIN_YEAR] = 1;
-      byCategory[event.category][year - MIN_YEAR] = 1;
+    all[start - MIN_YEAR] = 1;
+    byCategory[event.category][start - MIN_YEAR] = 1;
+    const after = eventEndYear(event) + 1;
+    if (after >= MIN_YEAR && after <= MAX_YEAR) {
+      all[after - MIN_YEAR] = 1;
+      byCategory[event.category][after - MIN_YEAR] = 1;
     }
   }
   return { all, byCategory };
 }
 
-export function nextPopulatedYear(
-  coverage: Uint8Array,
+export function nextChangeYear(
+  changes: Uint8Array,
   year: number,
   direction: 1 | -1
 ): number | null {
   for (let y = year + direction; y >= MIN_YEAR && y <= MAX_YEAR; y += direction) {
-    if (coverage[y - MIN_YEAR]) return y;
+    if (changes[y - MIN_YEAR]) return y;
   }
   return null;
 }
 
-export function firstPopulatedYear(coverage: Uint8Array): number {
+export function firstChangeYear(changes: Uint8Array): number {
   for (let y = MIN_YEAR; y <= MAX_YEAR; y += 1) {
-    if (coverage[y - MIN_YEAR]) return y;
+    if (changes[y - MIN_YEAR]) return y;
   }
   return MIN_YEAR;
 }

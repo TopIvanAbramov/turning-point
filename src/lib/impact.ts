@@ -52,7 +52,7 @@ export function impactNote(event: HistoricalEvent): string | null {
 
 export function impactResultLabel(event: HistoricalEvent): string {
   if (event.category === 'war' || event.category === 'revolution') return 'Result';
-  if (event.category === 'company' || event.category === 'city') return 'Legacy';
+  if (['company', 'city', 'science', 'exploration'].includes(event.category)) return 'Legacy';
   return 'Aftermath';
 }
 

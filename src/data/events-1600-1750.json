@@ -40,7 +40,11 @@
       "Tokugawa Ieyasu",
       "Ishida Mitsunari"
     ],
-    "source": "https://en.wikipedia.org/wiki/Battle_of_Sekigahara"
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Sekigahara",
+    "facts": [
+      "More than 120,000 samurai fought in a battle that lasted only a few hours and decided who would rule Japan.",
+      "Tokugawa Ieyasu was 57 at Sekigahara; his victory led to the shogunate he founded in 1603."
+    ]
   },
   {
     "id": "east-india-company-founded",
@@ -65,7 +69,11 @@
     "people": [
       "Elizabeth I"
     ],
-    "source": "https://en.wikipedia.org/wiki/East_India_Company"
+    "source": "https://en.wikipedia.org/wiki/East_India_Company",
+    "facts": [
+      "Its original full name was “The Governor and Company of Merchants of London trading into the East Indies”.",
+      "At its height the Company maintained its own army of roughly 260,000 soldiers, larger than most European states’ armies."
+    ]
   },
   {
     "id": "russian-famine-1601",
@@ -379,7 +387,10 @@
       "Albrecht von Wallenstein",
       "Gustavus Adolphus"
     ],
-    "source": "https://en.wikipedia.org/wiki/Thirty_Years%27_War"
+    "source": "https://en.wikipedia.org/wiki/Thirty_Years%27_War",
+    "facts": [
+      "The war began with the Defenestration of Prague, when Protestant nobles threw two Catholic governors and a clerk from a castle window; all three survived the fall."
+    ]
   },
   {
     "id": "batavia-jakarta-founded",
@@ -1209,7 +1220,11 @@
       "Samuel Pepys",
       "Christopher Wren"
     ],
-    "source": "https://en.wikipedia.org/wiki/Great_Fire_of_London"
+    "source": "https://en.wikipedia.org/wiki/Great_Fire_of_London",
+    "facts": [
+      "The fire began in a bakery on Pudding Lane and burned for four days; only six deaths were officially recorded.",
+      "Sir Christopher Wren’s new St Paul’s Cathedral rose on the site after the fire."
+    ]
   },
   {
     "id": "hudsons-bay-company-1670",
@@ -1418,7 +1433,10 @@
       "Isaac Newton",
       "Edmond Halley"
     ],
-    "source": "https://en.wikipedia.org/wiki/Philosophi%C3%A6_Naturalis_Principia_Mathematica"
+    "source": "https://en.wikipedia.org/wiki/Philosophi%C3%A6_Naturalis_Principia_Mathematica",
+    "facts": [
+      "Edmond Halley personally financed the first edition after Newton’s exchange with Robert Hooke pushed him to write it."
+    ]
   },
   {
     "id": "lloyds-coffee-house-opens",
@@ -1485,7 +1503,10 @@
       "Mary II of England",
       "James II of England"
     ],
-    "source": "https://en.wikipedia.org/wiki/Glorious_Revolution"
+    "source": "https://en.wikipedia.org/wiki/Glorious_Revolution",
+    "facts": [
+      "William of Orange landed with about 15,000 troops and James II fled; Parliament then offered the crown on conditions, making it a rare revolution settled with almost no fighting in England."
+    ]
   },
   {
     "id": "port-royal-earthquake-1692",

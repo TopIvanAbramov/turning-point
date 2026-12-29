@@ -1,0 +1,2187 @@
+[
+  {
+    "id": "battle-golden-spurs-1302",
+    "title": "Battle of the Golden Spurs",
+    "category": "war",
+    "year": 1302,
+    "month": 7,
+    "day": 11,
+    "place": "Kortrijk, Belgium",
+    "lat": 50.8283,
+    "lng": 3.2649,
+    "iso3": [
+      "BEL",
+      "FRA"
+    ],
+    "importance": 2,
+    "summary": "Flemish town militias crush a French knightly army outside Kortrijk, proving that disciplined infantry could beat heavy cavalry.",
+    "details": "On 11 July 1302, Flemish pikemen and goedendag-wielding militia lured Philip IV's mounted knights onto broken ground and routed them. Burghers collected hundreds of golden spurs from the fallen French and hung them in a church. The shock defeat helped keep Flanders autonomous and became a founding memory of Flemish identity.",
+    "whyItMattered": "It showed that well-armed urban infantry could shatter mounted nobles, a lesson repeated across Europe as firearms and pikes eroded knightly dominance.",
+    "people": [
+      "Philip IV of France",
+      "Robert II of Artois",
+      "William of Jülich"
+    ],
+    "facts": [
+      "About 500 pairs of golden spurs were taken from dead French knights, giving the battle its name.",
+      "Flemish losses were roughly 100 to 300, while French knights and men-at-arms lost about 1,000 to 1,500."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Battle_of_the_Golden_Spurs"
+  },
+  {
+    "id": "hongdong-earthquake-1303",
+    "title": "Hongdong earthquake devastates Shanxi",
+    "category": "disaster",
+    "year": 1303,
+    "month": 9,
+    "day": 25,
+    "place": "Hongdong, China",
+    "lat": 36.35,
+    "lng": 111.68,
+    "iso3": [
+      "CHN"
+    ],
+    "importance": 2,
+    "summary": "A magnitude 7.6 to 8 earthquake in Shanxi topples towns, temples and schools, killing as many as 270,000 people in Yuan China.",
+    "details": "On 25 September 1303 the Taigu fault zone in Shanxi ruptured, destroying Hongdong, Zhaocheng and nearby towns and levelling major temples and schools. Historical records and inscriptions give death tolls of 170,000, over 200,000, or 270,000, making it one of the deadliest earthquakes in Chinese history. Modern estimates put its magnitude at 7.6 to 8.0.",
+    "whyItMattered": "It is among the deadliest earthquakes ever recorded and a key case for how Yuan-era sources document natural disasters.",
+    "people": [],
+    "facts": [
+      "Historical records give three main death-toll figures: 170,000, over 200,000 and 270,000.",
+      "Inscriptions say more than half the people in the nearby towns of Zhaocheng and Hongdong died."
+    ],
+    "source": "https://en.wikipedia.org/wiki/1303_Hongdong_earthquake"
+  },
+  {
+    "id": "great-famine-1315",
+    "title": "Great Famine devastates Europe",
+    "category": "epidemic",
+    "year": 1315,
+    "endYear": 1317,
+    "place": "Northern Europe",
+    "lat": 52,
+    "lng": 10,
+    "iso3": [
+      "DEU",
+      "FRA",
+      "GBR",
+      "POL",
+      "BEL",
+      "NLD"
+    ],
+    "importance": 2,
+    "summary": "Three years of cold, wet weather wreck harvests across northern Europe, bringing famine, disease and a cattle panzootic.",
+    "details": "Bad weather from spring 1315 ruined grain harvests from England to Poland until the 1317 harvest, and recovery took until about 1322. Historians estimate that 10 to 25 percent of people in many cities and towns died, while a cattle murrain killed up to 80 percent of herds. The crisis ended the long medieval expansion and left Europe more vulnerable to the Black Death.",
+    "whyItMattered": "It was Europe's first continent-wide crisis of the 14th century and exposed how tightly medieval society depended on grain and livestock.",
+    "people": [],
+    "facts": [
+      "Wheat prices in Lorraine rose 320 percent, putting bread beyond the reach of many peasants.",
+      "A cattle plague of 1315 to 1321 killed up to 80 percent of sheep and cattle in parts of Europe."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Great_Famine_of_1315%E2%80%931317"
+  },
+  {
+    "id": "polynesian-settle-nz-1320",
+    "title": "Polynesians settle New Zealand",
+    "category": "migration",
+    "year": 1320,
+    "endYear": 1350,
+    "place": "North Island, New Zealand",
+    "lat": -38,
+    "lng": 176,
+    "iso3": [
+      "NZL"
+    ],
+    "importance": 2,
+    "summary": "Voyaging canoes from east Polynesia reach and settle New Zealand, beginning the distinct Maori culture.",
+    "details": "Between about 1320 and 1350, Polynesian navigators in double-hulled canoes found and settled the islands they called Aotearoa. The settlers brought kumara, taro and the Pacific rat and hunted large moa, which were extinct by about 1500. Oral traditions remember founding canoes such as Tainui, Te Arawa and Aotea.",
+    "whyItMattered": "It was the last major landmass settled by Polynesians and produced Maori society, whose adaptation to a cool temperate land shaped New Zealand's history.",
+    "people": [],
+    "facts": [
+      "New Zealand's first settlers had to adapt tropical Polynesian crops and building styles to a colder, forested country.",
+      "Moa, flightless birds unique to New Zealand, were hunted to extinction within a few centuries of settlement."
+    ],
+    "source": "https://en.wikipedia.org/wiki/History_of_New_Zealand"
+  },
+  {
+    "id": "tughlaq-dynasty-1320",
+    "title": "Tughlaq dynasty takes the Delhi throne",
+    "category": "revolution",
+    "year": 1320,
+    "place": "Delhi, India",
+    "lat": 28.6139,
+    "lng": 77.209,
+    "iso3": [
+      "IND"
+    ],
+    "importance": 2,
+    "summary": "Ghiyath al-Din Tughluq founds a new Delhi Sultanate dynasty that briefly rules most of the subcontinent.",
+    "details": "Ghazi Malik, a frontier general of Turkic origin, took Delhi in 1320 and ruled as Ghiyath al-Din Tughluq. His son Muhammad bin Tughluq expanded the sultanate to its greatest extent but faced rebellions and the disastrous move to Daulatabad. The dynasty declined after Timur's 1398 invasion and ended in 1413.",
+    "whyItMattered": "It was the Delhi Sultanate's most ambitious dynasty, reaching its territorial peak before overreach and Timur's invasion broke it apart.",
+    "people": [
+      "Ghiyath al-Din Tughluq",
+      "Muhammad bin Tughluq"
+    ],
+    "facts": [
+      "Muhammad bin Tughluq could read Persian, Arabic, Sanskrit and Turkic and took a personal interest in medicine.",
+      "The Tughluqs ruled most of the subcontinent at their height around 1330 to 1335, before Deccan and Bengali revolts broke it up."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Tughlaq_dynasty"
+  },
+  {
+    "id": "mansa-musa-hajj-1324",
+    "title": "Mansa Musa's gold pilgrimage to Mecca",
+    "category": "exploration",
+    "year": 1324,
+    "endYear": 1325,
+    "place": "Cairo, Egypt",
+    "lat": 30.0444,
+    "lng": 31.2357,
+    "iso3": [
+      "MLI",
+      "EGY",
+      "SAU"
+    ],
+    "importance": 3,
+    "summary": "Mali's emperor Mansa Musa crosses Africa to Mecca with a vast caravan of gold, astonishing Cairo and advertising Mali's wealth.",
+    "details": "Mansa Musa set out from Mali in 1324 with camels carrying gold and a vast entourage, reaching Cairo and then Mecca. He gave away or spent so much gold that Cairo's money changers were said to suffer for years. He brought back scholars and architects who helped make Timbuktu a centre of Islamic learning.",
+    "whyItMattered": "It put Mali on the world's mental map, stimulated trans-Saharan trade and made Timbuktu a celebrated centre of scholarship.",
+    "people": [
+      "Mansa Musa"
+    ],
+    "facts": [
+      "The 1375 Catalan Atlas shows Mansa Musa enthroned with a gold nugget, calling him the richest and noblest lord of those lands for his gold.",
+      "Modern claims that he was the richest person in history are later exaggerations; the medieval caption only calls him richest in his region."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Mansa_Musa"
+  },
+  {
+    "id": "ibn-battuta-travels-1325",
+    "title": "Ibn Battuta sets out from Tangier",
+    "category": "exploration",
+    "year": 1325,
+    "endYear": 1354,
+    "place": "Tangier, Morocco",
+    "lat": 35.7595,
+    "lng": -5.834,
+    "iso3": [
+      "MAR",
+      "EGY",
+      "SAU",
+      "IND",
+      "CHN",
+      "MLI",
+      "TZA",
+      "TUR"
+    ],
+    "importance": 2,
+    "summary": "A 21-year-old Moroccan scholar leaves home for Mecca and spends nearly 30 years travelling across Africa, Asia and Europe.",
+    "details": "Ibn Battuta set out in 1325 on pilgrimage and kept moving for almost three decades, serving as a judge in Delhi, visiting the Maldives and China, and crossing the Sahara to Mali. He covered an estimated 117,000 km, more than any other pre-modern traveller. Back in Morocco he dictated his adventures as the Rihla, a key source on the 14th-century Islamic world.",
+    "whyItMattered": "His Rihla is one of the richest eyewitness accounts of the medieval world from Morocco to China, preserving daily life across Afro-Eurasia.",
+    "people": [
+      "Ibn Battuta"
+    ],
+    "facts": [
+      "His journeys covered an estimated 117,000 km over about 30 years, farther than Marco Polo or Zheng He.",
+      "He served as a qadi, or judge, in Delhi and the Maldives and travelled to the Mali Empire in 1352 to 1353."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Ibn_Battuta"
+  },
+  {
+    "id": "tenochtitlan-founded-1325",
+    "title": "Tenochtitlan is founded on Lake Texcoco",
+    "category": "city",
+    "year": 1325,
+    "place": "Mexico City, Mexico",
+    "lat": 19.4326,
+    "lng": -99.1332,
+    "iso3": [
+      "MEX"
+    ],
+    "importance": 3,
+    "summary": "The Mexica found Tenochtitlan on an island in Lake Texcoco, where an eagle on a cactus supposedly marked the spot.",
+    "details": "According to Mexica tradition, the wandering people saw an eagle perched on a cactus growing from a rock on an island and founded their city there in 1325. They built causeways, canals and floating chinampa farms, and the island city grew into an Aztec capital of over 200,000 people. Spanish forces destroyed it in 1521 and built Mexico City on its ruins.",
+    "whyItMattered": "Tenochtitlan became the largest city in the pre-Columbian Americas and the seat of the Aztec Empire, and Mexico City still stands on its site.",
+    "people": [],
+    "facts": [
+      "The traditional founding date is 1325, and 13 March 1325 was chosen in 1925 to mark the city's 600th anniversary.",
+      "At its height Tenochtitlan had perhaps 200,000 people, larger than most contemporary European cities."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Tenochtitlan"
+  },
+  {
+    "id": "orhan-bursa-1326",
+    "title": "Ottomans take Bursa and make it their capital",
+    "category": "city",
+    "year": 1326,
+    "place": "Bursa, Turkey",
+    "lat": 40.1885,
+    "lng": 29.061,
+    "iso3": [
+      "TUR"
+    ],
+    "importance": 2,
+    "summary": "Orhan captures the Byzantine city of Bursa, which becomes the capital of a growing Ottoman state and a base for expansion.",
+    "details": "Orhan, son of Osman I, took Bursa in 1326, reportedly after its Byzantine commander defected, and made it his capital. Bursa became a centre of silk, trade, mosques and madrasas, and it remained the Ottoman capital until the 1360s. From here the Ottomans expanded across Anatolia and into the Balkans.",
+    "whyItMattered": "Bursa was the first great Ottoman capital, turning a frontier principality into a settled state that would soon dominate three continents.",
+    "people": [
+      "Orhan",
+      "Osman I"
+    ],
+    "facts": [
+      "Bursa served as the Ottoman capital from the 1330s until the 1360s, when Edirne took over.",
+      "The city grew rich on silk production and international trade and was dotted with caravanserais, hospitals and madrasas."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Orhan"
+  },
+  {
+    "id": "daulatabad-transfer-1327",
+    "title": "Delhi's people forced to march to Daulatabad",
+    "category": "migration",
+    "year": 1327,
+    "place": "Delhi, India",
+    "lat": 28.6139,
+    "lng": 77.209,
+    "iso3": [
+      "IND"
+    ],
+    "importance": 2,
+    "summary": "Sultan Muhammad bin Tughluq orders Delhi's population to move 1,100 km south to Daulatabad, then back again.",
+    "details": "In 1327 Muhammad bin Tughluq decided to move his capital from Delhi to Daulatabad, then called Devagiri, to control the Deccan. Roads and rest stations were built, but food and water ran short and many people died on the march. He moved the capital back to Delhi in 1335, forcing survivors to make the return journey.",
+    "whyItMattered": "It shows how arbitrarily medieval rulers could uproot whole cities and is remembered as one of history's most notorious forced relocations.",
+    "people": [
+      "Muhammad bin Tughluq"
+    ],
+    "facts": [
+      "Delhi and Daulatabad lie roughly 1,100 km apart, and the main road was lined with rest stations about every two miles.",
+      "Some historians think chroniclers exaggerated how empty Delhi became, since inscriptions show the city remained active."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Muhammad_bin_Tughluq"
+  },
+  {
+    "id": "kilwa-golden-age-1331",
+    "title": "Kilwa Kisiwani reaches its golden age",
+    "category": "city",
+    "year": 1331,
+    "place": "Kilwa Kisiwani, Tanzania",
+    "lat": -8.9333,
+    "lng": 39.5167,
+    "iso3": [
+      "TZA",
+      "MOZ"
+    ],
+    "importance": 2,
+    "summary": "The Swahili port of Kilwa controls the gold trade of Sofala and builds the coral-stone mosques and palace praised by Ibn Battuta.",
+    "details": "Under Sultan al-Hasan ibn Sulaiman in the early 14th century, Kilwa expanded its Great Mosque and built the palace of Husuni Kubwa. It dominated the export of gold and ivory from the Zimbabwean plateau through Sofala. When Ibn Battuta visited in 1331 he called Kilwa one of the finest and most beautiful cities in the world.",
+    "whyItMattered": "Kilwa was the richest of the Swahili city-states and shows how Indian Ocean trade linked East Africa to Arabia, India, China and inland goldfields.",
+    "people": [
+      "Ibn Battuta",
+      "al-Hasan ibn Sulaiman"
+    ],
+    "facts": [
+      "Kilwa minted its own copper and silver coins for about 500 years, roughly 1100 to 1600.",
+      "Chinese and Persian ceramics found at Kilwa and Great Zimbabwe show how far the trade network reached."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Kilwa_Kisiwani"
+  },
+  {
+    "id": "amda-seyon-campaign-1332",
+    "title": "Ethiopia's Amda Seyon I crushes Ifat",
+    "category": "war",
+    "year": 1332,
+    "place": "Ifat, Ethiopia",
+    "lat": 9.6,
+    "lng": 41,
+    "iso3": [
+      "ETH"
+    ],
+    "importance": 2,
+    "summary": "Emperor Amda Seyon I defeats the Muslim sultanates of Ifat and Adal, expanding Christian Ethiopia and securing its eastern frontier.",
+    "details": "Amda Seyon I ruled Ethiopia from 1314 to 1344 and fought a series of campaigns against the Muslim sultanates to his southeast. His 1332 to 1333 campaign against Ifat and Adal is described in the royal chronicle known as The Glorious Victories. He enlarged the Christian kingdom and made several Muslim states tributary.",
+    "whyItMattered": "It checked Ifat's expansion, confirmed the Ethiopian Empire as the region's leading power and left a heroic chronicle that still shapes Ethiopian memory.",
+    "people": [
+      "Amda Seyon I"
+    ],
+    "facts": [
+      "Amda Seyon's chronicle, The Glorious Victories, is a vivid Ge'ez account of his 1332 to 1333 campaign against Ifat and Adal.",
+      "Some scholars argue the chronicle was partly composed later, though others defend it as a near-contemporary eyewitness account."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Amda_Seyon_I"
+  },
+  {
+    "id": "kenmu-restoration-1333",
+    "title": "Kenmu Restoration ends Japan's shogunate",
+    "category": "revolution",
+    "year": 1333,
+    "place": "Kyoto, Japan",
+    "lat": 35.0116,
+    "lng": 135.7681,
+    "iso3": [
+      "JPN"
+    ],
+    "importance": 2,
+    "summary": "Emperor Go-Daigo and rebel samurai overthrow the Kamakura shogunate and briefly restore direct imperial rule.",
+    "details": "Go-Daigo rebelled in 1331, was exiled, and returned with the help of the defecting general Ashikaga Takauji and Nitta Yoshisada, who captured Kamakura in 1333. The restoration collapsed within three years because Go-Daigo's reforms alienated samurai. Takauji then founded the Ashikaga shogunate in 1336.",
+    "whyItMattered": "It ended nearly 150 years of Kamakura military rule but failed to restore imperial power, setting up the Ashikaga shogunate and the long north-south court wars.",
+    "people": [
+      "Emperor Go-Daigo",
+      "Ashikaga Takauji",
+      "Nitta Yoshisada"
+    ],
+    "facts": [
+      "The Kenmu Restoration lasted only from 1333 to 1336, a three-year interlude between the Kamakura and Ashikaga shogunates.",
+      "Go-Daigo fled to Yoshino and set up a rival Southern Court, beginning 56 years of two competing imperial lines."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Kenmu_Restoration"
+  },
+  {
+    "id": "ashikaga-shogunate-1336",
+    "title": "Ashikaga shogunate founded in Kyoto",
+    "category": "revolution",
+    "year": 1336,
+    "place": "Kyoto, Japan",
+    "lat": 35.0116,
+    "lng": 135.7681,
+    "iso3": [
+      "JPN"
+    ],
+    "importance": 2,
+    "summary": "Ashikaga Takauji becomes shogun and establishes the Muromachi shogunate, which rules Japan until 1573.",
+    "details": "Takauji turned against Emperor Go-Daigo, took Kyoto and installed his own shogunate in 1336, governing from the Muromachi district of Kyoto. The shogunate survived civil war with Go-Daigo's Southern Court until 1392, and under Ashikaga Yoshimitsu it traded with Ming China. It never controlled the country firmly and collapsed into the Onin War in 1467.",
+    "whyItMattered": "It brought a century of relative peace and a flourishing of arts such as Noh drama, ink painting and the gold-pavilion culture of Kyoto.",
+    "people": [
+      "Ashikaga Takauji",
+      "Ashikaga Yoshimitsu",
+      "Emperor Go-Daigo"
+    ],
+    "facts": [
+      "The shogunate is also called the Muromachi period, after the Kyoto district where its headquarters stood.",
+      "Ashikaga Yoshimitsu built the Golden Pavilion, or Kinkaku-ji, in Kyoto as his retirement villa in 1397."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Ashikaga_shogunate"
+  },
+  {
+    "id": "vijayanagara-founded-1336",
+    "title": "Vijayanagara is founded in southern India",
+    "category": "city",
+    "year": 1336,
+    "place": "Hampi, India",
+    "lat": 15.335,
+    "lng": 76.46,
+    "iso3": [
+      "IND"
+    ],
+    "importance": 2,
+    "summary": "Brothers Harihara I and Bukka I found the city of Vijayanagara, the capital of a Hindu empire that rules southern India.",
+    "details": "Founded in 1336 on the Tungabhadra River, Vijayanagara, the 'City of Victory', grew into one of the largest cities in the world by 1500. Its rulers built massive temple complexes and irrigation works and fought the Bahmani sultanates for control of the Deccan. The city was sacked in 1565 at the Battle of Talikota, and its ruins at Hampi are now a UNESCO site.",
+    "whyItMattered": "Vijayanagara was the last great Hindu empire of southern India and a cultural, architectural and trade hub visited by travellers from Persia, Europe and beyond.",
+    "people": [
+      "Harihara I",
+      "Bukka Raya I"
+    ],
+    "facts": [
+      "Foreign visitors such as the Persian ambassador Abdur Razzak and the Portuguese travellers Domingo Paes and Fernão Nunes left vivid descriptions of the city.",
+      "The ruins at Hampi, spread over about 4,100 hectares with more than 1,600 remains, became a UNESCO World Heritage Site in 1986."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Vijayanagara_Empire"
+  },
+  {
+    "id": "hundred-years-war-1337",
+    "title": "Hundred Years' War begins",
+    "category": "war",
+    "year": 1337,
+    "endYear": 1453,
+    "place": "France",
+    "lat": 48.8566,
+    "lng": 2.3522,
+    "iso3": [
+      "FRA",
+      "GBR"
+    ],
+    "importance": 3,
+    "summary": "England and France begin a 116-year intermittent struggle over the French crown and Aquitaine that remakes both kingdoms.",
+    "details": "Edward III of England claimed the French throne in 1337 after Philip VI confiscated Aquitaine, opening a war that lasted until 1453. Battles such as Crecy and Agincourt brought famous English wins, but Joan of Arc and French recovery turned the tide. England lost all continental holdings except Calais.",
+    "whyItMattered": "The war forged English and French national identities, transformed taxation and armies, and ended England's medieval continental empire.",
+    "people": [
+      "Edward III of England",
+      "Philip VI of France",
+      "Henry V of England",
+      "Joan of Arc"
+    ],
+    "facts": [
+      "The conflict lasted 116 years, from 24 May 1337-19 October 1453, though truces and the Black Death interrupted the fighting.",
+      "When it ended, England held only the Pale of Calais on the continent."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Hundred_Years%27_War"
+  },
+  {
+    "id": "bahmani-kingdom-1347",
+    "title": "Bahmani Kingdom breaks away from Delhi",
+    "category": "revolution",
+    "year": 1347,
+    "place": "Gulbarga, India",
+    "lat": 17.3297,
+    "lng": 76.8343,
+    "iso3": [
+      "IND"
+    ],
+    "importance": 2,
+    "summary": "Revolt in the Deccan creates the first independent Muslim sultanate in southern India, ruled from Gulbarga.",
+    "details": "In 1347 Hasan Gangu, a former Delhi commander, took charge of a Deccan rebellion against Muhammad bin Tughluq and founded the Bahmani Kingdom. Based first at Gulbarga and later Bidar, it became a wealthy centre of Persianate culture and a long-standing rival of Vijayanagara. The Bahmani state fragmented into five Deccan sultanates around 1490.",
+    "whyItMattered": "It opened the Deccan to a distinctive Indo-Islamic culture and set up the long Bahmani-Vijayanagara struggle that shaped southern India.",
+    "people": [
+      "Hasan Gangu",
+      "Muhammad bin Tughluq"
+    ],
+    "facts": [
+      "Hasan Gangu, also called Zafar Khan, was reportedly a former field labourer before rising in the Delhi Sultanate's army.",
+      "The Bahmani capital moved from Gulbarga to Bidar in the mid-15th century, where the Mahmud Gawan Madrasa still stands."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Bahmani_Kingdom"
+  },
+  {
+    "id": "black-death-1347",
+    "title": "Black Death sweeps Europe",
+    "category": "epidemic",
+    "year": 1347,
+    "endYear": 1351,
+    "place": "Messina, Italy",
+    "lat": 38.1938,
+    "lng": 15.554,
+    "iso3": [
+      "ITA",
+      "FRA",
+      "GBR",
+      "DEU",
+      "ESP",
+      "TUR",
+      "EGY",
+      "KAZ"
+    ],
+    "importance": 3,
+    "summary": "Plague spreads from Asia across the Mediterranean and kills a third to half of Europe's people within five years.",
+    "details": "Carried along trade routes, the plague struck Constantinople and Messina in 1347 and reached most of Europe by 1349. The pandemic killed an estimated 25 to 50 million Europeans, roughly 30 to 60 percent of the population. Labour shortages raised wages, weakened serfdom and shook confidence in church and state.",
+    "whyItMattered": "It was the deadliest pandemic in recorded history and shattered medieval society, reshaping labour, land, faith and power across Eurasia.",
+    "people": [],
+    "facts": [
+      "Recent genetics traces the bacterium Yersinia pestis to the Tian Shan mountains of Kyrgyzstan.",
+      "Estimates of Europe's toll range from 25 million to 50 million, with some regions losing more than half their people."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Black_Death"
+  },
+  {
+    "id": "cahokia-abandoned-1400",
+    "title": "Cahokia, North America's largest city, is abandoned",
+    "category": "city",
+    "year": 1350,
+    "endYear": 1400,
+    "place": "Cahokia, Illinois, USA",
+    "lat": 38.655,
+    "lng": -90.062,
+    "iso3": [
+      "USA"
+    ],
+    "importance": 2,
+    "summary": "After a century of decline, the great Mississippian city of Cahokia is empty by about 1400, its mounds left to the prairie.",
+    "details": "Cahokia, across the Mississippi from modern St. Louis, peaked around 1100 with 15,000 to 20,000 people and Monks Mound, the largest earthen mound north of Mexico. Drought, deforestation, floods and warfare weakened it, and its population fell after 1200. By 1400 the city was abandoned, though Oneota people briefly reoccupied parts of the site.",
+    "whyItMattered": "Its collapse shows that North America's first great urban experiment was fragile, and its mounds remain the largest pre-Columbian earthworks north of Mexico.",
+    "people": [],
+    "facts": [
+      "Cahokia's Monks Mound rises about 30 metres, or 100 feet, and is the largest pre-Columbian earthen structure north of Mexico.",
+      "At its peak the city covered about 16 square km and included a wooden circle known as Woodhenge used for solstice observations."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Cahokia"
+  },
+  {
+    "id": "great-zimbabwe-1350",
+    "title": "Great Zimbabwe flourishes as a gold capital",
+    "category": "city",
+    "year": 1350,
+    "place": "Great Zimbabwe, Zimbabwe",
+    "lat": -20.267,
+    "lng": 30.933,
+    "iso3": [
+      "ZWE",
+      "MOZ"
+    ],
+    "importance": 2,
+    "summary": "Ancestral Shona kings build the massive stone Great Enclosure and make Great Zimbabwe the hub of a gold and ivory trade.",
+    "details": "Great Zimbabwe rose after Mapungubwe's decline around 1300, its rulers commanding cattle, gold and trade routes to the Swahili coast. The mortarless Great Enclosure, with walls up to 11 metres high, was built in the 13th and 14th centuries. Its population likely never exceeded 10,000, and the city began to decline in the early 15th century.",
+    "whyItMattered": "It is the largest ancient stone city in sub-Saharan Africa and proof of the wealth and sophistication of precolonial Shona states.",
+    "people": [],
+    "facts": [
+      "The Great Enclosure's outer wall runs about 250 metres and rises up to 11 metres, built without mortar.",
+      "Chinese and Persian ceramics found at the site show Great Zimbabwe was tied into Indian Ocean trade through Swahili ports."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Great_Zimbabwe"
+  },
+  {
+    "id": "ayutthaya-founded-1351",
+    "title": "Ayutthaya is founded in Siam",
+    "category": "city",
+    "year": 1351,
+    "place": "Ayutthaya, Thailand",
+    "lat": 14.3532,
+    "lng": 100.568,
+    "iso3": [
+      "THA"
+    ],
+    "importance": 2,
+    "summary": "King Uthong establishes Ayutthaya on an island at the junction of rivers north of Bangkok, founding a Thai kingdom.",
+    "details": "Traditionally dated to 1351, Ayutthaya rose at the meeting of the Chao Phraya, Lopburi and Pa Sak rivers. It became a cosmopolitan capital of a kingdom that traded with China, India, Persia and later Europe. In the 16th century European travellers ranked it among Asia's great powers alongside Vijayanagara and Ming China.",
+    "whyItMattered": "Ayutthaya became the commercial and diplomatic hub of mainland Southeast Asia and the direct ancestor of modern Thailand.",
+    "people": [
+      "King Uthong"
+    ],
+    "facts": [
+      "Ayutthaya was ringed by rivers and later canals, making it an island city that was hard to attack and easy to supply by boat.",
+      "The kingdom lasted 417 years until Burmese forces sacked the city in 1767; its ruins are a UNESCO World Heritage Site."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Ayutthaya_Kingdom"
+  },
+  {
+    "id": "red-turban-rebellions-1351",
+    "title": "Red Turban rebellions break Yuan rule",
+    "category": "revolution",
+    "year": 1351,
+    "endYear": 1368,
+    "place": "China",
+    "lat": 34,
+    "lng": 113,
+    "iso3": [
+      "CHN",
+      "MNG"
+    ],
+    "importance": 2,
+    "summary": "Peasant and millenarian risings across Yuan China, sparked by flood and famine, grow into a civil war that expels the Mongols.",
+    "details": "In 1351 the Yuan dynasty pressed thousands of peasants into corvee labour on the Yellow River, and the Red Turban rising broke out soon after. Warlords fought for a decade until Zhu Yuanzhang's army took the Yuan capital in 1368; the last Yuan emperor fled north. The rebellion ended Mongol rule over China and opened the way for the Ming dynasty.",
+    "whyItMattered": "It toppled the Yuan dynasty and restored Han Chinese rule, while the Ming founder's rise from poverty reshaped Chinese government for centuries.",
+    "people": [
+      "Zhu Yuanzhang",
+      "Toghon Temür"
+    ],
+    "facts": [
+      "The rising is named for the red headbands worn by the rebels, who often followed millenarian Buddhist beliefs.",
+      "Zhu Yuanzhang, the future Hongwu Emperor, had been a poor peasant and a Buddhist novice before joining the rebels."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Red_Turban_Rebellions"
+  },
+  {
+    "id": "bengal-sultanate-1352",
+    "title": "Bengal Sultanate unites the delta",
+    "category": "revolution",
+    "year": 1352,
+    "place": "Pandua, India",
+    "lat": 25.1,
+    "lng": 88.15,
+    "iso3": [
+      "BGD",
+      "IND"
+    ],
+    "importance": 2,
+    "summary": "Shamsuddin Ilyas Shah unites warring Bengal regions into an independent sultanate outside Delhi's control.",
+    "details": "By 1352 Ilyas Shah had defeated rival rulers in Gauda and Sonargaon and united the Ganges-Brahmaputra delta into a single Sultanate of Bengal. He made Pandua his capital and built the Adina Mosque, the largest mosque in the subcontinent. The sultanate grew rich on rice, cotton and overseas trade and lasted until 1576.",
+    "whyItMattered": "It created a powerful, cosmopolitan Muslim state that linked Bengal to China, Southeast Asia and the Indian Ocean world.",
+    "people": [
+      "Shamsuddin Ilyas Shah"
+    ],
+    "facts": [
+      "The Adina Mosque at Pandua, built under Ilyas Shah, was the largest mosque on the Indian subcontinent.",
+      "Ilyas Shah's 1353 war with Delhi Sultan Firuz Shah Tughluq ended with a tribute agreement but left Bengal firmly independent."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Bengal_Sultanate"
+  },
+  {
+    "id": "lan-xang-founded-1353",
+    "title": "Lan Xang kingdom founded in Laos",
+    "category": "city",
+    "year": 1353,
+    "place": "Luang Prabang, Laos",
+    "lat": 19.8834,
+    "lng": 102.1348,
+    "iso3": [
+      "LAO"
+    ],
+    "importance": 2,
+    "summary": "Prince Fa Ngum unites Lao principalities along the Mekong into Lan Xang, the 'kingdom of a million elephants'.",
+    "details": "With Khmer backing, Fa Ngum unified the principalities of modern Laos and founded Lan Xang around 1353, ruling from Luang Prabang. The kingdom took Theravada Buddhism as its state religion and adopted the Phra Bang golden Buddha as its palladium. It lasted until 1707, when dynastic disputes split it into three kingdoms.",
+    "whyItMattered": "Lan Xang established Laos's national identity and made the middle Mekong a major Buddhist and trading world until the 18th century.",
+    "people": [
+      "Fa Ngum"
+    ],
+    "facts": [
+      "The name Lan Xang means 'a million elephants', a reference to the kingdom's military strength and wealth in elephants.",
+      "The Phra Bang Buddha, a standing image said to have come from Sri Lanka via the Khmer court, gave its name to Luang Prabang."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Lan_Xang"
+  },
+  {
+    "id": "golden-bull-1356",
+    "title": "Golden Bull fixes imperial elections",
+    "category": "revolution",
+    "year": 1356,
+    "place": "Nuremberg, Germany",
+    "lat": 49.4521,
+    "lng": 11.0767,
+    "iso3": [
+      "DEU",
+      "CZE"
+    ],
+    "importance": 2,
+    "summary": "Emperor Charles IV's Golden Bull names seven prince-electors and ends papal interference in choosing the King of the Romans.",
+    "details": "Issued by the Imperial Diet at Nuremberg and Metz in 1356, the decree fixed the seven lay and ecclesiastical electors who chose the German king. It barred appeals to the pope and made the elected ruler emperor without papal confirmation. The bull remained the Empire's constitutional core for more than 400 years.",
+    "whyItMattered": "It gave the Holy Roman Empire a durable constitutional framework and entrenched the power of the great territorial princes.",
+    "people": [
+      "Charles IV, Holy Roman Emperor"
+    ],
+    "facts": [
+      "The decree is named for the golden bulla, or seal, attached to it; it entered UNESCO's Memory of the World Register in 2013.",
+      "It remained in force until the Holy Roman Empire's dissolution in 1806."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Golden_Bull_of_1356"
+  },
+  {
+    "id": "ming-dynasty-founded-1368",
+    "title": "Ming dynasty founded in Nanjing",
+    "category": "revolution",
+    "year": 1368,
+    "month": 1,
+    "day": 23,
+    "place": "Nanjing, China",
+    "lat": 32.0603,
+    "lng": 118.7969,
+    "iso3": [
+      "CHN"
+    ],
+    "importance": 3,
+    "summary": "Zhu Yuanzhang proclaims the Ming dynasty in Nanjing, ending Yuan rule and beginning nearly three centuries of Han Chinese rule.",
+    "details": "Zhu Yuanzhang, a former peasant and monk turned rebel commander, declared himself the Hongwu Emperor on 23 January 1368. His armies took the Yuan capital Dadu later that year, and the last Yuan emperor fled to the steppe. The Ming ruled China until 1644, restoring native rule and rebuilding the Great Wall and canal system.",
+    "whyItMattered": "It restored Han Chinese rule after a century of Mongol domination and created the centralised, exam-based state that shaped early modern China.",
+    "people": [
+      "Hongwu Emperor",
+      "Toghon Temür"
+    ],
+    "facts": [
+      "The Hongwu Emperor's standing army exceeded one million troops, and Nanjing's dockyards were the largest in the world.",
+      "The Ming built the Forbidden City and moved the imperial capital to Beijing under the Yongle Emperor in 1421."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Ming_dynasty"
+  },
+  {
+    "id": "timur-samarkand-1370",
+    "title": "Timur seizes Samarkand and builds an empire",
+    "category": "revolution",
+    "year": 1370,
+    "place": "Samarkand, Uzbekistan",
+    "lat": 39.6542,
+    "lng": 66.9597,
+    "iso3": [
+      "UZB"
+    ],
+    "importance": 2,
+    "summary": "The Barlas chieftain Timur defeats his rival Husayn and is proclaimed ruler in Samarkand, launching the Timurid Empire.",
+    "details": "Around 1370 Timur defeated Amir Husayn, whose widow Saray Mulk Khanum he then married, giving him a link to Genghis Khan's line. Ruling from Samarkand, he launched campaigns across Central Asia, Persia, the Golden Horde, India and Anatolia. His empire fragmented after his death in 1405 but left a Timurid Renaissance in art and architecture.",
+    "whyItMattered": "Timur's rise created the last great steppe empire built on conquest and made Samarkand a famed centre of Islamic art and learning.",
+    "people": [
+      "Timur",
+      "Amir Husayn",
+      "Saray Mulk Khanum"
+    ],
+    "facts": [
+      "Timur married Saray Mulk Khanum, a descendant of Genghis Khan, to legitimise his rule without claiming the title of khan.",
+      "He died in 1405 while marching to invade Ming China and was buried in the Gur-e-Amir mausoleum in Samarkand."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Timur"
+  },
+  {
+    "id": "western-schism-1378",
+    "title": "Western Schism splits the Catholic Church",
+    "category": "revolution",
+    "year": 1378,
+    "endYear": 1417,
+    "place": "Rome, Italy",
+    "lat": 41.9028,
+    "lng": 12.4964,
+    "iso3": [
+      "ITA",
+      "FRA"
+    ],
+    "importance": 3,
+    "summary": "Rival popes at Rome and Avignon divide Western Christendom for nearly forty years, with a third claimant added in 1409.",
+    "details": "After French cardinals rejected Urban VI in 1378 and chose Clement VII at Avignon, Europe split along political lines over which pope was legitimate. The Council of Pisa added a third pope in 1409, deepening the crisis. The Council of Constance deposed or accepted resignations and elected Martin V in 1417.",
+    "whyItMattered": "It damaged papal authority and encouraged conciliar challenges to the papacy, while giving kings and cities new leverage over the church.",
+    "people": [
+      "Urban VI",
+      "Clement VII (antipope)",
+      "Martin V"
+    ],
+    "facts": [
+      "At its height in 1409 there were three rival popes: one in Rome, one in Avignon and one in Pisa.",
+      "The Avignon papacy had begun in 1309, and Gregory XI only returned the seat to Rome in 1377."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Western_Schism"
+  },
+  {
+    "id": "peasants-revolt-1381",
+    "title": "English Peasants' Revolt shakes the crown",
+    "category": "revolution",
+    "year": 1381,
+    "month": 6,
+    "place": "London, England",
+    "lat": 51.5074,
+    "lng": -0.1278,
+    "iso3": [
+      "GBR"
+    ],
+    "importance": 2,
+    "summary": "Wat Tyler's rebels march on London against a poll tax, burn the Savoy Palace and win concessions that are quickly revoked.",
+    "details": "The uprising spread across southern and eastern England in June 1381, fuelled by a regressive poll tax and post-plague labour laws. On 14 June rebels entered London; the 14-year-old Richard II met them at Mile End, and the next day Wat Tyler was killed at Smithfield. The revolt collapsed and its charters were annulled, but the poll tax was abandoned.",
+    "whyItMattered": "It showed how the Black Death had emboldened commoners and ended the English poll tax, while hardening elite fears of popular revolt.",
+    "people": [
+      "Wat Tyler",
+      "Richard II of England",
+      "John Ball"
+    ],
+    "facts": [
+      "The rebels' preacher John Ball is traditionally credited with asking, 'When Adam delved and Eve span, who was then the gentleman?'",
+      "The rebels sacked and burned the Savoy Palace, the London home of John of Gaunt."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Peasants%27_Revolt"
+  },
+  {
+    "id": "barquq-burji-1382",
+    "title": "Circassian Mamluks take power in Egypt",
+    "category": "revolution",
+    "year": 1382,
+    "place": "Cairo, Egypt",
+    "lat": 30.0444,
+    "lng": 31.2357,
+    "iso3": [
+      "EGY",
+      "SYR"
+    ],
+    "importance": 1,
+    "summary": "Sultan Barquq ends the Bahri Mamluk line, founding a Circassian Burji dynasty that rules Egypt and Syria until 1517.",
+    "details": "Barquq, a Circassian Mamluk who had been brought to Egypt as a slave, deposed the last Bahri sultan in 1382 and founded the Burji dynasty. He survived a revolt in 1389 and ruled until 1399, later facing Timur's invasions of Syria. The Burji Mamluks controlled the spice trade through Cairo and the Red Sea until the Ottomans conquered Egypt in 1517.",
+    "whyItMattered": "It began the Circassian Mamluk century, when Cairo remained the hub of the eastern spice trade and a bulwark against the Ottomans.",
+    "people": [
+      "Barquq"
+    ],
+    "facts": [
+      "Barquq had been enslaved as a young man and rose through the Mamluk military household to become sultan.",
+      "The Burji Mamluks ruled from Cairo until 1517, when Selim I's Ottomans conquered Egypt."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Barquq"
+  },
+  {
+    "id": "battle-kosovo-1389",
+    "title": "Battle of Kosovo",
+    "category": "war",
+    "year": 1389,
+    "month": 6,
+    "day": 15,
+    "place": "Kosovo Field, Kosovo",
+    "lat": 42.72,
+    "lng": 21.1,
+    "iso3": [
+      "XKX",
+      "SRB",
+      "TUR",
+      "BIH"
+    ],
+    "importance": 2,
+    "summary": "Serbian prince Lazar and Ottoman sultan Murad I both die in a bloody draw that leaves Serbia an Ottoman vassal.",
+    "details": "On 15 June 1389 (28 June in the Gregorian calendar), Lazar's Serbian, Bosnian and allied force met Murad I's larger Ottoman army on Kosovo field. Both rulers were killed, possibly after a Serbian knight reached Murad's tent. Serbia became an Ottoman vassal, and the battle became a central symbol of Serbian identity.",
+    "whyItMattered": "Though not an Ottoman walkover, it opened the Balkans to Ottoman domination and became Serbia's most enduring national myth.",
+    "people": [
+      "Prince Lazar",
+      "Murad I",
+      "Vuk Branković"
+    ],
+    "facts": [
+      "The battle was fought on 15 June 1389 in the Julian calendar, which is 28 June in the Gregorian calendar used today.",
+      "Sultan Murad I was the only Ottoman sultan killed on a battlefield, and Prince Lazar was captured and executed."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Kosovo"
+  },
+  {
+    "id": "joseon-founded-1392",
+    "title": "Joseon dynasty founded in Korea",
+    "category": "revolution",
+    "year": 1392,
+    "month": 7,
+    "day": 17,
+    "place": "Seoul, South Korea",
+    "lat": 37.5665,
+    "lng": 126.978,
+    "iso3": [
+      "KOR",
+      "PRK"
+    ],
+    "importance": 3,
+    "summary": "General Yi Seong-gye overthrows the Goryeo kingdom and founds the Joseon dynasty, which rules Korea for 505 years.",
+    "details": "Yi Seong-gye, a successful general, seized power in 1388 and was crowned King Taejo in July 1392, ending Goryeo. He moved the capital to Hanyang, modern Seoul, in 1394. Joseon adopted Neo-Confucianism, created the Hangul alphabet under King Sejong and ruled until 1897.",
+    "whyItMattered": "Joseon gave Korea its longest-lasting dynasty and much of the Confucian, literary and administrative culture that still shapes the country.",
+    "people": [
+      "Taejo of Joseon",
+      "Jeong Do-jeon",
+      "Sejong the Great"
+    ],
+    "facts": [
+      "Joseon ruled for 505 years, and its founder moved the capital from Kaesong to Hanyang, today's Seoul.",
+      "Under its fourth king, Sejong the Great, Joseon created the Hangul alphabet and made Confucianism the state ideology."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Joseon"
+  },
+  {
+    "id": "battle-nicopolis-1396",
+    "title": "Crusaders crushed at Nicopolis",
+    "category": "war",
+    "year": 1396,
+    "month": 9,
+    "day": 25,
+    "place": "Nikopol, Bulgaria",
+    "lat": 43.7,
+    "lng": 24.9,
+    "iso3": [
+      "BGR",
+      "TUR",
+      "HUN",
+      "FRA"
+    ],
+    "importance": 2,
+    "summary": "Bayezid I destroys a large Franco-Hungarian crusader army on the Danube, ending the last major Western crusade of the century.",
+    "details": "A coalition led by Sigismund of Hungary and French and Burgundian knights besieged Nicopolis in 1396, but charged the Ottoman lines piecemeal on 25 September. Bayezid I routed the crusaders and ordered hundreds to thousands of prisoners killed. Bulgaria's last independent tsardom was extinguished and Ottoman pressure on Hungary grew.",
+    "whyItMattered": "It ended European hopes of rolling back the Ottomans for a generation and confirmed Bayezid I as the dominant power in the Balkans.",
+    "people": [
+      "Bayezid I",
+      "Sigismund of Hungary",
+      "John the Fearless"
+    ],
+    "facts": [
+      "Bayezid I reportedly executed 300 to 3,000 Christian prisoners the morning after the battle.",
+      "King Sigismund escaped by boat, while many crusaders drowned trying to swim to the ships on the Danube."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Nicopolis"
+  },
+  {
+    "id": "medici-bank-1397",
+    "title": "Medici Bank opens in Florence",
+    "category": "company",
+    "year": 1397,
+    "place": "Florence, Italy",
+    "lat": 43.7696,
+    "lng": 11.2558,
+    "iso3": [
+      "ITA"
+    ],
+    "importance": 2,
+    "summary": "Giovanni di Bicci de' Medici founds a family bank that becomes Europe's largest and a launchpad for Medici political power.",
+    "details": "Founded in Florence in 1397, the Medici Bank ran branches from Rome to Bruges and Geneva and kept careful double-entry ledgers tracking debits and credits. Its profits bankrolled the Medici rise to informal rule of Florence under Cosimo the Elder and their patronage of Renaissance art. The bank declined after 1494, when the Medici were expelled from Florence.",
+    "whyItMattered": "It was Renaissance Europe's most powerful bank and turned finance into a foundation for art, politics and dynastic power.",
+    "people": [
+      "Giovanni di Bicci de' Medici",
+      "Cosimo de' Medici"
+    ],
+    "facts": [
+      "A surviving ledger fragment from its Bruges branch shows the bank's careful double-entry bookkeeping in action.",
+      "Its Roman branch was so profitable that in 1427 it generated about 62 percent of the bank's Italian profits."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Medici_Bank"
+  },
+  {
+    "id": "sack-delhi-1398",
+    "title": "Timur sacks Delhi",
+    "category": "war",
+    "year": 1398,
+    "month": 12,
+    "day": 17,
+    "place": "Delhi, India",
+    "lat": 28.6139,
+    "lng": 77.209,
+    "iso3": [
+      "IND",
+      "UZB"
+    ],
+    "importance": 3,
+    "summary": "Timur's army defeats the Delhi Sultanate, slaughters Delhi's people and carries its wealth back to Samarkand.",
+    "details": "Timur crossed the Indus in September 1398 and defeated Sultan Nasir-ud-Din Mahmud Shah Tughluq outside Delhi in December. His troops then sacked and looted the city for days, killing or enslaving thousands. Before the battle he had also massacred about 100,000 Indian captives in his camp to prevent revolt.",
+    "whyItMattered": "The sack shattered the Delhi Sultanate and contributed to the end of the Tughluq dynasty, leaving northern India fragmented for a century.",
+    "people": [
+      "Timur",
+      "Nasir-ud-Din Mahmud Shah Tughluq"
+    ],
+    "facts": [
+      "Before the battle Timur ordered the killing of about 100,000 captives taken earlier in his Indian campaign, fearing they might rise against him.",
+      "Delhi's sack is estimated to have killed about 100,000 civilians, though medieval chronicle figures are unreliable."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Sack_of_Delhi_(1398)"
+  },
+  {
+    "id": "jingnan-campaign-1399",
+    "title": "Jingnan campaign brings Yongle to power",
+    "category": "war",
+    "year": 1399,
+    "endYear": 1402,
+    "place": "Nanjing, China",
+    "lat": 32.0603,
+    "lng": 118.7969,
+    "iso3": [
+      "CHN"
+    ],
+    "importance": 2,
+    "summary": "Zhu Di, prince of Yan, overthrows his nephew the Jianwen Emperor in a three-year civil war and becomes the Yongle Emperor.",
+    "details": "After the Hongwu Emperor died in 1398, his grandson Jianwen tried to strip power from his uncles. Zhu Di rebelled in 1399 and captured Nanjing in June 1402; the Jianwen Emperor disappeared, probably dying in a palace fire. Zhu Di took the throne as the Yongle Emperor and reversed his nephew's policies.",
+    "whyItMattered": "It installed one of Ming China's most dynamic rulers, who launched the treasure voyages, moved the capital to Beijing and rebuilt the canal.",
+    "people": [
+      "Yongle Emperor",
+      "Jianwen Emperor"
+    ],
+    "facts": [
+      "The Jianwen Emperor's body was never positively identified; he disappeared when his palace burned as Zhu Di's army entered Nanjing.",
+      "Zhu Di erased his nephew's reign from official records, and the Jianwen era was only recognised again centuries later."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Jingnan_campaign"
+  },
+  {
+    "id": "malacca-founded-1400",
+    "title": "Malacca becomes a great trading port",
+    "category": "city",
+    "year": 1400,
+    "place": "Malacca, Malaysia",
+    "lat": 2.1896,
+    "lng": 102.2501,
+    "iso3": [
+      "MYS",
+      "IDN",
+      "CHN"
+    ],
+    "importance": 3,
+    "summary": "Parameswara, a refugee prince from Singapura, founds Malacca, which within decades becomes the crossroads of Asian trade.",
+    "details": "Founded around 1400 by Parameswara, Malacca grew under Ming protection after 1405 into the busiest entrepot in maritime Southeast Asia. Its port attracted Chinese, Ryukyuan, Persian, Gujarati and Arab merchants, and the conquest of Pahang added rich goldfields. The sultanate became a centre of Islamic learning and Malay literature until Portugal captured it in 1511.",
+    "whyItMattered": "It made the Malay peninsula the hub of the spice trade and helped spread Islam and the Malay language across the archipelago.",
+    "people": [
+      "Parameswara"
+    ],
+    "facts": [
+      "The Malacca Sultanate flourished from about 1400 until Portuguese forces under Afonso de Albuquerque captured the city in 1511.",
+      "Ming China sent its envoy Yin Qing to Malacca in 1405, and Zheng He's fleets repeatedly called at the port."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Malacca_Sultanate"
+  },
+  {
+    "id": "rapa-nui-moai-1400",
+    "title": "Rapa Nui islanders raise hundreds of moai",
+    "category": "science",
+    "year": 1400,
+    "place": "Easter Island, Chile",
+    "lat": -27.1127,
+    "lng": -109.3497,
+    "iso3": [
+      "CHL"
+    ],
+    "importance": 2,
+    "summary": "Between roughly 1250 and 1500, Rapa Nui carvers quarry and erect nearly a thousand giant stone ancestor statues on platforms around the island.",
+    "details": "Rapa Nui artisans carved more than 900 moai from volcanic tuff at Rano Raraku, then moved and erected them on stone platforms called ahu without wheels or draft animals. The tallest erected statue, Paro, stood almost 10 metres tall and weighed about 82 tonnes; most moai averaged around 12.5 tonnes. Carving and erection peaked in the 14th to 15th centuries.",
+    "whyItMattered": "The moai show the engineering ambition of a small, isolated Polynesian society and are among the world's most distinctive monuments.",
+    "people": [],
+    "facts": [
+      "More than 900 moai are known, and 394 unfinished or partly finished figures still lie at the Rano Raraku quarry.",
+      "The average moai weighs about 12.5 tonnes, and the tallest ever erected, Paro, was almost 10 metres tall."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Moai"
+  },
+  {
+    "id": "battle-ankara-1402",
+    "title": "Timur crushes the Ottomans at Ankara",
+    "category": "war",
+    "year": 1402,
+    "month": 7,
+    "day": 28,
+    "place": "Ankara, Turkey",
+    "lat": 39.9334,
+    "lng": 32.8597,
+    "iso3": [
+      "TUR",
+      "UZB"
+    ],
+    "importance": 3,
+    "summary": "Timur defeats and captures Sultan Bayezid I at Ankara, plunging the Ottoman state into a decade of civil war.",
+    "details": "On 28 July 1402, Timur's mounted archers overwhelmed Bayezid I's army near Ankara; Bayezid was captured and died in captivity months later. The defeat triggered the Ottoman Interregnum, as Bayezid's sons fought each other until Mehmed I reunited the state in 1413. Timur restored several Anatolian beyliks before turning toward China.",
+    "whyItMattered": "It delayed Ottoman expansion for a generation and showed that even the strongest post-Mongol state could be broken by Timur's cavalry.",
+    "people": [
+      "Timur",
+      "Bayezid I"
+    ],
+    "facts": [
+      "Bayezid I was the only Ottoman sultan ever captured in person by an enemy, and he died in Timur's captivity in 1403.",
+      "After the battle, Timur restored Anatolian principalities that Bayezid had annexed, buying allies against the Ottomans."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Ankara"
+  },
+  {
+    "id": "zheng-he-voyages-1405",
+    "title": "Zheng He's treasure fleet sails the Indian Ocean",
+    "category": "exploration",
+    "year": 1405,
+    "endYear": 1433,
+    "place": "Nanjing, China",
+    "lat": 32.0603,
+    "lng": 118.7969,
+    "iso3": [
+      "CHN",
+      "IDN",
+      "IND",
+      "LKA",
+      "IRN",
+      "SAU",
+      "KEN",
+      "TZA"
+    ],
+    "importance": 3,
+    "summary": "Ming China sends seven massive fleets under Admiral Zheng He to Southeast Asia, India, Arabia and East Africa.",
+    "details": "Between 1405 and 1433 Zheng He led seven expeditions carrying envoys and treasure across the Indian Ocean, reaching Calicut, Hormuz, Arabia and East Africa. The first fleet reportedly had 317 ships and 27,800 men, including 62 treasure ships. The voyages ended as Ming policy turned inward, but they brought giraffes, zebras and envoys to the Ming court.",
+    "whyItMattered": "They were the largest naval expeditions of the age, showing Ming China's reach and linking Asian and African ports before Europe arrived by sea.",
+    "people": [
+      "Zheng He",
+      "Yongle Emperor",
+      "Xuande Emperor"
+    ],
+    "facts": [
+      "The first voyage's fleet reportedly included 317 ships and 27,800 men, among them 62 large treasure ships.",
+      "The fleet brought exotic animals including giraffes, zebras and ostriches to China, where they caused a sensation at court."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Ming_treasure_voyages"
+  },
+  {
+    "id": "ming-conquest-dai-ngu-1406",
+    "title": "Ming China conquers Dai Viet",
+    "category": "war",
+    "year": 1406,
+    "endYear": 1407,
+    "place": "Hanoi, Vietnam",
+    "lat": 21.0278,
+    "lng": 105.8342,
+    "iso3": [
+      "VNM",
+      "CHN"
+    ],
+    "importance": 2,
+    "summary": "The Yongle Emperor invades and annexes Vietnam's Ho dynasty state, turning it into the Ming province of Jiaozhi.",
+    "details": "Ho Quy Ly had usurped the Tran throne in 1400, and in 1406 the Yongle Emperor sent armies supposedly to restore the Tran. The Ming took Dong Do (Hanoi) and captured Ho Quy Ly and his son by mid-1407. Ming rule brought harsh taxes and forced sinicisation, provoking resistance that ended in the Lam Son uprising.",
+    "whyItMattered": "It began two decades of Chinese occupation that forged Vietnamese resistance and produced Le Loi's celebrated victory and the Later Le dynasty.",
+    "people": [
+      "Yongle Emperor",
+      "Ho Quy Ly",
+      "Zhang Fu"
+    ],
+    "facts": [
+      "The Ming campaign began in 1406 and ended on 17 June 1407 with the capture of Ho Quy Ly and his son.",
+      "Ming forces reportedly used firearms, including 'magic handguns', against the Ho fleet on the Thai Binh River."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Ming_conquest_of_%C4%90%E1%BA%A1i_Ngu"
+  },
+  {
+    "id": "battle-grunwald-1410",
+    "title": "Battle of Grunwald",
+    "category": "war",
+    "year": 1410,
+    "month": 7,
+    "day": 15,
+    "place": "Grunwald, Poland",
+    "lat": 53.49,
+    "lng": 20.13,
+    "iso3": [
+      "POL",
+      "LTU",
+      "DEU"
+    ],
+    "importance": 2,
+    "summary": "Poland and Lithuania crush the Teutonic Knights, killing their grand master and halting the order's expansion.",
+    "details": "On 15 July 1410, the combined Polish-Lithuanian army under Władysław II Jagiełło and Vytautas met the Teutonic Order on the fields of Grunwald and Tannenberg. Grand Master Ulrich von Jungingen was killed and most of the order's leadership was lost. The Knights survived at Malbork but never regained their former power.",
+    "whyItMattered": "It broke the Teutonic Order as a great power and confirmed Poland-Lithuania as the dominant force in east-central Europe.",
+    "people": [
+      "Władysław II Jagiełło",
+      "Vytautas",
+      "Ulrich von Jungingen"
+    ],
+    "facts": [
+      "Grand Master Ulrich von Jungingen was killed in the fighting, along with most of the order's senior brothers.",
+      "Estimates of the dead range from 8,000 to 18,000, and the battle is still known in Germany as Tannenberg."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Grunwald"
+  },
+  {
+    "id": "ahmedabad-founded-1411",
+    "title": "Ahmedabad is founded in Gujarat",
+    "category": "city",
+    "year": 1411,
+    "month": 2,
+    "day": 26,
+    "place": "Ahmedabad, India",
+    "lat": 23.0225,
+    "lng": 72.5714,
+    "iso3": [
+      "IND"
+    ],
+    "importance": 2,
+    "summary": "Sultan Ahmad Shah I lays the foundation of a new walled capital on the Sabarmati River, naming it Ahmedabad.",
+    "details": "Ahmad Shah I of the Gujarat Sultanate founded Ahmedabad on 26 February 1411 and moved his capital there. Its walled core, with 12 gates, grand mosques such as the Jama Masjid and many stepwells, made it a showcase of Indo-Islamic architecture. The city grew into a great textile and trading hub and is now India's most populous city.",
+    "whyItMattered": "Ahmedabad became one of western India's great cities and the capital of an independent Gujarat Sultanate that dominated Indian Ocean trade.",
+    "people": [
+      "Ahmad Shah I"
+    ],
+    "facts": [
+      "Ahmad Shah I laid the foundation stone at Manek Burj on 26 February 1411, and the city was named after him.",
+      "Ahmedabad's historic core was enclosed by a wall with 12 gates, and its wealth later earned it the nickname Manchester of India."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Ahmedabad"
+  },
+  {
+    "id": "council-constance-1414",
+    "title": "Council of Constance ends the Western Schism",
+    "category": "revolution",
+    "year": 1414,
+    "endYear": 1418,
+    "place": "Konstanz, Germany",
+    "lat": 47.6633,
+    "lng": 9.175,
+    "iso3": [
+      "DEU",
+      "ITA",
+      "CZE"
+    ],
+    "importance": 3,
+    "summary": "An ecumenical council deposes rival popes, elects Martin V and burns reformer Jan Hus despite his safe-conduct.",
+    "details": "Meeting from 1414 to 1418, the council deposed the Avignon and Pisan claimants and accepted Gregory XII's resignation, ending the Western Schism with the election of Martin V in 1417. It also condemned Jan Hus, who was burned at Constance on 6 July 1415. His death helped ignite the Hussite Wars in Bohemia.",
+    "whyItMattered": "It healed the papal schism, tried to make councils superior to popes, and turned Jan Hus into a martyr whose followers defied Rome.",
+    "people": [
+      "Jan Hus",
+      "Martin V",
+      "Sigismund, Holy Roman Emperor"
+    ],
+    "facts": [
+      "It was the last papal election held outside Italy.",
+      "Hus had been promised safe conduct to attend the council, yet was imprisoned, tried and burned as a heretic."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Council_of_Constance"
+  },
+  {
+    "id": "ceuta-1415",
+    "title": "Portugal captures Ceuta in North Africa",
+    "category": "war",
+    "year": 1415,
+    "month": 8,
+    "day": 21,
+    "place": "Ceuta, Spain",
+    "lat": 35.8894,
+    "lng": -5.3213,
+    "iso3": [
+      "PRT",
+      "MAR",
+      "ESP"
+    ],
+    "importance": 2,
+    "summary": "King John I of Portugal storms the Marinid port of Ceuta, beginning the Portuguese Empire's expansion into Africa.",
+    "details": "On 21 August 1415 a Portuguese force led by King John I, with his sons including Prince Henry the Navigator, captured Ceuta across the Strait of Gibraltar. The city gave Portugal a base to control Moroccan trade and raid the African coast. Ceuta remained Portuguese until Spain took it over in 1668.",
+    "whyItMattered": "It is usually taken as the first step of European overseas expansion, setting precedents for conquest, fortification and maritime empire.",
+    "people": [
+      "John I of Portugal",
+      "Henry the Navigator"
+    ],
+    "facts": [
+      "Ceuta remained in Portuguese hands until 1668, when it passed to Spain and remains a Spanish exclave today.",
+      "Portuguese chroniclers said the capture was motivated by crusading zeal, the chance for noble glory and the profit of Moroccan trade."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Portuguese_conquest_of_Ceuta"
+  },
+  {
+    "id": "battle-agincourt-1415",
+    "title": "Battle of Agincourt",
+    "category": "war",
+    "year": 1415,
+    "month": 10,
+    "day": 25,
+    "place": "Azincourt, France",
+    "lat": 50.4636,
+    "lng": 2.1289,
+    "iso3": [
+      "FRA",
+      "GBR"
+    ],
+    "importance": 3,
+    "summary": "Henry V's outnumbered English longbowmen annihilate a French army mired in mud, cementing his claim to France.",
+    "details": "On 25 October 1415, Henry V's expeditionary force, weakened by dysentery and hunger, was cornered by a much larger French army near Azincourt. Massed longbow fire and the crowded muddy field broke repeated French charges; Henry then ordered prisoners killed as the French reserves gathered. Around 6,000 French died, including much of the nobility.",
+    "whyItMattered": "It made Henry V heir to France in the Treaty of Troyes and became a defining English victory and French national trauma.",
+    "people": [
+      "Henry V of England",
+      "Charles d'Albret"
+    ],
+    "facts": [
+      "Around 6,000 French soldiers were killed, including three dukes and nine counts, against perhaps a few hundred English dead.",
+      "Henry V later married Catherine of Valois and was recognised as heir to the French throne in the 1420 Treaty of Troyes."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Agincourt"
+  },
+  {
+    "id": "lam-son-uprising-1418",
+    "title": "Le Loi's Lam Son uprising drives out the Ming",
+    "category": "revolution",
+    "year": 1418,
+    "endYear": 1427,
+    "place": "Lam Son, Vietnam",
+    "lat": 19.85,
+    "lng": 105.35,
+    "iso3": [
+      "VNM",
+      "CHN"
+    ],
+    "importance": 3,
+    "summary": "Le Loi leads a ten-year guerrilla war from the hills of Thanh Hoa that expels Ming armies and founds the Later Le dynasty.",
+    "details": "Le Loi raised a revolt at Lam Son in 1418 and, with the strategist Nguyen Trai, turned scattered resistance into a national movement. Vietnamese forces crushed Ming relief armies at Tot Dong and Chi Lang in 1427, and the Ming agreed to withdraw. Le Loi became King Le Thai To, founding the Later Le dynasty in 1428.",
+    "whyItMattered": "It ended Chinese occupation and made Le Loi and Nguyen Trai national heroes whose proclamation of victory is still read in Vietnam.",
+    "people": [
+      "Le Loi",
+      "Nguyen Trai",
+      "Le Lai"
+    ],
+    "facts": [
+      "When Le Loi was surrounded in 1419, his follower Le Lai dressed as the leader and sacrificed himself to buy his escape.",
+      "Nguyen Trai's 1428 Binh Ngo dai cao, or Great Proclamation on the Pacification of the Wu, is considered one of Vietnam's founding texts."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Lam_S%C6%A1n_uprising"
+  },
+  {
+    "id": "hussite-wars-1419",
+    "title": "Hussite Wars engulf Bohemia",
+    "category": "revolution",
+    "year": 1419,
+    "endYear": 1434,
+    "place": "Prague, Czechia",
+    "lat": 50.0875,
+    "lng": 14.4213,
+    "iso3": [
+      "CZE",
+      "DEU"
+    ],
+    "importance": 3,
+    "summary": "Followers of the executed reformer Jan Hus fight five papal crusades and split among themselves before moderates win.",
+    "details": "After the 1419 Defenestration of Prague, Hussite factions led by Jan Žižka used wagon forts and firearms to defeat repeated Catholic crusades. Radical Taborites and moderate Utraquists then fought each other; the Taborites were destroyed at Lipany in 1434. The Compact of Basel in 1436 gave Bohemia a limited religious settlement.",
+    "whyItMattered": "It was Europe's first national religious revolution, showing that a well-organised movement could defy pope and emperor for over a decade.",
+    "people": [
+      "Jan Hus",
+      "Jan Žižka",
+      "Sigismund, Holy Roman Emperor",
+      "Prokop the Great"
+    ],
+    "facts": [
+      "Hussite defenders used mobile wagon forts, chained together and manned by handgunners and crossbowmen, to repel cavalry charges.",
+      "Jan Žižka, blind in one eye and later in both, led Hussite armies to a string of victories before his death in 1424."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Hussite_Wars"
+  },
+  {
+    "id": "forbidden-city-1421",
+    "title": "Forbidden City becomes the Ming capital",
+    "category": "city",
+    "year": 1421,
+    "place": "Beijing, China",
+    "lat": 39.9163,
+    "lng": 116.3972,
+    "iso3": [
+      "CHN"
+    ],
+    "importance": 2,
+    "summary": "After 14 years of building, the Forbidden City is finished and Beijing becomes the permanent seat of Ming power.",
+    "details": "The Yongle Emperor ordered the palace complex built from 1406, using precious logs from southwestern forests and requiring more than a million workers. Completed in 1420, the Forbidden City became the residence and ceremonial centre for 24 Ming and Qing emperors, who ruled from it until 1924. The court moved to Beijing in 1421.",
+    "whyItMattered": "It anchored Beijing as China's capital for five centuries and remains the world's largest preserved royal palace complex.",
+    "people": [
+      "Yongle Emperor"
+    ],
+    "facts": [
+      "The Forbidden City has 980 surviving buildings with 8,886 bays of rooms; the popular claim of 9,999 rooms is a myth.",
+      "Since 1925 its palaces have housed the Palace Museum, whose collections descend from the imperial collections."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Forbidden_City"
+  },
+  {
+    "id": "aztec-triple-alliance-1428",
+    "title": "Aztec Triple Alliance founds the Aztec Empire",
+    "category": "revolution",
+    "year": 1428,
+    "place": "Valley of Mexico, Mexico",
+    "lat": 19.43,
+    "lng": -99.13,
+    "iso3": [
+      "MEX"
+    ],
+    "importance": 3,
+    "summary": "Tenochtitlan, Texcoco and Tlacopan defeat the Tepanecs of Azcapotzalco and form the alliance that becomes the Aztec Empire.",
+    "details": "Under Itzcoatl of Tenochtitlan, the Mexica joined Texcoco and Tlacopan to overthrow Azcapotzalco in a war that ended around 1428. The three city-states shared booty and tribute, but Tenochtitlan quickly became the dominant partner. The empire expanded through conquest and tribute until Spanish and native allies destroyed it in 1521.",
+    "whyItMattered": "It created the Aztec Empire, which dominated Mesoamerica for 93 years and left a deep mark on Mexican culture and history.",
+    "people": [
+      "Itzcoatl",
+      "Nezahualcoyotl"
+    ],
+    "facts": [
+      "The alliance's three capitals were Tenochtitlan, Texcoco and Tlacopan, with Tenochtitlan supplying the military leadership.",
+      "The empire was less a single state than a tribute network, leaving conquered cities to govern themselves if they paid."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Aztec_Empire"
+  },
+  {
+    "id": "siege-orleans-1429",
+    "title": "Joan of Arc lifts the siege of Orleans",
+    "category": "war",
+    "year": 1429,
+    "month": 5,
+    "day": 8,
+    "place": "Orléans, France",
+    "lat": 47.9029,
+    "lng": 1.9093,
+    "iso3": [
+      "FRA",
+      "GBR"
+    ],
+    "importance": 3,
+    "summary": "A teenage peasant girl rallies French defenders and forces the English to abandon their siege of Orleans in nine days.",
+    "details": "Joan of Arc arrived at Orleans on 29 April 1429 with a small relief force and, despite being wounded twice, helped storm the English bastion of Les Tourelles on 7 May. The English abandoned the siege the next day, ending their best chance to conquer France. Joan was captured in 1430 and burned at Rouen in 1431.",
+    "whyItMattered": "It turned the Hundred Years' War in France's favour and made Joan a national heroine, though the English burned her as a heretic.",
+    "people": [
+      "Joan of Arc",
+      "Jean de Dunois",
+      "William de la Pole"
+    ],
+    "facts": [
+      "The siege lasted from 12 October 1428-8 May 1429, and collapsed only nine days after Joan arrived.",
+      "Joan was wounded twice during the siege, first in the foot and then in the shoulder by an English arrow."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Siege_of_Orl%C3%A9ans_(1428%E2%80%931429)"
+  },
+  {
+    "id": "angkor-sacked-1431",
+    "title": "Ayutthaya sacks Angkor",
+    "category": "city",
+    "year": 1431,
+    "place": "Angkor, Cambodia",
+    "lat": 13.4125,
+    "lng": 103.867,
+    "iso3": [
+      "KHM",
+      "THA"
+    ],
+    "importance": 2,
+    "summary": "Siamese armies take and loot the Khmer capital, and Cambodia's court shifts south to Longvek as Angkor is abandoned.",
+    "details": "After decades of Siamese-Khmer war, Ayutthaya sacked Angkor in 1431 and left the great temple city to decline. The Khmer court moved south toward Phnom Penh and eventually Longvek, while Angkor Wat remained a Buddhist pilgrimage site. The jungle swallowed the city, which was never fully lost to local people.",
+    "whyItMattered": "It ended the Khmer Empire's great capital and shifted mainland Southeast Asia's balance of power toward Ayutthaya.",
+    "people": [],
+    "facts": [
+      "Angkor Wat, built in the 12th century under Suryavarman II, is the largest religious monument in the world.",
+      "Even after the court left, Buddhist monks kept Angkor Wat active, preventing its complete abandonment."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Angkor"
+  },
+  {
+    "id": "pachacuti-1438",
+    "title": "Pachacuti transforms Cusco into an empire",
+    "category": "revolution",
+    "year": 1438,
+    "place": "Cusco, Peru",
+    "lat": -13.5319,
+    "lng": -71.9675,
+    "iso3": [
+      "PER"
+    ],
+    "importance": 3,
+    "summary": "Pachacuti defeats the Chancas, rebuilds Cusco and launches the expansion that creates the Inca Empire.",
+    "details": "Pachacuti Inca Yupanqui took power around 1438 after Cusco defeated the neighbouring Chancas and reigned until 1471. He rebuilt Cusco with stone palaces and the Coricancha sun temple and is credited with building Machu Picchu as a royal estate. His armies and successors expanded Inca rule along the Andes from Ecuador to central Chile.",
+    "whyItMattered": "He turned a small highland chiefdom into the largest empire in the pre-Columbian Americas and made Cusco its monumental capital.",
+    "people": [
+      "Pachacuti",
+      "Topa Inca Yupanqui"
+    ],
+    "facts": [
+      "Most archaeologists believe Machu Picchu was built as a royal estate for Pachacuti in the mid-15th century.",
+      "The name Pachacuti comes from Quechua words meaning 'the turn of the world', and the Inca ruler is often called the world-turner."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Pachacuti"
+  },
+  {
+    "id": "council-florence-1439",
+    "title": "Council of Florence proclaims church union",
+    "category": "revolution",
+    "year": 1439,
+    "place": "Florence, Italy",
+    "lat": 43.7696,
+    "lng": 11.2558,
+    "iso3": [
+      "ITA",
+      "GRC",
+      "TUR"
+    ],
+    "importance": 2,
+    "summary": "Pope Eugene IV and Byzantine Emperor John VIII sign a union of Eastern and Western churches, but it fails to win Orthodox backing.",
+    "details": "Transferred from Ferrara to Florence, the council signed the decree Laetentur Caeli on 6 July 1439 with Greek bishops, including Emperor John VIII Palaiologos. It also received delegations from the Coptic and Ethiopian churches. Most Orthodox clergy and people rejected the union, which collapsed after Constantinople fell in 1453.",
+    "whyItMattered": "It briefly reunited Christianity's two great branches and exposed the Byzantine Empire's desperate need for Western military aid.",
+    "people": [
+      "Pope Eugene IV",
+      "John VIII Palaiologos",
+      "Mark of Ephesus"
+    ],
+    "facts": [
+      "Mark of Ephesus refused to sign the union decree, the only Eastern bishop present to withhold his signature.",
+      "In 1441 the council received four Ethiopian delegates sent by Emperor Zara Yaqob, along with Coptic envoys."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Council_of_Florence"
+  },
+  {
+    "id": "mayapan-fall-1441",
+    "title": "Maya revolt destroys Mayapan",
+    "category": "war",
+    "year": 1441,
+    "place": "Mayapan, Mexico",
+    "lat": 20.6294,
+    "lng": -89.4617,
+    "iso3": [
+      "MEX"
+    ],
+    "importance": 2,
+    "summary": "The Xiu family leads a revolt against the ruling Cocom, sacks the Maya capital of Mayapan and leaves it burned and abandoned.",
+    "details": "Mayapan had dominated the northern Yucatan since the 1220s as a confederation of noble families under Cocom rule. In 1441 Ah Xiu Xupan of the Xiu family rebelled, killed nearly all the Cocom and sacked the city. Yucatan then broke into rival provinces and towns, which the Spanish later found easier to divide and conquer.",
+    "whyItMattered": "It ended the last Maya capital to rule much of Yucatan and began a century of fragmentation that eased the 16th-century Spanish conquest.",
+    "people": [
+      "Ah Xiu Xupan"
+    ],
+    "facts": [
+      "Only one member of the Cocom family survived, according to tradition a son who was away in Honduras on a trading mission.",
+      "Archaeology shows Mayapan was a planned, walled city of about 15,000 to 17,000 people with more than 4,000 structures."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Mayapan"
+  },
+  {
+    "id": "battle-varna-1444",
+    "title": "Battle of Varna",
+    "category": "war",
+    "year": 1444,
+    "month": 11,
+    "day": 10,
+    "place": "Varna, Bulgaria",
+    "lat": 43.2141,
+    "lng": 27.9147,
+    "iso3": [
+      "BGR",
+      "TUR",
+      "HUN",
+      "POL"
+    ],
+    "importance": 2,
+    "summary": "Ottoman sultan Murad II destroys a Polish-Hungarian crusade, killing King Władysław III and ending hopes of halting the Turks.",
+    "details": "On 10 November 1444, a crusader army led by King Władysław III of Poland and Hungary and John Hunyadi met Murad II near Varna. The young king was killed in a failed cavalry charge and his army was wrecked; Hunyadi escaped. The defeat left the Balkans open to Ottoman advance and made Varna a Polish national legend.",
+    "whyItMattered": "It was the last serious attempt to drive the Ottomans out of Europe before 1453 and sealed Ottoman control of Bulgaria.",
+    "people": [
+      "Murad II",
+      "Władysław III of Poland",
+      "John Hunyadi"
+    ],
+    "facts": [
+      "King Władysław III was killed, and his body was never found; Poles still call him Władysław of Varna.",
+      "The crusade broke the ten-year Peace of Szeged signed with Murad II earlier in 1444."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Battle_of_Varna"
+  },
+  {
+    "id": "hangul-1446",
+    "title": "King Sejong publishes the Hangul alphabet",
+    "category": "science",
+    "year": 1446,
+    "month": 10,
+    "day": 9,
+    "place": "Seoul, South Korea",
+    "lat": 37.5665,
+    "lng": 126.978,
+    "iso3": [
+      "KOR",
+      "PRK"
+    ],
+    "importance": 3,
+    "summary": "Joseon Korea's King Sejong issues a phonetic alphabet designed so ordinary people can learn to read and write.",
+    "details": "Sejong the Great developed the script with scholars around 1443 and published it in 1446 as the Hunminjeongeum, 'the correct sounds for teaching the people'. Its consonant shapes reflect the mouth and tongue positions used to pronounce them. Korea now celebrates Hangul Day on 9 October.",
+    "whyItMattered": "It is one of the few alphabets with a documented creator and date, and it helped give Korea one of the world's highest literacy rates.",
+    "people": [
+      "Sejong the Great"
+    ],
+    "facts": [
+      "Hangul's consonant letters were shaped to imitate the speech organs making their sounds, and vowels combine symbols for heaven, earth and human.",
+      "Elite scholars long looked down on Hangul as vulgar; it became Korea's dominant script only in the late 19th and 20th centuries."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Hangul"
+  },
+  {
+    "id": "tumu-crisis-1449",
+    "title": "Tumu Crisis: Mongols capture a Ming emperor",
+    "category": "war",
+    "year": 1449,
+    "month": 9,
+    "day": 1,
+    "place": "Tumu, China",
+    "lat": 40.4,
+    "lng": 115.5,
+    "iso3": [
+      "CHN",
+      "MNG"
+    ],
+    "importance": 2,
+    "summary": "Oirat Mongols destroy a huge Ming army and capture Emperor Yingzong, the worst Ming defeat of the 15th century.",
+    "details": "Esen Taishi, ruler of the Oirat Mongols, invaded northern China in July 1449. Emperor Yingzong, pushed by eunuch Wang Zhen, led an ill-prepared army that was surrounded and destroyed at Tumu on 1 September; the emperor was captured and Wang Zhen killed. Yu Qian rallied Beijing's defences, and the emperor returned in 1450.",
+    "whyItMattered": "It exposed Ming military weakness, nearly caused a move of the capital south and led to a fortified Beijing and a lasting Mongol threat.",
+    "people": [
+      "Esen Taishi",
+      "Emperor Yingzong of Ming",
+      "Yu Qian",
+      "Wang Zhen"
+    ],
+    "facts": [
+      "Emperor Yingzong was captured alive and held by the Mongols for about a year before being released in 1450.",
+      "His brother took the throne as the Jingtai Emperor, and when Yingzong returned he was placed under house arrest until a coup in 1457."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Tumu_Crisis"
+  },
+  {
+    "id": "gutenberg-press-1450",
+    "title": "Gutenberg's printing press transforms Europe",
+    "category": "science",
+    "year": 1450,
+    "place": "Mainz, Germany",
+    "lat": 50,
+    "lng": 8.2711,
+    "iso3": [
+      "DEU"
+    ],
+    "importance": 3,
+    "summary": "Johannes Gutenberg combines movable metal type, oil-based ink and a screw press to mass-produce books in Mainz.",
+    "details": "By about 1450 Gutenberg had built a working press in Mainz, adapting wine-press technology to print with durable metal type cast from lead, tin and antimony. Around 1455 he completed the 42-line Gutenberg Bible, printing about 180 copies. By 1500 European presses had produced an estimated 20 million volumes.",
+    "whyItMattered": "Printing multiplied books, literacy and cheap pamphlets, making the Reformation and the Scientific Revolution possible.",
+    "people": [
+      "Johannes Gutenberg",
+      "Johann Fust",
+      "Peter Schöffer"
+    ],
+    "facts": [
+      "About 180 copies of the Gutenberg Bible were printed, roughly three-quarters on paper and the rest on vellum.",
+      "By 1500, presses across Europe had produced an estimated 20 million books, up from almost none fifty years earlier."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Johannes_Gutenberg"
+  },
+  {
+    "id": "lodi-dynasty-1451",
+    "title": "Lodi dynasty takes power in Delhi",
+    "category": "revolution",
+    "year": 1451,
+    "place": "Delhi, India",
+    "lat": 28.6139,
+    "lng": 77.209,
+    "iso3": [
+      "IND"
+    ],
+    "importance": 2,
+    "summary": "Bahlul Lodi, an Afghan noble, founds the last Delhi Sultanate dynasty, which rules from Delhi until 1526.",
+    "details": "Bahlul Lodi replaced the Sayyid dynasty in 1451 and recovered much of the Ganges plain and Punjab from regional rulers. His son Sikandar Lodi made Agra a second capital in 1504 and patronised Persian letters. The dynasty ended when Babur defeated Ibrahim Lodi at Panipat in 1526, opening the Mughal era.",
+    "whyItMattered": "The Lodis were the last Delhi Sultanate dynasty, and their fall at Panipat in 1526 opened northern India to the Mughal Empire.",
+    "people": [
+      "Bahlul Lodi",
+      "Sikandar Lodi",
+      "Ibrahim Lodi"
+    ],
+    "facts": [
+      "The Lodi dynasty ruled from 1451 to 1526 and was the fifth and final dynasty of the Delhi Sultanate.",
+      "Sikandar Lodi founded Agra as a new capital in 1504; tombs of later Lodis stand in Delhi's Lodi Garden."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Lodi_dynasty"
+  },
+  {
+    "id": "fall-constantinople-1453",
+    "title": "Fall of Constantinople",
+    "category": "war",
+    "year": 1453,
+    "month": 5,
+    "day": 29,
+    "place": "Istanbul, Turkey",
+    "lat": 41.0082,
+    "lng": 28.9784,
+    "iso3": [
+      "TUR",
+      "GRC",
+      "ITA"
+    ],
+    "importance": 3,
+    "summary": "Mehmed II's Ottoman army storms Constantinople after a 53-day siege, ending the Byzantine Empire after 1,100 years.",
+    "details": "Sultan Mehmed II, aged 21, battered the Theodosian Walls with huge bombards and, on 29 May 1453, his troops broke through and took the city. Emperor Constantine XI died in the fighting, and thousands of civilians were killed or enslaved. Mehmed made Constantinople his capital and turned Hagia Sophia into a mosque.",
+    "whyItMattered": "It ended the Roman Empire, made the Ottomans a European great power and is often taken as the close of the Middle Ages.",
+    "people": [
+      "Mehmed II",
+      "Constantine XI Palaiologos",
+      "Orban"
+    ],
+    "facts": [
+      "A giant cannon built by the Hungarian founder Orban fired stone balls weighing about 600 pounds and took three hours to reload.",
+      "Some 30,000 civilians were reportedly enslaved and sold in Edirne, Bursa and Ankara after the city fell."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Fall_of_Constantinople"
+  },
+  {
+    "id": "wars-of-the-roses-1455",
+    "title": "Wars of the Roses divide England",
+    "category": "war",
+    "year": 1455,
+    "endYear": 1487,
+    "place": "England, Britain",
+    "lat": 53.5,
+    "lng": -2,
+    "iso3": [
+      "GBR"
+    ],
+    "importance": 3,
+    "summary": "Lancaster and York fight a 32-year civil war for the English throne that destroys the Plantagenet line and raises the Tudors.",
+    "details": "Starting with the first Battle of St Albans in 1455, rival branches of the royal house fought for the crown. Edward IV took the throne in 1461, Henry VI was murdered in 1471, and Richard III fell at Bosworth in 1485. Henry VII married Elizabeth of York and defeated the last Yorkist rising at Stoke Field in 1487.",
+    "whyItMattered": "It ended the Plantagenet dynasty, killed much of the old nobility and cleared the way for Tudor centralisation.",
+    "people": [
+      "Henry VI of England",
+      "Edward IV of England",
+      "Richard III of England",
+      "Henry VII of England"
+    ],
+    "facts": [
+      "The traditional end date is 1485, when Henry Tudor defeated Richard III at Bosworth, but fighting continued until Stoke Field in 1487.",
+      "The 1461 Battle of Towton was the largest and bloodiest battle ever fought on English soil."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Wars_of_the_Roses"
+  },
+  {
+    "id": "onin-war-1467",
+    "title": "Onin War devastates Kyoto and opens the Sengoku age",
+    "category": "war",
+    "year": 1467,
+    "endYear": 1477,
+    "place": "Kyoto, Japan",
+    "lat": 35.0116,
+    "lng": 135.7681,
+    "iso3": [
+      "JPN"
+    ],
+    "importance": 3,
+    "summary": "A succession fight between two great samurai houses turns Kyoto into a battlefield and launches a century of civil war.",
+    "details": "The Onin War began in 1467 as a dispute between Hosokawa Katsumoto and Yamana Sōzen over who would succeed shogun Ashikaga Yoshimasa. Fighting spread across Japan while much of Kyoto burned; the shogun devoted himself to art, building the Silver Pavilion. The war ended in 1477 with no clear winner, opening the Sengoku period of warring states.",
+    "whyItMattered": "It destroyed the Ashikaga shogunate's authority and began the Sengoku period, a century of civil war that ended only under Oda Nobunaga and Toyotomi Hideyoshi.",
+    "people": [
+      "Ashikaga Yoshimasa",
+      "Hosokawa Katsumoto",
+      "Yamana Sōzen"
+    ],
+    "facts": [
+      "Kyoto was so devastated that residents reportedly called the conflict 'the last war' for centuries afterward.",
+      "Shogun Ashikaga Yoshimasa built the Ginkaku-ji, or Silver Pavilion, while the war raged and became a patron of Zen arts."
+    ],
+    "source": "https://en.wikipedia.org/wiki/%C5%8Cnin_War"
+  },
+  {
+    "id": "songhai-timbuktu-1469",
+    "title": "Songhai takes Timbuktu under Sunni Ali",
+    "category": "war",
+    "year": 1469,
+    "place": "Timbuktu, Mali",
+    "lat": 16.7735,
+    "lng": -3.0074,
+    "iso3": [
+      "MLI"
+    ],
+    "importance": 2,
+    "summary": "Sunni Ali brings the trading city of Timbuktu under Songhai control and builds the small Niger kingdom into an empire.",
+    "details": "Sunni Ali, who ruled Songhai from about 1464, took advantage of Timbuktu's request for protection from Tuareg overlords and occupied the city in 1469. He also captured Djenne in 1473 after a siege that starved it into surrender. His conquests made Songhai the largest empire in West African history, though he was often at odds with Timbuktu's scholars.",
+    "whyItMattered": "Songhai's control of Timbuktu and Djenne gave it the gold and salt trade of the Niger bend and set up the empire's golden age under the Askias.",
+    "people": [
+      "Sunni Ali"
+    ],
+    "facts": [
+      "Timbuktu's rulers sought Songhai protection in 1469; some chronicles date Sunni Ali's capture to 1468.",
+      "Sunni Ali's fleet on the Niger helped him starve Djenne into surrender in 1473."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Sonni_Ali"
+  },
+  {
+    "id": "inca-conquer-chimu-1470",
+    "title": "Inca conquer the Chimu kingdom",
+    "category": "war",
+    "year": 1470,
+    "place": "Chan Chan, Peru",
+    "lat": -8.1044,
+    "lng": -79.0747,
+    "iso3": [
+      "PER"
+    ],
+    "importance": 2,
+    "summary": "Topa Inca Yupanqui defeats Chimor, the great coastal kingdom ruled from Chan Chan, bringing the northern Andes under Inca rule.",
+    "details": "Around 1470 the Inca army under Topa Inca Yupanqui, son of Pachacuti, conquered Chimor, the largest rival state in the Andes, centred on the adobe city of Chan Chan. Inca conquest began in the 1470s against the Chimu ruler Minchançaman, and Chimu goldsmiths were later resettled in Cusco. The Inca Empire now stretched from Ecuador to Chile.",
+    "whyItMattered": "The conquest removed the Incas' last great rival and made the empire the dominant power of the Andean world on the eve of European contact.",
+    "people": [
+      "Topa Inca Yupanqui",
+      "Pachacuti"
+    ],
+    "facts": [
+      "Chan Chan, Chimor's capital, was the largest adobe-built city in the pre-Columbian Americas, covering about 20 square km.",
+      "Inca rule over Chimor lasted only about half a century before Spanish forces arrived in 1532."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Chimor"
+  },
+  {
+    "id": "cham-war-1471",
+    "title": "Dai Viet destroys the Champa kingdom",
+    "category": "war",
+    "year": 1471,
+    "month": 3,
+    "day": 22,
+    "place": "Vijaya, Vietnam",
+    "lat": 13.9,
+    "lng": 109.1,
+    "iso3": [
+      "VNM"
+    ],
+    "importance": 2,
+    "summary": "Emperor Le Thanh Tong's army storms Vijaya, executes or enslaves tens of thousands and ends Champa as a major power.",
+    "details": "Le Thanh Tong launched a massive invasion in late 1470 after Cham raids, and on 22 March 1471 his cannon breached Vijaya's walls. Vietnamese chronicles claim 60,000 Cham were killed, 40,000 executed and 30,000 captured, though these figures are disputed. Champa was reduced to a small rump state and disappeared in the 19th century.",
+    "whyItMattered": "It removed Champa as a rival, extended Vietnamese power far down the coast and shaped the modern border and Vietnam's Cham minority.",
+    "people": [
+      "Le Thanh Tong",
+      "Tra Toan"
+    ],
+    "facts": [
+      "Vietnamese sources say Vijaya fell on 22 March 1471 after a four-day siege in which cannon blasted a breach in the walls.",
+      "After 1471 the Vietnamese border moved south from the Hai Van Pass to the Cu Mong Pass, opening the way for later expansion."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Champa%E2%80%93%C4%90%E1%BA%A1i_Vi%E1%BB%87t_War_(1471)"
+  },
+  {
+    "id": "demak-founded-1475",
+    "title": "Demak becomes Java's first Muslim state",
+    "category": "revolution",
+    "year": 1475,
+    "place": "Demak, Indonesia",
+    "lat": -6.894,
+    "lng": 110.6384,
+    "iso3": [
+      "IDN"
+    ],
+    "importance": 2,
+    "summary": "Raden Patah establishes the port sultanate of Demak on Java's north coast, the first Muslim state on the island.",
+    "details": "Raden Patah, traditionally linked to Majapahit's royal line, took power at Demak around 1475 and broke with the Hindu-Buddhist Majapahit Empire in 1478. Backed by the Wali Songo, the nine Muslim saints of Java, Demak spread Islam along the north coast. It later absorbed Majapahit's remaining centre at Daha in 1518.",
+    "whyItMattered": "It was the first Muslim state in Java and helped make Islam the dominant religion of the island and much of maritime Southeast Asia.",
+    "people": [
+      "Raden Patah"
+    ],
+    "facts": [
+      "The Wali Songo, nine semi-legendary Muslim teachers, are credited with spreading Islam in Java under Demak's patronage.",
+      "Demak's rise signalled the decline of Majapahit, whose last stronghold at Daha fell to Demak in 1518."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Demak_Sultanate"
+  },
+  {
+    "id": "spanish-inquisition-1478",
+    "title": "Spanish Inquisition established",
+    "category": "revolution",
+    "year": 1478,
+    "place": "Seville, Spain",
+    "lat": 37.3891,
+    "lng": -5.9845,
+    "iso3": [
+      "ESP"
+    ],
+    "importance": 2,
+    "summary": "Ferdinand and Isabella obtain papal authority to root out heresy, creating a state-run Inquisition that outlives them by centuries.",
+    "details": "Pope Sixtus IV authorised the tribunal in 1478 at the request of the Catholic Monarchs, and the first inquisitors were appointed in 1480. Its first public execution, in Seville on 6 February 1481, burned six people. Modern scholarship estimates the Inquisition prosecuted some 150,000 people and executed 3,000 to 5,000.",
+    "whyItMattered": "It made religious conformity a tool of royal power and shaped Spain's identity, driving the expulsion of Jews in 1492 and later of Muslims.",
+    "people": [
+      "Ferdinand II of Aragon",
+      "Isabella I of Castile",
+      "Tomás de Torquemada",
+      "Pope Sixtus IV"
+    ],
+    "facts": [
+      "The first auto de fe execution took place in Seville on 6 February 1481, when six people were burned alive.",
+      "Its first Grand Inquisitor, the Dominican Tomás de Torquemada, was also Queen Isabella's confessor."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Spanish_Inquisition"
+  },
+  {
+    "id": "great-stand-ugra-1480",
+    "title": "Great Stand on the Ugra River",
+    "category": "war",
+    "year": 1480,
+    "place": "Ugra River, Russia",
+    "lat": 54.6,
+    "lng": 35.3,
+    "iso3": [
+      "RUS"
+    ],
+    "importance": 2,
+    "summary": "Ivan III's Muscovite army faces down Akhmat Khan of the Great Horde, ending Mongol tribute and Tatar overlordship.",
+    "details": "After Ivan III stopped paying tribute, Akhmat Khan marched north in 1480 and faced Muscovite forces on the Ugra River for weeks. A Tatar attempt to cross failed and, with Lithuanian help absent, Akhmat withdrew. Russian historiography treats the standoff as the end of the Tatar yoke, though the Great Horde survived until 1502.",
+    "whyItMattered": "It marked Muscovy's emergence as a fully sovereign power and a stepping stone in the rise of the Russian state.",
+    "people": [
+      "Ivan III of Russia",
+      "Akhmat Khan"
+    ],
+    "facts": [
+      "The two armies faced each other across the Ugra for weeks, and the decisive moments came without a pitched battle.",
+      "Akhmat Khan was killed in 1481, and the Great Horde was finally destroyed in 1502."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Great_Stand_on_the_Ugra_River"
+  },
+  {
+    "id": "diogo-cao-congo-1482",
+    "title": "Diogo Cao reaches the Congo River",
+    "category": "exploration",
+    "year": 1482,
+    "month": 8,
+    "place": "Congo River, Angola",
+    "lat": -6.08,
+    "lng": 12.35,
+    "iso3": [
+      "AGO",
+      "COD",
+      "PRT",
+      "COG"
+    ],
+    "importance": 2,
+    "summary": "Portuguese captain Diogo Cao sails up the Congo River and plants a stone pillar, opening direct contact with the Kingdom of Kongo.",
+    "details": "In August 1482 Diogo Cao, sailing for King John II of Portugal, reached the mouth of the Congo River and erected a padrão, a stone pillar topped with a cross. When messengers sent to find Kongo's king did not return, he seized four local people and took them to Lisbon, returning them as envoys in 1484. The voyage began Portugal's long entanglement with Kongo.",
+    "whyItMattered": "It brought the Kingdom of Kongo into direct contact with Europe, starting diplomacy, missionisation and eventually the transatlantic slave trade.",
+    "people": [
+      "Diogo Cão",
+      "John II of Portugal",
+      "Nzinga a Nkuwu"
+    ],
+    "facts": [
+      "Cao set up carved stone pillars called padrões to mark Portuguese claims, and the one at Shark Point stood until the Dutch destroyed it in 1642.",
+      "On his second voyage, in 1484 to 1486, he returned four Kongo men he had taken to Lisbon as envoys and sailed as far as Cape Cross in modern Namibia."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Diogo_C%C3%A3o"
+  },
+  {
+    "id": "templo-mayor-1487",
+    "title": "Templo Mayor rededicated in Tenochtitlan",
+    "category": "city",
+    "year": 1487,
+    "month": 12,
+    "day": 19,
+    "place": "Mexico City, Mexico",
+    "lat": 19.4326,
+    "lng": -99.1332,
+    "iso3": [
+      "MEX"
+    ],
+    "importance": 2,
+    "summary": "Emperor Ahuitzotl consecrates the final, enlarged Templo Mayor, whose reported mass sacrifices became legendary.",
+    "details": "On 19 December 1487 Ahuitzotl dedicated the seventh and largest stage of Tenochtitlan's Templo Mayor, the twin-pyramid temple to Huitzilopochtli and Tlaloc. Post-conquest chroniclers say 80,400 captives were sacrificed during four days of feasting, though scholars regard that figure as exaggerated. The temple was demolished by the Spanish in 1521.",
+    "whyItMattered": "It marked the peak of Aztec imperial ritual and state power just a generation before the Spanish conquest.",
+    "people": [
+      "Ahuitzotl"
+    ],
+    "facts": [
+      "The temple's final dedication in 1487 was celebrated with days of feasting, dancing and sacrifices reported by post-conquest chroniclers.",
+      "The Spanish destroyed the Templo Mayor in 1521, and the Mexico City Metropolitan Cathedral was later built beside its ruins."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Templo_Mayor"
+  },
+  {
+    "id": "dias-cape-1488",
+    "title": "Dias rounds the Cape of Good Hope",
+    "category": "exploration",
+    "year": 1488,
+    "month": 2,
+    "place": "Cape of Good Hope, South Africa",
+    "lat": -34.3568,
+    "lng": 18.474,
+    "iso3": [
+      "ZAF",
+      "PRT"
+    ],
+    "importance": 2,
+    "summary": "Portuguese captain Bartolomeu Dias becomes the first European known to sail around Africa's southern tip.",
+    "details": "Dias left Lisbon in 1487 with two caravels and a supply ship, sailed far southwest into the Atlantic and caught winds that carried him past Africa's southern tip in February 1488. He erected stone padrões and reached the Fish River before turning back. His route let Vasco da Gama reach India ten years later.",
+    "whyItMattered": "It proved that the Atlantic and Indian oceans were connected and opened the sea road from Europe to Asia.",
+    "people": [
+      "Bartolomeu Dias",
+      "John II of Portugal"
+    ],
+    "facts": [
+      "The Portuguese crown renamed the Cape of Storms, the name Dias reportedly gave it, the Cape of Good Hope.",
+      "Dias later sailed with Vasco da Gama's fleet and died when his ship was lost near the Cape in 1500."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Bartolomeu_Dias"
+  },
+  {
+    "id": "kongo-baptism-1491",
+    "title": "Kongo's king is baptised as Joao I",
+    "category": "revolution",
+    "year": 1491,
+    "month": 5,
+    "day": 3,
+    "place": "Mbanza Kongo, Angola",
+    "lat": -6.27,
+    "lng": 14.25,
+    "iso3": [
+      "AGO",
+      "PRT"
+    ],
+    "importance": 2,
+    "summary": "Nzinga a Nkuwu, ruler of Kongo, is baptised by Portuguese missionaries as Joao I, beginning a short-lived state conversion.",
+    "details": "After Diogo Cao's envoys arrived, Kongo's king Nzinga a Nkuwu was baptised on 3 May 1491 as Joao I, with Portuguese craftsmen and priests settling at his capital. He abandoned the faith by 1495, partly because the church demanded monogamy from a polygamous ruler. His son Afonso I later made Christianity the kingdom's official religion.",
+    "whyItMattered": "It was one of the first state encounters between an African kingdom and Atlantic Europe and began Kongo's long, conflicted relationship with Catholicism and Portugal.",
+    "people": [
+      "João I of Kongo",
+      "Afonso I of Kongo"
+    ],
+    "facts": [
+      "Joao I renounced Christianity around 1495, in part because the church required him to give up polygamy.",
+      "His son Afonso I, who succeeded in 1509, learned Portuguese and ruled as a devout Catholic king until 1543."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Jo%C3%A3o_I_of_Kongo"
+  },
+  {
+    "id": "fall-granada-1492",
+    "title": "Fall of Granada ends Muslim rule in Spain",
+    "category": "war",
+    "year": 1492,
+    "month": 1,
+    "day": 2,
+    "place": "Granada, Spain",
+    "lat": 37.1773,
+    "lng": -3.5986,
+    "iso3": [
+      "ESP"
+    ],
+    "importance": 3,
+    "summary": "Boabdil surrenders Granada and the Alhambra to Ferdinand and Isabella, ending 781 years of Muslim power in Iberia.",
+    "details": "After a ten-year campaign using artillery against Nasrid fortresses, Castilian and Aragonese forces received the keys of Granada on 2 January 1492. Boabdil went into exile as the Catholic Monarchs entered the Alhambra. The victory completed the Reconquista and gave Spain the confidence and funds to back Columbus.",
+    "whyItMattered": "It ended nearly eight centuries of Islamic states in Iberia and made the Catholic Monarchs patrons of a newly unified, expansionist Spain.",
+    "people": [
+      "Ferdinand II of Aragon",
+      "Isabella I of Castile",
+      "Boabdil"
+    ],
+    "facts": [
+      "Granada had been a tributary of Castile since 1482 and was weakened by a civil war between Boabdil and his father.",
+      "The campaign was an early example of gunpowder artillery ending sieges quickly, while the Capitulations promised religious toleration that was soon abandoned."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Granada_War"
+  },
+  {
+    "id": "alhambra-decree-1492",
+    "title": "Spain orders expulsion of its Jews",
+    "category": "migration",
+    "year": 1492,
+    "month": 3,
+    "day": 31,
+    "place": "Granada, Spain",
+    "lat": 37.1773,
+    "lng": -3.5986,
+    "iso3": [
+      "ESP",
+      "PRT",
+      "TUR",
+      "MAR",
+      "ITA"
+    ],
+    "importance": 2,
+    "summary": "Ferdinand and Isabella decree that unconverted Jews must leave Castile and Aragon by the end of July 1492.",
+    "details": "Issued on 31 March 1492, the Alhambra Decree gave Jews until 31 July to convert or leave. Of Spain's roughly 300,000 people of Jewish origin, over 200,000 had already converted under persecution; between 40,000 and 100,000 left. Many went to Portugal, Italy, North Africa and the Ottoman Empire, where Sephardic communities took root.",
+    "whyItMattered": "It uprooted one of Europe's oldest Jewish communities, created the Sephardic diaspora and made religious uniformity a pillar of Spanish policy.",
+    "people": [
+      "Ferdinand II of Aragon",
+      "Isabella I of Castile",
+      "Isaac Abarbanel"
+    ],
+    "facts": [
+      "The expulsion deadline, 31 July 1492, fell on the eve of Tisha B'Av, a Jewish day of mourning.",
+      "Sultan Bayezid II reportedly sent Ottoman ships to bring expelled Jews to Ottoman lands, especially Salonica and Izmir."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Alhambra_Decree"
+  },
+  {
+    "id": "columbus-voyage-1492",
+    "title": "Columbus reaches the Americas",
+    "category": "exploration",
+    "year": 1492,
+    "month": 10,
+    "day": 12,
+    "place": "Guanahani, Bahamas",
+    "lat": 24.1,
+    "lng": -74.5,
+    "iso3": [
+      "BHS",
+      "ESP"
+    ],
+    "importance": 3,
+    "summary": "Christopher Columbus, sailing for Castile, lands in the Bahamas after crossing the Atlantic and opens the way for European colonisation.",
+    "details": "Columbus left Palos on 3 August 1492 with three ships and about 90 men, hoping to reach Asia by sailing west. After a month at sea his crew sighted land on 12 October, probably Watling Island in the Bahamas, and he went on to Cuba and Hispaniola. His reports triggered Spanish conquest and the Columbian Exchange.",
+    "whyItMattered": "It joined the two halves of the world biologically and commercially, beginning European colonisation and a catastrophic demographic collapse in the Americas.",
+    "people": [
+      "Christopher Columbus",
+      "Isabella I of Castile",
+      "Ferdinand II of Aragon",
+      "Martín Alonso Pinzón"
+    ],
+    "facts": [
+      "Columbus's three ships were the Niña, the Pinta and the larger Santa María, which ran aground on Hispaniola on Christmas Day 1492.",
+      "He remained convinced he had reached Asia and called the people he met Indians."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Christopher_Columbus"
+  },
+  {
+    "id": "askia-muhammad-1493",
+    "title": "Askia Muhammad seizes Songhai",
+    "category": "revolution",
+    "year": 1493,
+    "month": 4,
+    "place": "Gao, Mali",
+    "lat": 16.2667,
+    "lng": -0.05,
+    "iso3": [
+      "MLI"
+    ],
+    "importance": 2,
+    "summary": "General Muhammad Ture defeats Sunni Baru at Anfao, takes the title Askia and builds Songhai into West Africa's largest empire.",
+    "details": "In April 1493 Muhammad Ture overthrew Sunni Ali's son Sunni Baru, arguing that he was not a proper Muslim, and was crowned Askia Muhammad at Gao. He extended Songhai from the Sahara to the forest zone and organised it through provinces, taxes and Islamic scholars. His 1496 pilgrimage to Mecca with 500 horsemen brought prestige and contacts with the wider Muslim world.",
+    "whyItMattered": "It founded the Askia dynasty under which Songhai became West Africa's largest empire and Timbuktu's universities flourished.",
+    "people": [
+      "Askia Muhammad I",
+      "Sunni Baru"
+    ],
+    "facts": [
+      "Askia Muhammad's 1496 pilgrimage to Mecca was accompanied by 500 horsemen and 1,000 infantry.",
+      "He appointed scholars and judges and turned Timbuktu into a centre of Islamic learning that drew students from across West Africa."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Askia_Muhammad_I"
+  },
+  {
+    "id": "italian-wars-1494",
+    "title": "Italian Wars begin",
+    "category": "war",
+    "year": 1494,
+    "endYear": 1498,
+    "place": "Naples, Italy",
+    "lat": 40.8518,
+    "lng": 14.2681,
+    "iso3": [
+      "ITA",
+      "FRA",
+      "ESP",
+      "CHE"
+    ],
+    "importance": 2,
+    "summary": "Charles VIII of France invades Italy, beginning six decades of great-power war on the peninsula.",
+    "details": "In 1494 Charles VIII marched through Italy to claim Naples, prompting a coalition that forced him to withdraw after the Battle of Fornovo in 1495. His successors Louis XII and Francis I kept fighting Spain and the Habsburgs in Italy until 1559. The wars exposed Italy's wealth and divisions and made it a European battlefield.",
+    "whyItMattered": "They ended Italy's Renaissance balance of power and began the long French-Habsburg rivalry that dominated Europe for two centuries.",
+    "people": [
+      "Charles VIII of France",
+      "Ludovico Sforza",
+      "Ferdinand II of Aragon"
+    ],
+    "facts": [
+      "Charles VIII entered Florence and Naples without a major battle in 1494, but a league of Italian and foreign powers soon drove him back.",
+      "The Battle of Fornovo in 1495 let Charles VIII escape Italy, but not before the fighting had spread across the peninsula."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Italian_Wars"
+  },
+  {
+    "id": "treaty-tordesillas-1494",
+    "title": "Treaty of Tordesillas divides the New World",
+    "category": "exploration",
+    "year": 1494,
+    "month": 6,
+    "day": 7,
+    "place": "Tordesillas, Spain",
+    "lat": 41.5022,
+    "lng": -5,
+    "iso3": [
+      "ESP",
+      "PRT"
+    ],
+    "importance": 3,
+    "summary": "Spain and Portugal agree to split the non-Christian world along a meridian 370 leagues west of Cape Verde.",
+    "details": "Signed on 7 June 1494, the treaty moved the pope's proposed line west, giving Portugal a claim to Brazil and Spain most of the Americas. The meridian, roughly 46 degrees west, was never precisely fixed and the agreement said nothing about the globe's far side. Portugal secured the route around Africa while Spain claimed the western lands.",
+    "whyItMattered": "It gave Portugal a claim to Brazil, shaped colonial boundaries for centuries and showed Europeans dividing the world by treaty.",
+    "people": [
+      "Ferdinand II of Aragon",
+      "Isabella I of Castile",
+      "John II of Portugal",
+      "Pope Alexander VI"
+    ],
+    "facts": [
+      "The dividing line was set 370 leagues west of the Cape Verde islands; scholars still debate exactly how a league was measured.",
+      "The treaty ignored the globe's far side, and later Portuguese claims to the Moluccas rested on the same line continued east."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Treaty_of_Tordesillas"
+  },
+  {
+    "id": "cabot-voyage-1497",
+    "title": "John Cabot reaches North America",
+    "category": "exploration",
+    "year": 1497,
+    "month": 6,
+    "day": 24,
+    "place": "Newfoundland, Canada",
+    "lat": 48.65,
+    "lng": -53.11,
+    "iso3": [
+      "CAN",
+      "GBR",
+      "ITA"
+    ],
+    "importance": 2,
+    "summary": "Sailing for Henry VII of England, the Genoese navigator John Cabot lands on the coast of Newfoundland.",
+    "details": "Cabot left Bristol in May 1497 in the small ship Matthew with a crew of 18 to 20 men and sighted land on 24 June, probably at Cape Bonavista, Newfoundland. He claimed the coast for England and returned with reports of rich fishing grounds. His first voyage was the first known European landing on mainland North America since the Norse.",
+    "whyItMattered": "It gave England a claim to North America and publicised the Grand Banks fisheries that drew European ships across the Atlantic.",
+    "people": [
+      "John Cabot",
+      "Henry VII of England"
+    ],
+    "facts": [
+      "Cabot's ship, the Matthew of Bristol, was a vessel of only about 50 tons, laden with supplies for seven or eight months.",
+      "In 1997 a replica of the Matthew retraced Cabot's crossing to celebrate the voyage's 500th anniversary."
+    ],
+    "source": "https://en.wikipedia.org/wiki/John_Cabot"
+  },
+  {
+    "id": "vasco-da-gama-1498",
+    "title": "Vasco da Gama reaches India by sea",
+    "category": "exploration",
+    "year": 1498,
+    "month": 5,
+    "day": 20,
+    "place": "Kozhikode, India",
+    "lat": 11.2588,
+    "lng": 75.7804,
+    "iso3": [
+      "IND",
+      "PRT",
+      "KEN",
+      "MOZ",
+      "ZAF",
+      "TZA"
+    ],
+    "importance": 3,
+    "summary": "The Portuguese fleet rounds Africa and lands at Kozhikode, opening the first all-sea route from Europe to Asia.",
+    "details": "Vasco da Gama left Lisbon on 8 July 1497 with four ships and 170 men, followed Dias's route past the Cape and crossed the Indian Ocean from Malindi with a Gujarati pilot. He reached Kozhikode on 20 May 1498, traded for spices and returned to Portugal in 1499 with only about 55 men. The voyage broke the Muslim monopoly on Europe's spice trade.",
+    "whyItMattered": "It launched the Portuguese maritime empire and tied Europe directly into Asian trade, shifting the balance of world commerce.",
+    "people": [
+      "Vasco da Gama",
+      "Manuel I of Portugal",
+      "Zamorin of Calicut"
+    ],
+    "facts": [
+      "Da Gama's first fleet had four ships and 170 men; only about 55 men made it home in 1499.",
+      "A Gujarati pilot from Malindi guided the fleet across the Indian Ocean, using knowledge of the monsoon winds."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Vasco_da_Gama"
+  }
+]

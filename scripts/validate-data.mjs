@@ -13,6 +13,7 @@ const countries = JSON.parse(fs.readFileSync(path.join(dataDir, 'countries.json'
 const validIso = new Set(countries.map((c) => c.iso3));
 const CATEGORIES = ['war', 'revolution', 'science', 'exploration', 'epidemic', 'disaster', 'migration', 'company', 'city'];
 const IMPACT_CATEGORIES = new Set(['war', 'revolution', 'epidemic', 'disaster', 'migration', 'company', 'city']);
+const OPTIONAL_IMPACT_CATEGORIES = new Set(['science', 'exploration']);
 const RESULT_REQUIRED = new Set(['war', 'revolution', 'company', 'city']);
 const errors = [];
 const warnings = [];
@@ -98,6 +99,16 @@ for (const file of files) {
     if (!real(e.whyItMattered) || e.whyItMattered.length > 200) errors.push(`${where}: whyItMattered length ${e.whyItMattered?.length}`);
     if (!real(e.place) || e.place.length > 44) errors.push(`${where}: place length ${e.place?.length}`);
     if (!Array.isArray(e.people)) errors.push(`${where}: people is not array`);
+    if ('facts' in e) {
+      if (!Array.isArray(e.facts) || e.facts.length < 1 || e.facts.length > 4) {
+        errors.push(`${where}: facts must be an array of 1-4 strings`);
+      } else {
+        e.facts.forEach((fact, index) => {
+          if (!real(fact) || fact.length > 260) errors.push(`${where}: fact[${index}] length ${fact?.length}`);
+          if (typeof fact === 'string' && hasNonAsciiDash(fact)) warnings.push(`${where}: fact[${index}] contains en/em dash`);
+        });
+      }
+    }
     if (!real(e.source) || !/^https?:\/\//.test(e.source)) errors.push(`${where}: bad source`);
     if ('endYear' in e) {
       if (!isInt(e.endYear) || e.endYear < e.year || e.endYear > 2026) errors.push(`${where}: bad endYear ${e.endYear}`);
@@ -140,8 +151,8 @@ for (const file of files) {
       errors.push(`${where}: id not found in ${file}`);
       continue;
     }
-    if (!IMPACT_CATEGORIES.has(row.category)) {
-      errors.push(`${where}: impact entry for ${row.category} event (only war, revolution, epidemic, disaster, migration, company, city)`);
+    if (!IMPACT_CATEGORIES.has(row.category) && !OPTIONAL_IMPACT_CATEGORIES.has(row.category)) {
+      errors.push(`${where}: unknown category ${row.category} for impact entry`);
     }
     const entry = impact[id];
     if (!entry || typeof entry !== 'object' || Array.isArray(entry)) {
@@ -206,7 +217,7 @@ const eraCounts = {};
 for (const e of all) eraCounts[e.category] = (eraCounts[e.category] ?? 0) + 1;
 const imp = [1, 2, 3].map((n) => all.filter((e) => e.importance === n).length);
 console.log(`TOTAL ${total} events | categories ${JSON.stringify(eraCounts)} | importance 1/2/3 = ${imp.join('/')}`);
-console.log(`IMPACT ${impactTotal} entries across seven files | period files with death figures: ${impactWithDeaths}/7 | migration flow routes: ${impactWithFlows}`);
+console.log(`IMPACT ${impactTotal} entries across ${files.length} files | period files with death figures: ${impactWithDeaths}/${files.length} | migration flow routes: ${impactWithFlows}`);
 if (warnings.length) console.log(`WARNINGS ${warnings.length}:\n` + warnings.slice(0, 30).map((w) => '  ' + w).join('\n'));
 if (errors.length) {
   console.error(`ERRORS ${errors.length}:\n` + errors.slice(0, 80).map((e) => '  ' + e).join('\n'));

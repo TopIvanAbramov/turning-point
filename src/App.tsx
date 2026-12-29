@@ -16,12 +16,12 @@ import {
   yearInRange,
 } from './lib/dates';
 import {
-  buildCoverage,
+  buildChangeYears,
   buildDecadeBuckets,
   buildHighlights,
   compareEventsForDisplay,
-  firstPopulatedYear,
-  nextPopulatedYear,
+  firstChangeYear,
+  nextChangeYear,
   viewCenterFor,
 } from './lib/scene';
 import type { CategoryId, HistoricalEvent } from './types';
@@ -44,7 +44,8 @@ function readInitialState(): { year: number; filter: Filter; selectedId: string 
   const event = eventId ? EVENT_BY_ID[eventId] : undefined;
   if (event) return { year: event.year, filter: 'all', selectedId: event.id };
 
-  const rawYear = Number(params.get('year'));
+  const yearParam = params.get('year');
+  const rawYear = yearParam !== null && yearParam.trim() !== '' ? Number(yearParam) : Number.NaN;
   const rawCat = params.get('cat');
   const filter: Filter =
     rawCat && (CATEGORY_IDS as string[]).includes(rawCat) ? (rawCat as CategoryId) : 'all';
@@ -72,7 +73,7 @@ export default function App() {
     if (reducedMotion) setAutoRotate(false);
   }, [reducedMotion]);
 
-  const coverage = useMemo(() => buildCoverage(EVENTS), []);
+  const changeYears = useMemo(() => buildChangeYears(EVENTS), []);
   const decades = useMemo(() => buildDecadeBuckets(EVENTS), []);
 
   const activeEvents = useMemo(() => EVENTS.filter((event) => isEventActive(event, year)), [year]);
@@ -116,9 +117,9 @@ export default function App() {
     }
   }, [year, filter, selectedEvent]);
 
-  const coverageForFilter = useCallback(
-    (which: Filter) => (which === 'all' ? coverage.all : coverage.byCategory[which]),
-    [coverage]
+  const changesForFilter = useCallback(
+    (which: Filter) => (which === 'all' ? changeYears.all : changeYears.byCategory[which]),
+    [changeYears]
   );
 
   const handleScrub = useCallback((next: number) => {
@@ -190,17 +191,17 @@ export default function App() {
       setIsPlaying(false);
       return;
     }
-    const cov = coverageForFilter(filter);
-    const next = nextPopulatedYear(cov, year, 1);
-    const populatedHere = Boolean(cov[year - MIN_YEAR]);
+    const changes = changesForFilter(filter);
+    const next = nextChangeYear(changes, year, 1);
+    const changesHere = Boolean(changes[year - MIN_YEAR]);
     let startYear = year;
-    if (!populatedHere) startYear = next ?? firstPopulatedYear(cov);
-    else if (next === null) startYear = firstPopulatedYear(cov);
+    if (!changesHere) startYear = next ?? firstChangeYear(changes);
+    else if (next === null) startYear = firstChangeYear(changes);
     setSelectedId(null);
     setYear(startYear);
     setPlaybackStarted(true);
     setIsPlaying(true);
-  }, [coverageForFilter, filter, isPlaying, year]);
+  }, [changesForFilter, filter, isPlaying, year]);
 
   const handleRecenter = useCallback(() => {
     setSelectedId(null);
@@ -218,12 +219,12 @@ export default function App() {
     setPlaybackStarted(false);
   }, []);
 
-  // Playback steps only through years that contain an event in the active theme.
+  // Playback steps through years when an event begins or ends in the active theme.
   useEffect(() => {
     if (!isPlaying || !playbackStarted) return;
-    const cov = coverageForFilter(filter);
+    const changes = changesForFilter(filter);
     const timer = window.setTimeout(() => {
-      const next = nextPopulatedYear(cov, year, 1);
+      const next = nextChangeYear(changes, year, 1);
       if (next === null) {
         setIsPlaying(false);
         setPlaybackStarted(false);
@@ -233,7 +234,7 @@ export default function App() {
       setYear(next);
     }, PLAYBACK_MS);
     return () => window.clearTimeout(timer);
-  }, [isPlaying, playbackStarted, year, filter, coverageForFilter]);
+  }, [isPlaying, playbackStarted, year, filter, changesForFilter]);
 
   // Global shortcuts stay out of the way while typing, inside buttons or inside the dialog.
   useEffect(() => {

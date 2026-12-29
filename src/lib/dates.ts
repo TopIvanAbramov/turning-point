@@ -1,6 +1,6 @@
 import type { HistoricalEvent } from '../types';
 
-export const MIN_YEAR = 1600;
+export const MIN_YEAR = 0;
 export const MAX_YEAR = 2026;
 
 const MONTHS = [
@@ -55,7 +55,9 @@ export function eventSortKey(event: HistoricalEvent): number {
 }
 
 export function centuryLabel(year: number): string {
-  return `${Math.floor((year - 1) / 100) + 1}${ordinalSuffix(Math.floor((year - 1) / 100) + 1)} century`;
+  if (year <= 0) return '1st century BCE';
+  const century = Math.floor((year - 1) / 100) + 1;
+  return `${century}${ordinalSuffix(century)} century`;
 }
 
 function ordinalSuffix(n: number): string {

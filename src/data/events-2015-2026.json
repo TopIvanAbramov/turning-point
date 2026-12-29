@@ -186,7 +186,10 @@
       "Demis Hassabis",
       "David Silver"
     ],
-    "source": "https://en.wikipedia.org/wiki/AlphaGo_versus_Lee_Sedol"
+    "source": "https://en.wikipedia.org/wiki/AlphaGo_versus_Lee_Sedol",
+    "facts": [
+      "AlphaGo’s unexpected move 37 in the second game was initially thought to be a mistake by human commentators."
+    ]
   },
   {
     "id": "brexit-referendum",
@@ -546,7 +549,10 @@
       "Katie Bouman",
       "Shep Doeleman"
     ],
-    "source": "https://en.wikipedia.org/wiki/Event_Horizon_Telescope"
+    "source": "https://en.wikipedia.org/wiki/Event_Horizon_Telescope",
+    "facts": [
+      "The picture was produced from data recorded by eight radio telescopes in 2017 and released two years later."
+    ]
   },
   {
     "id": "hong-kong-protests-2019",
@@ -692,7 +698,10 @@
       "Tedros Adhanom Ghebreyesus",
       "Xi Jinping"
     ],
-    "source": "https://en.wikipedia.org/wiki/COVID-19_pandemic"
+    "source": "https://en.wikipedia.org/wiki/COVID-19_pandemic",
+    "facts": [
+      "The WHO declared a pandemic on 11 March 2020; the first mRNA vaccines were authorised for emergency use less than nine months later."
+    ]
   },
   {
     "id": "george-floyd-protests",
@@ -1232,7 +1241,10 @@
       "Sam Altman",
       "Mira Murati"
     ],
-    "source": "https://en.wikipedia.org/wiki/ChatGPT"
+    "source": "https://en.wikipedia.org/wiki/ChatGPT",
+    "facts": [
+      "ChatGPT reached an estimated 100 million users within two months of launch, faster than any previous consumer internet app."
+    ]
   },
   {
     "id": "turkey-syria-earthquake-2023",

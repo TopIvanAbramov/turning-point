@@ -37,7 +37,7 @@ export function AboutDialog({ open, totalEvents, onClose }: AboutDialogProps) {
           <div>
             <h2 id="about-title">About this atlas</h2>
             <p className="about__standfirst">
-              {totalEvents} turning points from 1600 to 2026, plotted where they happened and kept
+              {totalEvents} turning points from year 0 to 2026, plotted where they happened and kept
               alive for as long as they lasted.
             </p>
           </div>
@@ -114,8 +114,11 @@ export function AboutDialog({ open, totalEvents, onClose }: AboutDialogProps) {
             </p>
             <p>
               Worldwide events are pinned to a representative place, and space missions are pinned
-              to their Earth launch site. Dates before 1750 are given to the year, or the month where
-              sources agree, and the day is omitted when it is not secure.
+              to their Earth launch site. Dates before 1600 are often approximate: they are given to
+              the year, or the month where sources agree, and the day is omitted when it is not
+              secure. The timeline begins at year 0 as a symbolic start for the Common Era; there was
+              no historical year 0 in the traditional calendar, so entries anchored there describe
+              conditions around the turn of the era.
             </p>
           </section>
 
@@ -125,8 +128,9 @@ export function AboutDialog({ open, totalEvents, onClose }: AboutDialogProps) {
               This is a curated list, not a complete chronology. Everyday life, local history and
               slow change appear only where they meet a dated turning point. Each entry links to an
               encyclopedia article or a news report for the full narrative; where a linked account
-              and this summary differ, follow the linked source. Entries for the current year are
-              current as of December 2026.
+              and this summary differ, follow the linked source. Many entries, especially from the
+              ancient and medieval worlds, add verified “Interesting facts” beneath the main account.
+              Entries for the current year are current as of December 2026.
             </p>
           </section>
 
@@ -137,7 +141,7 @@ export function AboutDialog({ open, totalEvents, onClose }: AboutDialogProps) {
                 <dt>
                   <kbd>Space</kbd>
                 </dt>
-                <dd>Play or pause the timeline.</dd>
+                <dd>Play or pause the timeline, stepping through years when events begin or end.</dd>
               </div>
               <div>
                 <dt>

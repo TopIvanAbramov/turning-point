@@ -1,0 +1,613 @@
+{
+  "han-china-turn-common-era-0": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Han China enters the Common Era as the world's most populous state; Wang Mang's usurpation in 9 interrupts the dynasty until 25.",
+    "note": "Year 0 is a timeline anchor, not a founding date."
+  },
+  "polynesian-voyaging-network-0": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "West Polynesian voyaging sustains long-distance exchange and becomes the launch pad for the later settlement of East Polynesia.",
+    "note": "Year 0 is a timeline anchor, not a founding date."
+  },
+  "roman-empire-augustus-0": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Augustus's principate establishes the Roman Empire, which endures in the West until 476 and in the East until 1453.",
+    "note": "Year 0 is a timeline anchor, not a founding date."
+  },
+  "silk-road-trade-network-0": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "For centuries the Silk Road remains the main artery of Afro-Eurasian exchange, spreading goods, religions and technologies.",
+    "note": "Year 0 is a timeline anchor, not a founding date."
+  },
+  "wang-mang-usurps-han-9": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": null,
+    "result": "Xin dynasty collapses in 23; Liu Xiu restores the Han as the Eastern Han in 25.",
+    "note": "Famine and civil war killed many, but no reliable count survives."
+  },
+  "teutoburg-forest-9": {
+    "deaths": "16,000 to 20,000 Roman soldiers",
+    "affected": null,
+    "displaced": null,
+    "result": "Rome abandons plans to conquer Germania beyond the Rhine; Arminius's victory becomes a national foundation myth.",
+    "note": "Germanic casualties are unknown; figures cover three legions and auxiliaries."
+  },
+  "kushan-empire-founded-30": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Kushan rule links Bactria, Gandhara and northern India; the empire becomes a major Silk Road power and a conduit for Buddhism.",
+    "note": "Founding and reign dates are approximate."
+  },
+  "roman-conquest-britain-43": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": null,
+    "result": "Britain becomes a Roman province; conquest of most of England and Wales is largely complete by about 84.",
+    "note": "Casualties of the invasion and later campaigns were not reliably counted."
+  },
+  "periplus-erythraean-sea-50": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "The Periplus becomes a key guide to Roman trade with Arabia, East Africa and India and a rare window on the monsoon routes.",
+    "note": null
+  },
+  "boudica-revolt-60": {
+    "deaths": "70,000 to 80,000",
+    "affected": null,
+    "displaced": null,
+    "result": "The revolt is crushed, Boudica dies and Roman rule in Britain is secured for three centuries.",
+    "note": "Modern estimate for Romans and Britons killed by rebels; Roman-era figures are uncertain."
+  },
+  "year-four-emperors-69": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": null,
+    "result": "Vespasian wins and founds the Flavian dynasty; army-backed coups become a recurring pattern in imperial politics.",
+    "note": "Ancient casualty figures for the civil war are unreliable."
+  },
+  "siege-jerusalem-70": {
+    "deaths": "Tens of thousands (modern estimates)",
+    "affected": null,
+    "displaced": null,
+    "result": "Jerusalem is razed and the Second Temple destroyed; Judaism reorients around Torah, synagogue and rabbinic scholarship.",
+    "note": "Josephus claims 1.1 million dead and 97,000 captives; modern historians estimate far fewer deaths."
+  },
+  "pliny-natural-history-77": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "The Natural History preserves ancient knowledge of nature and becomes a model for medieval and Renaissance encyclopedias.",
+    "note": null
+  },
+  "vesuvius-eruption-79": {
+    "deaths": "1,500 to 3,500, possibly up to 16,000",
+    "affected": null,
+    "displaced": "Thousands of survivors fled the Bay of Naples",
+    "result": "Pompeii and Herculaneum lie buried and largely forgotten until excavations begin in the 18th century.",
+    "note": "Counts rest on bodies found and estimates for the wider Bay of Naples; exact toll unknown."
+  },
+  "colosseum-inaugurated-80": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "The Colosseum becomes Rome's premier arena and later a symbol of the imperial city; it remains the largest amphitheatre ever built.",
+    "note": "Some gladiators and thousands of animals died in the games; human casualties are unknown."
+  },
+  "gan-ying-persian-gulf-97": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Gan Ying returns without reaching Rome, but his report becomes a key Chinese source on the Roman Empire and the routes to it.",
+    "note": null
+  },
+  "hopewell-newark-earthworks-100": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "The earthworks remain the largest surviving Hopewell complex and a UNESCO World Heritage Site.",
+    "note": "Built between about 100 BCE and 400 CE."
+  },
+  "huaca-del-sol-100": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "The Huaca del Sol becomes the largest pre-Columbian adobe structure in the Americas and a lasting monument to Moche engineering.",
+    "note": null
+  },
+  "trajan-dacian-wars-101": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": null,
+    "result": "Dacia is annexed as a Roman province; Decebalus kills himself and Trajan's Column commemorates the victory.",
+    "note": "Cassius Dio claims 500,000 prisoners were taken, but casualties are unknown."
+  },
+  "cai-lun-paper-105": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Paper becomes China's main writing material and slowly spreads west, transforming administration and scholarship across Eurasia.",
+    "note": "Cai Lun is traditionally credited with the process; earlier paper exists."
+  },
+  "nabataea-annexed-106": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Nabataea becomes the Roman province of Arabia Petraea; Petra and Bosra remain prosperous and the caravan trade continues.",
+    "note": "No major war is recorded; the annexation may have followed Rabbel II's death."
+  },
+  "trajan-parthian-war-114": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": null,
+    "result": "Trajan's conquests are abandoned by Hadrian in 117; Rome keeps a fortified eastern frontier and Parthia survives.",
+    "note": "Ancient casualty figures for the campaign are unreliable and no total survives."
+  },
+  "hadrians-wall-122": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "The wall becomes the northern frontier of Roman Britain for decades and survives as the empire's most famous fortified border.",
+    "note": null
+  },
+  "pantheon-completed-126": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "The Pantheon survives as the best-preserved Roman temple and a global benchmark for concrete dome engineering.",
+    "note": null
+  },
+  "kanishka-kushan-height-127": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Kushan power peaks under Kanishka I; his reign strengthens Silk Road trade and the spread of Mahayana Buddhism into China.",
+    "note": "Kanishka's accession date is debated; 127 CE is the most widely used."
+  },
+  "bar-kokhba-revolt-132": {
+    "deaths": "580,000 (Cassius Dio)",
+    "affected": null,
+    "displaced": null,
+    "result": "Hadrian crushes the revolt, rebuilds Jerusalem as Aelia Capitolina and depopulates much of Judea.",
+    "note": "Dio also claims 985 villages destroyed; some historians accept the figures, others consider them exaggerated."
+  },
+  "zhang-heng-seismoscope-132": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Zhang Heng's seismoscope becomes a celebrated achievement of Han science, though no original survives and reconstructions remain debated.",
+    "note": null
+  },
+  "funan-rises-150": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Funan and Oc Eo become Southeast Asia's first major trading kingdom, transmitting Indian and Roman goods and ideas.",
+    "note": "Dates are approximate; Funan was a network of states rather than a unified kingdom."
+  },
+  "ptolemy-almagest-150": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "The Almagest becomes the standard astronomy text in Europe and the Islamic world for more than 1,200 years.",
+    "note": null
+  },
+  "antonine-plague-165": {
+    "deaths": "5 to 10 million",
+    "affected": null,
+    "displaced": null,
+    "result": "The empire loses perhaps a tenth of its population; labour shortages and weakened legions deepen the crisis of Marcus Aurelius's later reign.",
+    "note": "Roughly 10 percent of the empire's population; estimates vary and the pathogen is not certain."
+  },
+  "roman-envoy-han-court-166": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "The mission is recorded as the first direct Roman contact with China, though Chinese sources doubted the envoys' official status.",
+    "note": null
+  },
+  "yellow-turban-rebellion-184": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": null,
+    "result": "The Han court survives but warlords gain autonomy; the rebellion is crushed by 205 and the dynasty falls in 220.",
+    "note": "Contemporary sources give no dependable death toll for the rebellion."
+  },
+  "champa-founded-192": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": null,
+    "result": "Champa emerges as a maritime kingdom; it endures in various forms until the last Cham principality is annexed in 1832.",
+    "note": "The rebellion's casualties are not recorded."
+  },
+  "teotihuacan-largest-city-200": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Teotihuacan sets the urban and artistic template for Mesoamerica; its pyramids and grid plan survive as a UNESCO World Heritage Site.",
+    "note": "Population and dates are approximate."
+  },
+  "red-cliffs-208": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": null,
+    "result": "Cao Cao's advance is stopped; Sun Quan and Liu Bei secure the south, leading to the Three Kingdoms after 220.",
+    "note": "Ancient accounts inflate fleet sizes and casualties; no dependable count survives."
+  },
+  "cao-pi-ends-han-220": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": null,
+    "result": "Han rule ends; Cao Wei, Shu Han and Eastern Wu divide China during the Three Kingdoms period (220-280).",
+    "note": "The transition was a court coup and abdication, not a single battle."
+  },
+  "sasanian-empire-founded-224": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": null,
+    "result": "Parthian rule ends; Ardashir I founds the Sasanian Empire, which rules Iran until the Arab conquest in 651.",
+    "note": "Ardashir reportedly had 10,000 cavalry; Parthian numbers and casualties are unknown."
+  },
+  "crisis-third-century-235": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": null,
+    "result": "Aurelian and Diocletian reunite and reform the empire, ending the crisis but ending the old Augustan system.",
+    "note": "Deaths from civil war, invasions and the Plague of Cyprian are not reliably counted."
+  },
+  "himiko-embassy-239": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "The Wei mission gives Japan its first appearance in written history and opens a century of tribute exchanges between Wa and China.",
+    "note": "The Book of Wei dates the embassy to 238; other sources give 239."
+  },
+  "shapur-captures-valerian-260": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": null,
+    "result": "Shapur I's victory humiliates Rome, destabilizes the eastern frontier and is celebrated in Sasanian rock reliefs.",
+    "note": "Ancient accounts do not give reliable casualty figures; Valerian's fate in captivity is uncertain."
+  },
+  "zenobia-palmyrene-empire-270": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": null,
+    "result": "Aurelian crushes the Palmyrene Empire in 272 and razes Palmyra after a second revolt in 273, restoring Roman rule in the East.",
+    "note": "Casualties of the Palmyrene war are not reliably recorded."
+  },
+  "aurelian-restores-empire-274": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": null,
+    "result": "The Roman Empire is reunited under Aurelian, who takes the title Restitutor Orbis; he is murdered in 275.",
+    "note": "Casualties at the Catalaunian Fields and in the Palmyrene war are unknown."
+  },
+  "diocletian-reforms-284": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": null,
+    "result": "The Tetrarchy restores order, but after Diocletian retires in 305 his system collapses into civil war, from which Constantine emerges.",
+    "note": "Diocletian's Great Persecution, begun in 303, killed an unknown number of Christians."
+  },
+  "bantu-southern-africa-300": {
+    "deaths": "Not reliably recorded",
+    "affected": "Khoisan and other foraging communities were displaced, absorbed or drawn into exchange networks.",
+    "displaced": "Pre-existing foragers lost territory as farming and herding spread, though the scale is debated.",
+    "result": "Bantu-speaking farming and ironworking communities reshape the linguistic and genetic map of sub-Saharan Africa.",
+    "note": "The expansion was gradual over centuries; violence and disease are poorly documented.",
+    "flows": [
+      {
+        "from": [
+          5.8,
+          10.0
+        ],
+        "to": [
+          -1.0,
+          31.5
+        ],
+        "label": "West-Central Africa to the Great Lakes"
+      },
+      {
+        "from": [
+          -1.0,
+          31.5
+        ],
+        "to": [
+          -29.0,
+          30.5
+        ],
+        "label": "Great Lakes to KwaZulu-Natal"
+      },
+      {
+        "from": [
+          -1.0,
+          31.5
+        ],
+        "to": [
+          -23.9,
+          29.4
+        ],
+        "label": "Great Lakes to the Limpopo"
+      }
+    ]
+  },
+  "lakhmid-al-hira-300": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Al-Hira becomes the Lakhmid capital and a major Arab Christian and poetic centre, serving the Sasanians as a buffer until 602.",
+    "note": "Founding date is approximate (late 3rd century)."
+  },
+  "yamato-kingship-300": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Yamato kingship evolves into a centralized state by the 5th and 6th centuries, laying the foundation for imperial Japan.",
+    "note": "The start date is approximate; the regime emerged gradually."
+  },
+  "milvian-bridge-312": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": null,
+    "result": "Constantine takes Rome and becomes senior western emperor; his victory opens the way to his conversion and sole rule.",
+    "note": "Maxentius drowned and many soldiers died, but no reliable casualty figure survives."
+  },
+  "edict-milan-313": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Persecution ends in the west and, after Licinius defeats Maximinus, in the east; Constantine becomes the church's powerful patron.",
+    "note": "The surviving text is Licinius's letter to eastern governors, not a formal edict."
+  },
+  "gupta-empire-founded-320": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Gupta rule unites much of northern India and patronizes Sanskrit culture, Hinduism and Buddhism until its decline in the 6th century.",
+    "note": "The Gupta era begins on 26 February 320."
+  },
+  "council-nicaea-325": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "The council condemns Arius and issues the Nicene Creed; the alliance of church and emperor reshapes Christianity.",
+    "note": "Arian disputes continued for decades after the council."
+  },
+  "aksum-christianity-330": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Christianity becomes the Aksumite court religion and takes root in Ethiopia, where the Ethiopian Orthodox Church still traces its origins to Frumentius.",
+    "note": "Conversion is usually dated to the 320s or 330s."
+  },
+  "constantinople-founded-330": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Constantinople becomes the eastern imperial capital and remains the Byzantine capital until 1453, outlasting Rome by nearly a thousand years.",
+    "note": "Dedicated on 11 May 330."
+  },
+  "aksum-sacks-meroe-350": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": null,
+    "result": "Kush's Meroitic kingdom collapses; Aksum's hold on the middle Nile is short-lived and the region breaks into smaller Nubian states.",
+    "note": "The date is disputed between about 330 and 350; casualties are unknown."
+  },
+  "mavia-revolt-375": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": null,
+    "result": "Mavia wins a truce on her own terms; her Tanukhid cavalry later aids Rome against the Goths after Adrianople.",
+    "note": "Casualties of the revolt are not recorded."
+  },
+  "goths-cross-danube-376": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": "About 90,000 crossed, by one modern estimate (range 50,000 to 200,000)",
+    "result": "The Goths are admitted as refugees but rebel; the Gothic War ends in 382 with them settled as federates inside the empire.",
+    "note": "Eunapius gives 200,000; modern estimates range from roughly 50,000 to 100,000.",
+    "flows": [
+      {
+        "from": [
+          47.2,
+          26.5
+        ],
+        "to": [
+          44.1,
+          27.3
+        ],
+        "label": "Goths cross the Danube into Moesia"
+      }
+    ]
+  },
+  "tikal-teotihuacan-378": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": null,
+    "result": "A Teotihuacan-aligned dynasty rules Tikal; the city grows into the dominant Maya power of the Classic period.",
+    "note": "Tikal's king was killed, but casualties of the takeover are unknown."
+  },
+  "adrianople-378": {
+    "deaths": "10,000 to 30,000 (estimates)",
+    "affected": null,
+    "displaced": null,
+    "result": "The Eastern Roman field army is shattered and Valens dies; Rome settles the Goths inside its borders in 382.",
+    "note": "Roman losses are uncertain; Ammianus says two-thirds of the eastern army was destroyed."
+  },
+  "gwanggaeto-expands-goguryeo-391": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": null,
+    "result": "Goguryeo becomes the leading power of the Korean Peninsula and southern Manchuria; Gwanggaeto's conquests are memorialized on the 414 stele.",
+    "note": "Casualties of his campaigns are not recorded."
+  },
+  "kutai-inscriptions-400": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Writing and an Indian-influenced state appear in Borneo; the Kutai inscriptions become the earliest known written record of Indonesian history.",
+    "note": null
+  },
+  "anglo-saxon-settlement-410": {
+    "deaths": "Not reliably recorded",
+    "affected": "British communities were killed, enslaved, displaced or gradually assimilated.",
+    "displaced": "Substantial British displacement from eastern and southern England, though its scale is debated.",
+    "result": "Germanic settlement transforms eastern and southern Britain into Anglo-Saxon kingdoms, laying the foundations of England.",
+    "note": "Medieval chronicles report battles and massacres, but their numbers are not reliable.",
+    "flows": [
+      {
+        "from": [
+          54.5,
+          8.5
+        ],
+        "to": [
+          52.6,
+          1.3
+        ],
+        "label": "Angles and Saxons to eastern Britain"
+      },
+      {
+        "from": [
+          55.7,
+          9.5
+        ],
+        "to": [
+          51.3,
+          0.9
+        ],
+        "label": "Jutes and Danes to Kent"
+      },
+      {
+        "from": [
+          52.2,
+          5.5
+        ],
+        "to": [
+          53.0,
+          -0.5
+        ],
+        "label": "Frisians and Saxons to the Humber"
+      }
+    ]
+  },
+  "alaric-sacks-rome-410": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": null,
+    "result": "The Visigoths loot Rome for three days, then move south; Alaric dies and the Visigoths settle in southern Gaul by 418.",
+    "note": "Ancient sources disagree; deaths and captives from the three-day sack are not reliably counted."
+  },
+  "goguryeo-capital-pyongyang-427": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Pyongyang serves as Goguryeo's capital until 668 and remains a potent symbol of Korean history and identity.",
+    "note": null
+  },
+  "nalanda-founded-427": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Nalanda anchors Buddhist scholarship for centuries and becomes a symbol of ancient India's international universities.",
+    "note": "Foundation date is approximate (early 5th century)."
+  },
+  "vandals-invade-africa-429": {
+    "deaths": "Not reliably recorded",
+    "affected": "North African provincials faced a decade of war, land seizures and religious persecution.",
+    "displaced": null,
+    "result": "The Vandals take Carthage and found a kingdom that controls North Africa and the western Mediterranean until 534.",
+    "note": "About 80,000 Vandals and Alans are estimated to have crossed into Africa.",
+    "flows": [
+      {
+        "from": [
+          37.0,
+          -4.5
+        ],
+        "to": [
+          35.78,
+          -5.81
+        ],
+        "label": "Vandals and Alans cross to Tingis"
+      },
+      {
+        "from": [
+          35.78,
+          -5.81
+        ],
+        "to": [
+          36.85,
+          10.32
+        ],
+        "label": "Advance along the Maghreb to Carthage"
+      }
+    ]
+  },
+  "attila-catalaunian-plains-451": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": null,
+    "result": "Attila withdraws from Gaul, but the battle is not decisive; he invades Italy in 452 and the Western Empire survives only briefly.",
+    "note": "Jordanes gives 165,000 dead and Hydatius 300,000; both are implausible and modern estimates are uncertain."
+  },
+  "vandals-sack-rome-455": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": null,
+    "result": "Rome is looted for two weeks and Gaiseric returns to Africa with treasure and captives; Petronius Maximus is killed.",
+    "note": "Gaiseric spared non-combatants, but deaths and the number of captives are not reliably counted."
+  },
+  "fall-western-roman-empire-476": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "The Western Roman Empire ceases to exist as a separate state; Odoacer rules Italy as king, while the Eastern Empire continues.",
+    "note": "Julius Nepos remained a rival claimant in Dalmatia until 480."
+  },
+  "sigiriya-built-477": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Sigiriya is abandoned as a capital and becomes a Buddhist monastery; today it is a UNESCO World Heritage Site.",
+    "note": "Built during the reign of Kashyapa I, 477-495."
+  },
+  "clovis-king-franks-481": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Clovis founds the Merovingian dynasty, unifies the Franks and converts to Nicene Christianity, laying foundations for medieval France.",
+    "note": "His baptism is traditionally dated to 496, though the date is debated."
+  },
+  "peroz-defeated-hephthalites-484": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": null,
+    "result": "The Hephthalites become overlords of eastern Iran; Peroz's son Kavad I later regains the throne with their backing.",
+    "note": "The Sasanian army was destroyed and Peroz killed, but no casualty figures survive."
+  },
+  "theodoric-ostrogothic-italy-493": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": null,
+    "result": "The Ostrogothic Kingdom rules Italy until 553; Theodoric's reign preserves Roman institutions and brings stability after Odoacer.",
+    "note": "Odoacer was killed at a banquet on 15 March 493."
+  },
+  "aryabhata-aryabhatiya-499": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "The Aryabhatiya becomes a foundational text of Indian mathematics and astronomy and is transmitted to the Islamic world and Europe.",
+    "note": null
+  }
+}

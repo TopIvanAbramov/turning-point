@@ -1334,7 +1334,10 @@
       "Buzz Aldrin",
       "Michael Collins"
     ],
-    "source": "https://en.wikipedia.org/wiki/Apollo_11"
+    "source": "https://en.wikipedia.org/wiki/Apollo_11",
+    "facts": [
+      "Armstrong stepped onto the Moon about six and a half hours after landing; the lunar module had less than 30 seconds of fuel remaining when it touched down."
+    ]
   },
   {
     "id": "arpanet-first-message",
@@ -2465,7 +2468,10 @@
       "Tim Berners-Lee",
       "Robert Cailliau"
     ],
-    "source": "https://en.wikipedia.org/wiki/World_Wide_Web"
+    "source": "https://en.wikipedia.org/wiki/World_Wide_Web",
+    "facts": [
+      "Berners-Lee wrote the first web browser and server at CERN; in 1993 CERN put the World Wide Web into the public domain."
+    ]
   },
   {
     "id": "tiananmen-crackdown",
@@ -2541,7 +2547,10 @@
       "Helmut Kohl",
       "Mikhail Gorbachev"
     ],
-    "source": "https://en.wikipedia.org/wiki/Fall_of_the_Berlin_Wall"
+    "source": "https://en.wikipedia.org/wiki/Fall_of_the_Berlin_Wall",
+    "facts": [
+      "East German official Günter Schabowski mistakenly said the new travel rules took effect immediately; crowds headed to the wall that night and border guards opened the crossings."
+    ]
   },
   {
     "id": "mandela-released",
@@ -2725,6 +2734,9 @@
       "Boris Yeltsin",
       "Leonid Kravchuk"
     ],
-    "source": "https://en.wikipedia.org/wiki/Dissolution_of_the_Soviet_Union"
+    "source": "https://en.wikipedia.org/wiki/Dissolution_of_the_Soviet_Union",
+    "facts": [
+      "The Soviet Union broke into 15 independent states on 26 December 1991, one day after Mikhail Gorbachev resigned as president."
+    ]
   }
 ]

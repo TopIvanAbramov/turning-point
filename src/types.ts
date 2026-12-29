@@ -41,6 +41,7 @@ export interface HistoricalEvent {
   details: string;
   whyItMattered: string;
   people: string[];
+  facts?: string[];
   source: string;
   impact?: EventImpact;
 }

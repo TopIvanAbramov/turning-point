@@ -1,0 +1,652 @@
+{
+  "norse-reach-vinland-1000": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Proved Europeans could cross the North Atlantic; the camp was abandoned after a few years and had no lasting settlement.",
+    "note": "Norse activity at the site may have lasted only a few years, though a 2019 study suggests intermittent use over a century."
+  },
+  "tula-toltec-capital-1000": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Tula's fall around 1150 ended the Toltec state, but its memory shaped Aztec kingship and the myth of Tollan.",
+    "note": null
+  },
+  "brihadisvara-temple-1010": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Became a lasting symbol of Chola power and a UNESCO World Heritage Site; it remains an active Shiva temple.",
+    "note": null
+  },
+  "battle-of-kleidion-1014": {
+    "deaths": "Not reliably recorded; thousands blinded",
+    "affected": null,
+    "displaced": null,
+    "result": "Broke Bulgarian resistance; Samuel died months later and Basil II annexed Bulgaria by 1018.",
+    "note": "Chroniclers give 15,000, 14,000, or 8,000 prisoners; all agree most were blinded."
+  },
+  "song-paper-money-1024": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Created the first government-issued paper currency; later overissue caused inflation and inspired similar experiments across Asia.",
+    "note": null
+  },
+  "avicenna-canon-medicine-1025": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Became the standard medical encyclopedia in the Islamic world and, in Latin translation, in European universities for centuries.",
+    "note": null
+  },
+  "chola-invasion-srivijaya-1025": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": null,
+    "result": "Weakened Srivijaya and broke its maritime monopoly, though Chola raids left no lasting occupation.",
+    "note": "Raids targeted cities and royal treasure; no reliable casualty figures survive."
+  },
+  "somnath-sacked-1026": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": null,
+    "result": "Temple was looted and its lingam desecrated; the raid became a lasting symbol of iconoclasm and Hindu resistance.",
+    "note": "Later accounts claim 50,000 dead, a formulaic figure according to historian Romila Thapar."
+  },
+  "seljuk-turkic-migration-1037": {
+    "deaths": null,
+    "affected": null,
+    "displaced": "Not reliably recorded; gradual pastoral migration, not a single exodus",
+    "result": "Spread Turkic rule and settlement from Iran into Anatolia and laid foundations for later Turkish states.",
+    "note": "Dates are approximate; migration unfolded alongside Seljuk conquests.",
+    "flows": [
+      {
+        "from": [
+          42,
+          62
+        ],
+        "to": [
+          32.65,
+          51.67
+        ],
+        "label": "Oghuz steppes to Iran"
+      },
+      {
+        "from": [
+          42,
+          62
+        ],
+        "to": [
+          39,
+          33
+        ],
+        "label": "Oghuz steppes to central Anatolia"
+      }
+    ]
+  },
+  "bi-sheng-movable-type-1040": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Introduced movable type four centuries before Gutenberg, though woodblock printing remained dominant in China.",
+    "note": null
+  },
+  "anawrahta-pagan-empire-1044": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Founded the Pagan Empire, unified the Irrawaddy valley, and established Theravada Buddhism as a lasting force in mainland Southeast Asia.",
+    "note": null
+  },
+  "great-schism-1054": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Split Latin and Greek Christianity; the churches remained separate, and the rupture became permanent after the 1204 sack of Constantinople.",
+    "note": "The 1054 acts targeted individuals and were nullified only in 1965; historians debate how far the split was already underway."
+  },
+  "norman-conquest-1066": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": null,
+    "result": "Replaced the English elite with Norman lords, reshaped land tenure and castles, and tied England closely to France.",
+    "note": "Hastings casualties are unknown; the Harrying of the North in 1069-70 killed an uncertain number, possibly tens of thousands."
+  },
+  "wang-anshi-new-policies-1069": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Many reforms were reversed after 1085, but the struggle defined Song politics and influenced later statecraft.",
+    "note": null
+  },
+  "marrakesh-founded-1070": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Grew into a major Saharan trading city and imperial capital; its medina is a UNESCO World Heritage Site.",
+    "note": null
+  },
+  "battle-of-manzikert-1071": {
+    "deaths": "Not reliably recorded; Byzantine army shattered",
+    "affected": null,
+    "displaced": null,
+    "result": "Opened Anatolia to Turkish settlement and triggered decades of Byzantine civil war and weakness.",
+    "note": "Ancient and modern estimates vary widely; Emperor Romanos IV was captured and later released."
+  },
+  "toledo-falls-to-castile-1085": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": null,
+    "result": "Gave Castile the old Visigothic capital and created a translation hub that brought Arabic learning to Europe.",
+    "note": "City surrendered on negotiated terms; no reliable casualty figures survive."
+  },
+  "university-of-bologna-1088": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Became the model for European universities and remains the oldest continuously operating university in the world.",
+    "note": "Teaching began around 1088, but the university only took formal shape in the late 12th century."
+  },
+  "first-crusade-jerusalem-1099": {
+    "deaths": "About 3,000 to 10,000 killed in the Jerusalem massacre",
+    "affected": null,
+    "displaced": null,
+    "result": "Established the Crusader Kingdom of Jerusalem and made the city a focal point of holy war for centuries.",
+    "note": "City population was about 30,000; contemporary claims of 70,000 or more are considered unrealistic."
+  },
+  "cahokia-peak-1100": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Cahokia was abandoned by about 1350; its mounds survive as a UNESCO World Heritage Site and the largest pre-Columbian city north of Mexico.",
+    "note": null
+  },
+  "chaco-canyon-apogee-1100": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Chaco Canyon was largely abandoned by the late 12th century, but its great houses remain a UNESCO World Heritage Site.",
+    "note": null
+  },
+  "great-zimbabwe-stone-city-1100": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Remained a royal and trading capital until the 15th century; its ruins are a UNESCO World Heritage Site and national symbol.",
+    "note": null
+  },
+  "ife-classical-period-1100": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Ife remained the sacred center of Yoruba religion and kingship, and its art influenced courts across West Africa.",
+    "note": null
+  },
+  "kilwa-swahili-trading-port-1100": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Remained a leading Swahili city until Portuguese raids in the early 16th century; its ruins are a UNESCO World Heritage Site.",
+    "note": null
+  },
+  "angkor-wat-built-1113": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Angkor Wat became the world's largest religious monument, a Buddhist pilgrimage site, and the national symbol on Cambodia's flag.",
+    "note": null
+  },
+  "magnetic-compass-navigation-1117": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Transformed navigation by allowing mariners to sail without sight of sun or stars, enabling longer ocean voyages.",
+    "note": null
+  },
+  "jingkang-incident-1127": {
+    "deaths": "Not reliably recorded; court and city sacked",
+    "affected": null,
+    "displaced": null,
+    "result": "Ended the Northern Song and began the Jin-Song rivalry; the Song court reestablished itself at Lin'an as the Southern Song.",
+    "note": "Over 14,000 captives were marched north; civilians were largely spared after paying ransom."
+  },
+  "knights-templar-troyes-1129": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Became a wealthy military order and Europe-wide banking network; Pope Clement V dissolved it in 1312.",
+    "note": null
+  },
+  "fire-lance-siege-dean-1132": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "First documented gunpowder weapon in battle; fire lances evolved into hand cannons and modern firearms.",
+    "note": null
+  },
+  "aleppo-earthquake-1138": {
+    "deaths": "At least 600 citadel guards; total unknown",
+    "affected": "Aleppo and nearby fortresses heavily damaged",
+    "displaced": null,
+    "result": "Killed 600 guards at Harem and damaged Aleppo, but the city recovered; later writers greatly exaggerated the toll.",
+    "note": "Later 230,000 figure conflates quakes of 1137, 1138, and 1139; true toll unknown."
+  },
+  "saint-denis-gothic-choir-1144": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Launching the Gothic style, Saint-Denis became the model for cathedrals across Europe and the burial church of French kings.",
+    "note": null
+  },
+  "almohads-capture-marrakesh-1147": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Established the Almohad Caliphate, which ruled Morocco and al-Andalus until its defeat at Las Navas de Tolosa in 1212 and collapse by 1269.",
+    "note": null
+  },
+  "moscow-first-chronicle-1147": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Grew from a frontier fort into the Grand Principality of Moscow and the capital of a unified Russian state.",
+    "note": null
+  },
+  "university-of-paris-1150": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Became medieval Europe's leading university and a model for faculties and degrees; it was split into 13 autonomous universities in 1970.",
+    "note": null
+  },
+  "benjamin-tudela-journey-1165": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "His Hebrew itinerary became a key source for medieval Jewish history and geography and was translated across Europe.",
+    "note": null
+  },
+  "saladin-overthrows-fatimids-1171": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Ended Fatimid rule, restored Sunni Abbasid allegiance in Egypt, and founded the Ayyubid dynasty that confronted the Crusaders.",
+    "note": null
+  },
+  "lalibela-rock-churches-1181": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Lalibela became Ethiopia's holiest city after Aksum and a UNESCO World Heritage Site; its churches remain in active use.",
+    "note": null
+  },
+  "yowa-famine-1181": {
+    "deaths": "At least 42,300 in Kyoto",
+    "affected": "Central and western Japan hit by famine and epidemic",
+    "displaced": null,
+    "result": "Killed tens of thousands in Kyoto alone and forced a two-year pause in the Genpei War.",
+    "note": "Figure comes from a contemporary account; nationwide toll is unknown."
+  },
+  "kamakura-shogunate-1185": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Established samurai military government in Japan; the Kamakura shogunate ruled until 1333 despite the Hōjō regents holding real power.",
+    "note": null
+  },
+  "hattin-jerusalem-1187": {
+    "deaths": "Most of the Crusader army killed or captured; 200 knights executed",
+    "affected": null,
+    "displaced": null,
+    "result": "Destroyed the Crusader field army and led to Jerusalem's surrender on 2 October 1187, triggering the Third Crusade.",
+    "note": "Saladin's losses were light, but exact totals are unknown."
+  },
+  "zhu-xi-four-books-1190": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "His Four Books commentaries became the basis of Chinese civil-service examinations from 1313 to 1905 and shaped East Asian thought.",
+    "note": null
+  },
+  "egypt-famine-1199": {
+    "deaths": "About 100,000 (estimate)",
+    "affected": "Famine and disease across Egypt",
+    "displaced": null,
+    "result": "Killed an estimated 100,000 people, but al-Adil's relief and reforms helped Egypt recover quickly.",
+    "note": "Low Nile floods caused drought, crop failure, famine, and pestilence; death toll is a rough estimate."
+  },
+  "cusco-founded-1200": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Cusco became the capital of the Inca Empire and remains Peru's historic and archaeological center.",
+    "note": null
+  },
+  "great-mosque-djenne-1200": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Became a landmark of Sahelian Islamic architecture and learning; the old towns of Djenné are a UNESCO World Heritage Site.",
+    "note": null
+  },
+  "nahua-migration-valley-mexico-1200": {
+    "deaths": null,
+    "affected": null,
+    "displaced": "Not reliably recorded; gradual migration of Nahua peoples",
+    "result": "Brought the Mexica into central Mexico, where they founded Tenochtitlan in 1325 and later built the Aztec Empire.",
+    "note": "Aztlan's location is unknown; the migration is known from oral tradition and pictorial manuscripts.",
+    "flows": [
+      {
+        "from": [
+          24,
+          -105
+        ],
+        "to": [
+          19.4326,
+          -99.1332
+        ],
+        "label": "Aztlan (legendary) to Valley of Mexico"
+      }
+    ]
+  },
+  "rapa-nui-settled-1200": {
+    "deaths": null,
+    "affected": "Settlers established the Rapa Nui population, later famed for its moai",
+    "displaced": "Not reliably recorded; founding canoe voyages settled the island",
+    "result": "Founded a distinct Polynesian society whose moai and megalithic platforms are among the Pacific's greatest monuments.",
+    "note": "Colonization date is debated; current best estimate is around 1200.",
+    "flows": [
+      {
+        "from": [
+          -23.11,
+          -134.97
+        ],
+        "to": [
+          -27.12,
+          -109.35
+        ],
+        "label": "Gambier Islands to Rapa Nui"
+      }
+    ]
+  },
+  "fibonacci-liber-abaci-1202": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Helped spread Hindu-Arabic numerals and written calculation in Europe, laying groundwork for modern mathematics and finance.",
+    "note": null
+  },
+  "fourth-crusade-sacks-constantinople-1204": {
+    "deaths": "Not reliably recorded; thousands killed in the sack",
+    "affected": null,
+    "displaced": null,
+    "result": "Fragmented the Byzantine Empire, created the Latin Empire, and deepened the permanent schism between eastern and western churches.",
+    "note": "Contemporary accounts and modern estimates vary widely; no reliable total exists."
+  },
+  "genghis-khan-proclaimed-1206": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Created the Mongol Empire, which expanded under Genghis and his successors into the largest contiguous land empire in history.",
+    "note": null
+  },
+  "delhi-sultanate-founded-1206": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Ruled northern India until 1526 under five dynasties and became a major center of Islamic art, architecture, and Persian culture.",
+    "note": null
+  },
+  "mongol-conquest-jin-1211": {
+    "deaths": "Not reliably recorded; northern China's population fell sharply",
+    "affected": null,
+    "displaced": null,
+    "result": "Ended the Jin dynasty in 1234 and gave the Mongols control of northern China, setting up the conquest of the Southern Song.",
+    "note": "Historians debate how much of the decline came from slaughter, famine, disease, and migration south."
+  },
+  "london-fire-1212": {
+    "deaths": "Not reliably recorded",
+    "affected": "London Bridge left partly unusable for years",
+    "displaced": null,
+    "result": "Left London Bridge partly ruined for years and showed the fire danger of the crowded wooden city.",
+    "note": "John Stow's 1598 claim of 3,000 dead is not contemporary; no reliable estimate survives."
+  },
+  "las-navas-de-tolosa-1212": {
+    "deaths": "About 20,000 Almohad and 2,000 Christian soldiers",
+    "affected": null,
+    "displaced": null,
+    "result": "Broke Almohad power in Iberia; Castile took Cordoba in 1236 and Seville in 1248.",
+    "note": "Medieval chroniclers claimed far higher Muslim losses; modern estimates are much lower."
+  },
+  "magna-carta-1215": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Though annulled and reissued, it became a foundational symbol of limited government and due process in English and American law.",
+    "note": null
+  },
+  "mongol-conquest-khwarezm-1219": {
+    "deaths": "About 2 to 15 million (widely contested)",
+    "affected": null,
+    "displaced": null,
+    "result": "Annexed Khwarazmia to the Mongol Empire and destroyed its major cities, opening the way for Mongol rule over Persia.",
+    "note": "Total includes civilians and deaths from famine and disease; medieval chroniclers exaggerate."
+  },
+  "teutonic-knights-prussia-1230": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Built the State of the Teutonic Order on the Baltic; it was secularized in 1525 into the Duchy of Prussia.",
+    "note": null
+  },
+  "sundiata-founds-mali-1235": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": null,
+    "result": "Founded the Mali Empire, which dominated West African trade and politics for about two centuries.",
+    "note": "Battle is known mainly from oral epic; no reliable casualty figures survive."
+  },
+  "sukhothai-kingdom-founded-1238": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Became the first major Thai kingdom and a lasting symbol of Thai identity; it was absorbed by Ayutthaya in 1438.",
+    "note": null
+  },
+  "mongols-sack-kiev-1240": {
+    "deaths": "Most of about 50,000 inhabitants killed",
+    "affected": null,
+    "displaced": null,
+    "result": "Destroyed Kyiv as a major center and removed the last barrier to Mongol invasions of Poland and Hungary.",
+    "note": "One common estimate is 48,000 dead and 2,000 survivors; chronicle figures are uncertain."
+  },
+  "hanseatic-alliance-1241": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Grew into the Hanseatic League, dominating Baltic and North Sea trade until the 16th century; its last general assembly met in 1669.",
+    "note": "The league was never formally founded; 1241 marks the Lübeck-Hamburg alliance, a key precursor."
+  },
+  "battle-of-mohi-1241": {
+    "deaths": "About 10,000 Hungarian soldiers killed",
+    "affected": null,
+    "displaced": null,
+    "result": "Destroyed Hungary's royal army and exposed the Danube plain to a year of Mongol occupation and devastation.",
+    "note": "Contemporary source; Mongol losses were also heavy. Invasion and famine killed 15 to 25 percent of Hungary's people."
+  },
+  "mamluks-seize-egypt-1250": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Established the Mamluk Sultanate, which halted the Mongols at Ain Jalut, expelled the last Crusaders, and ruled Egypt until 1517.",
+    "note": null
+  },
+  "tripitaka-koreana-completed-1251": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Preserved the oldest intact version of the Chinese Buddhist canon; UNESCO added it to the Memory of the World register in 2007.",
+    "note": null
+  },
+  "samalas-eruption-1257": {
+    "deaths": "Not reliably recorded",
+    "affected": "Crop failures and famine in Europe and Asia; Pamatan destroyed",
+    "displaced": null,
+    "result": "Destroyed Lombok's capital Pamatan and contributed to severe famine across Europe and Asia in 1258-1259.",
+    "note": "VEI 7 eruption cooled global climate for several years; exact human toll is unknown."
+  },
+  "sack-of-baghdad-1258": {
+    "deaths": "About 200,000 to 800,000",
+    "affected": null,
+    "displaced": null,
+    "result": "Ended the Abbasid caliphate's political power in Baghdad and devastated the city, though a figurehead caliphate continued in Cairo.",
+    "note": "Later Muslim chronicles claim up to 2 million; all medieval figures are uncertain."
+  },
+  "battle-of-ain-jalut-1260": {
+    "deaths": "Not reliably recorded; most of the Mongol army killed",
+    "affected": null,
+    "displaced": null,
+    "result": "Checked the Mongol advance into Egypt and secured Mamluk control of Syria and Palestine.",
+    "note": "Mongol force numbered about 10,000 to 20,000; Mamluk losses were also heavy, but no reliable totals survive."
+  },
+  "summa-theologiae-1265": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Became a foundational text of Catholic theology and philosophy; Aquinas was canonized in 1323 and declared a Doctor of the Church.",
+    "note": "Aquinas stopped writing in December 1273 and died in March 1274, leaving the Summa unfinished."
+  },
+  "simon-de-montfort-parliament-1265": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Widened parliamentary representation and became a precedent for the House of Commons, though Montfort's regime ended at Evesham in 1265.",
+    "note": null
+  },
+  "kublai-khan-builds-dadu-1267": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Became the Yuan dynasty's capital and the foundation of modern Beijing; the Ming rebuilt the city after 1368.",
+    "note": null
+  },
+  "marco-polo-journey-1271": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "His Travels gave Europeans their most detailed account of Asia and inspired later explorers, including Christopher Columbus.",
+    "note": "Some historians question how much of China Marco actually visited; debates focus on details of his account."
+  },
+  "mongol-invasions-japan-1274": {
+    "deaths": "About 13,500 in 1274; up to 120,000 in 1281",
+    "affected": null,
+    "displaced": null,
+    "result": "Saved Japan from Mongol conquest, strengthened the samurai and kamikaze myth, and strained the Kamakura shogunate.",
+    "note": "Figures follow Turnbull; many historians consider the 1281 fleet size and losses inflated."
+  },
+  "battle-of-yamen-1279": {
+    "deaths": "At least 100,000 died by fighting or drowning",
+    "affected": null,
+    "displaced": null,
+    "result": "Completed the Mongol conquest of China and made Kublai Khan ruler of a unified China under the Yuan dynasty.",
+    "note": "Song fleet carried about 200,000 people, mostly noncombatants; the figure is traditional."
+  },
+  "maori-settle-new-zealand-1280": {
+    "deaths": null,
+    "affected": null,
+    "displaced": "Not reliably recorded; founding canoe voyages settled Aotearoa",
+    "result": "Established Māori society in New Zealand, where isolation produced a distinct language, culture, and economy.",
+    "note": "Arrival dates are debated: 1250-1275 (2022 study), c.1280 (rat evidence), main settlement 14th century.",
+    "flows": [
+      {
+        "from": [
+          -17.53,
+          -149.57
+        ],
+        "to": [
+          -35.7,
+          174.3
+        ],
+        "label": "East Polynesia to Aotearoa"
+      }
+    ]
+  },
+  "sicilian-vespers-1282": {
+    "deaths": "About 13,000 French killed or expelled",
+    "affected": null,
+    "displaced": null,
+    "result": "Ended French Angevin rule in Sicily and gave the island to Aragon, beginning the War of the Sicilian Vespers.",
+    "note": "Older scholarship's figure; thousands fled or were killed across Sicily."
+  },
+  "rabban-bar-sauma-europe-1287": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Opened direct contact between the Mongol Ilkhanate and European courts, but the proposed alliance against the Mamluks never materialized.",
+    "note": null
+  },
+  "st-lucia-flood-1287": {
+    "deaths": "About 50,000 to 80,000",
+    "affected": "Many villages destroyed; land permanently flooded",
+    "displaced": "Survivors abandoned flooded peatlands for higher ground",
+    "result": "Reshaped the Dutch and German coastlines, helped form the Dollart, and ended the Friso-Hollandic Wars.",
+    "note": "Estimates rest on medieval chronicles and are uncertain."
+  },
+  "battle-of-bach-dang-1288": {
+    "deaths": "Thousands of Yuan troops killed or drowned",
+    "affected": null,
+    "displaced": null,
+    "result": "Ended Kublai Khan's third invasion of Dai Viet and preserved Vietnamese independence.",
+    "note": "Vietnam captured 400 warships and Admiral Omar; Yuan land forces also suffered heavy losses."
+  },
+  "edict-of-expulsion-1290": {
+    "deaths": null,
+    "affected": "About 2,000 Jews expelled (estimates vary)",
+    "displaced": "About 2,000",
+    "result": "Ended Jewish life in England until Cromwell informally permitted readmission in 1656.",
+    "note": "Community had shrunk through taxation and emigration; some died in shipwrecks or piracy.",
+    "flows": [
+      {
+        "from": [
+          51.5074,
+          -0.1278
+        ],
+        "to": [
+          48.8566,
+          2.3522
+        ],
+        "label": "London to Paris and other destinations"
+      }
+    ]
+  },
+  "siege-of-acre-1291": {
+    "deaths": "Not reliably recorded",
+    "affected": null,
+    "displaced": null,
+    "result": "Ended the Crusader Kingdom of Jerusalem and two centuries of Crusader rule in the Levant.",
+    "note": "Much of Acre's Latin population was killed or enslaved; medieval totals are exaggerated."
+  },
+  "swiss-confederation-1291": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Created the Old Swiss Confederacy, which grew into the modern Swiss federal state; 1 August is celebrated as Swiss National Day.",
+    "note": null
+  },
+  "majapahit-founded-1293": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Built the Majapahit Empire, which dominated the Indonesian archipelago until its collapse in the early 16th century.",
+    "note": null
+  },
+  "ottoman-principality-founded-1299": {
+    "deaths": null,
+    "affected": null,
+    "displaced": null,
+    "result": "Laid the foundation of the Ottoman Empire, which lasted until 1922.",
+    "note": null
+  }
+}
